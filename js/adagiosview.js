@@ -168,6 +168,7 @@ function adgFichaF(q, i){
 function adgFichaM(m){
   const h = new Set(), N = t => adgNombres(t, h);
   return '<article class="adg-card adg-mito' + (adgPrueba ? ' adg-oculta' : '') + '" id="adgm-' + adgEsc(m.id) + '" data-ep="ant">' +
+    (m.img ? '<figure class="adg-fig' + (m.fit === "contain" ? ' adg-fig-c' : '') + '"><img src="' + adgEsc(m.img) + '" alt="' + adgEsc(m.pie) + '" loading="lazy" decoding="async"><figcaption>' + N(m.pie) + '</figcaption></figure>' : '') +
     '<h2 class="adg-es">' + adgEsc(m.t) + '</h2>' +
     (m.nom ? '<p class="adg-nom">' + adgEsc(m.nom) + '</p>' : '') +
     (adgPrueba ? '<p class="adg-ayuda">' + adgT("pruebaAyudaM") + '</p><button class="adg-desc" aria-expanded="false">' + adgT("descubrir") + '</button>' : '') +
@@ -175,7 +176,7 @@ function adgFichaM(m){
       '<p class="adg-rel"><span class="adg-k">' + adgT("relato") + '</span> ' + adgEsc(m.rel) + '</p>' +
       '<p class="adg-sen"><span class="adg-k">' + adgT("piensa") + '</span> ' + N(m.sen) + '</p>' +
       (m.uso ? '<p class="adg-uso"><span class="adg-k">' + adgT("uso") + '</span> ' + N(m.uso) + '</p>' : '') +
-      '<p class="adg-o"><span class="adg-k">' + adgT("origen") + '</span> ' + N(m.o) + '.</p>' +
+      '<p class="adg-o"><span class="adg-k">' + adgT("origen") + '</span> ' + N(m.o) + (/[.?!»]$/.test(m.o) ? '' : '.') + '</p>' +
       adgTemas({ t: m.th }) +
       (m.p ? '<p class="adg-pensar"><strong>' + adgT("pensar") + '</strong> ' + adgEsc(m.p) + '</p>' : '') +
     '</div></article>';
