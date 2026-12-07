@@ -16,7 +16,7 @@ let quizReviewing = false;  // true si repasamos solo los fallos (no toca la mej
 
 function quizShuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-const QUIZ_SUBJECTS = { fil: "الفلسفة 1", hf: "تاريخ الفلسفة", ipc: "التفكير النقدي", mat: "Matemáticas I", bio: "Biología" };   // (01-11) mat y bio: Refuerzos
+const QUIZ_SUBJECTS = { fil: "الفلسفة 1", hf: "تاريخ الفلسفة", ipc: "التفكير النقدي", mat: "Matemáticas I", bio: "Biología", psi: "Psicología 2.º" };   // (05-12) psi: solo web local   // (01-11) mat y bio: Refuerzos
 const QUIZ_EPOCAS = { ant: "القديمة", med: "الوسيطة", mod: "الحديثة", ilu: "الأنوار", con: "المعاصرة" };
 /* (12-10) criterio del profesor: en 1.º la fila «Tema» nombra el ÁMBITO filosófico; el código T1… va al tooltip
    y la cabecera de grupo. En HF y en la web local, como antes. */
@@ -178,7 +178,7 @@ const quizTemaNum = t => /^T\d+$/.test(t);
 
 function renderQuizFilter(){
   const box = document.getElementById("quizfilter");
-  const subjBtns = ["all", "fil", "hf", "ipc"].concat(["mat", "bio"].filter(s => Object.values(QUIZZES).some(x => x && x.subject === s))).map(s =>   // (01-11) mat y bio: solo si hay (maestra y Refuerzos)
+  const subjBtns = ["all", "fil", "hf", "ipc"].concat(["psi", "mat", "bio"].filter(s => Object.values(QUIZZES).some(x => x && x.subject === s))).map(s =>   // (01-11) mat y bio: solo si hay (maestra y Refuerzos)
     '<button class="fbtn" data-subj="' + s + '" aria-pressed="' + (s === quizSubject) + '">' +
     (s === "all" ? "الكل" : QUIZ_SUBJECTS[s]) + '</button>'
   ).join("");

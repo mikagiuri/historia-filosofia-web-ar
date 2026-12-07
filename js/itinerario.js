@@ -49,13 +49,14 @@
   function pauDatos(){ return typeof PAU !== "undefined" && PAU && typeof PAU === "object" ? PAU : null; }
   function fn(name){ var f = window[name]; return typeof f === "function" ? f : null; }
   function view(id){ return !!document.getElementById(id); }
-  var SUBJ_COLOR = { fil: "var(--fil)", hf: "var(--hf)", ipc: "var(--ipc)", mat: "var(--mat)", bio: "var(--bio)" };   // (01-11) mat y bio: Refuerzos
+  var SUBJ_COLOR = { fil: "var(--fil)", hf: "var(--hf)", ipc: "var(--ipc)", mat: "var(--mat)", bio: "var(--bio)", psi: "var(--psi)" };   // (05-12) psi: Psicología, solo web local   // (01-11) mat y bio: Refuerzos
   function singleSubject(){ var S = coll("SUBJECTS"), ks = S ? Object.keys(S) : []; return ks.length === 1 ? ks[0] : null; }
 
   /* ---------- tema de cada recurso ----------
      Filosofía y HF: número de tema. Pensamiento crítico: clave de tema (las de QUIZ_TEMAS.ipc). */
   function temaNum(o){
     if (!o) return null;
+    if (typeof o.orden === "number") return o.orden;   /* (05-12) Psicología: orden interno de la materia, sin número a la vista (orden del 04-12) */
     if (typeof o.tema === "number") return o.tema;
     var m = String(o.tema || "").match(/(?:Tema|Thème|Topic|Thema|الموضوع)\s+(\d+)|(\d+)\.\s*gaia/); return m ? +(m[1] || m[2]) : null;
   }
@@ -116,8 +117,8 @@
     if (o && o.subject === "ipc") return ipcTema(key);
     switch (go_){
       case "teoria": return extraDe(key, o) || (o && o.sigla ? SIGLA_TEMA[o.sigla] || null : temaNum(o));
-      case "tarjetas": return DECK_TEMA[key] || null;
-      case "cuestionarios": { var Q = coll("QUIZ_TEMA"), m = Q && Q[key] && String(Q[key]).match(/^T(\d+)$/); return m ? +m[1] : (Q && Q[key] === "M" ? 3.5 : null); }
+      case "tarjetas": return DECK_TEMA[key] || (o && typeof o.orden === "number" ? o.orden : null);   // (05-12) + Psicología
+      case "cuestionarios": { if (o && typeof o.orden === "number") return o.orden;   /* (05-12) Psicología */ var Q = coll("QUIZ_TEMA"), m = Q && Q[key] && String(Q[key]).match(/^T(\d+)$/); return m ? +m[1] : (Q && Q[key] === "M" ? 3.5 : null); }
       case "mapas": return MAP_TEMA[key] || null;
       case "infografias": { var A = coll("TEMA_ALIAS"); return IG_TEMA[key] || (A && A[key]) || null; }
       case "esquemas": {
@@ -741,7 +742,8 @@
     var blk = function(titulo, arr){ var inner = arr.filter(Boolean).join(""); return inner ? '<div class="fin-bloque"><h3>' + esc(titulo) + '</h3>' + inner + '</div>' : ""; };
     var amp = function(titulo, arr){ var inner = arr.filter(Boolean).join(""); return inner ? '<details class="fin-bloque fin-amp"><summary>' + esc(titulo) + '</summary>' + inner + '</details>' : ""; };
     var ampComun = [P.anexos].concat(subject === "hf" ? [P.dilemas, P.pistas, P.logica] : [])   /* (22-10) en HF, la lógica va en «Ampliar» */.concat([P.polemicas, P.comunidades, P.perseguidos, P.duelo, P.juegos, P.videos]);
-    var rowsHtml = puentesHtml(subject, key) + blk(t("blEstudiar"), [P.masFondo, P.tarjetas, P.cuestionarios, P.infografias, P.mapas, P.esquemas, P.conceptos, P.epoca, P.cronogramas]) +
+    /* (05-12) puentes de Psicología (js/puentes_psicologia.js, solo web local): «En Psicología» / «En Filosofía» */
+    var rowsHtml = (window.PuentesPsi ? window.PuentesPsi.html(key) : "") + puentesHtml(subject, key) + blk(t("blEstudiar"), [P.masFondo, P.tarjetas, P.cuestionarios, P.infografias, P.mapas, P.esquemas, P.conceptos, P.epoca, P.cronogramas]) +
       (subject === "hf" ? blk(t("blPau"), [P.lecturas, P.comentario, P.disertaciones, P.comparativas]) : blk(t("blPensar"), [P.lecturas, P.disertaciones, P.dilemas, P.pistas, P.logica])) +
       amp(t("blAmpliar"), ampComun);
     /* tema anterior / siguiente, en el orden de la materia; desde un anexo, solo «Volver al tema» */
@@ -749,7 +751,7 @@
     if (i < 0 && esAnexo(T[key])) prev = ks.filter(function(k){ return !T[k].sigla && temaOf("teoria", k, T[k]) === tema; })[0] || null;
     var card = function(k, kick, cls){
       if (!k) return '<span class="fin-pn-empty"></span>';
-      var tn = temaOf("teoria", k, T[k]), lab = (T[k].sigla ? T[k].sigla + " · " : typeof tn === "number" ? t("tema", { n: tn }) + " · " : "") + strip(T[k].title);
+      var tn = temaOf("teoria", k, T[k]), lab = (T[k].sigla ? T[k].sigla + " · " : typeof tn === "number" && typeof T[k].orden !== "number" ? t("tema", { n: tn }) + " · " : "") + strip(T[k].title);   // (05-12) Psicología: sin número
       return '<button class="fin-pn-card' + cls + '" type="button" data-igo="teoria" data-iarg="' + esc(k) + '"><span class="kick">' + esc(kick) + '</span><b>' + esc(lab) + '</b></button>';
     };
     if (!rowsHtml && !prev && !next) return "";
@@ -985,6 +987,13 @@
     if (entry === "teoria"){ var TT = G("THEORY"), kk = G("theoryKey"), ss = TT && kk != null && TT[kk] && TT[kk].subject;
       tabId = (ss && document.querySelector('#tabs button[data-view="' + ss + '"]')) ? ss : (["hf", "fil"].filter(function(x){ return document.querySelector('#tabs button[data-view="' + x + '"]'); })[0] || entry); }
     var btn_ = document.querySelector('#tabs button[data-view="' + tabId + '"]'), h1 = v.querySelector("h1.title, h1");
+    /* (05-12) materias solo locales sin botón propio (Psicología, 4.º ESO): su botón «teoria» del menú «Webs» de la maestra,
+       el que empieza como su nombre en THEORY_SUBJECTS; antes la miga decía «Historia de la Filosofía» */
+    if (entry === "teoria" && ss && !document.querySelector('#tabs button[data-view="' + ss + '"]') && typeof THEORY_SUBJECTS !== "undefined" && THEORY_SUBJECTS[ss]){
+      var pal = THEORY_SUBJECTS[ss].split(" ")[0] + " " + (THEORY_SUBJECTS[ss].split(" ")[1] || "");
+      var alt = Array.prototype.filter.call(document.querySelectorAll('#tabs button[data-view="teoria"]'), function(b){ return strip(b.textContent).indexOf(pal.trim()) === 0; })[0];
+      if (alt) btn_ = alt;
+    }
     var secLabel = btn_ ? strip(btn_.textContent) : h1 ? strip(h1.textContent) : entry;
     var grp = btn_ && btn_.closest(".navsec"), gl = grp && grp.querySelector(".navgroup") ? strip(grp.querySelector(".navgroup").textContent) : "";
     var item = mode ? "" : crumbItem(id);
