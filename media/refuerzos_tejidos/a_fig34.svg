@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <defs>
+    <marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2f6fb5"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="320" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="170" y="28">Talo (organización talofítica)</text>
+    <text x="525" y="28">Cormo (organización cormofítica)</text>
+  </g>
+  <line x1="335" y1="12" x2="335" y2="308" stroke="#d9d9d9" stroke-width="1.5"/>
+
+  <!-- TALO -->
+  <rect x="20" y="42" width="300" height="208" fill="#c9def4" stroke="#333" stroke-width="1.5"/>
+  <rect x="20" y="240" width="300" height="10" fill="#c9a37a" stroke="#333" stroke-width="1.5"/>
+  <path d="M168,241 C150,215 112,190 122,150 C130,115 108,90 148,62 C188,88 205,115 198,150 C190,195 205,220 184,241 Z" fill="#cfe8c3" stroke="#333" stroke-width="1.5"/>
+  <path d="M176,236 C172,200 160,170 162,140 C164,115 155,95 150,75" fill="none" stroke="#6aa84f" stroke-width="1.5"/>
+  <g stroke="#2f6fb5" stroke-width="2.5" fill="none" marker-end="url(#fa)">
+    <line x1="40" y1="100" x2="116" y2="116"/>
+    <line x1="40" y1="160" x2="114" y2="158"/>
+    <line x1="55" y1="218" x2="134" y2="212"/>
+    <line x1="290" y1="112" x2="207" y2="120"/>
+    <line x1="290" y1="172" x2="202" y2="176"/>
+    <line x1="280" y1="226" x2="200" y2="228"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222" text-anchor="middle">
+    <text x="265" y="80">agua y sales</text>
+    <text x="170" y="277">sin raíz, tallo ni hojas;</text>
+    <text x="170" y="297">todas las células absorben</text>
+  </g>
+
+  <!-- CORMO -->
+  <rect x="345" y="215" width="360" height="90" fill="#c9a37a" stroke="#333" stroke-width="1.5"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M525,228 L490,262 L470,282 M525,238 L560,258 L580,280 M525,258 L505,290 M525,262 L548,292 M490,262 L478,256 M560,258 L575,252" stroke="#333" stroke-width="5"/>
+    <path d="M525,228 L490,262 L470,282 M525,238 L560,258 L580,280 M525,258 L505,290 M525,262 L548,292 M490,262 L478,256 M560,258 L575,252" stroke="#f7e7a6" stroke-width="2.5"/>
+  </g>
+  <path d="M518,70 Q525,58 532,70 L532,215 L530,272 Q525,284 520,272 L518,215 Z" fill="#cfe8c3" stroke="#333" stroke-width="1.5"/>
+  <g fill="#cfe8c3" stroke="#333" stroke-width="1.5">
+    <ellipse cx="490" cy="115" rx="32" ry="11" transform="rotate(25 490 115)"/>
+    <ellipse cx="560" cy="95" rx="32" ry="11" transform="rotate(-25 560 95)"/>
+    <ellipse cx="492" cy="165" rx="32" ry="11" transform="rotate(25 492 165)"/>
+    <ellipse cx="558" cy="150" rx="32" ry="11" transform="rotate(-25 558 150)"/>
+  </g>
+  <g stroke="#6aa84f" stroke-width="1.2">
+    <line x1="463" y1="102" x2="518" y2="128"/>
+    <line x1="587" y1="82" x2="532" y2="108"/>
+    <line x1="465" y1="152" x2="518" y2="177"/>
+    <line x1="585" y1="137" x2="532" y2="163"/>
+  </g>
+  <line x1="525" y1="268" x2="525" y2="80" stroke="#2f6fb5" stroke-width="2"/>
+  <g stroke="#2f6fb5" stroke-width="2" fill="none" marker-end="url(#fa)">
+    <line x1="525" y1="262" x2="525" y2="238"/>
+    <line x1="525" y1="205" x2="525" y2="181"/>
+    <line x1="525" y1="140" x2="525" y2="116"/>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="474" y1="70" x2="518" y2="78"/>
+    <line x1="456" y1="152" x2="467" y2="153"/>
+    <line x1="586" y1="191" x2="526" y2="192"/>
+    <line x1="586" y1="262" x2="568" y2="266"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="470" y="64" text-anchor="end">tallo (sostén</text>
+    <text x="470" y="82" text-anchor="end">y conducción)</text>
+    <text x="452" y="150" text-anchor="end">hoja</text>
+    <text x="452" y="168" text-anchor="end">(fotosíntesis)</text>
+    <text x="590" y="187">vasos</text>
+    <text x="590" y="205">conductores</text>
+    <text x="590" y="260">raíz</text>
+    <text x="590" y="278">(absorción)</text>
+  </g>
+</svg>

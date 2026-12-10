@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fb5"/></marker>
+    <pattern id="celdas" patternUnits="userSpaceOnUse" x="0" y="0" width="8" height="8">
+      <rect x="0.5" y="0.5" width="7" height="7" rx="2.5" fill="#cfe8c3" stroke="#6b8f5e" stroke-width="0.8"/>
+    </pattern>
+    <clipPath id="det"><circle cx="622" cy="172" r="74"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="720" height="290" fill="#fff"/>
+
+  <!-- agua y lodo -->
+  <rect x="10" y="132" width="520" height="58" fill="#c9def4"/>
+  <path d="M10,132 Q30,127 50,132 T90,132 T130,132 T170,132 T210,132 T250,132 T290,132 T330,132 T370,132 T410,132 T450,132 T490,132 T530,132" fill="none" stroke="#2f6fb5" stroke-width="1.5"/>
+  <rect x="10" y="190" width="520" height="92" fill="#a3a3a3" stroke="#333" stroke-width="1.5"/>
+  <g fill="#8a8a8a"><circle cx="60" cy="245" r="2"/><circle cx="150" cy="268" r="2"/><circle cx="240" cy="240" r="2"/><circle cx="420" cy="252" r="2"/><circle cx="500" cy="270" r="2"/><circle cx="200" cy="205" r="2"/><circle cx="380" cy="200" r="2"/></g>
+
+  <!-- árbol -->
+  <path d="M112,84 L110,214 H130 L128,84 Z" fill="#c9a37a" stroke="#333" stroke-width="1.5"/>
+  <g fill="#6aa84f" stroke="#333" stroke-width="1.5">
+    <circle cx="92" cy="56" r="30"/>
+    <circle cx="152" cy="58" r="28"/>
+    <circle cx="122" cy="44" r="30"/>
+    <circle cx="120" cy="74" r="24"/>
+  </g>
+
+  <!-- neumatóforos -->
+  <g fill="#c9a37a" stroke="#333" stroke-width="1.5">
+    <path d="M55,224 L56,112 L60,100 L64,112 L65,224 Z"/>
+    <path d="M195,220 L196,110 L200,98 L204,110 L205,220 Z"/>
+    <path d="M240,220 L241,112 L245,100 L249,112 L250,220 Z"/>
+    <path d="M285,220 L286,108 L290,96 L294,108 L295,220 Z"/>
+    <path d="M330,220 L331,112 L335,100 L339,112 L340,220 Z"/>
+    <path d="M375,220 L376,108 L380,96 L384,108 L385,220 Z"/>
+    <path d="M420,222 L421,112 L425,100 L429,112 L430,222 Z"/>
+    <path d="M465,222 L466,110 L470,98 L474,110 L475,222 Z"/>
+  </g>
+  <!-- raíces horizontales -->
+  <g fill="#c9a37a" stroke="#333" stroke-width="1.5">
+    <path d="M22,220 Q70,212 120,212 Q300,206 512,216 L512,228 Q300,220 120,226 Q70,224 22,232 Z"/>
+  </g>
+  <!-- lenticelas -->
+  <g fill="#5a3a1a">
+    <circle cx="60" cy="116" r="1.6"/><circle cx="60" cy="124" r="1.6"/>
+    <circle cx="200" cy="114" r="1.6"/><circle cx="200" cy="122" r="1.6"/>
+    <circle cx="245" cy="116" r="1.6"/><circle cx="245" cy="124" r="1.6"/>
+    <circle cx="290" cy="112" r="1.6"/><circle cx="290" cy="121" r="1.6"/>
+    <circle cx="335" cy="116" r="1.6"/><circle cx="335" cy="124" r="1.6"/>
+    <circle cx="380" cy="112" r="1.6"/><circle cx="380" cy="121" r="1.6"/>
+    <circle cx="425" cy="116" r="1.6"/><circle cx="425" cy="124" r="1.6"/>
+    <circle cx="470" cy="114" r="1.6"/><circle cx="470" cy="122" r="1.6"/>
+  </g>
+
+  <!-- O2 -->
+  <g stroke="#2f6fb5" stroke-width="2" marker-end="url(#aB)">
+    <line x1="290" y1="72" x2="290" y2="94"/>
+    <line x1="380" y1="72" x2="380" y2="94"/>
+  </g>
+  <g stroke="#2f6fb5" stroke-width="1.8" stroke-dasharray="4 3" fill="none" marker-end="url(#aB)">
+    <path d="M290,130 V210"/>
+    <path d="M380,130 V200 Q380,214 394,215 H414"/>
+  </g>
+  <g font-size="16" fill="#2f6fb5" font-weight="bold" text-anchor="middle">
+    <text x="290" y="66">O₂</text>
+    <text x="380" y="66">O₂</text>
+  </g>
+
+  <!-- lupa -->
+  <circle cx="500" cy="222" r="10" fill="none" stroke="#555" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <g stroke="#555" stroke-width="1" stroke-dasharray="3 2">
+    <line x1="507" y1="215" x2="560" y2="130"/>
+    <line x1="509" y1="227" x2="552" y2="206"/>
+  </g>
+
+  <!-- rótulos escena -->
+  <g stroke="#555" stroke-width="1">
+    <line x1="210" y1="46" x2="201" y2="113"/>
+    <line x1="448" y1="72" x2="468" y2="104"/>
+    <line x1="330" y1="248" x2="330" y2="220"/>
+  </g>
+  <g font-size="16" fill="#222">
+    <text x="190" y="40">lenticelas</text>
+    <text x="418" y="30">neumatóforos</text>
+    <text x="418" y="48">(raíces</text>
+    <text x="418" y="66">respiratorias)</text>
+    <text x="18" y="162">agua</text>
+    <text x="24" y="268">lodo sin oxígeno</text>
+    <text x="270" y="266">raíces en el lodo</text>
+  </g>
+
+  <!-- detalle: aerénquima -->
+  <text x="622" y="56" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">Interior de la raíz</text>
+  <circle cx="622" cy="172" r="74" fill="#cfe8c3" stroke="#333" stroke-width="1.5"/>
+  <circle cx="622" cy="172" r="73" fill="url(#celdas)"/>
+  <g clip-path="url(#det)" fill="#fff" stroke="#333" stroke-width="1.5">
+    <ellipse cx="622" cy="126" rx="15" ry="22"/>
+    <ellipse cx="622" cy="126" rx="15" ry="22" transform="rotate(45 622 172)"/>
+    <ellipse cx="622" cy="126" rx="15" ry="22" transform="rotate(90 622 172)"/>
+    <ellipse cx="622" cy="126" rx="15" ry="22" transform="rotate(135 622 172)"/>
+    <ellipse cx="622" cy="126" rx="15" ry="22" transform="rotate(180 622 172)"/>
+    <ellipse cx="622" cy="126" rx="15" ry="22" transform="rotate(225 622 172)"/>
+    <ellipse cx="622" cy="126" rx="15" ry="22" transform="rotate(270 622 172)"/>
+    <ellipse cx="622" cy="126" rx="15" ry="22" transform="rotate(315 622 172)"/>
+  </g>
+  <circle cx="622" cy="172" r="67" fill="none" stroke="#333" stroke-width="1"/>
+  <circle cx="622" cy="172" r="16" fill="#d9d9d9" stroke="#333" stroke-width="1.5"/>
+  <g font-size="14" fill="#555" text-anchor="middle">
+    <text x="622" y="131">aire</text>
+    <text x="622" y="223">aire</text>
+  </g>
+  <line x1="622" y1="252" x2="622" y2="236" stroke="#555" stroke-width="1"/>
+  <g font-size="16" fill="#222" text-anchor="middle">
+    <text x="622" y="74">parénquima aerífero</text>
+    <text x="622" y="92">(aerénquima)</text>
+    <text x="622" y="270">cámaras de aire</text>
+  </g>
+</svg>

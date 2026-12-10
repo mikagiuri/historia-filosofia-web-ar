@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 296">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/>
+    </marker>
+    <path id="ola" d="M0,0 q6,-6 12,0 t12,0 t12,0 l8,0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#ar)"/>
+  </defs>
+  <rect x="0" y="0" width="720" height="296" fill="#ffffff"/>
+
+  <g transform="translate(-20,0)">
+    <!-- Silueta del bebé, de espaldas -->
+    <g fill="#ececec" stroke="#333" stroke-width="1.5">
+      <path d="M160,215 Q150,260 158,282 Q170,290 180,280 Q186,250 196,225 Z"/>
+      <path d="M240,215 Q250,260 242,282 Q230,290 220,280 Q214,250 204,225 Z"/>
+      <path d="M155,112 Q120,120 108,180 Q106,196 118,196 Q128,196 130,180 Q138,145 152,140 Z"/>
+      <path d="M245,112 Q280,120 292,180 Q294,196 282,196 Q272,196 270,180 Q262,145 248,140 Z"/>
+      <path d="M150,110 Q200,100 250,110 Q262,160 250,220 Q200,232 150,220 Q138,160 150,110 Z"/>
+      <circle cx="200" cy="70" r="36"/>
+    </g>
+
+    <!-- Grasa parda -->
+    <g fill="#d98b4a" fill-opacity="0.9" stroke="#a8612a" stroke-width="1">
+      <ellipse cx="200" cy="108" rx="19" ry="8"/>
+      <ellipse cx="200" cy="140" rx="24" ry="13"/>
+      <ellipse cx="155" cy="124" rx="7" ry="9"/>
+      <ellipse cx="245" cy="124" rx="7" ry="9"/>
+      <ellipse cx="178" cy="190" rx="12" ry="9"/>
+      <ellipse cx="222" cy="190" rx="12" ry="9"/>
+    </g>
+
+    <!-- Flechas de calor -->
+    <use href="#ola" transform="translate(180,108) rotate(195)"/>
+    <use href="#ola" transform="translate(148,118) rotate(205)"/>
+    <use href="#ola" transform="translate(252,118) rotate(-25)"/>
+    <use href="#ola" transform="translate(166,198) rotate(155)"/>
+    <use href="#ola" transform="translate(234,198) rotate(25)"/>
+
+    <!-- Rótulos -->
+    <g font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">
+      <text x="318" y="90">cuello y nuca</text>
+      <line x1="314" y1="85" x2="217" y2="107" stroke="#555" stroke-width="1"/>
+      <text x="318" y="146">entre los omóplatos</text>
+      <line x1="314" y1="141" x2="224" y2="140" stroke="#555" stroke-width="1"/>
+      <text x="318" y="196">alrededor de los riñones</text>
+      <line x1="314" y1="191" x2="234" y2="190" stroke="#555" stroke-width="1"/>
+      <text x="318" y="246">calor</text>
+      <line x1="314" y1="241" x2="275" y2="218" stroke="#555" stroke-width="1"/>
+      <text x="34" y="164">axilas</text>
+      <line x1="58" y1="150" x2="149" y2="127" stroke="#555" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- Cuadro de texto -->
+  <rect x="512" y="56" width="200" height="176" rx="10" fill="#fdf1e6" stroke="#c9a37a" stroke-width="1.5"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222" text-anchor="middle">
+    <text x="612" y="96">El recién nacido</text>
+    <text x="612" y="120">pierde calor deprisa</text>
+    <text x="612" y="144">y aún no tirita:</text>
+    <text x="612" y="168">la <tspan font-weight="bold">grasa parda</tspan></text>
+    <text x="612" y="192">lo calienta</text>
+  </g>
+</svg>

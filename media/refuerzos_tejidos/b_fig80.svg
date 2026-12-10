@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 272" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <pattern id="prim" patternUnits="userSpaceOnUse" x="436" y="58" width="18" height="16.5">
+      <rect x="0.5" y="0.5" width="17" height="15.5" fill="#fbf1dc" stroke="#a87b4f" stroke-width="1"/>
+    </pattern>
+    <pattern id="ver" patternUnits="userSpaceOnUse" x="526" y="58" width="7.5" height="7.5">
+      <rect x="0" y="0" width="7.5" height="7.5" fill="#7a4a20"/>
+      <rect x="2.5" y="2.5" width="2.5" height="2.5" fill="#e8d2a8"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="720" height="272" fill="#fff"/>
+
+  <!-- ===== Tronco ===== -->
+  <text x="14" y="22" font-size="17" font-weight="bold" fill="#222">Corte transversal del tronco</text>
+  <circle cx="125" cy="152" r="112" fill="#c9a37a" stroke="#333" stroke-width="1.5"/>
+  <circle cx="125" cy="152" r="100" fill="#f3e3c3" stroke="#6b4423" stroke-width="1.5"/>
+  <g fill="none" stroke="#8a5a2b" stroke-width="1.5">
+    <circle cx="125" cy="152" r="86"/>
+    <circle cx="125" cy="152" r="73"/>
+    <circle cx="125" cy="152" r="69"/>
+    <circle cx="125" cy="152" r="65"/>
+    <circle cx="125" cy="152" r="61"/>
+    <circle cx="125" cy="152" r="52"/>
+    <circle cx="125" cy="152" r="38"/>
+    <circle cx="125" cy="152" r="24"/>
+    <circle cx="125" cy="152" r="12"/>
+  </g>
+  <circle cx="125" cy="152" r="5" fill="#d9d9d9" stroke="#333" stroke-width="1"/>
+  <g stroke="#555" stroke-width="1">
+    <line x1="252" y1="70" x2="191" y2="86"/>
+    <line x1="252" y1="150" x2="192" y2="152"/>
+    <line x1="252" y1="200" x2="128" y2="154"/>
+    <line x1="252" y1="238" x2="203" y2="229"/>
+  </g>
+  <g font-size="16" fill="#222">
+    <text x="256" y="58">anillo ancho:</text>
+    <text x="256" y="76">año favorable</text>
+    <text x="256" y="94">(lluvia)</text>
+    <text x="256" y="136">anillos estrechos:</text>
+    <text x="256" y="154">años de sequía</text>
+    <text x="256" y="172">o frío</text>
+    <text x="256" y="205">médula</text>
+    <text x="256" y="243">corteza</text>
+  </g>
+
+  <!-- ===== Detalle de un anillo ===== -->
+  <text x="424" y="22" font-size="17" font-weight="bold" fill="#222">Detalle de un anillo</text>
+  <path d="M436,54 V47 H586 V54" fill="none" stroke="#333" stroke-width="1.5"/>
+  <text x="511" y="42" font-size="16" fill="#222" text-anchor="middle">un año</text>
+  <rect x="424" y="58" width="12" height="132" fill="url(#ver)"/>
+  <rect x="436" y="58" width="90" height="132" fill="url(#prim)"/>
+  <rect x="526" y="58" width="60" height="132" fill="url(#ver)"/>
+  <rect x="586" y="58" width="18" height="132" fill="url(#prim)"/>
+  <rect x="424" y="58" width="180" height="132" fill="none" stroke="#333" stroke-width="1.5"/>
+  <g stroke="#333" stroke-width="1.5">
+    <line x1="436" y1="58" x2="436" y2="190"/>
+    <line x1="586" y1="58" x2="586" y2="190"/>
+  </g>
+  <g font-size="16" fill="#222" text-anchor="middle">
+    <text x="462" y="208">madera de</text>
+    <text x="462" y="226">primavera</text>
+    <text x="572" y="208">madera de</text>
+    <text x="572" y="226">verano</text>
+  </g>
+  <g font-size="14" fill="#555" text-anchor="middle">
+    <text x="462" y="244">vasos grandes</text>
+    <text x="462" y="260">pared fina</text>
+    <text x="572" y="244">vasos pequeños</text>
+    <text x="572" y="260">pared gruesa</text>
+  </g>
+  <line x1="616" y1="104" x2="605" y2="104" stroke="#555" stroke-width="1"/>
+  <g font-size="16" fill="#222">
+    <text x="620" y="90">xilema</text>
+    <text x="620" y="108">secundario</text>
+    <text x="620" y="126">(lo fabrica</text>
+    <text x="620" y="144">el cámbium)</text>
+  </g>
+</svg>

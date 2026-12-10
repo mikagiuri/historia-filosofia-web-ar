@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290">
+  <defs>
+    <pattern id="pal1" patternUnits="userSpaceOnUse" x="20" y="153" width="24" height="64">
+      <rect x="0" y="0" width="24" height="64" fill="#ffffff"/>
+      <rect x="2" y="2" width="20" height="60" rx="8" fill="#cfe8c3" stroke="#333" stroke-width="1"/>
+      <g fill="#6aa84f"><circle cx="8" cy="14" r="2.5"/><circle cx="16" cy="24" r="2.5"/><circle cx="8" cy="36" r="2.5"/><circle cx="16" cy="48" r="2.5"/></g>
+    </pattern>
+    <pattern id="pal2" patternUnits="userSpaceOnUse" x="378" y="186" width="24" height="64">
+      <rect x="0" y="0" width="24" height="64" fill="#ffffff"/>
+      <rect x="2" y="2" width="20" height="60" rx="8" fill="#cfe8c3" stroke="#333" stroke-width="1"/>
+      <g fill="#6aa84f"><circle cx="8" cy="14" r="2.5"/><circle cx="16" cy="24" r="2.5"/><circle cx="8" cy="36" r="2.5"/><circle cx="16" cy="48" r="2.5"/></g>
+    </pattern>
+    <pattern id="epi" patternUnits="userSpaceOnUse" x="378" y="126" width="24" height="40">
+      <rect x="0" y="0" width="24" height="40" fill="#f1f7ee"/>
+      <g stroke="#333" stroke-width="2">
+        <line x1="0" y1="0" x2="24" y2="0"/>
+        <line x1="0" y1="20" x2="24" y2="20"/>
+        <line x1="0" y1="40" x2="24" y2="40"/>
+        <line x1="0" y1="0" x2="0" y2="20"/>
+        <line x1="12" y1="20" x2="12" y2="40"/>
+      </g>
+    </pattern>
+    <marker id="flV" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#4a7fbf"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="290" fill="#ffffff"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+    <text x="180" y="24" font-size="16" font-weight="bold" text-anchor="middle">Planta de lugar muy húmedo</text>
+    <text x="540" y="24" font-size="16" font-weight="bold" text-anchor="middle">Planta de clima seco</text>
+  </g>
+  <line x1="360" y1="40" x2="360" y2="280" stroke="#bbb" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- ===== Panel izquierdo ===== -->
+  <rect x="20" y="153" width="192" height="64" fill="url(#pal1)" stroke="#333" stroke-width="1.5"/>
+  <ellipse cx="132" cy="160" rx="11" ry="7" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <g fill="#f1f7ee" stroke="#333" stroke-width="1.5">
+    <rect x="20" y="123" width="32" height="30"/>
+    <rect x="52" y="123" width="32" height="30"/>
+    <rect x="84" y="123" width="32" height="30"/>
+    <rect x="116" y="123" width="32" height="30"/>
+    <rect x="148" y="123" width="32" height="30"/>
+    <rect x="180" y="123" width="32" height="30"/>
+  </g>
+  <g fill="#cfe8c3" stroke="#333" stroke-width="1.5">
+    <ellipse cx="124.5" cy="137" rx="6.5" ry="11"/>
+    <ellipse cx="139.5" cy="137" rx="6.5" ry="11"/>
+  </g>
+  <g fill="#6aa84f"><circle cx="123" cy="132" r="1.8"/><circle cx="125" cy="141" r="1.8"/><circle cx="141" cy="132" r="1.8"/><circle cx="139" cy="141" r="1.8"/></g>
+  <rect x="20" y="118" width="192" height="5" fill="#f7e7a6" stroke="#333" stroke-width="0.8"/>
+  <rect x="130.5" y="117" width="3" height="7" fill="#ffffff"/>
+  <g fill="none" stroke="#4a7fbf" stroke-width="2" marker-end="url(#flV)">
+    <path d="M36,114 q-5,-8 0,-16 q5,-8 0,-16 q-5,-8 0,-16 q5,-8 0,-16"/>
+    <path d="M68,114 q-5,-8 0,-16 q5,-8 0,-16 q-5,-8 0,-16 q5,-8 0,-16"/>
+    <path d="M100,114 q-5,-8 0,-16 q5,-8 0,-16 q-5,-8 0,-16 q5,-8 0,-16"/>
+    <path d="M132,128 q-5,-8 0,-16 q5,-8 0,-16 q-5,-8 0,-16 q5,-8 0,-16 q-5,-8 0,-16"/>
+    <path d="M166,114 q-5,-8 0,-16 q5,-8 0,-16 q-5,-8 0,-16 q5,-8 0,-16"/>
+    <path d="M198,114 q-5,-8 0,-16 q5,-8 0,-16 q-5,-8 0,-16 q5,-8 0,-16"/>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="220" y1="120" x2="212" y2="120"/>
+    <line x1="220" y1="150" x2="146" y2="139"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="224" y="74">mucha pérdida</text>
+    <text x="224" y="92">de agua</text>
+    <text x="224" y="125">cutícula fina</text>
+    <text x="224" y="155">estoma</text>
+    <text x="126" y="272" text-anchor="middle" font-style="italic">Ejemplo: helecho de bosque húmedo</text>
+  </g>
+
+  <!-- ===== Panel derecho ===== -->
+  <rect x="378" y="186" width="192" height="64" fill="url(#pal2)" stroke="#333" stroke-width="1.5"/>
+  <rect x="378" y="126" width="192" height="60" fill="url(#epi)" stroke="#333" stroke-width="1.5"/>
+  <rect x="378" y="108" width="192" height="18" fill="#f7e7a6" stroke="#333" stroke-width="1"/>
+  <path d="M450,108 C452,140 460,160 462,172 L486,172 C488,160 496,140 498,108" fill="#ffffff" stroke="#f7e7a6" stroke-width="8"/>
+  <path d="M450,108 C452,140 460,160 462,172 L486,172 C488,160 496,140 498,108" fill="none" stroke="#333" stroke-width="1.5"/>
+  <g fill="none" stroke="#333" stroke-width="1.3">
+    <path d="M454,128 q8,2 13,10"/>
+    <path d="M494,128 q-8,2 -13,10"/>
+    <path d="M458,150 q7,1 11,8"/>
+    <path d="M490,150 q-7,1 -11,8"/>
+  </g>
+  <g fill="#cfe8c3" stroke="#333" stroke-width="1.5">
+    <ellipse cx="467" cy="172" rx="6.5" ry="5"/>
+    <ellipse cx="481" cy="172" rx="6.5" ry="5"/>
+  </g>
+  <g fill="#6aa84f"><circle cx="466" cy="172" r="1.6"/><circle cx="482" cy="172" r="1.6"/></g>
+  <path d="M474,100 q-5,-8 0,-16 q5,-8 0,-16" fill="none" stroke="#4a7fbf" stroke-width="2" marker-end="url(#flV)"/>
+  <g stroke="#555" stroke-width="1">
+    <line x1="578" y1="80" x2="480" y2="80"/>
+    <line x1="578" y1="117" x2="570" y2="117"/>
+    <line x1="578" y1="144" x2="482" y2="139"/>
+    <line x1="578" y1="172" x2="488" y2="172"/>
+    <line x1="578" y1="200" x2="570" y2="182"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="582" y="76">poca pérdida</text>
+    <text x="582" y="94">de agua</text>
+    <text x="582" y="122">cutícula gruesa</text>
+    <text x="582" y="149">pelos</text>
+    <text x="582" y="177">estoma hundido</text>
+    <text x="582" y="205">epidermis de</text>
+    <text x="582" y="222">varias capas</text>
+    <text x="474" y="272" text-anchor="middle" font-style="italic">Ejemplos: adelfa, cactus</text>
+  </g>
+</svg>

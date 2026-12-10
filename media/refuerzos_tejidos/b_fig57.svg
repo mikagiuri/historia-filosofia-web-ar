@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290">
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="290" fill="#ffffff"/>
+  <line x1="241" y1="14" x2="241" y2="280" stroke="#cccccc" stroke-width="1"/>
+  <line x1="479" y1="14" x2="479" y2="280" stroke="#cccccc" stroke-width="1"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="122" y="26">Piel normal</text>
+    <text x="360" y="26">Callo (roce repetido)</text>
+    <text x="598" y="26">Ampolla (roce brusco)</text>
+  </g>
+
+  <!-- ===== Panel 1: piel normal ===== -->
+  <rect x="14" y="128" width="114" height="72" fill="#fbe5dc" stroke="#333" stroke-width="1.5"/>
+  <rect x="14" y="88" width="114" height="40" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <rect x="14" y="80" width="114" height="8" fill="#f7e7a6" stroke="#333" stroke-width="1.5"/>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="0.8">
+    <ellipse cx="28" cy="118" rx="4" ry="3"/><ellipse cx="50" cy="118" rx="4" ry="3"/>
+    <ellipse cx="72" cy="118" rx="4" ry="3"/><ellipse cx="94" cy="118" rx="4" ry="3"/>
+    <ellipse cx="116" cy="118" rx="4" ry="3"/>
+    <ellipse cx="38" cy="102" rx="4" ry="2.5"/><ellipse cx="62" cy="102" rx="4" ry="2.5"/>
+    <ellipse cx="86" cy="102" rx="4" ry="2.5"/><ellipse cx="108" cy="102" rx="4" ry="2.5"/>
+  </g>
+  <g fill="none" stroke="#c0392b" stroke-width="2">
+    <path d="M40,200 L40,146 Q46,136 52,146 L52,200"/>
+    <path d="M90,200 L90,146 Q96,136 102,146 L102,200"/>
+  </g>
+  <g fill="none" stroke="#d9a89a" stroke-width="1">
+    <path d="M18,170 q10,-5 20,0"/><path d="M58,182 q10,-5 20,0"/><path d="M60,158 q10,-5 20,0"/><path d="M106,176 q8,-5 18,0"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">
+    <text x="140" y="80">capa córnea</text>
+    <line x1="138" y1="80" x2="128" y2="84" stroke="#555" stroke-width="1"/>
+    <text x="140" y="113">epidermis</text>
+    <line x1="136" y1="108" x2="128" y2="108" stroke="#555" stroke-width="1"/>
+    <text x="140" y="168">dermis</text>
+    <line x1="136" y1="163" x2="128" y2="163" stroke="#555" stroke-width="1"/>
+    <text x="122" y="232" text-anchor="middle">la capa córnea es fina</text>
+  </g>
+
+  <!-- ===== Panel 2: callo ===== -->
+  <rect x="252" y="128" width="216" height="72" fill="#fbe5dc" stroke="#333" stroke-width="1.5"/>
+  <rect x="252" y="88" width="216" height="40" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <rect x="252" y="52" width="216" height="36" fill="#f7e7a6" stroke="#333" stroke-width="1.5"/>
+  <g stroke="#d4b95a" stroke-width="1">
+    <line x1="252" y1="61" x2="468" y2="61"/><line x1="252" y1="70" x2="468" y2="70"/><line x1="252" y1="79" x2="468" y2="79"/>
+  </g>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="0.8">
+    <ellipse cx="266" cy="118" rx="4" ry="3"/><ellipse cx="288" cy="118" rx="4" ry="3"/><ellipse cx="310" cy="118" rx="4" ry="3"/>
+    <ellipse cx="332" cy="118" rx="4" ry="3"/><ellipse cx="354" cy="118" rx="4" ry="3"/><ellipse cx="376" cy="118" rx="4" ry="3"/>
+    <ellipse cx="398" cy="118" rx="4" ry="3"/><ellipse cx="420" cy="118" rx="4" ry="3"/><ellipse cx="442" cy="118" rx="4" ry="3"/>
+    <ellipse cx="460" cy="118" rx="4" ry="3"/>
+    <ellipse cx="276" cy="102" rx="4" ry="2.5"/><ellipse cx="300" cy="102" rx="4" ry="2.5"/><ellipse cx="324" cy="102" rx="4" ry="2.5"/>
+    <ellipse cx="348" cy="102" rx="4" ry="2.5"/><ellipse cx="372" cy="102" rx="4" ry="2.5"/><ellipse cx="396" cy="102" rx="4" ry="2.5"/>
+    <ellipse cx="420" cy="102" rx="4" ry="2.5"/><ellipse cx="444" cy="102" rx="4" ry="2.5"/>
+  </g>
+  <g fill="none" stroke="#c0392b" stroke-width="2">
+    <path d="M300,200 L300,146 Q306,136 312,146 L312,200"/>
+    <path d="M400,200 L400,146 Q406,136 412,146 L412,200"/>
+  </g>
+  <g fill="none" stroke="#d9a89a" stroke-width="1">
+    <path d="M260,172 q10,-5 20,0"/><path d="M340,180 q10,-5 20,0"/><path d="M346,156 q10,-5 20,0"/><path d="M430,174 q10,-5 20,0"/>
+  </g>
+  <line x1="296" y1="40" x2="406" y2="40" stroke="#c0392b" stroke-width="2.5" marker-start="url(#ag)" marker-end="url(#ag)"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">
+    <text x="414" y="45">roce</text>
+    <text x="360" y="232" text-anchor="middle">la epidermis fabrica más</text>
+    <text x="360" y="252" text-anchor="middle">células y más queratina</text>
+  </g>
+
+  <!-- ===== Panel 3: ampolla ===== -->
+  <rect x="490" y="128" width="216" height="72" fill="#fbe5dc" stroke="#333" stroke-width="1.5"/>
+  <path d="M530,128 C550,128 560,88 598,88 C636,88 646,128 666,128 Z" fill="#c9def4" stroke="#333" stroke-width="1.5"/>
+  <path d="M490,88 L530,88 C550,88 560,48 598,48 C636,48 646,88 666,88 L706,88 L706,128 L666,128 C646,128 636,88 598,88 C560,88 550,128 530,128 L490,128 Z" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <path d="M490,80 L530,80 C550,80 560,40 598,40 C636,40 646,80 666,80 L706,80 L706,88 L666,88 C646,88 636,48 598,48 C560,48 550,88 530,88 L490,88 Z" fill="#f7e7a6" stroke="#333" stroke-width="1.5"/>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="0.8">
+    <ellipse cx="500" cy="110" rx="4" ry="3"/><ellipse cx="518" cy="110" rx="4" ry="3"/>
+    <ellipse cx="545" cy="100" rx="4" ry="3"/><ellipse cx="570" cy="78" rx="4" ry="3"/>
+    <ellipse cx="598" cy="68" rx="4" ry="3"/><ellipse cx="626" cy="78" rx="4" ry="3"/>
+    <ellipse cx="651" cy="100" rx="4" ry="3"/><ellipse cx="680" cy="110" rx="4" ry="3"/>
+    <ellipse cx="698" cy="110" rx="4" ry="3"/>
+  </g>
+  <g fill="none" stroke="#c0392b" stroke-width="2">
+    <path d="M520,200 L520,146 Q526,136 532,146 L532,200"/>
+    <path d="M664,200 L664,146 Q670,136 676,146 L676,200"/>
+  </g>
+  <g fill="none" stroke="#d9a89a" stroke-width="1">
+    <path d="M560,170 q10,-5 20,0"/><path d="M600,182 q10,-5 20,0"/><path d="M620,156 q10,-5 20,0"/><path d="M684,176 q8,-5 18,0"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">
+    <text x="598" y="120" text-anchor="middle">líquido</text>
+    <text x="598" y="232" text-anchor="middle">las capas se despegan</text>
+    <text x="598" y="252" text-anchor="middle">y el hueco se llena</text>
+    <text x="598" y="272" text-anchor="middle">de líquido</text>
+  </g>
+</svg>

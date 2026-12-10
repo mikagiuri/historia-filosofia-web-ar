@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300">
+  <defs>
+    <marker id="f27arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="300" fill="#ffffff"/>
+
+  <!-- Célula animal -->
+  <text x="20" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222">Célula animal</text>
+  <path d="M175,60 C240,58 285,100 282,150 C279,205 235,242 172,240 C110,238 68,205 70,150 C72,98 115,62 175,60 Z"
+        fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <circle cx="176" cy="150" r="27" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5"/>
+  <circle cx="183" cy="145" r="7" fill="#7a4ea3"/>
+  <line x1="176" y1="264" x2="176" y2="178" stroke="#555" stroke-width="1"/>
+  <text x="176" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">núcleo (central)</text>
+
+  <!-- Célula vegetal -->
+  <text x="380" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222">Célula vegetal</text>
+  <rect x="380" y="55" width="200" height="200" rx="4" fill="#e6f2df" stroke="#333" stroke-width="1.5"/>
+  <rect x="388" y="63" width="184" height="184" rx="3" fill="#cfe8c3" stroke="#333" stroke-width="1.5"/>
+  <rect x="420" y="75" width="140" height="160" rx="18" fill="#c9def4" stroke="#333" stroke-width="1.5"/>
+  <ellipse cx="404" cy="155" rx="11" ry="27" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5"/>
+  <g fill="#6aa84f" stroke="#3d6e2a" stroke-width="1">
+    <ellipse cx="455" cy="69" rx="11" ry="4"/>
+    <ellipse cx="520" cy="69" rx="11" ry="4"/>
+    <ellipse cx="480" cy="241" rx="11" ry="4"/>
+    <ellipse cx="540" cy="241" rx="11" ry="4"/>
+    <ellipse cx="566" cy="150" rx="4" ry="11"/>
+    <ellipse cx="404" cy="95" rx="4" ry="11"/>
+  </g>
+  <line x1="515" y1="155" x2="426" y2="155" stroke="#c0392b" stroke-width="2.5" marker-end="url(#f27arrow)"/>
+  <text x="490" y="183" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#222">empuja el núcleo</text>
+
+  <g stroke="#555" stroke-width="1" fill="none">
+    <line x1="596" y1="76" x2="577" y2="92"/>
+    <line x1="596" y1="150" x2="571" y2="150"/>
+    <line x1="596" y1="211" x2="545" y2="211"/>
+    <line x1="404" y1="266" x2="404" y2="183"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="600" y="81">pared celular</text>
+    <text x="600" y="155">cloroplasto</text>
+    <text x="600" y="216">vacuola</text>
+    <text x="380" y="284">núcleo (desplazado)</text>
+  </g>
+</svg>

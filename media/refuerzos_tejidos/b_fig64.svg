@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290">
+  <defs>
+    <marker id="flR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="290" fill="#ffffff"/>
+  <line x1="444" y1="12" x2="444" y2="280" stroke="#d9d9d9" stroke-width="1.5"/>
+
+  <!-- ===== NEURONA ===== -->
+  <!-- terminales de otras neuronas (insinuadas) -->
+  <g stroke="#9a9a9a" stroke-width="1.5" fill="#e6e6e6" stroke-dasharray="none">
+    <path d="M10,52 L28,66" fill="none" stroke-dasharray="4 3"/>
+    <circle cx="32" cy="69" r="4.5"/>
+    <path d="M10,118 L19,130" fill="none" stroke-dasharray="4 3"/>
+    <circle cx="21.5" cy="133" r="4.5"/>
+    <path d="M10,222 L21,206" fill="none" stroke-dasharray="4 3"/>
+    <circle cx="24.5" cy="202" r="4.5"/>
+    <path d="M30,272 L52,256" fill="none" stroke-dasharray="4 3"/>
+    <circle cx="56" cy="252.5" r="4.5"/>
+  </g>
+  <!-- dendritas y axón: contorno -->
+  <g fill="none" stroke="#333" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M155,135 L105,100 L70,82 L38,72"/>
+    <path d="M105,100 L98,62"/><path d="M70,82 L52,108"/><path d="M98,62 L80,46"/><path d="M98,62 L120,46"/>
+    <path d="M145,152 L90,160 L50,150 L27,135"/><path d="M90,160 L60,190 L30,200"/>
+    <path d="M155,170 L125,215 L90,235 L61,250"/><path d="M125,215 L140,255"/>
+    <path d="M180,122 L190,80 L175,52"/><path d="M190,80 L225,60"/>
+    <path d="M190,178 L203,222 L232,245"/>
+    <path d="M205,150 L400,150 M400,150 L418,130 M400,150 L422,150 M400,150 L418,170" stroke-width="7"/>
+  </g>
+  <g fill="none" stroke="#f6d6c9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M155,135 L105,100 L70,82 L38,72"/>
+    <path d="M105,100 L98,62"/><path d="M70,82 L52,108"/><path d="M98,62 L80,46"/><path d="M98,62 L120,46"/>
+    <path d="M145,152 L90,160 L50,150 L27,135"/><path d="M90,160 L60,190 L30,200"/>
+    <path d="M155,170 L125,215 L90,235 L61,250"/><path d="M125,215 L140,255"/>
+    <path d="M180,122 L190,80 L175,52"/><path d="M190,80 L225,60"/>
+    <path d="M190,178 L203,222 L232,245"/>
+    <path d="M205,150 L400,150 M400,150 L418,130 M400,150 L422,150 M400,150 L418,170" stroke-width="4"/>
+  </g>
+  <!-- terminales del axón -->
+  <g fill="#f6d6c9" stroke="#333" stroke-width="1.5">
+    <circle cx="421" cy="127" r="5.5"/><circle cx="426" cy="150" r="5.5"/><circle cx="421" cy="173" r="5.5"/>
+  </g>
+  <!-- cuerpo celular -->
+  <path d="M150,128 Q175,110 200,130 Q212,150 200,170 Q175,190 150,172 Q136,150 150,128 Z" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <circle cx="175" cy="150" r="13" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5"/>
+  <circle cx="178" cy="147" r="3.5" fill="#7a4ea3"/>
+
+  <!-- señales -->
+  <g stroke="#c0392b" stroke-width="2.5" fill="none" marker-end="url(#flR)">
+    <path d="M100,175 L136,169"/>
+    <path d="M118,88 L146,108"/>
+    <path d="M108,205 L131,176"/>
+    <path d="M232,134 L372,134"/>
+  </g>
+
+  <!-- ===== ASTROCITO ===== -->
+  <rect x="672" y="40" width="34" height="242" rx="17" fill="#f2c4bd" stroke="#c0392b" stroke-width="1.5"/>
+  <g fill="#c0392b">
+    <ellipse cx="689" cy="72" rx="10" ry="5.5"/><ellipse cx="689" cy="128" rx="10" ry="5.5"/>
+    <ellipse cx="689" cy="190" rx="10" ry="5.5"/><ellipse cx="689" cy="250" rx="10" ry="5.5"/>
+  </g>
+  <!-- neurona vecina -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M478,245 L455,262 M476,228 L458,205" stroke="#333" stroke-width="7"/>
+    <path d="M478,245 L455,262 M476,228 L458,205" stroke="#f6d6c9" stroke-width="4"/>
+  </g>
+  <circle cx="490" cy="235" r="18" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <circle cx="490" cy="235" r="7" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5"/>
+  <!-- prolongaciones del astrocito -->
+  <g fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M575,150 L620,112 L665,95"/><path d="M575,150 L665,160"/><path d="M575,150 L620,195 L665,222"/>
+    <path d="M575,150 L522,200 L505,219"/><path d="M575,150 L548,214 L509,238"/>
+    <path d="M575,150 L560,95 L572,62"/><path d="M560,95 L528,78"/><path d="M575,150 L515,140 L485,118"/>
+  </g>
+  <g fill="none" stroke="#f1c4b3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M575,150 L620,112 L665,95"/><path d="M575,150 L665,160"/><path d="M575,150 L620,195 L665,222"/>
+    <path d="M575,150 L522,200 L505,219"/><path d="M575,150 L548,214 L509,238"/>
+    <path d="M575,150 L560,95 L572,62"/><path d="M560,95 L528,78"/><path d="M575,150 L515,140 L485,118"/>
+  </g>
+  <g fill="#f1c4b3" stroke="#333" stroke-width="1.5">
+    <ellipse cx="667" cy="95" rx="5" ry="11"/><ellipse cx="667" cy="160" rx="5" ry="11"/><ellipse cx="667" cy="222" rx="5" ry="11"/>
+  </g>
+  <circle cx="575" cy="150" r="16" fill="#f1c4b3" stroke="#333" stroke-width="1.5"/>
+  <circle cx="575" cy="150" r="7" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5"/>
+
+  <!-- líneas guía -->
+  <g stroke="#555" stroke-width="1" fill="none">
+    <line x1="238" y1="86" x2="192" y2="89"/>
+    <line x1="238" y1="174" x2="187" y2="155"/>
+    <line x1="238" y1="200" x2="197" y2="169"/>
+    <line x1="606" y1="70" x2="582" y2="136"/>
+    <line x1="657" y1="263" x2="671" y2="263"/>
+    <line x1="490" y1="263" x2="490" y2="254"/>
+  </g>
+
+  <!-- rótulos -->
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+    <text x="12" y="26" font-size="17" font-weight="bold">Neurona</text>
+    <text x="456" y="26" font-size="17" font-weight="bold">Célula de glía: astrocito</text>
+    <g font-size="16">
+      <text x="242" y="92">dendritas (reciben)</text>
+      <text x="242" y="180">núcleo</text>
+      <text x="242" y="206">cuerpo celular</text>
+      <text x="302" y="124" text-anchor="middle">axón (envía)</text>
+      <text x="318" y="276" text-anchor="middle" font-weight="bold">más ramas = más contactos</text>
+      <text x="588" y="64">astrocito</text>
+      <text x="654" y="268" text-anchor="end">capilar</text>
+      <text x="490" y="280" text-anchor="middle">neurona</text>
+    </g>
+  </g>
+</svg>

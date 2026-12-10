@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300">
+  <defs>
+    <clipPath id="mesh"><rect x="30" y="55" width="190" height="160" rx="8"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="720" height="300" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="125" y="30">Pared celular</text>
+    <text x="360" y="30">Membrana plasmática</text>
+    <text x="595" y="30">Cromosoma</text>
+  </g>
+  <g stroke="#d9d9d9" stroke-width="1.5">
+    <line x1="242" y1="15" x2="242" y2="285"/>
+    <line x1="478" y1="15" x2="478" y2="285"/>
+  </g>
+
+  <!-- PARED: malla de fibras de celulosa -->
+  <g clip-path="url(#mesh)" stroke-linecap="round">
+    <g stroke="#333" stroke-width="7">
+      <line x1="45" y1="50" x2="55" y2="220"/><line x1="80" y1="50" x2="90" y2="220"/><line x1="115" y1="50" x2="125" y2="220"/><line x1="150" y1="50" x2="160" y2="220"/><line x1="185" y1="50" x2="195" y2="220"/>
+    </g>
+    <g stroke="#cfe8c3" stroke-width="4">
+      <line x1="45" y1="50" x2="55" y2="220"/><line x1="80" y1="50" x2="90" y2="220"/><line x1="115" y1="50" x2="125" y2="220"/><line x1="150" y1="50" x2="160" y2="220"/><line x1="185" y1="50" x2="195" y2="220"/>
+    </g>
+    <g stroke="#333" stroke-width="7">
+      <line x1="25" y1="70" x2="225" y2="80"/><line x1="25" y1="100" x2="225" y2="110"/><line x1="25" y1="130" x2="225" y2="140"/><line x1="25" y1="160" x2="225" y2="170"/><line x1="25" y1="190" x2="225" y2="200"/>
+    </g>
+    <g stroke="#6aa84f" stroke-width="4">
+      <line x1="25" y1="70" x2="225" y2="80"/><line x1="25" y1="100" x2="225" y2="110"/><line x1="25" y1="130" x2="225" y2="140"/><line x1="25" y1="160" x2="225" y2="170"/><line x1="25" y1="190" x2="225" y2="200"/>
+    </g>
+  </g>
+  <rect x="30" y="55" width="190" height="160" rx="8" fill="none" stroke="#555" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="105" y1="238" x2="105" y2="197" stroke="#555" stroke-width="1"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222" text-anchor="middle">
+    <text x="125" y="253">fibras de celulosa</text>
+    <text x="125" y="271">(glúcido)</text>
+  </g>
+
+  <!-- MEMBRANA: bicapa -->
+  <g stroke="#333" stroke-width="1.5">
+    <path d="M265,117 V141 M271,117 V141 M281,117 V141 M287,117 V141 M349,117 V141 M355,117 V141 M365,117 V141 M371,117 V141 M381,117 V141 M387,117 V141 M437,117 V141 M443,117 V141 M453,117 V141 M459,117 V141"/>
+    <path d="M265,173 V149 M271,173 V149 M281,173 V149 M287,173 V149 M349,173 V149 M355,173 V149 M365,173 V149 M371,173 V149 M381,173 V149 M387,173 V149 M437,173 V149 M443,173 V149 M453,173 V149 M459,173 V149"/>
+  </g>
+  <g fill="#f7e7a6" stroke="#333" stroke-width="1.5">
+    <circle cx="268" cy="110" r="7"/><circle cx="284" cy="110" r="7"/><circle cx="352" cy="110" r="7"/><circle cx="368" cy="110" r="7"/><circle cx="384" cy="110" r="7"/><circle cx="440" cy="110" r="7"/><circle cx="456" cy="110" r="7"/>
+    <circle cx="268" cy="180" r="7"/><circle cx="284" cy="180" r="7"/><circle cx="352" cy="180" r="7"/><circle cx="368" cy="180" r="7"/><circle cx="384" cy="180" r="7"/><circle cx="440" cy="180" r="7"/><circle cx="456" cy="180" r="7"/>
+  </g>
+  <g fill="#c9a37a" stroke="#333" stroke-width="1.5">
+    <ellipse cx="320" cy="145" rx="18" ry="50"/>
+    <ellipse cx="410" cy="145" rx="16" ry="45"/>
+  </g>
+  <g stroke="#333" stroke-width="1.5">
+    <path d="M320,95 L320,88 L326,79 L320,70 L326,61" fill="none"/>
+  </g>
+  <g fill="#cfe8c3" stroke="#333" stroke-width="1.5">
+    <circle cx="320" cy="88" r="5"/><circle cx="326" cy="79" r="5"/><circle cx="320" cy="70" r="5"/><circle cx="326" cy="61" r="5"/>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="309" y1="75" x2="321" y2="78"/>
+    <line x1="284" y1="208" x2="284" y2="187.5"/>
+    <line x1="420" y1="208" x2="412" y2="190"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="306" y="79" text-anchor="end">glúcido</text>
+    <text x="252" y="223">fosfolípidos</text>
+    <text x="420" y="223" text-anchor="middle">proteína</text>
+  </g>
+
+  <!-- CROMOSOMA -->
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5">
+    <rect x="-11" y="-75" width="22" height="150" rx="11" transform="translate(530,150) rotate(-17)"/>
+    <rect x="-11" y="-75" width="22" height="150" rx="11" transform="translate(530,150) rotate(17)"/>
+  </g>
+  <circle cx="530" cy="150" r="6" fill="#7a4ea3"/>
+  <circle cx="547" cy="91" r="12" fill="none" stroke="#555" stroke-width="1" stroke-dasharray="4 3"/>
+  <g stroke="#555" stroke-width="1" stroke-dasharray="4 3">
+    <line x1="557" y1="84" x2="588" y2="66"/>
+    <line x1="553" y1="102" x2="588" y2="220"/>
+  </g>
+  <rect x="588" y="62" width="114" height="163" rx="8" fill="#ffffff" stroke="#555" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M596,72 L605,86 M623,100 L647,111 M648,122 L627,139 M627,152 L649,165 M649,177 L628,192 M627,208 L640,220" fill="none" stroke="#7a4ea3" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#c9a37a" stroke="#333" stroke-width="1.5">
+    <circle cx="612" cy="95" r="9"/><circle cx="658" cy="115" r="9"/><circle cx="616" cy="145" r="9"/><circle cx="660" cy="170" r="9"/><circle cx="618" cy="198" r="9"/>
+  </g>
+  <g fill="none" stroke="#7a4ea3" stroke-width="3">
+    <circle cx="612" cy="95" r="12"/><circle cx="658" cy="115" r="12"/><circle cx="616" cy="145" r="12"/><circle cx="660" cy="170" r="12"/><circle cx="618" cy="198" r="12"/>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="672" y1="90" x2="637" y2="106"/>
+    <line x1="618" y1="237" x2="618" y2="207"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="694" y="86" text-anchor="end">ADN</text>
+    <text x="620" y="252" text-anchor="middle">histonas (proteínas)</text>
+  </g>
+</svg>

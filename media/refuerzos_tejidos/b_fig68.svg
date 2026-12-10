@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 298" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">
+  <rect x="0" y="0" width="720" height="298" fill="#fff"/>
+
+  <!-- tronco entero -->
+  <circle cx="130" cy="118" r="105" fill="#7a5232" stroke="#333" stroke-width="1.5"/>
+  <circle cx="130" cy="118" r="94" fill="#f9cb9c" stroke="#333" stroke-width="1"/>
+  <circle cx="130" cy="118" r="87.5" fill="#f3e6c8" stroke="#38761d" stroke-width="2.5"/>
+  <g fill="none" stroke="#d8c39a" stroke-width="1">
+    <circle cx="130" cy="118" r="78"/><circle cx="130" cy="118" r="68"/><circle cx="130" cy="118" r="60"/>
+  </g>
+  <circle cx="130" cy="118" r="52" fill="#c9a37a" stroke="#333" stroke-width="1"/>
+  <g fill="none" stroke="#a9825a" stroke-width="1">
+    <circle cx="130" cy="118" r="40"/><circle cx="130" cy="118" r="27"/><circle cx="130" cy="118" r="14"/>
+  </g>
+  <text x="130" y="250" text-anchor="middle" font-size="17" font-weight="bold">Tronco entero</text>
+
+  <!-- rótulos -->
+  <g stroke="#555" stroke-width="1">
+    <line x1="246" y1="30" x2="176" y2="30"/>
+    <line x1="246" y1="66" x2="205" y2="66"/>
+    <line x1="246" y1="104" x2="216" y2="104"/>
+    <line x1="246" y1="140" x2="196" y2="140"/>
+    <line x1="246" y1="190" x2="150" y2="150"/>
+  </g>
+  <text x="252" y="35">súber</text>
+  <text x="252" y="71">floema</text>
+  <text x="252" y="89">(savia elaborada)</text>
+  <text x="252" y="109">cámbium</text>
+  <text x="252" y="145">albura: xilema activo</text>
+  <text x="252" y="163">(savia bruta)</text>
+  <text x="252" y="195">duramen: xilema viejo</text>
+  <text x="252" y="213">(solo sostén)</text>
+
+  <!-- tronco hueco -->
+  <circle cx="595" cy="118" r="105" fill="#7a5232" stroke="#333" stroke-width="1.5"/>
+  <circle cx="595" cy="118" r="94" fill="#f9cb9c" stroke="#333" stroke-width="1"/>
+  <circle cx="595" cy="118" r="87.5" fill="#f3e6c8" stroke="#38761d" stroke-width="2.5"/>
+  <g fill="none" stroke="#d8c39a" stroke-width="1">
+    <circle cx="595" cy="118" r="78"/><circle cx="595" cy="118" r="68"/><circle cx="595" cy="118" r="60"/>
+  </g>
+  <circle cx="595" cy="118" r="52" fill="#c9a37a" stroke="#333" stroke-width="1"/>
+  <path d="M595,74 Q615,72 628,86 Q642,100 636,120 Q640,140 622,152 Q606,166 588,160 Q566,160 556,144 Q546,126 552,106 Q560,82 595,74 z" fill="#fdf8f0" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="595" y="124" text-anchor="middle">hueco</text>
+  <text x="595" y="250" text-anchor="middle" font-size="17" font-weight="bold">Tronco con el centro hueco</text>
+  <text x="595" y="270" text-anchor="middle">sigue vivo: los vasos activos</text>
+  <text x="595" y="288" text-anchor="middle">están en la periferia</text>
+</svg>

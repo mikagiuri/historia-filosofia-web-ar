@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300">
+  <defs>
+    <pattern id="estH" width="6" height="10" patternUnits="userSpaceOnUse">
+      <rect width="6" height="10" fill="#f6d6c9"/>
+      <line x1="3" y1="0" x2="3" y2="10" stroke="#c98f7b" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="estV" width="10" height="6" patternUnits="userSpaceOnUse">
+      <rect width="10" height="6" fill="#f6d6c9"/>
+      <line x1="0" y1="3" x2="10" y2="3" stroke="#c98f7b" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="corte" x="15" y="189" width="15.714" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="7.857" cy="7.5" r="6.8" fill="#f6d6c9" stroke="#333" stroke-width="1"/>
+      <circle cx="11.6" cy="4.2" r="1.6" fill="#7a4ea3"/>
+    </pattern>
+    <pattern id="fibV" x="15" y="238" width="11" height="52" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="9" height="50" rx="4" fill="url(#estV)" stroke="#333" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="720" height="300" fill="#ffffff"/>
+
+  <!-- tejido conjuntivo (incluye el eje de las papilas) -->
+  <path d="M15,127 L50,127 C62,127 72,70 90,70 C108,70 118,127 130,127 L190,127 C202,127 212,70 230,70 C248,70 258,127 270,127 L330,127 C342,127 352,70 370,70 C388,70 398,127 410,127 L455,127 L455,152 L15,152 Z" fill="#fbeee6" stroke="none"/>
+  <g fill="none" stroke="#c9a37a" stroke-width="1">
+    <path d="M25,140 q20,-6 40,0 t40,0 t40,0"/>
+    <path d="M170,143 q20,-6 40,0 t40,0 t40,0 t40,0"/>
+    <path d="M335,138 q20,-6 40,0 t40,0 t35,0"/>
+    <path d="M82,100 q8,-10 2,-22"/>
+    <path d="M222,105 q8,-10 2,-22"/>
+    <path d="M362,105 q8,-10 2,-22"/>
+  </g>
+
+  <!-- epitelio plano estratificado -->
+  <path d="M15,105 L45,105 C55,105 65,48 90,48 C115,48 125,105 135,105 L185,105 C195,105 205,48 230,48 C255,48 265,105 275,105 L325,105 C335,105 345,48 370,48 C395,48 405,105 415,105 L455,105 L455,127 L410,127 C398,127 388,70 370,70 C352,70 342,127 330,127 L270,127 C258,127 248,70 230,70 C212,70 202,127 190,127 L130,127 C118,127 108,70 90,70 C72,70 62,127 50,127 L15,127 Z" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <path d="M15,116 L48,116 C59,116 69,59 90,59 C111,59 121,116 132,116 L188,116 C199,116 209,59 230,59 C251,59 261,116 272,116 L328,116 C339,116 349,59 370,59 C391,59 401,116 412,116 L455,116" fill="none" stroke="#c98f7b" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M15,110 L46,110 C56,110 66,53 90,53 C114,53 124,110 134,110 L186,110 C196,110 206,53 230,53 C254,53 264,110 274,110 L326,110 C336,110 346,53 370,53 C394,53 404,110 414,110 L455,110" fill="none" stroke="#c98f7b" stroke-width="1" stroke-dasharray="7 4"/>
+  <path d="M15,122 L49,122 C61,122 71,65 90,65 C109,65 119,122 131,122 L189,122 C201,122 211,65 230,65 C249,65 259,122 271,122 L329,122 C341,122 351,65 370,65 C389,65 399,122 411,122 L455,122" fill="none" stroke="#c98f7b" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- botón gustativo en el lateral de la papila central -->
+  <g transform="translate(250,81) rotate(-26)">
+    <ellipse cx="0" cy="0" rx="10" ry="7" fill="#eab9a5" stroke="#333" stroke-width="1.5"/>
+    <path d="M-9,-2 Q0,-6.5 9,-1 M-9,2 Q0,6.5 9,1 M-9,0 L9,0" fill="none" stroke="#7a4ea3" stroke-width="1"/>
+  </g>
+  <circle cx="258.5" cy="76.6" r="2.2" fill="#ffffff" stroke="#333" stroke-width="1"/>
+
+  <!-- músculo estriado esquelético -->
+  <rect x="15" y="152" width="440" height="138" fill="#fbeee6"/>
+  <rect x="15" y="156" width="440" height="8" rx="4" fill="url(#estH)" stroke="#333" stroke-width="1"/>
+  <rect x="15" y="165.5" width="440" height="8" rx="4" fill="url(#estH)" stroke="#333" stroke-width="1"/>
+  <rect x="15" y="175" width="440" height="8" rx="4" fill="url(#estH)" stroke="#333" stroke-width="1"/>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="0.8">
+    <ellipse cx="120" cy="157.8" rx="5" ry="1.8"/>
+    <ellipse cx="300" cy="157.8" rx="5" ry="1.8"/>
+    <ellipse cx="210" cy="171.7" rx="5" ry="1.8"/>
+    <ellipse cx="400" cy="171.7" rx="5" ry="1.8"/>
+    <ellipse cx="60" cy="181.2" rx="5" ry="1.8"/>
+    <ellipse cx="330" cy="181.2" rx="5" ry="1.8"/>
+  </g>
+  <rect x="15" y="189" width="440" height="45" fill="url(#corte)"/>
+  <rect x="15" y="238" width="440" height="52" fill="url(#fibV)"/>
+
+  <!-- etiquetas dentro de las filas de fibras -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#222">
+    <rect x="24" y="160.5" width="80" height="19" rx="3" fill="#ffffff" stroke="#555" stroke-width="1"/>
+    <text x="64" y="175" text-anchor="middle">a lo largo</text>
+    <rect x="24" y="202" width="136" height="19" rx="3" fill="#ffffff" stroke="#555" stroke-width="1"/>
+    <text x="92" y="216.5" text-anchor="middle">cortadas de través</text>
+    <rect x="24" y="254" width="80" height="19" rx="3" fill="#ffffff" stroke="#555" stroke-width="1"/>
+    <text x="64" y="268.5" text-anchor="middle">verticales</text>
+  </g>
+
+  <!-- llave del músculo -->
+  <path d="M460,156 Q467,156 467,164 L467,215 Q467,223 474,223 Q467,223 467,231 L467,282 Q467,290 460,290" fill="none" stroke="#555" stroke-width="1.5"/>
+
+  <!-- líneas guía -->
+  <g stroke="#555" stroke-width="1" fill="none">
+    <line x1="56" y1="27" x2="84" y2="49"/>
+    <line x1="262" y1="27" x2="258.8" y2="74.4"/>
+    <line x1="478" y1="101" x2="447" y2="115"/>
+    <line x1="478" y1="148" x2="447" y2="140"/>
+  </g>
+
+  <!-- rótulos -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">
+    <text x="12" y="22">papila</text>
+    <text x="180" y="22">botón gustativo (sabor)</text>
+    <text x="482" y="98">epitelio plano estratificado</text>
+    <text x="482" y="116">(protege)</text>
+    <text x="482" y="152">tejido conjuntivo</text>
+    <text x="482" y="200">músculo estriado</text>
+    <text x="482" y="218">esquelético</text>
+    <text x="482" y="236">(movimiento voluntario)</text>
+    <text x="482" y="264">fibras en varias</text>
+    <text x="482" y="282">direcciones</text>
+  </g>
+</svg>

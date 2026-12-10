@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 218">
+  <rect x="0" y="0" width="720" height="218" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="93" y="26">Simple plano</text>
+    <text x="271" y="26">Simple cúbico</text>
+    <text x="449" y="26">Simple prismático</text>
+    <text x="627" y="26">Estratificado plano</text>
+  </g>
+  <g transform="translate(0,-44)">
+
+  <!-- tejido conjuntivo bajo cada epitelio -->
+  <g fill="#f3ede4">
+    <rect x="13" y="170" width="160" height="12"/>
+    <rect x="191" y="170" width="160" height="12"/>
+    <rect x="369" y="170" width="160" height="12"/>
+    <rect x="547" y="170" width="160" height="12"/>
+  </g>
+
+  <g stroke="#333" stroke-width="1.5" fill="#f6d6c9">
+    <!-- simple plano -->
+    <rect x="13" y="158" width="40" height="12"/>
+    <rect x="53" y="158" width="40" height="12"/>
+    <rect x="93" y="158" width="40" height="12"/>
+    <rect x="133" y="158" width="40" height="12"/>
+    <!-- simple cúbico -->
+    <rect x="191" y="138" width="32" height="32"/>
+    <rect x="223" y="138" width="32" height="32"/>
+    <rect x="255" y="138" width="32" height="32"/>
+    <rect x="287" y="138" width="32" height="32"/>
+    <rect x="319" y="138" width="32" height="32"/>
+    <!-- simple prismático -->
+    <rect x="371" y="86" width="26" height="84"/>
+    <rect x="397" y="86" width="26" height="84"/>
+    <rect x="423" y="86" width="26" height="84"/>
+    <rect x="449" y="86" width="26" height="84"/>
+    <rect x="475" y="86" width="26" height="84"/>
+    <rect x="501" y="86" width="26" height="84"/>
+    <!-- estratificado plano: capa basal -->
+    <rect x="547" y="150" width="20" height="20"/>
+    <rect x="567" y="150" width="20" height="20"/>
+    <rect x="587" y="150" width="20" height="20"/>
+    <rect x="607" y="150" width="20" height="20"/>
+    <rect x="627" y="150" width="20" height="20"/>
+    <rect x="647" y="150" width="20" height="20"/>
+    <rect x="667" y="150" width="20" height="20"/>
+    <rect x="687" y="150" width="20" height="20"/>
+    <!-- capa intermedia -->
+    <rect x="547" y="131" width="26.67" height="19"/>
+    <rect x="573.67" y="131" width="26.67" height="19"/>
+    <rect x="600.33" y="131" width="26.67" height="19"/>
+    <rect x="627" y="131" width="26.67" height="19"/>
+    <rect x="653.67" y="131" width="26.67" height="19"/>
+    <rect x="680.33" y="131" width="26.67" height="19"/>
+    <!-- capas superiores planas -->
+    <rect x="547" y="119" width="40" height="12"/>
+    <rect x="587" y="119" width="40" height="12"/>
+    <rect x="627" y="119" width="40" height="12"/>
+    <rect x="667" y="119" width="40" height="12"/>
+    <rect x="547" y="109" width="20" height="10"/>
+    <rect x="567" y="109" width="40" height="10"/>
+    <rect x="607" y="109" width="40" height="10"/>
+    <rect x="647" y="109" width="40" height="10"/>
+    <rect x="687" y="109" width="20" height="10"/>
+  </g>
+
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5">
+    <ellipse cx="33" cy="164" rx="9" ry="3"/>
+    <ellipse cx="73" cy="164" rx="9" ry="3"/>
+    <ellipse cx="113" cy="164" rx="9" ry="3"/>
+    <ellipse cx="153" cy="164" rx="9" ry="3"/>
+
+    <circle cx="207" cy="154" r="7"/>
+    <circle cx="239" cy="154" r="7"/>
+    <circle cx="271" cy="154" r="7"/>
+    <circle cx="303" cy="154" r="7"/>
+    <circle cx="335" cy="154" r="7"/>
+
+    <ellipse cx="384" cy="148" rx="6" ry="11"/>
+    <ellipse cx="410" cy="148" rx="6" ry="11"/>
+    <ellipse cx="436" cy="148" rx="6" ry="11"/>
+    <ellipse cx="462" cy="148" rx="6" ry="11"/>
+    <ellipse cx="488" cy="148" rx="6" ry="11"/>
+    <ellipse cx="514" cy="148" rx="6" ry="11"/>
+
+    <circle cx="557" cy="160" r="4.5"/><circle cx="577" cy="160" r="4.5"/>
+    <circle cx="597" cy="160" r="4.5"/><circle cx="617" cy="160" r="4.5"/>
+    <circle cx="637" cy="160" r="4.5"/><circle cx="657" cy="160" r="4.5"/>
+    <circle cx="677" cy="160" r="4.5"/><circle cx="697" cy="160" r="4.5"/>
+
+    <ellipse cx="560.3" cy="140.5" rx="5.5" ry="4"/><ellipse cx="587" cy="140.5" rx="5.5" ry="4"/>
+    <ellipse cx="613.7" cy="140.5" rx="5.5" ry="4"/><ellipse cx="640.3" cy="140.5" rx="5.5" ry="4"/>
+    <ellipse cx="667" cy="140.5" rx="5.5" ry="4"/><ellipse cx="693.7" cy="140.5" rx="5.5" ry="4"/>
+
+    <ellipse cx="567" cy="125" rx="7" ry="2.5"/><ellipse cx="607" cy="125" rx="7" ry="2.5"/>
+    <ellipse cx="647" cy="125" rx="7" ry="2.5"/><ellipse cx="687" cy="125" rx="7" ry="2.5"/>
+
+    <ellipse cx="587" cy="114" rx="6" ry="2"/><ellipse cx="627" cy="114" rx="6" ry="2"/>
+    <ellipse cx="667" cy="114" rx="6" ry="2"/>
+  </g>
+
+  <!-- líneas basales -->
+  <g stroke="#333" stroke-width="2.5">
+    <line x1="10" y1="170" x2="176" y2="170"/>
+    <line x1="188" y1="170" x2="354" y2="170"/>
+    <line x1="366" y1="170" x2="532" y2="170"/>
+    <line x1="544" y1="170" x2="710" y2="170"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+    <text x="93" y="200" font-size="13" fill="#555" text-anchor="middle">membrana basal</text>
+    <line x1="93" y1="187" x2="93" y2="172" stroke="#555" stroke-width="1"/>
+    <text x="360" y="228" font-size="15" text-anchor="middle"><tspan font-weight="bold">N.º de capas:</tspan> simple (una sola capa) · estratificado (varias capas)</text>
+    <text x="360" y="250" font-size="15" text-anchor="middle"><tspan font-weight="bold">Forma de las células</tspan> (de la capa superficial): plana · cúbica · prismática</text>
+  </g>
+  </g>
+</svg>

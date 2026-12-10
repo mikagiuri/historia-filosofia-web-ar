@@ -871,7 +871,7 @@
     ["fil-metafisica", "con", [], []],
     ["fil-t4", "log", [], []],
     ["fil-t5", "eti", ["fil-helenismo"], ["fil-t5-minimos-maximos"]],
-    ["fil-t6", "pol", [], ["fil-t1-filosofia-mujer", "fil-marxismos", "fil-discriminacion"]],
+    ["fil-t6", "pol", [], ["fil-t1-filosofia-mujer", "fil-marxismos", "fil-flora-tristan", "fil-discriminacion"]],
     ["fil-t7", "est", [], []]
   ];
   function filBloquesHtml(T, ks){

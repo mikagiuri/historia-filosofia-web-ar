@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280">
+  <defs>
+    <pattern id="estr" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="8" height="8" fill="#d98880"/>
+      <line x1="4" y1="0" x2="4" y2="8" stroke="#c0706a" stroke-width="1.2"/>
+    </pattern>
+    <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="280" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+
+    <!-- Panel 1: carne cruda -->
+    <text x="145" y="24" font-size="17" font-weight="bold" text-anchor="middle">Carne cruda</text>
+    <rect x="20" y="38" width="250" height="148" fill="#efe3dc" stroke="#333" stroke-width="1.5"/>
+    <!-- tejido conjuntivo: colágeno en bandas blancas gruesas -->
+    <g fill="none" stroke-linecap="round">
+      <g stroke="#a89f8c" stroke-width="8">
+        <path d="M26 43 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t18 0"/>
+        <path d="M26 112 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t18 0"/>
+        <path d="M26 181 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t18 0"/>
+        <path d="M25 46 V178 M265 46 V178"/>
+      </g>
+      <g stroke="#ffffff" stroke-width="5">
+        <path d="M26 43 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t18 0"/>
+        <path d="M26 112 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t18 0"/>
+        <path d="M26 181 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t18 0"/>
+        <path d="M25 46 V178 M265 46 V178"/>
+      </g>
+    </g>
+    <g fill="url(#estr)" stroke="#333" stroke-width="1.5">
+      <rect x="30" y="48" width="230" height="16" rx="8"/>
+      <rect x="30" y="69" width="230" height="16" rx="8"/>
+      <rect x="30" y="90" width="230" height="16" rx="8"/>
+      <rect x="30" y="118" width="230" height="16" rx="8"/>
+      <rect x="30" y="139" width="230" height="16" rx="8"/>
+      <rect x="30" y="160" width="230" height="16" rx="8"/>
+    </g>
+    <line x1="70" y1="196" x2="70" y2="177" stroke="#555" stroke-width="1"/>
+    <text x="20" y="212" font-size="16">fibras musculares</text>
+    <line x1="235" y1="226" x2="235" y2="182" stroke="#555" stroke-width="1"/>
+    <text x="40" y="242" font-size="16">colágeno (tejido conjuntivo)</text>
+
+    <!-- Flecha -->
+    <line x1="282" y1="114" x2="378" y2="114" stroke="#333" stroke-width="2.5" marker-end="url(#fl)"/>
+    <text x="330" y="102" font-size="16" font-weight="bold" text-anchor="middle">cocción larga</text>
+
+    <!-- Panel 2: carne cocida y caldo -->
+    <text x="550" y="24" font-size="17" font-weight="bold" text-anchor="middle">Carne cocida y caldo</text>
+    <rect x="392" y="38" width="316" height="148" rx="8" fill="#fbefc0" stroke="#333" stroke-width="1.5"/>
+    <g fill="none" stroke-linecap="round">
+      <g stroke="#333" stroke-width="11">
+        <path d="M414 55 q70 -6 140 0 t130 -3"/>
+        <path d="M410 77 q70 5 140 0 t136 4"/>
+        <path d="M416 99 q70 -6 140 0 t128 -2"/>
+        <path d="M412 122 q70 5 140 0 t132 3"/>
+        <path d="M418 144 q70 -6 140 0 t126 -4"/>
+        <path d="M412 166 q70 5 140 0 t134 2"/>
+      </g>
+      <g stroke="#c57a6e" stroke-width="8">
+        <path d="M414 55 q70 -6 140 0 t130 -3"/>
+        <path d="M410 77 q70 5 140 0 t136 4"/>
+        <path d="M416 99 q70 -6 140 0 t128 -2"/>
+        <path d="M412 122 q70 5 140 0 t132 3"/>
+        <path d="M418 144 q70 -6 140 0 t126 -4"/>
+        <path d="M412 166 q70 5 140 0 t134 2"/>
+      </g>
+    </g>
+    <!-- gelatina: puntitos e hilos sueltos -->
+    <g fill="#d2a92e">
+      <circle cx="430" cy="66" r="2.2"/><circle cx="505" cy="65" r="2.2"/><circle cx="598" cy="66" r="2.2"/><circle cx="668" cy="66" r="2.2"/>
+      <circle cx="455" cy="88" r="2.2"/><circle cx="540" cy="89" r="2.2"/><circle cx="632" cy="87" r="2.2"/>
+      <circle cx="425" cy="110" r="2.2"/><circle cx="520" cy="111" r="2.2"/><circle cx="610" cy="110" r="2.2"/><circle cx="690" cy="110" r="2.2"/>
+      <circle cx="470" cy="133" r="2.2"/><circle cx="570" cy="132" r="2.2"/><circle cx="655" cy="133" r="2.2"/>
+      <circle cx="440" cy="155" r="2.2"/><circle cx="530" cy="155" r="2.2"/><circle cx="620" cy="155" r="2.2"/>
+      <circle cx="420" cy="179" r="2.2"/><circle cx="500" cy="179" r="2.2"/><circle cx="580" cy="179" r="2.2"/><circle cx="660" cy="179" r="2.2"/>
+      <circle cx="696" cy="46" r="2.2"/><circle cx="405" cy="46" r="2.2"/>
+    </g>
+    <g fill="none" stroke="#d2a92e" stroke-width="1.5" stroke-linecap="round">
+      <path d="M465 65 q5 -3 10 0 t10 0"/><path d="M640 66 q5 -3 10 0 t10 0"/>
+      <path d="M580 88 q5 -3 10 0 t10 0"/><path d="M480 110 q5 -3 10 0 t10 0"/>
+      <path d="M520 133 q5 -3 10 0 t10 0"/><path d="M585 155 q5 -3 10 0 t10 0"/>
+      <path d="M455 179 q5 -3 10 0 t10 0"/><path d="M620 179 q5 -3 10 0 t10 0"/>
+      <path d="M545 46 q5 -3 10 0 t10 0"/>
+    </g>
+    <line x1="450" y1="196" x2="450" y2="171" stroke="#555" stroke-width="1"/>
+    <text x="392" y="212" font-size="16">fibras sueltas: carne en hebras</text>
+    <line x1="660" y1="226" x2="660" y2="182" stroke="#555" stroke-width="1"/>
+    <text x="706" y="242" font-size="16" text-anchor="end">gelatina disuelta en el caldo</text>
+    <text x="550" y="270" font-size="15" font-style="italic" text-anchor="middle">Nota: al enfriarse, el caldo cuaja.</text>
+  </g>
+</svg>

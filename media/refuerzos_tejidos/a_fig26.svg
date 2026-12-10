@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <defs>
+    <clipPath id="f26clip">
+      <rect x="380" y="50" width="180" height="250"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="720" height="320" fill="#ffffff"/>
+
+  <!-- Panel izquierdo: mucosa bucal -->
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+    <text x="20" y="30" font-size="16" font-weight="bold">Mucosa bucal (animal)</text>
+  </g>
+  <g stroke="#333" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="40,70 120,55 175,85 170,160 100,175 45,140" fill="#f6d6c9"/>
+    <polygon points="40,190 105,182 130,230 112,290 50,295 30,240" fill="#f6d6c9"/>
+    <polygon points="150,150 230,135 265,190 240,265 160,270 135,210" fill="#f6d6c9" fill-opacity="0.92"/>
+    <ellipse cx="108" cy="115" rx="9" ry="8" fill="#b89ad6" stroke="#7a4ea3"/>
+    <ellipse cx="80" cy="238" rx="9" ry="8" fill="#b89ad6" stroke="#7a4ea3"/>
+    <ellipse cx="195" cy="205" rx="9" ry="8" fill="#b89ad6" stroke="#7a4ea3"/>
+  </g>
+  <g stroke="#555" stroke-width="1" fill="none">
+    <line x1="270" y1="76" x2="173" y2="118"/>
+    <line x1="270" y1="146" x2="232" y2="172"/>
+    <line x1="270" y1="221" x2="204" y2="207"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="274" y="81">membrana</text>
+    <text x="274" y="151">citoplasma</text>
+    <text x="274" y="226">núcleo</text>
+  </g>
+
+  <!-- Panel derecho: epidermis de lirio -->
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+    <text x="380" y="30" font-size="16" font-weight="bold">Epidermis de lirio (vegetal)</text>
+  </g>
+  <g clip-path="url(#f26clip)" stroke="#333" stroke-width="3" fill="#cfe8c3">
+    <!-- fila 0 -->
+    <rect x="380" y="50" width="90" height="40"/><rect x="470" y="50" width="90" height="40"/>
+    <!-- fila 1 -->
+    <rect x="335" y="90" width="90" height="40"/><rect x="425" y="90" width="90" height="40"/><rect x="515" y="90" width="90" height="40"/>
+    <!-- fila 2 -->
+    <rect x="380" y="130" width="90" height="40"/><rect x="470" y="130" width="90" height="40"/>
+    <!-- fila 3 -->
+    <rect x="335" y="170" width="90" height="40"/><rect x="425" y="170" width="90" height="40"/><rect x="515" y="170" width="90" height="40"/>
+    <!-- fila 4 -->
+    <rect x="380" y="210" width="90" height="40"/><rect x="470" y="210" width="90" height="40"/>
+    <!-- fila 5 -->
+    <rect x="335" y="250" width="90" height="40"/><rect x="425" y="250" width="90" height="40"/><rect x="515" y="250" width="90" height="40"/>
+    <rect x="380" y="290" width="90" height="10"/><rect x="470" y="290" width="90" height="10"/>
+  </g>
+  <rect x="380" y="50" width="180" height="250" fill="none" stroke="#333" stroke-width="1.5"/>
+  <!-- estoma (eje mayor paralelo a las células alargadas, como en monocotiledóneas) -->
+  <g transform="rotate(90 470 170)">
+  <ellipse cx="470" cy="170" rx="40" ry="50" fill="#cfe8c3" stroke="#333" stroke-width="3"/>
+  <g stroke="#333" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M470,128 C428,128 428,212 470,212 C461,200 461,140 470,128 Z" fill="#a9d18e"/>
+    <path d="M470,128 C512,128 512,212 470,212 C479,200 479,140 470,128 Z" fill="#a9d18e"/>
+    <path d="M470,128 C461,140 461,200 470,212 C479,200 479,140 470,128 Z" fill="#ffffff"/>
+  </g>
+  <g fill="#6aa84f">
+    <circle cx="450" cy="155" r="3"/><circle cx="448" cy="172" r="3"/><circle cx="452" cy="189" r="3"/>
+    <circle cx="490" cy="155" r="3"/><circle cx="492" cy="172" r="3"/><circle cx="488" cy="189" r="3"/>
+  </g>
+  </g>
+  <g stroke="#555" stroke-width="1" fill="none">
+    <line x1="580" y1="76" x2="545" y2="90"/>
+    <line x1="580" y1="146" x2="502" y2="158"/>
+    <line x1="580" y1="211" x2="490" y2="170"/>
+    <line x1="580" y1="266" x2="540" y2="270"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="584" y="81">pared celular</text>
+    <text x="584" y="151">células oclusivas</text>
+    <text x="584" y="216">ostiolo</text>
+    <text x="584" y="271">célula epidérmica</text>
+  </g>
+</svg>

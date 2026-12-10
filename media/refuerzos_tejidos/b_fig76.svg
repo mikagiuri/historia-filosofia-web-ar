@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 274">
+  <defs>
+    <marker id="rojo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="274" fill="#ffffff"/>
+  <line x1="360" y1="12" x2="360" y2="264" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <!-- ===== Panel izquierdo: hueso ===== -->
+  <rect x="15" y="42" width="233" height="180" rx="6" fill="#eee7da" stroke="#333" stroke-width="1.5"/>
+  <!-- conductos -->
+  <g fill="#fbe3df" stroke="#333" stroke-width="1.2">
+    <rect x="42" y="42" width="16" height="180"/>
+    <rect x="142" y="42" width="16" height="180"/>
+    <rect x="42" y="192" width="206" height="16"/>
+  </g>
+  <g fill="none" stroke="#c0392b" stroke-width="5">
+    <path d="M50 43 V221"/>
+    <path d="M150 43 V221"/>
+    <path d="M50 200 H247"/>
+  </g>
+  <!-- osteocitos -->
+  <g fill="#f6d6c9" stroke="#333" stroke-width="1.2">
+    <g transform="translate(28 80)"><path d="M-8 0 l-4 -3 M8 0 l4 3 M0 -4.5 l1 -5 M0 4.5 l-1 5" fill="none"/><ellipse rx="8" ry="4.5"/></g>
+    <g transform="translate(28 160)"><path d="M-8 0 l-4 -3 M8 0 l4 3 M0 -4.5 l1 -5 M0 4.5 l-1 5" fill="none"/><ellipse rx="8" ry="4.5"/></g>
+    <g transform="translate(85 70)"><path d="M-8 0 l-4 -3 M8 0 l4 3 M0 -4.5 l1 -5 M0 4.5 l-1 5" fill="none"/><ellipse rx="8" ry="4.5"/></g>
+    <g transform="translate(115 110)"><path d="M-8 0 l-4 -3 M8 0 l4 3 M0 -4.5 l1 -5 M0 4.5 l-1 5" fill="none"/><ellipse rx="8" ry="4.5"/></g>
+    <g transform="translate(85 150)"><path d="M-8 0 l-4 -3 M8 0 l4 3 M0 -4.5 l1 -5 M0 4.5 l-1 5" fill="none"/><ellipse rx="8" ry="4.5"/></g>
+    <g transform="translate(115 175)"><path d="M-8 0 l-4 -3 M8 0 l4 3 M0 -4.5 l1 -5 M0 4.5 l-1 5" fill="none"/><ellipse rx="8" ry="4.5"/></g>
+    <g transform="translate(178 58)"><path d="M-8 0 l-4 -3 M8 0 l4 3 M0 -4.5 l1 -5 M0 4.5 l-1 5" fill="none"/><ellipse rx="8" ry="4.5"/></g>
+    <g transform="translate(178 170)"><path d="M-8 0 l-4 -3 M8 0 l4 3 M0 -4.5 l1 -5 M0 4.5 l-1 5" fill="none"/><ellipse rx="8" ry="4.5"/></g>
+    <g transform="translate(232 152)"><path d="M-8 0 l-4 -3 M8 0 l4 3 M0 -4.5 l1 -5 M0 4.5 l-1 5" fill="none"/><ellipse rx="8" ry="4.5"/></g>
+  </g>
+  <g fill="#7a4ea3">
+    <circle cx="28" cy="80" r="2"/><circle cx="28" cy="160" r="2"/><circle cx="85" cy="70" r="2"/>
+    <circle cx="115" cy="110" r="2"/><circle cx="85" cy="150" r="2"/><circle cx="115" cy="175" r="2"/>
+    <circle cx="178" cy="58" r="2"/><circle cx="178" cy="170" r="2"/><circle cx="232" cy="152" r="2"/>
+  </g>
+  <!-- lesion que se rellena -->
+  <path d="M196 42 L214 42 L207 68 L216 95 L208 122 L211 160 L202 122 L208 95 L199 68 Z" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+  <g fill="#f6d6c9" stroke="#333" stroke-width="0.8">
+    <circle cx="207" cy="150" r="2.2"/><circle cx="206" cy="139" r="2.4"/><circle cx="205" cy="128" r="2.4"/>
+    <circle cx="209" cy="117" r="2.4"/><circle cx="211" cy="106" r="2.4"/><circle cx="208" cy="99" r="2"/>
+  </g>
+  <!-- llegan nutrientes y celulas -->
+  <g stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#rojo)">
+    <line x1="160" y1="84" x2="197" y2="84"/>
+    <line x1="160" y1="112" x2="199" y2="112"/>
+    <line x1="160" y1="140" x2="199" y2="140"/>
+  </g>
+  <g fill="#f6d6c9" stroke="#333" stroke-width="0.8">
+    <circle cx="172" cy="112" r="3"/><circle cx="178" cy="140" r="3"/>
+  </g>
+
+  <!-- ===== Panel derecho: cartilago ===== -->
+  <rect x="375" y="42" width="230" height="164" rx="6" fill="#dde8f3" stroke="#333" stroke-width="1.5"/>
+  <!-- condrocitos en lagunas -->
+  <g fill="#f4f8fc" stroke="#6b8bb0" stroke-width="1.2">
+    <ellipse cx="400" cy="72" rx="12" ry="9"/>
+    <ellipse cx="402" cy="160" rx="18" ry="9"/>
+    <ellipse cx="445" cy="110" rx="12" ry="9"/>
+    <ellipse cx="450" cy="172" rx="12" ry="9"/>
+    <ellipse cx="487" cy="66" rx="18" ry="9"/>
+    <ellipse cx="495" cy="135" rx="12" ry="9"/>
+    <ellipse cx="530" cy="95" rx="12" ry="9"/>
+    <ellipse cx="535" cy="172" rx="18" ry="9"/>
+    <ellipse cx="589" cy="158" rx="11" ry="9"/>
+  </g>
+  <g fill="#f6d6c9" stroke="#333" stroke-width="1.2">
+    <ellipse cx="400" cy="72" rx="8" ry="6"/>
+    <ellipse cx="394" cy="160" rx="7" ry="6"/><ellipse cx="410" cy="160" rx="7" ry="6"/>
+    <ellipse cx="445" cy="110" rx="8" ry="6"/>
+    <ellipse cx="450" cy="172" rx="8" ry="6"/>
+    <ellipse cx="479" cy="66" rx="7" ry="6"/><ellipse cx="495" cy="66" rx="7" ry="6"/>
+    <ellipse cx="495" cy="135" rx="8" ry="6"/>
+    <ellipse cx="530" cy="95" rx="8" ry="6"/>
+    <ellipse cx="527" cy="172" rx="7" ry="6"/><ellipse cx="543" cy="172" rx="7" ry="6"/>
+    <ellipse cx="589" cy="158" rx="7" ry="6"/>
+  </g>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="0.8">
+    <circle cx="400" cy="72" r="2.5"/><circle cx="394" cy="160" r="2.5"/><circle cx="410" cy="160" r="2.5"/>
+    <circle cx="445" cy="110" r="2.5"/><circle cx="450" cy="172" r="2.5"/><circle cx="479" cy="66" r="2.5"/>
+    <circle cx="495" cy="66" r="2.5"/><circle cx="495" cy="135" r="2.5"/><circle cx="530" cy="95" r="2.5"/>
+    <circle cx="527" cy="172" r="2.5"/><circle cx="543" cy="172" r="2.5"/><circle cx="589" cy="158" r="2.5"/>
+  </g>
+  <!-- lesion abierta -->
+  <path d="M555 42 L579 42 L569 70 L579 98 L567 125 L569 148 L559 125 L566 98 L556 70 Z" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+  <!-- capilar fuera, en el borde -->
+  <rect x="380" y="213" width="220" height="15" rx="7" fill="#f5c6c0" stroke="#c0392b" stroke-width="1.5"/>
+  <g fill="#c0392b">
+    <ellipse cx="400" cy="220.5" rx="5" ry="3.5"/><ellipse cx="440" cy="220.5" rx="5" ry="3.5"/>
+    <ellipse cx="480" cy="220.5" rx="5" ry="3.5"/><ellipse cx="520" cy="220.5" rx="5" ry="3.5"/>
+    <ellipse cx="560" cy="220.5" rx="5" ry="3.5"/>
+  </g>
+  <g stroke="#c0392b" stroke-width="2" stroke-dasharray="3 3" fill="none" marker-end="url(#rojo)">
+    <line x1="420" y1="211" x2="420" y2="192"/>
+    <line x1="470" y1="211" x2="470" y2="192"/>
+    <line x1="510" y1="211" x2="510" y2="192"/>
+    <line x1="580" y1="211" x2="580" y2="192"/>
+  </g>
+
+  <!-- Lineas guia -->
+  <g stroke="#555" stroke-width="1">
+    <line x1="254" y1="81" x2="211" y2="81"/>
+    <line x1="254" y1="148" x2="244" y2="151"/>
+    <line x1="254" y1="200" x2="248" y2="200"/>
+    <line x1="611" y1="81" x2="574" y2="81"/>
+    <line x1="611" y1="150" x2="596" y2="156"/>
+    <line x1="611" y1="196" x2="583" y2="200"/>
+  </g>
+
+  <!-- Textos -->
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+    <text x="180" y="26" font-size="17" font-weight="bold" text-anchor="middle">Hueso</text>
+    <text x="540" y="26" font-size="17" font-weight="bold" text-anchor="middle">Cartílago</text>
+    <g font-size="16">
+      <text x="257" y="86">lesión</text>
+      <text x="257" y="153">osteocito</text>
+      <text x="257" y="196">vasos</text>
+      <text x="257" y="214">sanguíneos</text>
+      <text x="180" y="256" text-anchor="middle">llegan nutrientes y células: se repara</text>
+      <text x="614" y="86">lesión</text>
+      <text x="614" y="155">condrocito</text>
+      <text x="614" y="194">difusión</text>
+      <text x="614" y="212">lenta</text>
+      <text x="606" y="232">capilar</text>
+      <text x="540" y="256" text-anchor="middle">sin vasos ni nervios: apenas se repara</text>
+    </g>
+  </g>
+</svg>

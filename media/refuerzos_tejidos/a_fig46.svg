@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312">
+  <defs>
+    <pattern id="estr" width="7" height="10" patternUnits="userSpaceOnUse">
+      <rect width="7" height="10" fill="#f6d6c9"/>
+      <rect x="0" width="3" height="10" fill="#dca592"/>
+    </pattern>
+    <clipPath id="card">
+      <path d="M255,55 H460 V85 H365 L405,135 H460 V165 H450 L440,200 H410 L420,165 H255 V135 H375 L335,85 H255 Z"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="720" height="312" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+
+    <!-- separadores -->
+    <g stroke="#d9d9d9" stroke-width="1.5">
+      <line x1="240" y1="12" x2="240" y2="300"/>
+      <line x1="478" y1="12" x2="478" y2="300"/>
+    </g>
+
+    <!-- ESTRIADO ESQUELÉTICO -->
+    <text x="122" y="28" font-size="16" font-weight="bold" text-anchor="middle">Estriado esquelético</text>
+    <g stroke="#333" stroke-width="1.5" fill="url(#estr)">
+      <rect x="18" y="50" width="208" height="38" rx="6"/>
+      <rect x="18" y="96" width="208" height="38" rx="6"/>
+      <rect x="18" y="142" width="208" height="38" rx="6"/>
+    </g>
+    <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5">
+      <ellipse cx="50" cy="55" rx="11" ry="3.5"/><ellipse cx="130" cy="83" rx="11" ry="3.5"/><ellipse cx="190" cy="55" rx="11" ry="3.5"/>
+      <ellipse cx="80" cy="129" rx="11" ry="3.5"/><ellipse cx="165" cy="101" rx="11" ry="3.5"/>
+      <ellipse cx="45" cy="147" rx="11" ry="3.5"/><ellipse cx="120" cy="175" rx="11" ry="3.5"/><ellipse cx="200" cy="147" rx="11" ry="3.5"/>
+    </g>
+    <g font-size="15">
+      <text x="18" y="212">núcleos</text>
+      <text x="18" y="230">periféricos</text>
+      <text x="226" y="212" text-anchor="end">estrías</text>
+    </g>
+    <g stroke="#555" stroke-width="1">
+      <line x1="60" y1="198" x2="118" y2="178"/>
+      <line x1="200" y1="199" x2="191" y2="181"/>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="122" y="252" font-weight="bold">voluntario</text>
+      <text x="122" y="272">bíceps</text>
+    </g>
+
+    <!-- ESTRIADO CARDÍACO -->
+    <text x="359" y="28" font-size="16" font-weight="bold" text-anchor="middle">Estriado cardíaco</text>
+    <rect x="250" y="50" width="215" height="155" fill="url(#estr)" clip-path="url(#card)"/>
+    <path d="M255,55 H460 V85 H365 L405,135 H460 V165 H450 L440,200 H410 L420,165 H255 V135 H375 L335,85 H255 Z" fill="none" stroke="#333" stroke-width="1.5" stroke-linejoin="round"/>
+    <g stroke="#333" stroke-width="3" fill="none">
+      <path d="M305,55 v6 h5 v6 h-5 v6 h5 v6 h-5 v6"/>
+      <path d="M425,55 v6 h5 v6 h-5 v6 h5 v6 h-5 v6"/>
+      <path d="M318,135 v6 h5 v6 h-5 v6 h5 v6 h-5 v6"/>
+      <path d="M430,135 v6 h5 v6 h-5 v6 h5 v6 h-5 v6"/>
+      <path d="M356,110 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 h3"/>
+    </g>
+    <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5">
+      <ellipse cx="280" cy="70" rx="9" ry="5"/>
+      <ellipse cx="395" cy="70" rx="9" ry="5"/>
+      <ellipse cx="285" cy="150" rx="9" ry="5"/>
+      <ellipse cx="350" cy="150" rx="9" ry="5"/>
+    </g>
+    <g font-size="15">
+      <text x="252" y="212">disco</text>
+      <text x="252" y="230">intercalar</text>
+      <text x="466" y="122" text-anchor="end">núcleo</text>
+      <text x="466" y="230" text-anchor="end">ramificada</text>
+    </g>
+    <g stroke="#555" stroke-width="1">
+      <line x1="290" y1="198" x2="318" y2="167"/>
+      <line x1="420" y1="117" x2="398" y2="76"/>
+      <line x1="440" y1="218" x2="430" y2="202"/>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="359" y="252" font-weight="bold">involuntario</text>
+      <text x="359" y="272">corazón</text>
+    </g>
+
+    <!-- LISO -->
+    <text x="598" y="28" font-size="16" font-weight="bold" text-anchor="middle">Liso</text>
+    <g fill="#f6d6c9" stroke="#333" stroke-width="1.5">
+      <path d="M492,62 Q557,48 622,62 Q557,76 492,62 Z"/>
+      <path d="M574,90 Q639,76 704,90 Q639,104 574,90 Z"/>
+      <path d="M492,118 Q557,104 622,118 Q557,132 492,118 Z"/>
+      <path d="M574,146 Q639,132 704,146 Q639,160 574,146 Z"/>
+      <path d="M492,174 Q557,160 622,174 Q557,188 492,174 Z"/>
+    </g>
+    <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5">
+      <ellipse cx="557" cy="62" rx="16" ry="3.5"/>
+      <ellipse cx="639" cy="90" rx="16" ry="3.5"/>
+      <ellipse cx="557" cy="118" rx="16" ry="3.5"/>
+      <ellipse cx="639" cy="146" rx="16" ry="3.5"/>
+      <ellipse cx="557" cy="174" rx="16" ry="3.5"/>
+    </g>
+    <g font-size="15">
+      <text x="490" y="212">núcleo central</text>
+      <text x="490" y="230">alargado</text>
+      <text x="708" y="212" text-anchor="end">sin estrías</text>
+    </g>
+    <g stroke="#555" stroke-width="1">
+      <line x1="545" y1="198" x2="555" y2="178"/>
+      <line x1="660" y1="198" x2="650" y2="154"/>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="598" y="252" font-weight="bold">involuntario</text>
+      <text x="598" y="272">tubo digestivo, vasos,</text>
+      <text x="598" y="292">útero, vejiga</text>
+    </g>
+  </g>
+</svg>

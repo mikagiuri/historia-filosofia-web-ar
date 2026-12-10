@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 272">
+  <defs>
+    <marker id="calor" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="272" fill="#ffffff"/>
+  <line x1="358" y1="12" x2="358" y2="262" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <!-- ===== Panel izquierdo: adipocito blanco ===== -->
+  <circle cx="110" cy="145" r="85" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <circle cx="100" cy="145" r="72" fill="#f7e7a6" stroke="#b59a3c" stroke-width="1.5"/>
+  <ellipse cx="184" cy="145" rx="6" ry="19" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.2"/>
+  <g fill="#c9a37a" stroke="#8a6a45" stroke-width="1">
+    <ellipse cx="0" cy="0" rx="6.5" ry="3" transform="translate(170 101) rotate(60)"/>
+    <ellipse cx="0" cy="0" rx="6.5" ry="3" transform="translate(170 189) rotate(-60)"/>
+  </g>
+
+  <!-- ===== Panel derecho: adipocito pardo ===== -->
+  <!-- capilar -->
+  <rect x="372" y="48" width="20" height="192" fill="#f5c6c0" stroke="#c0392b" stroke-width="1.5"/>
+  <g fill="#c0392b">
+    <ellipse cx="382" cy="70" rx="6" ry="4"/>
+    <ellipse cx="382" cy="108" rx="6" ry="4"/>
+    <ellipse cx="382" cy="146" rx="6" ry="4"/>
+    <ellipse cx="382" cy="184" rx="6" ry="4"/>
+    <ellipse cx="382" cy="222" rx="6" ry="4"/>
+  </g>
+  <!-- celula -->
+  <polygon points="538,140 512,205 440,212 402,155 428,90 500,82" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <g fill="#f7e7a6" stroke="#b59a3c" stroke-width="1.2">
+    <circle cx="440" cy="120" r="10"/>
+    <circle cx="472" cy="105" r="9"/>
+    <circle cx="505" cy="112" r="10"/>
+    <circle cx="520" cy="145" r="8"/>
+    <circle cx="500" cy="180" r="10"/>
+    <circle cx="462" cy="190" r="9"/>
+    <circle cx="430" cy="175" r="9"/>
+    <circle cx="420" cy="148" r="7"/>
+    <circle cx="445" cy="150" r="6"/>
+    <circle cx="495" cy="145" r="6"/>
+  </g>
+  <circle cx="470" cy="148" r="13" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.2"/>
+  <g fill="#c9a37a" stroke="#8a6a45" stroke-width="1">
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(438 99) rotate(30)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(455 96) rotate(-20)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(490 95) rotate(10)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(462 126) rotate(-10)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(490 124) rotate(40)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(512 129) rotate(-30)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(421 130) rotate(60)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(447 168) rotate(80)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(480 170) rotate(20)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(517 167) rotate(-50)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(482 200) rotate(0)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(442 198) rotate(30)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(432 155) rotate(90)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(465 174) rotate(-30)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(506 164) rotate(40)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(416 165) rotate(60)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(498 198) rotate(0)"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" transform="translate(455 113) rotate(70)"/>
+  </g>
+  <!-- flechas de calor -->
+  <g fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#calor)">
+    <path d="M470 78 q4 -4 0 -8 t0 -8 t0 -8 t0 -8 l0 -4"/>
+    <path d="M495 74 q4 -4 0 -8 t0 -8 t0 -8 t0 -8 l0 -4"/>
+    <path d="M520 96 q4 -4 0 -8 t0 -8 t0 -8 t0 -8 t0 -8 l0 -4"/>
+  </g>
+
+  <!-- Lineas guia -->
+  <g stroke="#555" stroke-width="1">
+    <line x1="207" y1="141" x2="190" y2="144"/>
+    <line x1="207" y1="200" x2="175" y2="191"/>
+    <line x1="549" y1="108" x2="515" y2="111"/>
+    <line x1="549" y1="157" x2="483" y2="152"/>
+    <line x1="549" y1="190" x2="521" y2="170"/>
+  </g>
+
+  <!-- Textos -->
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+    <text x="180" y="26" font-size="17" font-weight="bold" text-anchor="middle">Adipocito blanco</text>
+    <text x="540" y="26" font-size="17" font-weight="bold" text-anchor="middle">Adipocito pardo</text>
+    <g font-size="16">
+      <text x="100" y="141" text-anchor="middle">una sola gota</text>
+      <text x="100" y="159" text-anchor="middle">de grasa</text>
+      <text x="210" y="139">núcleo en</text>
+      <text x="210" y="157">el borde</text>
+      <text x="210" y="198">pocas</text>
+      <text x="210" y="216">mitocondrias</text>
+      <text x="180" y="257" text-anchor="middle">reserva de energía, aislante, amortigua</text>
+      <text x="540" y="62">produce calor</text>
+      <text x="552" y="113">muchas gotitas</text>
+      <text x="552" y="162">núcleo central</text>
+      <text x="552" y="195">muchas</text>
+      <text x="552" y="213">mitocondrias</text>
+      <text x="368" y="258">capilar</text>
+    </g>
+  </g>
+</svg>

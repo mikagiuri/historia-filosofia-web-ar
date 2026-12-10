@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 306">
+  <defs>
+    <marker id="fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#333"/>
+    </marker>
+    <g id="epid">
+      <rect x="8" y="40" width="342" height="210" fill="#e8f3e1"/>
+      <g fill="none" stroke="#333" stroke-width="1.5">
+        <path d="M85,40 q-7,10 0,20 t0,20 t0,20 t0,20 t0,20 t0,20 t0,20 t0,20 t0,20 t0,20 l0,10"/>
+        <path d="M273,40 q7,10 0,20 t0,20 t0,20 t0,20 t0,20 t0,20 t0,20 t0,20 t0,20 t0,20 l0,10"/>
+        <path d="M85,65 q10,-7 20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 l8,0"/>
+        <path d="M85,225 q10,7 20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 l8,0"/>
+        <path d="M85,145 q11,-7 22,0 t22,0 t22,0 t22,0 t22,0 t22,0 t22,0 t22,0 l12,0"/>
+        <path d="M8,110 q10,7 20,0 t20,0 t20,0 l17,0"/>
+        <path d="M8,190 q10,-7 20,0 t20,0 t20,0 l17,0"/>
+        <path d="M273,95 q10,-7 20,0 t20,0 t20,0 l17,0"/>
+        <path d="M273,170 q10,7 20,0 t20,0 t20,0 l17,0"/>
+      </g>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="720" height="306" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+
+    <!-- ESTOMA ABIERTO (cx=179, cy=145) -->
+    <text x="179" y="26" font-size="16" font-weight="bold" text-anchor="middle">Estoma abierto</text>
+    <use href="#epid"/>
+    <path d="M179,81 Q149,145 179,209 Q209,145 179,81 Z" fill="#555"/>
+    <g fill="#cfe8c3" stroke="#333" stroke-width="1.5">
+      <path d="M179,81 A52,64 0 0 0 179,209 Q149,145 179,81 Z"/>
+      <path d="M179,81 A52,64 0 0 1 179,209 Q209,145 179,81 Z"/>
+    </g>
+    <path d="M179,81 Q149,145 179,209 Q209,145 179,81 Z" fill="none" stroke="#333" stroke-width="3"/>
+    <g fill="#6aa84f">
+      <ellipse cx="152" cy="103" rx="5" ry="3.5"/><ellipse cx="155" cy="124" rx="5" ry="3.5"/>
+      <ellipse cx="153" cy="167" rx="5" ry="3.5"/><ellipse cx="149" cy="187" rx="5" ry="3.5"/>
+      <ellipse cx="206" cy="103" rx="5" ry="3.5"/><ellipse cx="203" cy="124" rx="5" ry="3.5"/>
+      <ellipse cx="205" cy="167" rx="5" ry="3.5"/><ellipse cx="209" cy="187" rx="5" ry="3.5"/>
+    </g>
+    <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5">
+      <ellipse cx="146" cy="145" rx="5" ry="8"/><ellipse cx="212" cy="145" rx="5" ry="8"/>
+    </g>
+    <rect x="8" y="40" width="342" height="210" fill="none" stroke="#333" stroke-width="1.5"/>
+    <!-- gases -->
+    <g stroke="#333" stroke-width="2.2" marker-end="url(#fg)">
+      <line x1="104" y1="72" x2="171" y2="115"/>
+      <line x1="192" y1="168" x2="236" y2="190"/>
+    </g>
+    <g fill="#ffffff" opacity="0.92">
+      <rect x="14" y="46" width="90" height="24" rx="4"/>
+      <rect x="238" y="178" width="108" height="40" rx="4"/>
+    </g>
+    <g font-size="15">
+      <text x="20" y="63">entra CO₂</text>
+      <text x="243" y="194">salen O₂ y</text>
+      <text x="243" y="212">vapor de agua</text>
+    </g>
+    <!-- rótulos -->
+    <g font-size="15">
+      <text x="10" y="274">células oclusivas</text>
+      <text x="210" y="274" text-anchor="middle">ostiolo</text>
+      <text x="350" y="296" text-anchor="end">célula epidérmica</text>
+    </g>
+    <g stroke="#555" stroke-width="1">
+      <line x1="80" y1="260" x2="145" y2="188"/>
+      <line x1="205" y1="260" x2="181" y2="190"/>
+      <line x1="318" y1="282" x2="318" y2="236"/>
+    </g>
+
+    <!-- ESTOMA CERRADO (cx=541, cy=145) -->
+    <g transform="translate(362,0)">
+      <text x="179" y="26" font-size="16" font-weight="bold" text-anchor="middle">Estoma cerrado</text>
+      <use href="#epid"/>
+      <g fill="#cfe8c3" stroke="#333" stroke-width="1.5">
+        <path d="M179,85 A38,60 0 0 0 179,205 Q177,145 179,85 Z"/>
+        <path d="M179,85 A38,60 0 0 1 179,205 Q181,145 179,85 Z"/>
+      </g>
+      <line x1="179" y1="86" x2="179" y2="204" stroke="#333" stroke-width="3"/>
+      <g fill="#6aa84f">
+        <ellipse cx="160" cy="107" rx="5" ry="3.5"/><ellipse cx="163" cy="127" rx="5" ry="3.5"/>
+        <ellipse cx="163" cy="165" rx="5" ry="3.5"/><ellipse cx="160" cy="183" rx="5" ry="3.5"/>
+        <ellipse cx="198" cy="107" rx="5" ry="3.5"/><ellipse cx="195" cy="127" rx="5" ry="3.5"/>
+        <ellipse cx="195" cy="165" rx="5" ry="3.5"/><ellipse cx="198" cy="183" rx="5" ry="3.5"/>
+      </g>
+      <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5">
+        <ellipse cx="157" cy="145" rx="4" ry="7"/><ellipse cx="201" cy="145" rx="4" ry="7"/>
+      </g>
+      <rect x="8" y="40" width="342" height="210" fill="none" stroke="#333" stroke-width="1.5"/>
+      <g font-size="15">
+        <text x="10" y="274">células oclusivas (flácidas)</text>
+        <text x="248" y="274" text-anchor="middle">ostiolo cerrado</text>
+        <text x="10" y="296" font-weight="bold">no se pierde agua</text>
+        <text x="350" y="296" text-anchor="end">célula epidérmica</text>
+      </g>
+      <g stroke="#555" stroke-width="1">
+        <line x1="90" y1="260" x2="160" y2="192"/>
+        <line x1="240" y1="260" x2="180" y2="185"/>
+        <line x1="318" y1="282" x2="318" y2="236"/>
+      </g>
+    </g>
+  </g>
+</svg>

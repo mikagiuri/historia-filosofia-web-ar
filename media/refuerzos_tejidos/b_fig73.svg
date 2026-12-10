@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290">
+  <defs>
+    <marker id="uv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7a4ea3"/>
+    </marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="290" fill="#ffffff"/>
+
+  <!-- Sol -->
+  <g stroke="#d4a017" stroke-width="2" stroke-linecap="round">
+    <line x1="145" y1="15" x2="145" y2="8"/>
+    <line x1="145" y1="75" x2="145" y2="82"/>
+    <line x1="115" y1="45" x2="108" y2="45"/>
+    <line x1="124" y1="24" x2="119" y2="19"/>
+    <line x1="166" y1="24" x2="171" y2="19"/>
+    <line x1="124" y1="66" x2="119" y2="71"/>
+  </g>
+  <circle cx="145" cy="45" r="21" fill="#f9d65c" stroke="#d4a017" stroke-width="1.5"/>
+
+  <!-- Dermis -->
+  <rect x="215" y="223" width="304" height="55" fill="#fbe9df" stroke="#333" stroke-width="1.5"/>
+  <g fill="none" stroke="#c9a37a" stroke-width="1.5">
+    <path d="M225 240 q15 -8 30 0 t30 0 t30 0"/>
+    <path d="M340 262 q15 -8 30 0 t30 0 t30 0"/>
+    <path d="M440 238 q15 -8 30 0 t30 0"/>
+  </g>
+  <g fill="none" stroke="#c0392b" stroke-width="4">
+    <path d="M300 278 C300 236 336 236 336 278"/>
+    <path d="M445 278 C445 248 478 248 478 278"/>
+  </g>
+
+  <!-- Capa basal -->
+  <g fill="#efc2b0" stroke="#333" stroke-width="1.2">
+    <rect x="215.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="234.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="253.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="272.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="291.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="310.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="329.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="348.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="367.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="386.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="405.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="424.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="443.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="462.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="481.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+    <rect x="500.75" y="201.75" width="17.5" height="20.5" rx="4"/>
+  </g>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1">
+    <ellipse cx="224.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="243.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="262.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="281.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="300.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="319.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="338.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="357.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="376.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="395.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="414.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="433.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="452.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="471.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="490.5" cy="212" rx="4" ry="5.5"/>
+    <ellipse cx="509.5" cy="212" rx="4" ry="5.5"/>
+  </g>
+
+  <!-- Capas vivas: celulas sanas -->
+  <g fill="#f6d6c9" stroke="#333" stroke-width="1.5">
+    <rect x="216" y="124" width="36" height="24" rx="6"/>
+    <rect x="292" y="124" width="36" height="24" rx="6"/>
+    <rect x="330" y="124" width="36" height="24" rx="6"/>
+    <rect x="368" y="124" width="36" height="24" rx="6"/>
+    <rect x="444" y="124" width="36" height="24" rx="6"/>
+    <rect x="216" y="150" width="36" height="24" rx="6"/>
+    <rect x="254" y="150" width="36" height="24" rx="6"/>
+    <rect x="292" y="150" width="36" height="24" rx="6"/>
+    <rect x="368" y="150" width="36" height="24" rx="6"/>
+    <rect x="406" y="150" width="36" height="24" rx="6"/>
+    <rect x="444" y="150" width="36" height="24" rx="6"/>
+    <rect x="482" y="150" width="36" height="24" rx="6"/>
+    <rect x="216" y="176" width="36" height="24" rx="6"/>
+    <rect x="254" y="176" width="36" height="24" rx="6"/>
+    <rect x="292" y="176" width="36" height="24" rx="6"/>
+    <rect x="330" y="176" width="36" height="24" rx="6"/>
+    <rect x="368" y="176" width="36" height="24" rx="6"/>
+    <rect x="406" y="176" width="36" height="24" rx="6"/>
+    <rect x="444" y="176" width="36" height="24" rx="6"/>
+    <rect x="482" y="176" width="36" height="24" rx="6"/>
+  </g>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1">
+    <circle cx="234" cy="136" r="5"/>
+    <circle cx="310" cy="136" r="5"/>
+    <circle cx="348" cy="136" r="5"/>
+    <circle cx="386" cy="136" r="5"/>
+    <circle cx="462" cy="136" r="5"/>
+    <circle cx="234" cy="162" r="5"/>
+    <circle cx="272" cy="162" r="5"/>
+    <circle cx="310" cy="162" r="5"/>
+    <circle cx="386" cy="162" r="5"/>
+    <circle cx="424" cy="162" r="5"/>
+    <circle cx="462" cy="162" r="5"/>
+    <circle cx="489" cy="162" r="5"/>
+    <circle cx="234" cy="188" r="5"/>
+    <circle cx="272" cy="188" r="5"/>
+    <circle cx="310" cy="188" r="5"/>
+    <circle cx="348" cy="188" r="5"/>
+    <circle cx="386" cy="188" r="5"/>
+    <circle cx="424" cy="188" r="5"/>
+    <circle cx="462" cy="188" r="5"/>
+    <circle cx="489" cy="188" r="5"/>
+  </g>
+
+  <!-- Capas vivas: celulas danadas -->
+  <g fill="#d9d9d9" stroke="#333" stroke-width="1.5">
+    <rect x="254" y="124" width="36" height="24" rx="6"/>
+    <rect x="330" y="150" width="36" height="24" rx="6"/>
+    <rect x="406" y="124" width="36" height="24" rx="6"/>
+    <rect x="482" y="124" width="36" height="24" rx="6"/>
+  </g>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="0.8">
+    <circle cx="263" cy="133" r="2.3"/><circle cx="269" cy="140" r="2"/><circle cx="262" cy="141" r="1.6"/>
+    <circle cx="339" cy="159" r="2.3"/><circle cx="345" cy="166" r="2"/><circle cx="338" cy="167" r="1.6"/>
+    <circle cx="415" cy="133" r="2.3"/><circle cx="421" cy="140" r="2"/><circle cx="414" cy="141" r="1.6"/>
+    <circle cx="491" cy="133" r="2.3"/><circle cx="497" cy="140" r="2"/><circle cx="490" cy="141" r="1.6"/>
+  </g>
+  <g stroke="#c0392b" stroke-width="2.2" stroke-linecap="round">
+    <path d="M276 131 l8 9 M284 131 l-8 9"/>
+    <path d="M352 157 l8 9 M360 157 l-8 9"/>
+    <path d="M428 131 l8 9 M436 131 l-8 9"/>
+    <path d="M504 131 l8 9 M512 131 l-8 9"/>
+  </g>
+
+  <!-- Capa cornea -->
+  <rect x="215" y="105" width="304" height="18" fill="#f7e7a6" stroke="#333" stroke-width="1.5"/>
+  <g stroke="#b59a3c" stroke-width="1" fill="none">
+    <path d="M215 111 H519 M215 117 H519"/>
+    <path d="M250 105 v6 M300 111 v6 M340 105 v6 M380 117 v6 M420 111 v6 M470 105 v6 M260 117 v6 M495 117 v6"/>
+  </g>
+  <!-- Lamina de celulas muertas que se desprende -->
+  <path d="M446 101 Q492 99 528 70 L534 78 Q497 108 448 109 Z" fill="#f7e7a6" stroke="#333" stroke-width="1.5"/>
+  <path d="M447 105 Q495 104 531 74" fill="none" stroke="#b59a3c" stroke-width="1"/>
+  <path d="M470 101 l1 7 M498 96 l3 7 M518 83 l4 6" stroke="#b59a3c" stroke-width="1" fill="none"/>
+
+  <!-- Rayos ultravioleta -->
+  <g fill="none" stroke="#7a4ea3" stroke-width="2" marker-end="url(#uv)">
+    <path d="M168 62 q9.77 0.47 14 9.29 t14 9.29 t14 9.29 t14 9.29 t14 9.29 t14 9.29 t14 9.29"/>
+    <path d="M172 56 q11.06 0.49 17.2 9.7 t17.2 9.7 t17.2 9.7 t17.2 9.7 t17.2 9.7 t17.2 9.7 t17.2 9.7 t17.2 9.7 t17.2 9.7 t17.2 9.7"/>
+    <path d="M174 50 q10.97 -1.77 18.92 6 t18.92 6 t18.92 6 t18.92 6 t18.92 6 t18.92 6 t18.92 6 t18.92 6 t18.92 6 t18.92 6 t18.92 6 t18.92 6 t18.92 6"/>
+    <path d="M175 43 q11.31 -2.17 20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31 t20.06 5.31"/>
+  </g>
+
+  <!-- Flecha de renovacion desde la capa basal -->
+  <line x1="500" y1="214" x2="500" y2="152" stroke="#ffffff" stroke-width="7"/>
+  <line x1="500" y1="214" x2="500" y2="153" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+
+  <!-- Lineas guia -->
+  <g stroke="#555" stroke-width="1">
+    <line x1="207" y1="114" x2="215" y2="114"/>
+    <line x1="207" y1="162" x2="215" y2="162"/>
+    <line x1="207" y1="212" x2="215" y2="212"/>
+    <line x1="207" y1="250" x2="215" y2="250"/>
+    <line x1="538" y1="57" x2="531" y2="71"/>
+    <line x1="527" y1="133" x2="518" y2="136"/>
+  </g>
+
+  <!-- Rotulos -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">
+    <text x="188" y="28">rayos ultravioleta</text>
+    <text x="203" y="119" text-anchor="end">capa córnea</text>
+    <text x="203" y="167" text-anchor="end">capas vivas</text>
+    <text x="203" y="217" text-anchor="end">capa basal</text>
+    <text x="203" y="255" text-anchor="end">dermis</text>
+    <text x="541" y="50">la capa muerta</text>
+    <text x="541" y="68">se desprende</text>
+    <text x="530" y="130">células dañadas</text>
+    <text x="530" y="148">(ADN dañado)</text>
+    <text x="530" y="192">células nuevas</text>
+    <text x="530" y="210">sustituyen a</text>
+    <text x="530" y="228">las dañadas</text>
+  </g>
+</svg>

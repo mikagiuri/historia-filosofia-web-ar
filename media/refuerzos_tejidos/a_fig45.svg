@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 322">
+  <defs>
+    <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#333"/>
+    </marker>
+    <g id="mio">
+      <rect x="220" y="-4" width="220" height="8" rx="3" fill="#8e2b2b"/>
+      <path d="M228,-4 l-6,-7 M242,-4 l-6,-7 M256,-4 l-6,-7 M270,-4 l-6,-7 M284,-4 l-6,-7 M298,-4 l-6,-7 M228,4 l-6,7 M242,4 l-6,7 M256,4 l-6,7 M270,4 l-6,7 M284,4 l-6,7 M298,4 l-6,7 M362,-4 l6,-7 M376,-4 l6,-7 M390,-4 l6,-7 M404,-4 l6,-7 M418,-4 l6,-7 M432,-4 l6,-7 M362,4 l6,7 M376,4 l6,7 M390,4 l6,7 M404,4 l6,7 M418,4 l6,7 M432,4 l6,7" stroke="#8e2b2b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="720" height="322" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+
+    <!-- RELAJADO -->
+    <text x="12" y="90" font-size="16" font-weight="bold">Relajado</text>
+    <g stroke="#3a78c2" stroke-width="2.5" stroke-linecap="round">
+      <line x1="140" y1="47" x2="280" y2="47"/><line x1="380" y1="47" x2="520" y2="47"/>
+      <line x1="140" y1="72" x2="280" y2="72"/><line x1="380" y1="72" x2="520" y2="72"/>
+      <line x1="140" y1="97" x2="280" y2="97"/><line x1="380" y1="97" x2="520" y2="97"/>
+      <line x1="140" y1="123" x2="280" y2="123"/><line x1="380" y1="123" x2="520" y2="123"/>
+    </g>
+    <use xlink:href="#mio" href="#mio" transform="translate(0,60)"/>
+    <use xlink:href="#mio" href="#mio" transform="translate(0,85)"/>
+    <use xlink:href="#mio" href="#mio" transform="translate(0,110)"/>
+    <g stroke="#333" stroke-width="4" stroke-linecap="round">
+      <line x1="140" y1="38" x2="140" y2="132"/><line x1="520" y1="38" x2="520" y2="132"/>
+    </g>
+    <!-- rótulos -->
+    <g font-size="15" text-anchor="middle">
+      <text x="140" y="24">línea Z</text>
+      <text x="210" y="24">actina</text>
+      <text x="330" y="24">miosina</text>
+    </g>
+    <g stroke="#555" stroke-width="1">
+      <line x1="140" y1="29" x2="140" y2="37"/>
+      <line x1="210" y1="29" x2="210" y2="46"/>
+      <line x1="330" y1="29" x2="330" y2="55"/>
+    </g>
+    <path d="M140,138 v6 h380 v-6" fill="none" stroke="#333" stroke-width="1.5"/>
+    <text x="330" y="162" font-size="15" text-anchor="middle">sarcómero</text>
+
+    <!-- CONTRAÍDO -->
+    <text x="12" y="240" font-size="16" font-weight="bold">Contraído</text>
+    <g stroke="#3a78c2" stroke-width="2.5" stroke-linecap="round">
+      <line x1="190" y1="197" x2="328" y2="197"/><line x1="332" y1="197" x2="470" y2="197"/>
+      <line x1="190" y1="222" x2="328" y2="222"/><line x1="332" y1="222" x2="470" y2="222"/>
+      <line x1="190" y1="247" x2="328" y2="247"/><line x1="332" y1="247" x2="470" y2="247"/>
+      <line x1="190" y1="273" x2="328" y2="273"/><line x1="332" y1="273" x2="470" y2="273"/>
+    </g>
+    <use xlink:href="#mio" href="#mio" transform="translate(0,210)"/>
+    <use xlink:href="#mio" href="#mio" transform="translate(0,235)"/>
+    <use xlink:href="#mio" href="#mio" transform="translate(0,260)"/>
+    <g stroke="#333" stroke-width="4" stroke-linecap="round">
+      <line x1="190" y1="188" x2="190" y2="282"/><line x1="470" y1="188" x2="470" y2="282"/>
+    </g>
+    <g stroke="#333" stroke-width="2.5" marker-end="url(#fl)">
+      <line x1="132" y1="235" x2="180" y2="235"/>
+      <line x1="528" y1="235" x2="480" y2="235"/>
+    </g>
+    <path d="M190,288 v6 h280 v-6" fill="none" stroke="#333" stroke-width="1.5"/>
+    <text x="330" y="312" font-size="15" text-anchor="middle">sarcómero (más corto)</text>
+
+    <!-- nota -->
+    <rect x="552" y="190" width="160" height="96" rx="8" fill="#f7e7a6" stroke="#333" stroke-width="1.5"/>
+    <g font-size="15">
+      <text x="562" y="212">Los filamentos</text>
+      <text x="562" y="232">no se acortan:</text>
+      <text x="562" y="252" font-weight="bold">se deslizan</text>
+      <text x="562" y="274">(con ATP y calcio)</text>
+    </g>
+  </g>
+</svg>

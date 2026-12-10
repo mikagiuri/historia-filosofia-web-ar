@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+  <defs>
+    <marker id="fb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f6db3"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="330" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222">
+    <text x="180" y="22" font-size="16" font-weight="bold" text-anchor="middle">Glándula exocrina</text>
+    <text x="545" y="22" font-size="16" font-weight="bold" text-anchor="middle">Glándula endocrina</text>
+  </g>
+  <line x1="362" y1="10" x2="362" y2="320" stroke="#d9d9d9" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- ===== EXOCRINA ===== -->
+  <g stroke="#333" stroke-width="1.5" fill="#f6d6c9">
+    <!-- epitelio de superficie (izquierda) -->
+    <rect x="16" y="74" width="26" height="28"/>
+    <rect x="42" y="74" width="26" height="28"/>
+    <rect x="68" y="74" width="26" height="28"/>
+    <rect x="94" y="74" width="26" height="28"/>
+    <!-- epitelio de superficie (derecha) -->
+    <rect x="160" y="74" width="26" height="28"/>
+    <rect x="186" y="74" width="26" height="28"/>
+    <rect x="212" y="74" width="26" height="28"/>
+    <rect x="238" y="74" width="26" height="28"/>
+    <rect x="264" y="74" width="26" height="28"/>
+    <rect x="290" y="74" width="26" height="28"/>
+    <rect x="316" y="74" width="26" height="28"/>
+    <!-- paredes del conducto -->
+    <rect x="120" y="74" width="12" height="28"/>
+    <rect x="148" y="74" width="12" height="28"/>
+    <rect x="120" y="102" width="12" height="27"/>
+    <rect x="120" y="129" width="12" height="27"/>
+    <rect x="120" y="156" width="12" height="28"/>
+    <rect x="148" y="102" width="12" height="27"/>
+    <rect x="148" y="129" width="12" height="27"/>
+    <rect x="148" y="156" width="12" height="28"/>
+    <!-- acino secretor -->
+    <circle cx="140" cy="234" r="50"/>
+  </g>
+  <circle cx="140" cy="234" r="15" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+  <rect x="133" y="182" width="14" height="40" fill="#ffffff"/>
+  <line x1="132.5" y1="184" x2="132.5" y2="221" stroke="#333" stroke-width="1.5"/>
+  <line x1="147.5" y1="184" x2="147.5" y2="221" stroke="#333" stroke-width="1.5"/>
+  <!-- divisiones entre células secretoras -->
+  <g stroke="#333" stroke-width="1.5">
+    <line x1="155" y1="234" x2="190" y2="234"/>
+    <line x1="150.6" y1="244.6" x2="175.4" y2="269.4"/>
+    <line x1="140" y1="249" x2="140" y2="284"/>
+    <line x1="129.4" y1="244.6" x2="104.6" y2="269.4"/>
+    <line x1="125" y1="234" x2="90" y2="234"/>
+    <line x1="129.4" y1="223.4" x2="104.6" y2="198.6"/>
+    <line x1="150.6" y1="223.4" x2="175.4" y2="198.6"/>
+  </g>
+  <!-- núcleos -->
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5">
+    <ellipse cx="29" cy="88" rx="5" ry="4"/>
+    <ellipse cx="55" cy="88" rx="5" ry="4"/>
+    <ellipse cx="81" cy="88" rx="5" ry="4"/>
+    <ellipse cx="107" cy="88" rx="5" ry="4"/>
+    <ellipse cx="173" cy="88" rx="5" ry="4"/>
+    <ellipse cx="199" cy="88" rx="5" ry="4"/>
+    <ellipse cx="225" cy="88" rx="5" ry="4"/>
+    <ellipse cx="251" cy="88" rx="5" ry="4"/>
+    <ellipse cx="277" cy="88" rx="5" ry="4"/>
+    <ellipse cx="303" cy="88" rx="5" ry="4"/>
+    <ellipse cx="329" cy="88" rx="5" ry="4"/>
+    <circle cx="177" cy="250" r="5"/>
+    <circle cx="157" cy="272" r="5"/>
+    <circle cx="123" cy="272" r="5"/>
+    <circle cx="103" cy="250" r="5"/>
+    <circle cx="103" cy="218" r="5"/>
+    <circle cx="177" cy="218" r="5"/>
+  </g>
+  <!-- gránulos de secreción -->
+  <g fill="#c9def4" stroke="#2f6db3" stroke-width="1">
+    <circle cx="160" cy="228" r="3"/><circle cx="163" cy="241" r="3"/>
+    <circle cx="117" cy="241" r="3"/><circle cx="120" cy="228" r="3"/>
+    <circle cx="147" cy="256" r="3"/><circle cx="133" cy="256" r="3"/>
+    <circle cx="136" cy="196" r="2.5"/><circle cx="144" cy="170" r="2.5"/>
+    <circle cx="136" cy="140" r="2.5"/><circle cx="144" cy="112" r="2.5"/>
+  </g>
+  <!-- flecha de la secreción -->
+  <line x1="140" y1="236" x2="140" y2="38" stroke="#2f6db3" stroke-width="2.5" marker-end="url(#fb)"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="154" y="44">la secreción sale al</text>
+    <text x="154" y="62">exterior o a una cavidad</text>
+    <text x="182" y="146">conducto</text>
+    <text x="200" y="247">células secretoras</text>
+    <text x="14" y="316">Ejemplos: sudor, saliva, leche</text>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="178" y1="141" x2="160" y2="141"/>
+    <line x1="196" y1="242" x2="182" y2="242"/>
+  </g>
+
+  <!-- ===== ENDOCRINA ===== -->
+  <!-- capilar en L -->
+  <path d="M577,58 L577,263 L395,263" fill="none" stroke="#c0392b" stroke-width="24" stroke-linejoin="round"/>
+  <path d="M577,58 L577,263 L395,263" fill="none" stroke="#f3cdc7" stroke-width="20" stroke-linejoin="round"/>
+  <g fill="#c0392b">
+    <ellipse cx="577" cy="80" rx="5" ry="3.5"/>
+    <ellipse cx="577" cy="232" rx="5" ry="3.5"/>
+    <ellipse cx="540" cy="263" rx="3.5" ry="5"/>
+    <ellipse cx="470" cy="263" rx="3.5" ry="5"/>
+    <ellipse cx="415" cy="263" rx="3.5" ry="5"/>
+  </g>
+  <!-- grupo de células sin conducto -->
+  <g stroke="#333" stroke-width="1.5" fill="#f6d6c9">
+    <circle cx="480" cy="165" r="23"/>
+    <circle cx="480" cy="121" r="23"/>
+    <circle cx="480" cy="209" r="23"/>
+    <circle cx="518" cy="143" r="23"/>
+    <circle cx="518" cy="187" r="23"/>
+    <circle cx="442" cy="143" r="23"/>
+    <circle cx="442" cy="187" r="23"/>
+  </g>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5">
+    <circle cx="480" cy="165" r="6"/>
+    <circle cx="480" cy="121" r="6"/>
+    <circle cx="480" cy="209" r="6"/>
+    <circle cx="518" cy="143" r="6"/>
+    <circle cx="518" cy="187" r="6"/>
+    <circle cx="442" cy="143" r="6"/>
+    <circle cx="442" cy="187" r="6"/>
+  </g>
+  <!-- hormona -->
+  <g fill="#c9def4" stroke="#2f6db3" stroke-width="1">
+    <circle cx="530" cy="130" r="3"/><circle cx="530" cy="200" r="3"/>
+    <circle cx="491" cy="225" r="3"/>
+    <circle cx="577" cy="118" r="3"/><circle cx="577" cy="150" r="3"/>
+    <circle cx="577" cy="182" r="3"/><circle cx="577" cy="200" r="3"/>
+    <circle cx="505" cy="263" r="3"/>
+  </g>
+  <g stroke="#2f6db3" stroke-width="2.5" marker-end="url(#fb)">
+    <line x1="538" y1="143" x2="560" y2="143"/>
+    <line x1="538" y1="187" x2="560" y2="187"/>
+    <line x1="480" y1="234" x2="480" y2="248"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="380" y="66">sin conducto</text>
+    <text x="600" y="98">capilar</text>
+    <text x="600" y="116">sanguíneo</text>
+    <text x="600" y="200">hormona</text>
+    <text x="600" y="218">a la sangre</text>
+    <text x="380" y="316">Ejemplos: tiroxina, testosterona</text>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="420" y1="71" x2="440" y2="122"/>
+    <line x1="596" y1="104" x2="589" y2="104"/>
+    <line x1="596" y1="196" x2="580" y2="182"/>
+  </g>
+</svg>

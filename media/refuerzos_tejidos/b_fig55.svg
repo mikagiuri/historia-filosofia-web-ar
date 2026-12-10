@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290">
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2f6fb5"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="290" fill="#ffffff"/>
+
+  <!-- Suelo -->
+  <rect x="10" y="118" width="462" height="164" fill="#ead9bf" stroke="#333" stroke-width="1.5"/>
+  <rect x="10" y="118" width="462" height="6" fill="#c9a37a"/>
+  <line x1="10" y1="118" x2="472" y2="118" stroke="#333" stroke-width="1.5"/>
+
+  <!-- Gotitas de humedad -->
+  <g fill="#c9def4" stroke="#2f6fb5" stroke-width="0.8">
+    <path d="M50,156 q-4,6 0,9 q4,-3 0,-9 z"/>
+    <path d="M118,208 q-4,6 0,9 q4,-3 0,-9 z"/>
+    <path d="M212,188 q-4,6 0,9 q4,-3 0,-9 z"/>
+    <path d="M318,186 q-4,6 0,9 q4,-3 0,-9 z"/>
+    <path d="M412,212 q-4,6 0,9 q4,-3 0,-9 z"/>
+    <path d="M60,236 q-4,6 0,9 q4,-3 0,-9 z"/>
+    <path d="M150,132 q-4,6 0,9 q4,-3 0,-9 z"/>
+    <path d="M440,150 q-4,6 0,9 q4,-3 0,-9 z"/>
+    <path d="M262,150 q-4,6 0,9 q4,-3 0,-9 z"/>
+    <path d="M385,240 q-4,6 0,9 q4,-3 0,-9 z"/>
+  </g>
+
+  <!-- Micelio: contorno oscuro + hilo blanco -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#7a6040" stroke-width="4">
+      <path id="hA" d="M280,122 C268,150 220,160 170,172 C120,184 70,180 22,196"/>
+      <path d="M280,122 C292,148 330,160 370,166 C410,172 440,180 464,192"/>
+      <path d="M280,122 C276,165 255,200 235,244"/>
+      <path d="M280,122 C298,170 330,205 360,244"/>
+      <path d="M170,172 C155,195 120,215 80,236"/>
+      <path d="M170,172 C178,198 185,220 180,246"/>
+      <path d="M370,166 C390,150 420,140 462,138"/>
+      <path d="M370,166 C385,195 410,215 450,236"/>
+      <path d="M200,166 C185,145 140,135 95,140 C60,144 40,138 18,146"/>
+      <path d="M95,140 L86,128"/>
+      <path d="M22,196 L16,182"/>
+      <path d="M80,236 L40,244"/>
+      <path d="M330,205 C310,225 300,235 295,246"/>
+      <path d="M120,184 C110,200 70,205 30,214"/>
+      <path d="M410,172 C425,160 440,160 464,162"/>
+      <path d="M255,200 C230,205 215,215 205,232"/>
+      <path d="M440,180 C450,200 458,212 464,216"/>
+      <path d="M330,160 C340,140 360,132 380,128"/>
+    </g>
+    <g stroke="#ffffff" stroke-width="2">
+      <path d="M280,122 C268,150 220,160 170,172 C120,184 70,180 22,196"/>
+      <path d="M280,122 C292,148 330,160 370,166 C410,172 440,180 464,192"/>
+      <path d="M280,122 C276,165 255,200 235,244"/>
+      <path d="M280,122 C298,170 330,205 360,244"/>
+      <path d="M170,172 C155,195 120,215 80,236"/>
+      <path d="M170,172 C178,198 185,220 180,246"/>
+      <path d="M370,166 C390,150 420,140 462,138"/>
+      <path d="M370,166 C385,195 410,215 450,236"/>
+      <path d="M200,166 C185,145 140,135 95,140 C60,144 40,138 18,146"/>
+      <path d="M95,140 L86,128"/>
+      <path d="M22,196 L16,182"/>
+      <path d="M80,236 L40,244"/>
+      <path d="M330,205 C310,225 300,235 295,246"/>
+      <path d="M120,184 C110,200 70,205 30,214"/>
+      <path d="M410,172 C425,160 440,160 464,162"/>
+      <path d="M255,200 C230,205 215,215 205,232"/>
+      <path d="M440,180 C450,200 458,212 464,216"/>
+      <path d="M330,160 C340,140 360,132 380,128"/>
+    </g>
+  </g>
+
+  <!-- Seta -->
+  <rect x="271" y="66" width="18" height="54" fill="#f3ead8" stroke="#333" stroke-width="1.5"/>
+  <path d="M220,64 Q280,78 340,64 Z" fill="#e9d6b4" stroke="#333" stroke-width="1.5"/>
+  <g stroke="#a88a62" stroke-width="1">
+    <line x1="280" y1="70" x2="232" y2="66"/>
+    <line x1="280" y1="70" x2="250" y2="69"/>
+    <line x1="280" y1="70" x2="310" y2="69"/>
+    <line x1="280" y1="70" x2="328" y2="66"/>
+  </g>
+  <path d="M220,64 C224,20 336,20 340,64 Q280,56 220,64 Z" fill="#c9a37a" stroke="#333" stroke-width="1.5"/>
+
+  <!-- Esporas -->
+  <g fill="#6b4a2b">
+    <circle cx="352" cy="72" r="2.6"/>
+    <circle cx="364" cy="60" r="2.6"/>
+    <circle cx="376" cy="78" r="2.6"/>
+    <circle cx="392" cy="64" r="2.6"/>
+    <circle cx="404" cy="84" r="2.6"/>
+    <circle cx="418" cy="58" r="2.6"/>
+    <circle cx="432" cy="74" r="2.6"/>
+    <circle cx="444" cy="92" r="2.6"/>
+  </g>
+  <g stroke="#555" stroke-width="1.5" fill="none" marker-end="url(#ag)">
+    <path d="M378,92 Q410,98 438,104"/>
+    <path d="M370,48 Q400,40 430,44"/>
+    <path d="M440,62 L462,54"/>
+  </g>
+
+  <!-- Rótulos de arriba -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">
+    <text x="14" y="44">seta</text>
+    <text x="14" y="66">(solo para reproducirse)</text>
+    <line x1="52" y1="40" x2="228" y2="48" stroke="#555" stroke-width="1"/>
+    <text x="400" y="26" text-anchor="middle">esporas resistentes</text>
+  </g>
+
+  <!-- Zona ampliada -->
+  <circle cx="430" cy="140" r="13" fill="none" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="441" y1="133" x2="482" y2="118" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="441" y1="147" x2="482" y2="162" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- Etiqueta del micelio -->
+  <rect x="92" y="254" width="326" height="24" rx="4" fill="#ffffff" fill-opacity="0.9"/>
+  <line x1="240" y1="254" x2="236" y2="244" stroke="#555" stroke-width="1"/>
+  <text x="255" y="271" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">micelio (hifas) dentro del suelo húmedo</text>
+
+  <!-- Detalle de una hifa -->
+  <rect x="482" y="10" width="228" height="272" rx="8" fill="#ffffff" stroke="#555" stroke-width="1"/>
+  <text x="596" y="36" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="bold" fill="#222">Detalle de una hifa</text>
+  <text x="596" y="74" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">pared de quitina</text>
+  <line x1="596" y1="80" x2="596" y2="120" stroke="#555" stroke-width="1"/>
+
+  <rect x="498" y="118" width="196" height="44" rx="22" fill="#d9d9d9" stroke="#333" stroke-width="1.5"/>
+  <rect x="505" y="125" width="182" height="30" rx="15" fill="#f3ead8" stroke="#333" stroke-width="1"/>
+  <g stroke="#333" stroke-width="3">
+    <line x1="550" y1="125" x2="550" y2="155"/>
+    <line x1="618" y1="125" x2="618" y2="155"/>
+    <line x1="652" y1="125" x2="652" y2="155"/>
+  </g>
+  <line x1="584" y1="125" x2="584" y2="155" stroke="#333" stroke-width="3"/>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1">
+    <ellipse cx="528" cy="140" rx="5" ry="4"/>
+    <ellipse cx="567" cy="140" rx="5" ry="4"/>
+    <ellipse cx="601" cy="140" rx="5" ry="4"/>
+    <ellipse cx="635" cy="140" rx="5" ry="4"/>
+    <ellipse cx="670" cy="140" rx="5" ry="4"/>
+  </g>
+  <g stroke="#2f6fb5" stroke-width="2" marker-end="url(#ab)">
+    <line x1="526" y1="88" x2="526" y2="113"/>
+    <line x1="666" y1="88" x2="666" y2="113"/>
+    <line x1="530" y1="198" x2="530" y2="168"/>
+    <line x1="596" y1="198" x2="596" y2="168"/>
+    <line x1="662" y1="198" x2="662" y2="168"/>
+  </g>
+  <text x="596" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">absorbe agua y nutrientes</text>
+  <text x="596" y="248" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#222">por toda la superficie</text>
+</svg>

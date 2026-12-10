@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340">
+  <defs>
+    <marker id="f29arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="340" fill="#ffffff"/>
+  <g transform="translate(70,0)">
+
+  <g stroke="#333" stroke-width="1.5" stroke-linejoin="round">
+    <!-- brazo -->
+    <path d="M362,300 L362,250 C362,215 352,190 352,160 L352,110 C352,96 340,88 313,88 L313,104 C330,104 336,108 336,118 L336,160 C336,195 346,220 346,250 L346,300 Z" fill="#d9d9d9"/>
+    <!-- tornillo de enfoque -->
+    <circle cx="354" cy="232" r="13" fill="#bfbfbf"/>
+    <circle cx="354" cy="232" r="4" fill="#8c8c8c"/>
+    <!-- pie -->
+    <rect x="200" y="300" width="200" height="24" rx="6" fill="#d9d9d9"/>
+    <!-- lámpara -->
+    <rect x="282" y="286" width="36" height="14" rx="3" fill="#f7e7a6"/>
+    <!-- condensador -->
+    <rect x="286" y="228" width="28" height="16" fill="#d9d9d9"/>
+    <!-- platina -->
+    <rect x="220" y="215" width="165" height="11" fill="#bfbfbf"/>
+    <!-- preparación -->
+    <rect x="255" y="209" width="90" height="6" fill="#c9def4"/>
+    <!-- tubo -->
+    <rect x="287" y="72" width="26" height="90" fill="#e8e8e8"/>
+    <!-- ocular -->
+    <rect x="281" y="48" width="38" height="24" rx="2" fill="#bfbfbf"/>
+    <!-- revólver -->
+    <path d="M272,175 L328,175 L318,162 L282,162 Z" fill="#bfbfbf"/>
+    <!-- objetivos -->
+    <rect x="292" y="175" width="16" height="24" fill="#d9d9d9"/>
+    <rect x="263" y="176" width="12" height="20" fill="#d9d9d9" transform="rotate(25 269 176)"/>
+    <rect x="325" y="176" width="12" height="20" fill="#d9d9d9" transform="rotate(-25 331 176)"/>
+    <!-- móvil -->
+    <rect x="228" y="28" width="144" height="16" rx="5" fill="#555"/>
+    <rect x="292" y="44" width="16" height="4" fill="#222"/>
+  </g>
+  <circle cx="300" cy="212" r="4" fill="#b89ad6"/>
+  <!-- camino de la luz -->
+  <line x1="300" y1="284" x2="300" y2="47" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#f29arrow)"/>
+
+  <g stroke="#555" stroke-width="1" fill="none">
+    <line x1="200" y1="36" x2="228" y2="36"/>
+    <line x1="200" y1="60" x2="281" y2="60"/>
+    <line x1="200" y1="115" x2="287" y2="115"/>
+    <line x1="200" y1="190" x2="263" y2="190"/>
+    <line x1="200" y1="211" x2="255" y2="211"/>
+    <line x1="200" y1="266" x2="298" y2="266"/>
+    <line x1="430" y1="221" x2="385" y2="221"/>
+    <line x1="430" y1="312" x2="400" y2="312"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222" text-anchor="end">
+    <text x="194" y="41">móvil</text>
+    <text x="194" y="65">ocular</text>
+    <text x="194" y="120">tubo</text>
+    <text x="194" y="195">objetivo</text>
+    <text x="194" y="216">preparación</text>
+    <text x="194" y="271">luz</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="436" y="226">platina</text>
+    <text x="436" y="317">pie</text>
+  </g>
+  </g>
+</svg>

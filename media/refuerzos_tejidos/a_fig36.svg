@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340">
+  <defs>
+    <marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="340" fill="#ffffff"/>
+
+  <!-- célula con hueco de exocitosis arriba -->
+  <path d="M258,50 H408 A12,12 0 0 0 432,50 H462 Q470,50 470,58 V317 Q470,325 462,325 H258 Q250,325 250,317 V58 Q250,50 258,50 Z" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+
+  <!-- núcleo -->
+  <ellipse cx="365" cy="288" rx="55" ry="27" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5"/>
+  <circle cx="378" cy="284" r="7" fill="#7a4ea3"/>
+
+  <!-- RER -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#333" stroke-width="9">
+      <path d="M290,215 Q365,202 440,215"/><path d="M290,229 Q365,216 440,229"/><path d="M290,243 Q365,230 440,243"/>
+    </g>
+    <g stroke="#ffffff" stroke-width="6">
+      <path d="M290,215 Q365,202 440,215"/><path d="M290,229 Q365,216 440,229"/><path d="M290,243 Q365,230 440,243"/>
+    </g>
+  </g>
+  <g fill="#333">
+    <circle cx="305" cy="203.2" r="1.8"/><circle cx="320" cy="201.3" r="1.8"/><circle cx="335" cy="200" r="1.8"/><circle cx="350" cy="199.3" r="1.8"/><circle cx="365" cy="199" r="1.8"/><circle cx="380" cy="199.3" r="1.8"/><circle cx="395" cy="200" r="1.8"/><circle cx="410" cy="201.3" r="1.8"/><circle cx="425" cy="203.2" r="1.8"/>
+    <circle cx="305" cy="217.2" r="1.8"/><circle cx="320" cy="215.3" r="1.8"/><circle cx="335" cy="214" r="1.8"/><circle cx="350" cy="213.3" r="1.8"/><circle cx="365" cy="213" r="1.8"/><circle cx="380" cy="213.3" r="1.8"/><circle cx="395" cy="214" r="1.8"/><circle cx="410" cy="215.3" r="1.8"/><circle cx="425" cy="217.2" r="1.8"/>
+    <circle cx="305" cy="231.2" r="1.8"/><circle cx="320" cy="229.3" r="1.8"/><circle cx="335" cy="228" r="1.8"/><circle cx="350" cy="227.3" r="1.8"/><circle cx="365" cy="227" r="1.8"/><circle cx="380" cy="227.3" r="1.8"/><circle cx="395" cy="228" r="1.8"/><circle cx="410" cy="229.3" r="1.8"/><circle cx="425" cy="231.2" r="1.8"/>
+    <circle cx="305" cy="248.2" r="1.8"/><circle cx="320" cy="246.3" r="1.8"/><circle cx="335" cy="245" r="1.8"/><circle cx="350" cy="244.3" r="1.8"/><circle cx="365" cy="244" r="1.8"/><circle cx="380" cy="244.3" r="1.8"/><circle cx="395" cy="245" r="1.8"/><circle cx="410" cy="246.3" r="1.8"/><circle cx="425" cy="248.2" r="1.8"/>
+  </g>
+
+  <!-- Golgi -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#333" stroke-width="9">
+      <path d="M310,125 Q360,137 410,125"/><path d="M310,137 Q360,149 410,137"/><path d="M310,149 Q360,161 410,149"/><path d="M310,161 Q360,173 410,161"/>
+    </g>
+    <g stroke="#f7e7a6" stroke-width="6">
+      <path d="M310,125 Q360,137 410,125"/><path d="M310,137 Q360,149 410,137"/><path d="M310,149 Q360,161 410,149"/><path d="M310,161 Q360,173 410,161"/>
+    </g>
+  </g>
+
+  <!-- vesículas -->
+  <g fill="#f7e7a6" stroke="#333" stroke-width="1.5">
+    <circle cx="365" cy="96" r="8"/>
+    <circle cx="330" cy="82" r="8"/>
+    <circle cx="300" cy="104" r="8"/>
+    <circle cx="442" cy="92" r="8"/>
+    <circle cx="420" cy="104" r="5"/>
+    <circle cx="303" cy="138" r="4"/>
+  </g>
+  <!-- secreción liberada -->
+  <g fill="#f7e7a6" stroke="#333" stroke-width="1">
+    <circle cx="420" cy="54" r="3"/><circle cx="414" cy="40" r="3"/><circle cx="426" cy="32" r="3"/><circle cx="432" cy="44" r="3"/><circle cx="418" cy="22" r="3"/>
+  </g>
+  <g fill="#333">
+    <circle cx="363" cy="94" r="1.3"/><circle cx="368" cy="99" r="1.3"/><circle cx="328" cy="80" r="1.3"/><circle cx="333" cy="85" r="1.3"/><circle cx="298" cy="102" r="1.3"/><circle cx="303" cy="107" r="1.3"/><circle cx="440" cy="90" r="1.3"/><circle cx="445" cy="95" r="1.3"/>
+  </g>
+
+  <!-- mitocondrias -->
+  <g fill="#c9a37a" stroke="#333" stroke-width="1.5">
+    <ellipse cx="270" cy="150" rx="9" ry="22"/>
+    <ellipse cx="452" cy="180" rx="9" ry="20"/>
+    <ellipse cx="452" cy="285" rx="9" ry="20"/>
+  </g>
+  <g fill="none" stroke="#333" stroke-width="1">
+    <path d="M262,138 H274 M266,146 H278 M262,154 H274 M266,162 H278"/>
+    <path d="M444,170 H456 M448,178 H460 M444,186 H456 M448,194 H460"/>
+    <path d="M444,275 H456 M448,283 H460 M444,291 H456 M448,299 H460"/>
+  </g>
+
+  <!-- camino de secreción 1-2-3 -->
+  <g stroke="#c0392b" stroke-width="2.5" fill="none" marker-end="url(#fr)">
+    <line x1="365" y1="195" x2="365" y2="176"/>
+    <line x1="365" y1="122" x2="365" y2="107"/>
+    <line x1="373" y1="89" x2="408" y2="62"/>
+  </g>
+  <g fill="#ffffff" stroke="#c0392b" stroke-width="1.5">
+    <circle cx="384" cy="186" r="8"/><circle cx="384" cy="114" r="8"/><circle cx="378" cy="66" r="8"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#c0392b" text-anchor="middle">
+    <text x="384" y="190.5">1</text><text x="384" y="118.5">2</text><text x="378" y="70.5">3</text>
+  </g>
+
+  <!-- rótulos -->
+  <g stroke="#555" stroke-width="1">
+    <line x1="236" y1="150" x2="261" y2="150"/>
+    <line x1="236" y1="229" x2="286" y2="229"/>
+    <line x1="236" y1="288" x2="310" y2="288"/>
+    <line x1="496" y1="34" x2="430" y2="34"/>
+    <line x1="496" y1="92" x2="450" y2="92"/>
+    <line x1="496" y1="137" x2="415" y2="137"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="232" y="155" text-anchor="end">mitocondria</text>
+    <text x="232" y="234" text-anchor="end">retículo rugoso</text>
+    <text x="232" y="293" text-anchor="end">núcleo</text>
+    <text x="500" y="39">secreción</text>
+    <text x="500" y="97">vesículas de secreción</text>
+    <text x="500" y="142">aparato de Golgi</text>
+    <text x="500" y="250">1 el retículo rugoso fabrica</text>
+    <text x="500" y="272">2 el Golgi empaqueta</text>
+    <text x="500" y="294">3 la vesícula expulsa</text>
+  </g>
+</svg>

@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+  <defs>
+    <marker id="flA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2e6da4"/>
+    </marker>
+    <marker id="flM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#a8641f"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="330" fill="#ffffff"/>
+
+  <!-- marcos -->
+  <g fill="none" stroke="#bbb" stroke-width="1">
+    <rect x="8" y="8" width="168" height="314" rx="6"/>
+    <rect x="184" y="8" width="168" height="314" rx="6"/>
+    <rect x="360" y="8" width="168" height="314" rx="6"/>
+    <rect x="536" y="8" width="168" height="314" rx="6"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="92" y="30">Xilema</text>
+    <text x="268" y="30">Floema</text>
+    <text x="444" y="30">Esclerénquima</text>
+    <text x="620" y="30">Colénquima</text>
+  </g>
+
+  <!-- ===== Xilema ===== -->
+  <rect x="22" y="42" width="50" height="153" fill="#ffffff"/>
+  <g fill="none" stroke="#8a6d3b" stroke-width="3">
+    <ellipse cx="47" cy="52" rx="24" ry="4"/>
+    <ellipse cx="47" cy="66" rx="24" ry="4"/>
+    <ellipse cx="47" cy="80" rx="24" ry="4"/>
+    <ellipse cx="47" cy="94" rx="24" ry="4"/>
+    <ellipse cx="47" cy="108" rx="24" ry="4"/>
+    <path d="M23,124 L71,134 M23,138 L71,148 M23,152 L71,162 M23,166 L71,176 M23,180 L71,190"/>
+  </g>
+  <path d="M71,134 L23,138 M71,148 L23,152 M71,162 L23,166 M71,176 L23,180" fill="none" stroke="#8a6d3b" stroke-width="1" stroke-dasharray="3 2"/>
+  <g stroke="#333" stroke-width="2.5">
+    <line x1="22" y1="42" x2="22" y2="195"/>
+    <line x1="72" y1="42" x2="72" y2="195"/>
+  </g>
+  <g stroke="#333" stroke-width="2">
+    <line x1="22" y1="117" x2="29" y2="117"/>
+    <line x1="65" y1="117" x2="72" y2="117"/>
+  </g>
+  <line x1="92" y1="190" x2="92" y2="48" stroke="#2e6da4" stroke-width="3" marker-end="url(#flA)"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222">
+    <text x="102" y="114">savia</text>
+    <text x="102" y="132">bruta</text>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="27" y1="208" x2="23" y2="192"/>
+    <line x1="114" y1="238" x2="69" y2="190"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="18" y="224">tráquea</text>
+    <text x="18" y="250">engrosamiento</text>
+    <text x="18" y="267">de lignina</text>
+    <text x="18" y="294" font-style="italic">células muertas,</text>
+    <text x="18" y="311" font-style="italic">tubo hueco</text>
+  </g>
+
+  <!-- ===== Floema ===== -->
+  <g fill="#cfe8c3" stroke="#333" stroke-width="1.5">
+    <rect x="196" y="40" width="40" height="52"/>
+    <rect x="196" y="92" width="40" height="52"/>
+    <rect x="196" y="144" width="40" height="51"/>
+    <rect x="237" y="44" width="15" height="44" rx="4"/>
+    <rect x="237" y="96" width="15" height="44" rx="4"/>
+    <rect x="237" y="148" width="15" height="43" rx="4"/>
+  </g>
+  <g fill="#6aa84f" opacity="0.6">
+    <circle cx="206" cy="60" r="1.6"/><circle cx="224" cy="74" r="1.6"/>
+    <circle cx="210" cy="114" r="1.6"/><circle cx="226" cy="126" r="1.6"/>
+    <circle cx="206" cy="166" r="1.6"/><circle cx="224" cy="180" r="1.6"/>
+  </g>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.2">
+    <ellipse cx="244.5" cy="66" rx="4" ry="6"/>
+    <ellipse cx="244.5" cy="118" rx="4" ry="6"/>
+    <ellipse cx="244.5" cy="169" rx="4" ry="6"/>
+  </g>
+  <g stroke="#333" stroke-width="4" stroke-dasharray="4 3">
+    <line x1="197" y1="40" x2="235" y2="40"/>
+    <line x1="197" y1="92" x2="235" y2="92"/>
+    <line x1="197" y1="144" x2="235" y2="144"/>
+    <line x1="197" y1="195" x2="235" y2="195"/>
+  </g>
+  <line x1="266" y1="48" x2="266" y2="190" stroke="#a8641f" stroke-width="3" marker-end="url(#flM)"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222">
+    <text x="275" y="114">savia</text>
+    <text x="275" y="132">elaborada</text>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="214" y1="211" x2="214" y2="197"/>
+    <line x1="257" y1="214" x2="246" y2="191"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="194" y="225">placa</text>
+    <text x="194" y="242">cribosa</text>
+    <text x="259" y="227">célula</text>
+    <text x="259" y="244">acompañante</text>
+    <text x="194" y="294" font-style="italic">células vivas</text>
+  </g>
+
+  <!-- ===== Esclerénquima ===== -->
+  <rect x="384" y="44" width="120" height="160" fill="#c9a37a" stroke="#333" stroke-width="1.5"/>
+  <g stroke="#5a3d22" stroke-width="1">
+    <line x1="424" y1="44" x2="424" y2="204"/>
+    <line x1="464" y1="44" x2="464" y2="204"/>
+    <line x1="384" y1="84" x2="504" y2="84"/>
+    <line x1="384" y1="124" x2="504" y2="124"/>
+    <line x1="384" y1="164" x2="504" y2="164"/>
+  </g>
+  <g fill="#ffffff" stroke="#333" stroke-width="1">
+    <circle cx="404" cy="64" r="5"/><circle cx="444" cy="64" r="4"/><circle cx="484" cy="64" r="5"/>
+    <circle cx="404" cy="104" r="4"/><circle cx="444" cy="104" r="5"/><circle cx="484" cy="104" r="4"/>
+    <circle cx="404" cy="144" r="5"/><circle cx="444" cy="144" r="4"/><circle cx="484" cy="144" r="5"/>
+    <circle cx="404" cy="184" r="4"/><circle cx="444" cy="184" r="5"/><circle cx="484" cy="184" r="4"/>
+  </g>
+  <line x1="476" y1="222" x2="454" y2="198" stroke="#555" stroke-width="1"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="372" y="232">pared gruesa</text>
+    <text x="372" y="249">lignificada</text>
+    <text x="372" y="282" font-weight="bold">sostén rígido</text>
+    <text x="372" y="302" font-style="italic">células muertas</text>
+  </g>
+
+  <!-- ===== Colénquima ===== -->
+  <rect x="560" y="44" width="120" height="160" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+  <g stroke="#333" stroke-width="1">
+    <line x1="600" y1="44" x2="600" y2="204"/>
+    <line x1="640" y1="44" x2="640" y2="204"/>
+    <line x1="560" y1="84" x2="680" y2="84"/>
+    <line x1="560" y1="124" x2="680" y2="124"/>
+    <line x1="560" y1="164" x2="680" y2="164"/>
+  </g>
+  <g fill="#cfe8c3" stroke="#333" stroke-width="1.2">
+    <rect x="561.5" y="45.5" width="37" height="37" rx="12"/>
+    <rect x="601.5" y="45.5" width="37" height="37" rx="12"/>
+    <rect x="641.5" y="45.5" width="37" height="37" rx="12"/>
+    <rect x="561.5" y="85.5" width="37" height="37" rx="12"/>
+    <rect x="601.5" y="85.5" width="37" height="37" rx="12"/>
+    <rect x="641.5" y="85.5" width="37" height="37" rx="12"/>
+    <rect x="561.5" y="125.5" width="37" height="37" rx="12"/>
+    <rect x="601.5" y="125.5" width="37" height="37" rx="12"/>
+    <rect x="641.5" y="125.5" width="37" height="37" rx="12"/>
+    <rect x="561.5" y="165.5" width="37" height="37" rx="12"/>
+    <rect x="601.5" y="165.5" width="37" height="37" rx="12"/>
+    <rect x="641.5" y="165.5" width="37" height="37" rx="12"/>
+  </g>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1">
+    <circle cx="574" cy="60" r="4"/><circle cx="624" cy="70" r="4"/><circle cx="660" cy="58" r="4"/>
+    <circle cx="586" cy="110" r="4"/><circle cx="614" cy="98" r="4"/><circle cx="666" cy="106" r="4"/>
+    <circle cx="576" cy="148" r="4"/><circle cx="626" cy="140" r="4"/><circle cx="654" cy="150" r="4"/>
+    <circle cx="584" cy="178" r="4"/><circle cx="612" cy="188" r="4"/><circle cx="664" cy="182" r="4"/>
+  </g>
+  <line x1="670" y1="222" x2="641" y2="201" stroke="#555" stroke-width="1"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="548" y="232">pared engrosada</text>
+    <text x="548" y="249">en las esquinas</text>
+    <text x="548" y="282" font-weight="bold">sostén flexible</text>
+    <text x="548" y="302" font-style="italic">células vivas</text>
+  </g>
+</svg>

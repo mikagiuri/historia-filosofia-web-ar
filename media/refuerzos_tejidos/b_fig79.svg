@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 245" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+    <marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fb5"/></marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="245" fill="#fff"/>
+  <line x1="360" y1="12" x2="360" y2="236" stroke="#bbb" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <!-- ===== Panel 1: con agua ===== -->
+  <text x="14" y="24" font-size="17" font-weight="bold" fill="#222">Con agua</text>
+  <rect x="14" y="40" width="130" height="130" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <rect x="21" y="47" width="116" height="116" rx="3" fill="#cfe8c3" stroke="#333" stroke-width="1.5"/>
+  <rect x="29" y="55" width="100" height="88" rx="12" fill="#c9def4" stroke="#333" stroke-width="1.5"/>
+  <ellipse cx="48" cy="153" rx="14" ry="6" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5"/>
+  <ellipse cx="102" cy="153" rx="7" ry="4" fill="#6aa84f" stroke="#333" stroke-width="1"/>
+  <ellipse cx="122" cy="153" rx="7" ry="4" fill="#6aa84f" stroke="#333" stroke-width="1"/>
+  <g stroke="#333" stroke-width="2" marker-end="url(#aG)">
+    <line x1="79" y1="86" x2="79" y2="50"/>
+    <line x1="64" y1="99" x2="24" y2="99"/>
+    <line x1="94" y1="99" x2="134" y2="99"/>
+    <line x1="79" y1="112" x2="79" y2="160"/>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="152" y1="60" x2="121" y2="66"/>
+    <line x1="152" y1="106" x2="134" y2="101"/>
+    <line x1="152" y1="163" x2="141" y2="160"/>
+  </g>
+  <g font-size="16" fill="#222">
+    <text x="156" y="64">vacuola llena</text>
+    <text x="156" y="100">presión sobre</text>
+    <text x="156" y="118">la pared</text>
+    <text x="156" y="136">(turgencia)</text>
+    <text x="156" y="168">pared celular</text>
+    <text x="79" y="194" text-anchor="middle">célula turgente</text>
+  </g>
+  <!-- planta tiesa -->
+  <path d="M310,180 V70" stroke="#4e8a36" stroke-width="3" fill="none"/>
+  <g fill="#6aa84f" stroke="#333" stroke-width="1">
+    <path d="M310,152 Q294,130 272,134 Q288,156 310,152 Z"/>
+    <path d="M310,152 Q326,130 348,134 Q332,156 310,152 Z"/>
+    <path d="M310,122 Q296,102 276,104 Q290,126 310,122 Z"/>
+    <path d="M310,122 Q324,102 344,104 Q330,126 310,122 Z"/>
+    <path d="M310,94 Q299,76 284,76 Q294,96 310,94 Z"/>
+    <path d="M310,94 Q321,76 336,76 Q326,96 310,94 Z"/>
+    <path d="M310,72 Q303,58 310,50 Q317,58 310,72 Z"/>
+  </g>
+  <path d="M282,180 H338 L332,210 H288 Z" fill="#c9a37a" stroke="#333" stroke-width="1.5"/>
+  <text x="310" y="232" font-size="16" fill="#222" text-anchor="middle">hojas tiesas</text>
+
+  <!-- ===== Panel 2: en sequía ===== -->
+  <text x="376" y="24" font-size="17" font-weight="bold" fill="#222">En sequía</text>
+  <rect x="376" y="40" width="130" height="130" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <rect x="383" y="47" width="116" height="116" rx="3" fill="none" stroke="#333" stroke-width="1.5"/>
+  <path d="M396,56 Q440,51 486,57 Q492,104 487,150 Q440,156 395,151 Q390,104 396,56 Z" fill="#cfe8c3" stroke="#333" stroke-width="1.5"/>
+  <rect x="414" y="72" width="54" height="48" rx="12" fill="#c9def4" stroke="#333" stroke-width="1.5"/>
+  <ellipse cx="470" cy="140" rx="12" ry="6" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5"/>
+  <ellipse cx="404" cy="96" rx="4" ry="7" fill="#6aa84f" stroke="#333" stroke-width="1"/>
+  <ellipse cx="478" cy="100" rx="4" ry="7" fill="#6aa84f" stroke="#333" stroke-width="1"/>
+  <g stroke="#2f6fb5" stroke-width="2.2" marker-end="url(#aB)">
+    <line x1="430" y1="110" x2="430" y2="194"/>
+    <line x1="454" y1="110" x2="454" y2="194"/>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="514" y1="72" x2="463" y2="82"/>
+    <line x1="514" y1="114" x2="493" y2="114"/>
+    <line x1="514" y1="163" x2="503" y2="160"/>
+  </g>
+  <g font-size="16" fill="#222">
+    <text x="518" y="68">vacuola</text>
+    <text x="518" y="86">encogida</text>
+    <text x="518" y="119">sin presión</text>
+    <text x="518" y="168">pared celular</text>
+    <text x="442" y="214" text-anchor="middle" fill="#2f6fb5">sale agua</text>
+  </g>
+  <!-- planta flácida --><g transform="translate(-18,0)">
+  <path d="M672,180 V112 Q672,96 660,98" stroke="#4e8a36" stroke-width="3" fill="none"/>
+  <g fill="#6aa84f" stroke="#333" stroke-width="1">
+    <path d="M672,154 Q652,154 646,178 Q664,168 672,154 Z"/>
+    <path d="M672,154 Q692,154 698,178 Q680,168 672,154 Z"/>
+    <path d="M672,128 Q654,128 650,152 Q666,142 672,128 Z"/>
+    <path d="M672,128 Q690,128 694,152 Q678,142 672,128 Z"/>
+    <path d="M660,98 Q648,100 646,120 Q658,112 660,98 Z"/>
+  </g>
+  <path d="M644,180 H700 L694,210 H650 Z" fill="#c9a37a" stroke="#333" stroke-width="1.5"/>
+  <text x="672" y="232" font-size="16" fill="#222" text-anchor="middle">hojas flácidas</text></g>
+</svg>

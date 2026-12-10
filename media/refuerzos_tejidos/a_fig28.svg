@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270">
+  <defs>
+    <clipPath id="f28clipL">
+      <rect x="20" y="90" width="180" height="160"/>
+    </clipPath>
+    <clipPath id="f28clipR">
+      <rect x="380" y="60" width="180" height="150"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="720" height="270" fill="#ffffff"/>
+
+  <!-- ===== Panel izquierdo: epitelio plano estratificado ===== -->
+  <text x="20" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222">Epitelio plano estratificado</text>
+
+  <!-- tejido conjuntivo -->
+  <rect x="20" y="200" width="180" height="50" fill="#ead9c6" stroke="#333" stroke-width="1.5"/>
+  <g stroke="#c9a37a" stroke-width="1.5" fill="none">
+    <path d="M26,214 C50,206 70,222 95,213 S140,206 194,215"/>
+    <path d="M26,230 C55,222 80,238 110,229 S160,222 194,232"/>
+    <path d="M26,243 C45,238 75,248 100,242 S150,238 194,245"/>
+  </g>
+  <ellipse cx="75" cy="222" rx="8" ry="3" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1"/>
+  <ellipse cx="150" cy="238" rx="8" ry="3" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1"/>
+
+  <g clip-path="url(#f28clipL)" stroke="#333" stroke-width="1.5" fill="#f6d6c9">
+    <!-- capa basal (cúbica) -->
+    <rect x="20" y="165" width="30" height="35"/><rect x="50" y="165" width="30" height="35"/><rect x="80" y="165" width="30" height="35"/>
+    <rect x="110" y="165" width="30" height="35"/><rect x="140" y="165" width="30" height="35"/><rect x="170" y="165" width="30" height="35"/>
+    <!-- capa 2 -->
+    <rect x="2" y="140" width="36" height="25"/><rect x="38" y="140" width="36" height="25"/><rect x="74" y="140" width="36" height="25"/>
+    <rect x="110" y="140" width="36" height="25"/><rect x="146" y="140" width="36" height="25"/><rect x="182" y="140" width="36" height="25"/>
+    <!-- capa 3 -->
+    <rect x="-10" y="120" width="46" height="20"/><rect x="36" y="120" width="46" height="20"/><rect x="82" y="120" width="46" height="20"/>
+    <rect x="128" y="120" width="46" height="20"/><rect x="174" y="120" width="46" height="20"/>
+    <!-- capa 4 -->
+    <rect x="10" y="106" width="60" height="14"/><rect x="70" y="106" width="60" height="14"/><rect x="130" y="106" width="60" height="14"/>
+    <rect x="190" y="106" width="60" height="14"/><rect x="-50" y="106" width="60" height="14"/>
+    <!-- capa 5 (más plana) -->
+    <rect x="-20" y="96" width="80" height="10"/><rect x="60" y="96" width="80" height="10"/><rect x="140" y="96" width="80" height="10"/>
+  </g>
+  <g clip-path="url(#f28clipL)" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1">
+    <circle cx="35" cy="182" r="7"/><circle cx="65" cy="182" r="7"/><circle cx="95" cy="182" r="7"/>
+    <circle cx="125" cy="182" r="7"/><circle cx="155" cy="182" r="7"/><circle cx="185" cy="182" r="7"/>
+    <ellipse cx="20" cy="152" rx="7" ry="5"/><ellipse cx="56" cy="152" rx="7" ry="5"/><ellipse cx="92" cy="152" rx="7" ry="5"/>
+    <ellipse cx="128" cy="152" rx="7" ry="5"/><ellipse cx="164" cy="152" rx="7" ry="5"/>
+    <ellipse cx="13" cy="130" rx="8" ry="4"/><ellipse cx="59" cy="130" rx="8" ry="4"/><ellipse cx="105" cy="130" rx="8" ry="4"/>
+    <ellipse cx="151" cy="130" rx="8" ry="4"/><ellipse cx="197" cy="130" rx="8" ry="4"/>
+    <ellipse cx="40" cy="113" rx="9" ry="2.5"/><ellipse cx="100" cy="113" rx="9" ry="2.5"/><ellipse cx="160" cy="113" rx="9" ry="2.5"/>
+    <ellipse cx="20" cy="101" rx="10" ry="1.8"/><ellipse cx="100" cy="101" rx="10" ry="1.8"/><ellipse cx="180" cy="101" rx="10" ry="1.8"/>
+  </g>
+  <!-- lámina basal -->
+  <line x1="20" y1="200" x2="200" y2="200" stroke="#333" stroke-width="3"/>
+  <!-- células que se descaman -->
+  <g stroke="#333" stroke-width="1.5" fill="#f6d6c9">
+    <rect x="55" y="74" width="72" height="9" transform="rotate(-6 91 78)"/>
+    <rect x="135" y="82" width="62" height="9" transform="rotate(9 166 86)"/>
+  </g>
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1">
+    <ellipse cx="91" cy="78" rx="9" ry="1.8" transform="rotate(-6 91 78)"/>
+    <ellipse cx="166" cy="86" rx="8" ry="1.8" transform="rotate(9 166 86)"/>
+  </g>
+
+  <g stroke="#555" stroke-width="1" fill="none">
+    <line x1="212" y1="78" x2="196" y2="88"/>
+    <line x1="212" y1="114" x2="196" y2="110"/>
+    <line x1="212" y1="183" x2="193" y2="183"/>
+    <line x1="212" y1="228" x2="196" y2="228"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="216" y="69">células que se</text>
+    <text x="216" y="86">descaman</text>
+    <text x="216" y="111">capas de</text>
+    <text x="216" y="128">células planas</text>
+    <text x="216" y="188">capa basal</text>
+    <text x="216" y="226">tejido</text>
+    <text x="216" y="243">conjuntivo</text>
+  </g>
+
+  <!-- ===== Panel derecho: epidermis vegetal ===== -->
+  <text x="380" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222">Epidermis vegetal</text>
+
+  <g clip-path="url(#f28clipR)">
+    <!-- parénquima -->
+    <g stroke="#333" stroke-width="1.5" fill="#cfe8c3">
+      <rect x="382" y="121" width="38" height="37" rx="10"/>
+      <rect x="423" y="121" width="36" height="37" rx="10"/>
+      <rect x="502" y="121" width="38" height="37" rx="10"/>
+      <rect x="543" y="121" width="38" height="37" rx="10"/>
+      <rect x="392" y="161" width="40" height="38" rx="10"/>
+      <rect x="436" y="161" width="40" height="38" rx="10"/>
+      <rect x="480" y="161" width="40" height="38" rx="10"/>
+      <rect x="524" y="161" width="40" height="38" rx="10"/>
+    </g>
+    <g fill="#6aa84f">
+      <circle cx="390" cy="130" r="3"/><circle cx="412" cy="130" r="3"/><circle cx="390" cy="150" r="3"/><circle cx="412" cy="150" r="3"/>
+      <circle cx="431" cy="130" r="3"/><circle cx="451" cy="130" r="3"/><circle cx="431" cy="150" r="3"/><circle cx="451" cy="150" r="3"/>
+      <circle cx="510" cy="130" r="3"/><circle cx="532" cy="130" r="3"/><circle cx="510" cy="150" r="3"/><circle cx="532" cy="150" r="3"/>
+      <circle cx="551" cy="130" r="3"/><circle cx="551" cy="150" r="3"/>
+      <circle cx="400" cy="170" r="3"/><circle cx="424" cy="170" r="3"/><circle cx="400" cy="190" r="3"/><circle cx="424" cy="190" r="3"/>
+      <circle cx="444" cy="170" r="3"/><circle cx="468" cy="170" r="3"/><circle cx="444" cy="190" r="3"/><circle cx="468" cy="190" r="3"/>
+      <circle cx="488" cy="170" r="3"/><circle cx="512" cy="170" r="3"/><circle cx="488" cy="190" r="3"/><circle cx="512" cy="190" r="3"/>
+      <circle cx="532" cy="170" r="3"/><circle cx="556" cy="170" r="3"/><circle cx="532" cy="190" r="3"/><circle cx="556" cy="190" r="3"/>
+    </g>
+    <!-- epidermis: una sola capa -->
+    <g stroke="#333" stroke-width="1.5" fill="#e6f2df">
+      <rect x="380" y="82" width="40" height="36"/>
+      <rect x="420" y="82" width="42" height="36"/>
+      <rect x="498" y="82" width="42" height="36"/>
+      <rect x="540" y="82" width="40" height="36"/>
+    </g>
+    <!-- cutícula -->
+    <path d="M380,74 L474,74 Q478,74 477,80 L462,82 L380,82 Z" fill="#f7e7a6" stroke="#333" stroke-width="1.2"/>
+    <path d="M580,74 L486,74 Q482,74 483,80 L498,82 L580,82 Z" fill="#f7e7a6" stroke="#333" stroke-width="1.2"/>
+  </g>
+  <!-- células oclusivas del estoma (en corte) -->
+  <g stroke="#333" stroke-width="1.5" fill="#a9d18e">
+    <ellipse cx="470" cy="98" rx="8.5" ry="15"/>
+    <ellipse cx="490" cy="98" rx="8.5" ry="15"/>
+  </g>
+  <g fill="#6aa84f"><circle cx="468" cy="96" r="2.2"/><circle cx="492" cy="96" r="2.2"/><circle cx="469" cy="105" r="2.2"/><circle cx="491" cy="105" r="2.2"/></g>
+  <rect x="380" y="60" width="180" height="150" fill="none" stroke="none"/>
+
+  <g stroke="#555" stroke-width="1" fill="none">
+    <line x1="480" y1="57" x2="480" y2="80"/>
+    <line x1="572" y1="70" x2="556" y2="77"/>
+    <line x1="572" y1="105" x2="552" y2="100"/>
+    <line x1="572" y1="176" x2="556" y2="180"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="480" y="52" text-anchor="middle">estoma</text>
+    <text x="576" y="74">cutícula</text>
+    <text x="576" y="105">epidermis</text>
+    <text x="576" y="122">(una capa)</text>
+    <text x="576" y="181">parénquima</text>
+  </g>
+</svg>

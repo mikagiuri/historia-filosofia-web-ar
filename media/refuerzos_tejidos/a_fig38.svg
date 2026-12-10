@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <defs>
+    <marker id="fn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a6a45"/>
+    </marker>
+    <pattern id="mv" x="40" y="0" width="7" height="320" patternUnits="userSpaceOnUse">
+      <rect x="1.5" y="98" width="4" height="20" rx="2" fill="#f6d6c9" stroke="#333" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="720" height="320" fill="#ffffff"/>
+
+  <!-- luz del intestino -->
+  <rect x="30" y="14" width="380" height="96" fill="#eef4fb"/>
+  <!-- microvellosidades -->
+  <rect x="40" y="96" width="360" height="22" fill="url(#mv)"/>
+  <!-- células epiteliales -->
+  <g stroke="#333" stroke-width="1.5" fill="#f6d6c9">
+    <rect x="40" y="114" width="90" height="134"/>
+    <rect x="130" y="114" width="90" height="134"/>
+    <rect x="220" y="114" width="90" height="134"/>
+    <rect x="310" y="114" width="90" height="134"/>
+  </g>
+  <line x1="36" y1="248" x2="404" y2="248" stroke="#333" stroke-width="2.5"/>
+  <!-- núcleos en la base -->
+  <g fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5">
+    <ellipse cx="85" cy="218" rx="15" ry="19"/>
+    <ellipse cx="175" cy="218" rx="15" ry="19"/>
+    <ellipse cx="265" cy="218" rx="15" ry="19"/>
+    <ellipse cx="355" cy="218" rx="15" ry="19"/>
+  </g>
+  <!-- capilar -->
+  <rect x="40" y="266" width="360" height="26" rx="13" fill="#f3cdc7" stroke="#c0392b" stroke-width="2"/>
+  <g fill="#c0392b">
+    <ellipse cx="70" cy="279" rx="6" ry="4"/><ellipse cx="150" cy="279" rx="6" ry="4"/>
+    <ellipse cx="240" cy="279" rx="6" ry="4"/><ellipse cx="330" cy="279" rx="6" ry="4"/>
+  </g>
+  <!-- nutrientes -->
+  <g fill="#c9a37a" stroke="#8a6a45" stroke-width="1">
+    <circle cx="55" cy="30" r="4"/><circle cx="110" cy="44" r="4"/><circle cx="62" cy="72" r="4"/>
+    <circle cx="150" cy="28" r="4"/><circle cx="198" cy="58" r="4"/><circle cx="152" cy="80" r="4"/>
+    <circle cx="240" cy="32" r="4"/><circle cx="292" cy="50" r="4"/><circle cx="244" cy="84" r="4"/>
+    <circle cx="330" cy="26" r="4"/><circle cx="385" cy="44" r="4"/><circle cx="338" cy="78" r="4"/>
+    <circle cx="395" cy="82" r="4"/>
+    <circle cx="100" cy="150" r="3.5"/><circle cx="190" cy="160" r="3.5"/>
+    <circle cx="280" cy="148" r="3.5"/><circle cx="372" cy="158" r="3.5"/>
+    <circle cx="112" cy="279" r="3.5"/><circle cx="292" cy="279" r="3.5"/>
+  </g>
+  <!-- flechas de absorción -->
+  <g stroke="#8a6a45" stroke-width="2.5" marker-end="url(#fn)">
+    <line x1="85" y1="50" x2="85" y2="138"/>
+    <line x1="175" y1="50" x2="175" y2="138"/>
+    <line x1="265" y1="50" x2="265" y2="138"/>
+    <line x1="355" y1="50" x2="355" y2="138"/>
+    <line x1="120" y1="236" x2="120" y2="264"/>
+    <line x1="300" y1="236" x2="300" y2="264"/>
+  </g>
+
+  <!-- rótulos -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222">
+    <text x="424" y="40">luz del intestino</text>
+    <text x="424" y="80">nutrientes</text>
+    <text x="424" y="112">microvellosidades</text>
+    <text x="424" y="170">célula epitelial</text>
+    <text x="424" y="222">núcleo</text>
+    <text x="424" y="284">capilar</text>
+  </g>
+  <g stroke="#555" stroke-width="1">
+    <line x1="420" y1="35" x2="410" y2="35"/>
+    <line x1="420" y1="76" x2="399" y2="80"/>
+    <line x1="420" y1="107" x2="398" y2="104"/>
+    <line x1="420" y1="165" x2="392" y2="165"/>
+    <line x1="420" y1="217" x2="370" y2="217"/>
+    <line x1="420" y1="279" x2="400" y2="279"/>
+  </g>
+
+  <!-- recuadro comparativo -->
+  <rect x="566" y="14" width="146" height="292" rx="8" fill="#fafafa" stroke="#555" stroke-width="1"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#222" text-anchor="middle">
+    <text x="639" y="40" font-size="15" font-weight="bold">misma célula,</text>
+    <text x="639" y="58" font-size="15" font-weight="bold">mucha más</text>
+    <text x="639" y="76" font-size="15" font-weight="bold">superficie</text>
+  </g>
+  <!-- célula lisa -->
+  <rect x="584" y="140" width="44" height="90" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <line x1="584" y1="140" x2="628" y2="140" stroke="#c0392b" stroke-width="3"/>
+  <ellipse cx="606" cy="208" rx="9" ry="12" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5"/>
+  <!-- célula con microvellosidades -->
+  <g fill="#f6d6c9" stroke="#c0392b" stroke-width="1.2">
+    <rect x="651" y="120" width="3.5" height="22" rx="1.7"/>
+    <rect x="656.5" y="120" width="3.5" height="22" rx="1.7"/>
+    <rect x="662" y="120" width="3.5" height="22" rx="1.7"/>
+    <rect x="667.5" y="120" width="3.5" height="22" rx="1.7"/>
+    <rect x="673" y="120" width="3.5" height="22" rx="1.7"/>
+    <rect x="678.5" y="120" width="3.5" height="22" rx="1.7"/>
+    <rect x="684" y="120" width="3.5" height="22" rx="1.7"/>
+    <rect x="689.5" y="120" width="3.5" height="22" rx="1.7"/>
+  </g>
+  <rect x="650" y="140" width="44" height="90" fill="#f6d6c9" stroke="#333" stroke-width="1.5"/>
+  <ellipse cx="672" cy="208" rx="9" ry="12" fill="#b89ad6" stroke="#7a4ea3" stroke-width="1.5"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#222" text-anchor="middle">
+    <text x="606" y="252">lisa</text>
+    <text x="672" y="252">cepillo</text>
+    <text x="606" y="280">menor</text>
+    <text x="672" y="280">mayor</text>
+  </g>
+  <text x="639" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">(superficie)</text>
+</svg>
