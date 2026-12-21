@@ -53,7 +53,7 @@ window.VIEW_LOADERS = {
     // (19-10) #universo/cambio|elementos|lugares|alma|naturalista|grietas|puente|preguntas
     // (19-10) #palabra/tekhne|retorica|discurso|poetica|topicos|tradicion|preguntas
   comentario: "loadComentario", disertaciones: "loadDisert",
-  experimentos: "loadExperimento", casos_clinicos: "loadCasoClinico"   // (05-12) #experimentos/asch: Psicología, solo web local (js/experimentos.js)   // (29-09) enlaces profundos a un ejemplo resuelto o una disertación: #comentario/heraclito
+  teoriatest: "loadTeoriaTest", experimentos: "loadExperimento", casos_clinicos: "loadCasoClinico"   // (05-12) #experimentos/asch: Psicología, solo web local (js/experimentos.js)   // (29-09) enlaces profundos a un ejemplo resuelto o una disertación: #comentario/heraclito
 };
 
 /* enrutado por hash: admite «#vista» (compatibilidad) y «#vista/argumento» (enlace

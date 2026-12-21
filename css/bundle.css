@@ -4219,10 +4219,13 @@ ol.itin-temas .temas-t .imp{ margin-inline-start:.2rem; font-size:.95rem }   /* 
 #guia .guia-abrir{ font:inherit; font-size:.85rem; margin-top:.2rem; padding:0; border:0; background:none; color:var(--accent); cursor:pointer; text-decoration:underline; text-underline-offset:3px; display:block; }
 .guia-pie{ margin:2rem 0 0; padding-top:1rem; border-top:1px solid var(--line-soft); font-size:.92rem; }
 .guia-pie a{ color:var(--accent); display:inline-block; padding-block:.3em; }   /* (02-11, la 116) zona táctil de 24 px como mínimo */
+.guia-nav{ display:none; width:100%; text-align:start; font:inherit; font-weight:600; color:var(--accent); background:none; border:0; border-top:1px solid var(--line-soft); margin-top:.3rem; padding:.8rem .9rem; cursor:pointer; }
 @media (max-width:560px){
   #guia .guia-row{ grid-template-columns:1fr; gap:.1rem; }
-  /* la cabecera del móvil ya lleva buscador, menú, idioma y tema: el «?» no cabe; a la guía se llega desde el pie de la ficha */
+  /* la cabecera del móvil ya lleva buscador, menú, idioma y tema: el «?» no cabe; a la guía se llega desde el pie de la ficha… */
   #helpbtn{ display:none; }
+  /* (10-12) …y desde el menú ☰, como última entrada (psicologia_guia.js) */
+  #tabs.open .guia-nav{ display:block; }
 }
 
 
