@@ -144,7 +144,7 @@ const EsqGrid = (function (){
 .esqg-svg .esqg-e{fill:none;stroke:var(--muted);stroke-width:1.6}
 .esqg-svg .esqg-m{fill:var(--muted)}
 .esqg-svg .esqg-x path{fill:none;stroke:var(--c);stroke-width:1.5;stroke-dasharray:5 4}
-.esqg-svg .esqg-x .esqg-mx{fill:var(--c)}
+.esqg-svg .esqg-mx{fill:var(--c)}
 .esqg-svg .esqg-x text{font:italic 12px var(--sans);fill:var(--ink);text-anchor:middle;dominant-baseline:middle}
 .esqg-svg .esqg-x rect{fill:var(--surface);stroke:var(--line);rx:4}
 #esquemas #esqsvg svg.esqg-x-layer,.esqg-x-layer{z-index:2}
@@ -231,7 +231,7 @@ const EsqGrid = (function (){
     /* relaciones entre ramas: curva discontinua por encima de las cajas, con su etiqueta */
     if (cruces && cruces.length){
       const byT = {}; tree.nodes.forEach(function (n){ if (!(n.t in byT)) byT[n.t] = n.id; });
-      const sx = document.createElementNS(NS, "svg"); sx.setAttribute("class", "esqg-svg esqg-x-layer"); sx.style.display = showCross ? "" : "none";
+      const sx = document.createElementNS(NS, "svg"); sx.setAttribute("class", "esqg-svg esqg-x-layer");
       const g = document.createElementNS(NS, "g"); g.setAttribute("class", "esqg-x"); sx.appendChild(g);
       cruces.forEach(function (x, i){
         const A = box[byT[x.de]], B = box[byT[x.a]]; if (!A || !B) return;
@@ -244,12 +244,14 @@ const EsqGrid = (function (){
         if ((mx + nx - gw / 2) ** 2 + (my + ny - gh / 2) ** 2 > (mx - nx - gw / 2) ** 2 + (my - ny - gh / 2) ** 2){ nx = -nx; ny = -ny; }
         const path = document.createElementNS(NS, "path");
         path.setAttribute("d", "M" + p[0] + "," + p[1] + " Q" + (mx + nx) + "," + (my + ny) + " " + q[0] + "," + q[1]); path.setAttribute("marker-end", "url(#" + mid + "x)");
-        const t = document.createElementNS(NS, "text"); t.setAttribute("x", mx + nx / 2); t.setAttribute("و", my + ny / 2); t.textContent = x.rel;
+        const t = document.createElementNS(NS, "text"); t.setAttribute("x", mx + nx / 2); t.setAttribute("y", my + ny / 2); t.textContent = x.rel;
         g.appendChild(path); g.appendChild(t);
       });
       grid.appendChild(sx);
       g.querySelectorAll("text").forEach(function (t){ const b = t.getBBox(), r = document.createElementNS(NS, "rect");
-        r.setAttribute("x", b.x - 4); r.setAttribute("و", b.y - 2); r.setAttribute("width", b.width + 8); r.setAttribute("height", b.height + 4); g.insertBefore(r, t); });
+        r.setAttribute("x", b.x - 4); r.setAttribute("y", b.y - 2); r.setAttribute("width", b.width + 8); r.setAttribute("height", b.height + 4); g.insertBefore(r, t); });
+      /* (25-12) La capa se oculta DESPUÉS de medir: oculta, getBBox da 0 y el fondo de cada rótulo quedaba de 8 × 4 px en la esquina. */
+      sx.style.display = showCross ? "" : "none";
     }
   }
   drawArrows.n = 0;

@@ -193,7 +193,7 @@ function renderQuizFilter(){
   if (quizSubject !== "all"){
     const temas = quizTemasVisibles();
     if (!temas.includes(quizTema)) quizTema = "all";
-    temaBtns = ["all"].concat(temas).map(t =>
+    if (temas.length > 1) temaBtns = ["all"].concat(temas).map(t =>   // (22-12-2026) con un solo tema (Psicología: «Otros») el filtro sobra
       '<button class="fbtn" data-tema="' + t + '" aria-pressed="' + (t === quizTema) + '" title="' + (t === "all" ? "كل المواضيع" : quizTemaEtq(t)) + '">' +
       (t === "all" ? "الكل" : (quizEsFil() && QUIZ_RAMAS[t]) ? QUIZ_RAMAS[t] : quizTemaNum(t) ? t : quizTemaEtq(t)) + '</button>'
     ).join("");

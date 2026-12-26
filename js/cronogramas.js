@@ -89,7 +89,7 @@ const CRONOGRAMAS = [
    {
     "name": "الإيمان والعقل",
     "start": 354,
-    "end": 1349,
+    "end": 1347,
     "grp": 1,
     "per": 2,
     "note": "من القديس أوغسطين إلى ويليام أوكام"
@@ -1670,7 +1670,7 @@ const CRONOGRAMAS = [
   "title": "B2 · مسار زمني",
   "type": "timeline",
   "start": 354,
-  "end": 1349,
+  "end": 1347,
   "axes": [
    {
     "name": "أوغسطين",

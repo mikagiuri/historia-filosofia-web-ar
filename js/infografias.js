@@ -98,7 +98,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: فرانس هالس (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: فرانس هالس (ملك عام)"
  },
  "hf-nietzsche": {
   "subject": "hf",
@@ -198,7 +198,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: ملك عام"
+  "foot": "فصل الفلسفة · صورة: ملك عام"
  },
  "hf-platon": {
   "subject": "hf",
@@ -280,7 +280,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: رافائيل، «مدرسة أثينا» (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: رافائيل، «مدرسة أثينا» (ملك عام)"
  },
  "hf-aristoteles": {
   "subject": "hf",
@@ -380,7 +380,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: رافائيل، «مدرسة أثينا» (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: رافائيل، «مدرسة أثينا» (ملك عام)"
  },
  "hf-kant": {
   "subject": "hf",
@@ -483,7 +483,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: ملك عام"
+  "foot": "فصل الفلسفة · صورة: ملك عام"
  },
  "hf-marx": {
   "subject": "hf",
@@ -583,7 +583,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: ملك عام"
+  "foot": "فصل الفلسفة · صورة: ملك عام"
  },
  "hf-hume": {
   "subject": "hf",
@@ -686,7 +686,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: ألان رامزي (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: ألان رامزي (ملك عام)"
  },
  "hf-locke": {
   "subject": "hf",
@@ -789,7 +789,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: غودفري نيلر (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: غودفري نيلر (ملك عام)"
  },
  "hf-hobbes": {
   "subject": "hf",
@@ -876,7 +876,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: ج. م. رايت (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: ج. م. رايت (ملك عام)"
  },
  "hf-rousseau": {
   "subject": "hf",
@@ -979,7 +979,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: م. ك. دو لا تور (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: م. ك. دو لا تور (ملك عام)"
  },
  "hf-hegel": {
   "subject": "hf",
@@ -1066,7 +1066,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: ياكوب شليزينغر، 1831 (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: ياكوب شليزينغر، 1831 (ملك عام)"
  },
  "hf-maquiavelo": {
   "subject": "hf",
@@ -1169,7 +1169,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: سانتي دي تيتو (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: سانتي دي تيتو (ملك عام)"
  },
  "hf-spinoza": {
   "subject": "hf",
@@ -1272,7 +1272,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: ملك عام"
+  "foot": "فصل الفلسفة · صورة: ملك عام"
  },
  "hf-agustin": {
   "subject": "hf",
@@ -1375,7 +1375,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: فيليب دو شامبين (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: فيليب دو شامبين (ملك عام)"
  },
  "hf-tomas": {
   "subject": "hf",
@@ -1478,7 +1478,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: كارلو كريفيلي (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: كارلو كريفيلي (ملك عام)"
  },
  "hf-presocraticos": {
   "subject": "hf",
@@ -1581,7 +1581,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: ديموقريطس، نقش (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: ديموقريطس، نقش (ملك عام)"
  },
  "hf-socrates": {
   "subject": "hf",
@@ -1684,7 +1684,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: سقراط، نقش (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: سقراط، نقش (ملك عام)"
  },
  "hf-helenismo": {
   "subject": "hf",
@@ -1787,7 +1787,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: تمثال نصفي لأبيقور (ملك عام)"
+  "foot": "فصل الفلسفة · صورة: تمثال نصفي لأبيقور (ملك عام)"
  },
  "hf-freud": {
   "subject": "hf",
@@ -1889,7 +1889,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · تاريخ الفلسفة"
+  "foot": "فصل الفلسفة · تاريخ الفلسفة"
  },
  "hf-arendt": {
   "subject": "hf",
@@ -1991,7 +1991,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · تاريخ الفلسفة"
+  "foot": "فصل الفلسفة · تاريخ الفلسفة"
  },
  "hf-sartre": {
   "subject": "hf",
@@ -2093,7 +2093,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · تاريخ الفلسفة"
+  "foot": "فصل الفلسفة · تاريخ الفلسفة"
  },
  "hf-beauvoir": {
   "subject": "hf",
@@ -2195,7 +2195,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · تاريخ الفلسفة"
+  "foot": "فصل الفلسفة · تاريخ الفلسفة"
  },
  "hf-posmodernidad": {
   "subject": "hf",
@@ -2297,7 +2297,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · تاريخ الفلسفة"
+  "foot": "فصل الفلسفة · تاريخ الفلسفة"
  },
  "hf-schopenhauer": {
   "subject": "hf",
@@ -2400,6 +2400,6 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "فصل الفلسفة · IES MARTÍN DE BERTENDONA · صورة: ملك عام"
+  "foot": "فصل الفلسفة · صورة: ملك عام"
  }
 };

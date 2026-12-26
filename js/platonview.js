@@ -494,7 +494,7 @@ function repResolve(ev){
 /* ---------- crónica de la partida ---------- */
 function repChronicleText(){
   const m=REP_MODES[rep.mode]; const L=[
-    "سجل جمهوريتي — قسم الفلسفة · IES Martín de Bertendona",
+    "سجل جمهوريتي — قسم الفلسفة",
     "اللعبة: "+(rep.gameName||"(بلا اسم)"),
     "النمط: "+m.name+" · "+(rep.acciones==="si"?"مع إجراءات":"بدون إجراءات"),
     "التصميم الأول: "+rep.designText, ""];

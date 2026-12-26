@@ -6,8 +6,9 @@
    por defecto ni se convierte en la materia de contexto que se propaga entre páginas.
 
    Mecanismo: se mantiene una «materia de contexto» que es SIEMPRE concreta
-   (fil / hf / ipc) — nunca «all» —, se recuerda entre sesiones (localStorage) y se
-   preselecciona al mostrar cada página con filtro de materia (solo si difiere de la
+   (fil / hf / ipc) — nunca «all» —, vale solo mientras la página está abierta (22-12-2026: ya no
+   se recuerda entre visitas; ese recuerdo era común a todas las webs y hacía salir en Psicología
+   los filtros de época de HF) y se preselecciona al mostrar cada página con filtro de materia (solo si difiere de la
    que la página ya tenía, para respetar el bloque/tarjeta/pregunta en que estuviera).
 
    La materia de contexto se fija cuando:
@@ -22,16 +23,12 @@
 
 (function(){
   var CONCRETE = { fil: 1, hf: 1, ipc: 1, mat: 1, bio: 1 };   // (01-11) mat y bio: Refuerzos   // materias válidas como contexto (nunca «all»)
-  var DEFAULT_SUBJECT = "fil";                 // materia por defecto la primera vez (se recuerda la última usada)
-  var LS_KEY = "aula.ctxSubject";
+  var DEFAULT_SUBJECT = "fil";                 // materia por defecto al abrir la página
+  /* (22-12-2026) sin recuerdo entre visitas: se borra el que dejaron las versiones anteriores */
+  try { localStorage.removeItem("aula.ctxSubject"); } catch (e){}
+  function save(){}
 
-  function load(){
-    try { var v = localStorage.getItem(LS_KEY); if (v && CONCRETE[v]) return v; } catch (e){}
-    return DEFAULT_SUBJECT;
-  }
-  function save(s){ try { localStorage.setItem(LS_KEY, s); } catch (e){} }
-
-  var ctx = { subject: load() };
+  var ctx = { subject: DEFAULT_SUBJECT };
   window.AulaCtx = ctx;
   /* setCtxSubject solo acepta materias concretas: el contexto nunca es «all». */
   window.setCtxSubject = function(s){ if (s && CONCRETE[s]){ ctx.subject = s; save(s); } };
@@ -49,6 +46,8 @@
     if (firstKeyOf(obj, s)) return s;
     var ks = Object.keys(obj);
     for (var i = 0; i < ks.length; i++){ var it = obj[ks[i]]; if (it && CONCRETE[it.subject]) return it.subject; }
+    /* (22-12-2026) webs de una materia que no es de contexto (Psicología): la materia que haya, no la de contexto */
+    for (var j = 0; j < ks.length; j++){ if (obj[ks[j]] && obj[ks[j]].subject) return obj[ks[j]].subject; }
     return s;
   }
   /* primer bloque (A/B/C) con contenido de esa materia (por el campo .block);

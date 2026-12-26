@@ -204,7 +204,7 @@ window.PREVIOS_TR["fr"] = {
   "q": "Qu'ont en commun les critiques de Marx, Nietzsche et Foucault contre la métaphysique ?",
   "o": [
    "Ils nient qu'il existe une réalité indépendante de l'esprit",
-   "Ils défendent que la métaphysique doit remplacer la science",
+   "Ils soutiennent que la métaphysique doit remplacer la science",
    "Ils soutiennent que les idées métaphysiques ne sont pas neutres, mais qu'elles servent des intérêts, un mépris de la vie ou le pouvoir",
    "Ils affirment que seule l'expérience sensible fournit une connaissance"
   ],
@@ -351,7 +351,7 @@ window.PREVIOS_TR["fr"] = {
   "fb": "Le matérialisme et l'idéalisme divergent sur la question de savoir si la réalité fondamentale est matérielle ou mentale, et non sur le nombre de réalités.",
   "pistas": [
    "Prête attention à la différence entre le nombre de réalités et la nature du réel.",
-   "L'un défend que tout est matière ; l'autre, que ce qui est fondamental est mental."
+   "L'un soutient que tout est matière ; l'autre, que ce qui est fondamental est mental."
   ]
  },
  "fil-metafisica/3#2": {
@@ -950,7 +950,7 @@ window.PREVIOS_TR["fr"] = {
    "L’incompatibilisme dur de Pereboom, parce qu’il sépare le mérite et la protection.",
    "Le compatibilisme, parce qu’il comprend la liberté comme absence de contrainte."
   ],
-  "fb": "Pereboom défend que sans libre arbitre nous ne méritons au sens strict ni culpabilité ni punition, mais que nous pouvons néanmoins écarter celui qui est dangereux ; son modèle est la quarantaine.",
+  "fb": "Pereboom soutient que sans libre arbitre nous ne méritons au sens strict ni culpabilité ni punition, mais que nous pouvons néanmoins écarter celui qui est dangereux ; son modèle est la quarantaine.",
   "pistas": [
    "La juge ne parle pas de mériter la punition, mais de défendre les autres.",
    "La théorie de 1re année de Bachillerato utilise le modèle de la quarantaine pour expliquer cette position."
@@ -1153,7 +1153,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-metafisica|hf-platon#p1": {
-  "q": "Un élève défend que, si la raison et les sens se contredisent, c'est la raison qui doit s'imposer et, pour cela, il nie que le changement soit réel. Quel philosophe de la théorie l'a inspiré ?",
+  "q": "Un élève soutient que, si la raison et les sens se contredisent, c'est la raison qui doit s'imposer et, pour cela, il nie que le changement soit réel. Quel philosophe de la théorie l'a inspiré ?",
   "o": [
    "Parménide",
    "Platon",
@@ -1888,7 +1888,7 @@ window.PREVIOS_TR["fr"] = {
    "Que la science finira par remplacer la philosophie.",
    "Que l'une étudie le vrai et l'autre, l'opinable."
   ],
-  "fb": "Cette image défend qu'il n'y a pas de rivalité : les deux se nécessitent et s'enrichissent mutuellement.",
+  "fb": "Cette image soutient qu'il n'y a pas de rivalité : les deux se nécessitent et s'enrichissent mutuellement.",
   "pistas": [
    "Cela n'implique pas que l'une disparaisse ni qu'elles soient identiques.",
    "Pense à une pièce : deux côtés distincts d'une même réalité."
@@ -2602,7 +2602,7 @@ window.PREVIOS_TR["fr"] = {
    "La théorie des émotions de base universelles",
    "La théorie du cerveau triunique"
   ],
-  "fb": "William James a défendu que nous ne tremblons pas parce que nous avons peur, mais que nous avons peur parce que nous remarquons les changements corporels, comme l'accélération du cœur.",
+  "fb": "William James a soutenu que nous ne tremblons pas parce que nous avons peur, mais que nous avons peur parce que nous remarquons les changements corporels, comme l'accélération du cœur.",
   "pistas": [
    "Dans cette théorie, la perception du changement corporel vient avant l'émotion consciente.",
    "Elle ne se concentre pas sur des jugements ni sur des émotions innées, mais sur la séquence corps-émotion."
@@ -3834,9 +3834,9 @@ window.PREVIOS_TR["fr"] = {
    "Protagoras, et exprime le relativisme",
    "Socrate, et exprime le criticisme"
   ],
-  "fb": "Protagoras, sophiste, défendait que l'être humain est la mesure de toutes choses, thèse centrale du relativisme.",
+  "fb": "Protagoras, sophiste, soutenait que l'être humain est la mesure de toutes choses, thèse centrale du relativisme.",
   "pistas": [
-   "Pense à celui qui défendait que la vérité dépend de celui qui la regarde.",
+   "Pense à celui qui soutenait que la vérité dépend de celui qui la regarde.",
    "Cette phrase a été dite par un sophiste et soutient que la vérité dépend du sujet."
   ]
  },
@@ -6002,7 +6002,7 @@ window.PREVIOS_TR["fr"] = {
    "Nier que les animaux ressentent de la douleur",
    "Discriminer un être en raison de l'espèce à laquelle il appartient",
    "Traiter les animaux comme les plantes",
-   "Défendre que seul le bonheur humain compte parce que les animaux ne raisonnent pas"
+   "Soutenir que seul le bonheur humain compte parce que les animaux ne raisonnent pas"
   ],
   "fb": "Singer utilise le terme « spécisme » pour désigner la discrimination fondée sur l'espèce, comparable au racisme ou au sexisme.",
   "pistas": [
@@ -7743,7 +7743,7 @@ window.PREVIOS_TR["fr"] = {
   "fb": "Cela illustre la souveraineté populaire de Rousseau : les citoyens eux-mêmes se donnent les lois et se soumettent à la volonté générale, sans autorité supérieure.",
   "pistas": [
    "Dans cette scène, il n’y a ni souverain unique ni répartition du pouvoir, mais une décision collective.",
-   "L’auteur qui inspire cette idée défend que le peuple est le seul souverain."
+   "L’auteur qui inspire cette idée soutient que le peuple est le seul souverain."
   ]
  },
  "fil-t6/2#8": {

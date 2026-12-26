@@ -28,7 +28,7 @@ function bioClave(p){
   if (w.length === 1 || p.block === "ant" || p.block === "med") return n;
   const i = w.findIndex((x, k) => k > 0 && /^(de|da|della|di)$/.test(x));
   if (i > 0 && (p.block === "ren" || p.block === "mod") && /^(Cusa|Vinci|Mirandola|Róterdam|Bohemia)$/.test(w[w.length - 1])) return w[0] === "Giovanni" ? w[1] : w[0];
-  const y = w.indexOf("و"); if (y > 0) return w[y - 1];
+  const y = w.indexOf("\x79"); if (y > 0) return w[y - 1];   // «y» escrita "\x79": con comillas normales, la traducción de la interfaz la cambiaba por «eta», «et», «and»…
   const k = w.length - 1;
   if (k > 0 && /^(La|Le|De|Du|Van|Von)$/.test(w[k - 1])) return w[k - 1] + " " + w[k];
   return w[k].replace(/^(d['’]|l['’])/i, "");
