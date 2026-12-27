@@ -1,7 +1,7 @@
 /* diccionario_enlinea.js — DUA, Ola 1 (ficha D1.3): el Diccionario dentro del texto.
  *
  * Decisión del profesor del 24-10 (docs/36, P3): activado de serie. Los términos del
- * Diccionario de ESE tema llevan un subrayado punteado discreto en su primera aparición
+ * Diccionario de ESE tema (y los de otro tema que lo declaren con «tambien») llevan un subrayado punteado discreto en su primera aparición
  * por apartado, solo en párrafos y listas (no en títulos, citas, tablas, figuras ni
  * Pilares). Al tocarlos, con el teclado o al pasar el ratón sale la definición, la raíz
  * plegada y «Ver ficha» (#diccionario/<id>). El panel «Aa» lo apaga (clave «dicc»).
@@ -56,7 +56,9 @@
   function terminos(subject, tema) {
     var fuera = EXCLUIR[subject + "-" + tema] || [];
     return DICCIONARIO.filter(function (g) {
-      return g && g.id && g.subject === subject && g.t && g.def && fuera.indexOf(g.id) < 0 && Itinerario.gloTema(g) === tema;
+      /* «tambien»: temas en los que el término se abre además del suyo (un término de otro tema que el texto de este usa). */
+      return g && g.id && g.subject === subject && g.t && g.def && fuera.indexOf(g.id) < 0 &&
+        (Itinerario.gloTema(g) === tema || (Array.isArray(g.tambien) && g.tambien.indexOf(tema) >= 0));
     }).map(function (g) {
       var pats = variantes(g.t).map(patron);
       return pats.length ? { g: g, src: pats.join("|"), re: new RegExp("^(?:" + pats.join("|") + ")$", "iu") } : null;

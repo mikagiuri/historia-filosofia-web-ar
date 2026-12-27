@@ -221,7 +221,7 @@ const DICCIONARIO = [
   "impg": 13,
   "t": "مناهضة الرأسمالية",
   "id": "g-anticapitalismo",
-  "et": "*رأس المال*، من اللاتينية *capitalis*، من *caput*، «رأس»: الأصل في دَين أو في ممتلكات.",
+  "et": "كلمة *capital* (رأس المال) من اللاتينية *capitalis*، من *caput*، «رأس»: الأصل في دَين أو في ممتلكات.",
   "area": "الاقتصاد",
   "bloque": "C",
   "unidad": "C5A",

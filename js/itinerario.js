@@ -693,7 +693,7 @@
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/4", "الانفعالات: الجسد الذي يقيّم"], ["#teoria/fil-t2/3", "من المواقف إلى السياسات: خمسة نماذج للتعايش"]],
+    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "الانفعالات: الجسد الذي يقيّم"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "من المواقف إلى السياسات: خمسة نماذج للتعايش"]],
     "fil-t3": [["#teoria/fil-t3/1", "هل يمكننا أن نثق فيما ندركه وفيما نتذكّره؟"], ["#teoria/fil-t3/5", "ما بعد الحقيقة، بتعمّق أكبر"], ["#teoria/fil-t3/7", "من استطاع ممارسة العلم: حواجز لها تاريخ"], ["#teoria/fil-t3/7", "تأثير ماتيلدا"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "الذكاء الاصطناعي موضوعًا للدراسة الفلسفية"]],
     "fil-t4": [["#teoria/fil-t4/12", "لماذا نستدل استدلالًا خاطئًا: التحيّزات المعرفية"]],
