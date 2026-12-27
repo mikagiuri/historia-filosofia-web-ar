@@ -1005,6 +1005,16 @@ const MAQUETA = {
   "id": "B-MED-VIAS-01",
   "pie": "الجدول الزمني يجمع الطرق الخمس وسوابقها، موضحًا المعنى a posteriori لحجج توما الأكويني."
  },
+ "hf-fe-razon-256": {
+  "tipo": "esquema",
+  "id": "B2-REL-02",
+  "pie": "الخطوات الأربع للمعرفة، من الشيء الجزئي إلى المفهوم ثم العودة."
+ },
+ "hf-fe-razon-57": {
+  "tipo": "esquema",
+  "id": "B2-REL-01",
+  "pie": "الإيمان والعقل، والله، والإنسان، والمعرفة، والقانون: فكر توما في خطاطة واحدة."
+ },
  "hf-fe-razon-62": {
   "tipo": "img",
   "src": "media/galeria/avicena_medikuenprintzea.jpg",

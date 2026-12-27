@@ -37,7 +37,7 @@
     for (var i = 0; i < hs.length; i++){ if (hs[i].getBoundingClientRect().top <= 90) cur = hs[i]; }
     var href = "#" + cur.id;
     a.toc.querySelectorAll("a").forEach(function(link){
-      link.classList.toggle("active", link.getAttribute("href") === href);
+      link.classList.toggle("active", (link.dataset.th ? "#" + link.dataset.th : link.getAttribute("href")) === href);   // (22-12-2026) el índice de Teoría enlaza la dirección del apartado y guarda su ancla en data-th
     });
   }
 

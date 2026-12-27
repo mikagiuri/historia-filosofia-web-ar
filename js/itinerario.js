@@ -12,8 +12,8 @@
       anterior/siguiente. En Tarjetas, Cuestionarios y Clases, la tira de una línea «De este tema».
    3. En cada sección de PAU, una línea con los pasos de la prueba y «estás aquí».
    4. Migas de contexto: «Inicio › Grupo › Sección» (Inicio = la ficha de la materia cuando no hay portada).
-   Los temas se deducen de las claves y de mapas curados (como QUIZ_TEMA en quiz.js). Envuelve loaders globales igual
-   que resume.js (window.loadX). Las colecciones son const/let de otros <script> (no cuelgan de window): se leen con
+   Los temas se deducen de las claves y de mapas curados (como QUIZ_TEMA en quiz.js). Envuelve los loaders globales
+   (window.loadX). Las colecciones son const/let de otros <script> (no cuelgan de window): se leen con
    G() (eval indirecto en el ámbito global) y guardas por si un build no trae alguna. Textos en cadenas enteras para que
    web_i18n/ui/<lang>.json los traduzca. Estilos: styles.css («Viaje del alumno»). */
 (function(){
@@ -88,7 +88,7 @@
   var IG_TEMA = { "hf-platon": 6, "hf-kant": 19, "hf-helenismo": 10, "hf-beauvoir": 26, "hf-posmodernidad": 23,
     "fil-t1": 1, "fil-ramas": 1, "fil-mito-logos": 1, "fil-t2": 2, "fil-natur-cultura": 2, "fil-cuerpo-mente": 2, "fil-t3": 3, "fil-conocer": 3, "fil-posverdad": 3,
     "fil-t4": 4, "fil-t5": 5, "fil-t6": 6, "fil-t7": 7, "fil-metafisica": 3.5 };
-  var ESQ_REL = { AP: 6, AA: 7, B1: 12, BH: 14, CK: 19, CC: 21, CM: 21, CF: 21, C5A: 22, C5B: 27, CdB: 26, C8: 25, C8K: 25, C6: 23, C7: 24, C9: 26 };
+  var ESQ_REL = { AP: 6, AA: 7, B1: 12, BD: 14, BH: 14, CK: 19, CC: 21, CM: 21, CF: 21, C5A: 22, C5B: 27, CdB: 26, C8: 25, C8K: 25, C6: 23, C7: 24, C9: 26 };
   /* (07-10) temas sin número del bloque A (AP: Platón entero, AA: Aristóteles entero): van entre los temas 5 y 6
      y comparten los recursos de los temas 6 y 7. */
   var SIGLA_TEMA = { AP: 6, AA: 7, M: 3.5 }, SIGLA_ORDEN = { AP: 5.1, AA: 5.2, M: 3.5 };  /* M: metafísica de Filosofía 1.º, entre T3 y T4 */

@@ -6,7 +6,7 @@
    miga, vuelta al índice y anterior/siguiente. Propuesta y decisiones: 1_vivo\_bandeja\2026-10-25\prepara_pau\.
    Los textos de interfaz de aquí se traducen con web_i18n/ui/<lang>.json (cada uno, una cadena entera). */
 
-let pauKey = null;   // guía abierta (null = índice); la leen itinerario.js y resume.js
+let pauKey = null;   // guía abierta (null = índice); la lee itinerario.js
 
 // Los 6 grupos y su orden de uso. Una clave que no esté aquí sale en un grupo final («Otras guías»).
 const PAU_GRUPOS = [

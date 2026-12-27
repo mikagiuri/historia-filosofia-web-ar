@@ -204,7 +204,7 @@ document.addEventListener("DOMContentLoaded", function(){
    fuerzan un hash en la primera carga. Solo actualiza si la vista del cargador está
    activa (evita reescribir el hash en cargas colaterales como la tira «De este tema»). */
 function setDeepHash(go, arg){
-  const h = "#" + go + (arg != null && arg !== "" ? "/" + encodeURIComponent(String(arg)) : "");
+  const h = "#" + go + (arg != null && arg !== "" ? "/" + encodeURIComponent(String(arg)).replace(/%2F/gi, "/") : "");   // (22-12-2026) la barra de «tema/apartado» se deja tal cual, no «%2F»
   if (location.hash === h) return;
   try {
     if (history && history.replaceState) history.replaceState(null, "", h);

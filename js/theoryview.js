@@ -202,9 +202,9 @@ function theoryShowPart(body, i, scroll){
    (HF, «(2/3)») no tienen número propio: no apuntan nada. */
 function theoryApuntaApartado(body){
   if (theoryWhole || typeof activeViewId === "function" && activeViewId() !== "teoria") return;
-  const part = body.querySelectorAll(".th-part")[theoryPart], h = part && part.querySelector("h2[data-sec]");
+  const part = body.querySelectorAll(".th-part")[theoryPart], h = part && part.querySelector("h2[data-ap], h2[data-sec]");
   if (!h) return;
-  const dir = "#teoria/" + encodeURIComponent(theoryKey + "/" + h.dataset.sec);
+  const dir = "#teoria/" + theoryKey + "/" + (h.dataset.ap || h.dataset.sec);   // (22-12-2026) con la barra tal cual, no «%2F»: la misma dirección del «§n» y del índice
   if (location.hash === dir) return;
   try { history.pushState(null, "", dir); } catch (e){}
 }
@@ -231,7 +231,7 @@ function theorySplitParts(body, html, trocear){
       if (trozos.length < 2) continue;
       const tit = h2.textContent;
       h2.textContent = tit + " (1/" + trozos.length + ")";
-      trozos.forEach((tz, ti) => { if (ti){ const h = document.createElement("h2"); h.textContent = tit + " (" + (ti + 1) + "/" + trozos.length + ")"; tz.unshift(h); } });
+      trozos.forEach((tz, ti) => { if (ti){ const h = document.createElement("h2"); h.textContent = tit + " (" + (ti + 1) + "/" + trozos.length + ")"; if (h2.dataset.ap) h.dataset.ap = h2.dataset.ap + "-p" + (ti + 1); tz.unshift(h); } /* (22-12-2026) la página 2 de un apartado largo: su nombre + «-p2» */ });
       groups.splice(gi, 1, ...trozos);
     }
   }
@@ -333,12 +333,39 @@ document.head.insertAdjacentHTML("beforeend",
 
 /* (07-10) apartados con número estable: «#teoria/<clave>/<n>» (o «<clave>§<n>») abre el tema en su n-ésimo <h2>
    original, aunque el tema se lea por páginas; cada apartado lleva un «§» con su enlace. */
-function theorySecArg(k){ const m = /^(.*?)(?:\/|§)(\d+)$/.exec(k || ""); return m && THEORY[m[1]] ? { k: m[1], sec: +m[2] } : { k: k, sec: null }; }
-function theoryMarcaSecs(html){ const d = document.createElement("div"); d.innerHTML = html; [...d.children].filter(n => n.tagName === "H2").forEach((h, i) => { h.dataset.sec = i + 1; }); return d.innerHTML; }
+/* (22-12-2026) el apartado se nombra por su nombre fijo (#teoria/<tema>/<nombre>, campo «slug» del tema: tools/apartados.js,
+   docs/42_apartados.json), el mismo en todas las lenguas. Las direcciones antiguas con número (#teoria/<tema>/3) siguen
+   valiendo: «secn» dice a qué nombre llevan si el orden cambió; si no, es el apartado n.º n. sec = número, ap = nombre. */
+function theorySecArg(k){
+  const m = /^(.*?)(?:\/|§)([\w-]+)$/.exec(k || ""), t = m && THEORY[m[1]];
+  if (!t) return { k: k, sec: null, ap: null };
+  if (/^\d+$/.test(m[2])){ const ap = t.secn && t.secn[m[2]]; return ap ? { k: m[1], sec: null, ap: ap } : { k: m[1], sec: +m[2], ap: null }; }
+  return { k: m[1], sec: null, ap: m[2] };
+}
+function theorySecH(body, sa){
+  if (!sa.ap) return sa.sec ? body.querySelector('h2[data-sec="' + sa.sec + '"]') : null;
+  /* «-pN» es la página N de un apartado largo; si el reparto en páginas cambió, vale el principio del apartado */
+  return body.querySelector('h2[data-ap="' + sa.ap + '"]') || body.querySelector('h2[data-ap="' + sa.ap.replace(/-p\d+$/, "") + '"]');
+}
+/* (22-12-2026) el índice del tema lleva a la dirección estable del apartado (#teoria/<tema>/<n>, la misma del «§n» y de
+   docs/41) y no a un ancla interna (#th-3), que no decía nada y, copiada, no volvía al mismo sitio. El salto no recarga
+   el tema: desplaza y deja la dirección en la barra, con su paso en el historial. */
+function theoryDirApartado(k, h, i){ return h && (h.dataset.ap || h.dataset.sec) ? "#teoria/" + k + "/" + (h.dataset.ap || h.dataset.sec) : "#th-" + i; }
+function theoryIrApartado(k, h, i){
+  if (!h) return;
+  h.scrollIntoView({ block: "start", behavior: typeof A11y !== "undefined" && A11y.motion ? A11y.motion() : "auto" });
+  const dir = theoryDirApartado(k, h, i);
+  if (location.hash !== dir){ try { history.pushState(null, "", dir); } catch (e){} }
+}
+function theoryMarcaSecs(html, slug){ const d = document.createElement("div"); d.innerHTML = html; [...d.children].filter(n => n.tagName === "H2").forEach((h, i) => { h.dataset.sec = i + 1; });
+  /* los nombres van en el orden de los <h2> del html; si una lengua no tiene los mismos apartados que el castellano, no se
+     ponen (se enlazaría un apartado con el nombre de otro) y ese tema sigue con los números */
+  const hs = d.querySelectorAll("h2"); if (Array.isArray(slug) && slug.length === hs.length) hs.forEach((h, i) => { h.dataset.ap = slug[i]; });
+  return d.innerHTML; }
 let theoryPendiente = null, theoryHecha = false;   // (02-11, P-040) tema pedido mientras llega el texto; ya hay un tema pintado
 function loadTheory(k){
   const _arg = k;
-  const _sa = theorySecArg(k); k = _sa.k; const _sec = _sa.sec;
+  const _sa = theorySecArg(k); k = _sa.k; const _sec = _sa.sec || _sa.ap;
   if (k !== theoryKey) theoryPart = 0;
   theoryKey = k;
   /* los filtros siguen al tema abierto (enlace profundo, buscador…): antes, con el tema 19 abierto,
@@ -376,7 +403,7 @@ function loadTheory(k){
     return;
   }
   theoryHecha = true;
-  const htmlSecs = theoryMarcaSecs(t.html);
+  const htmlSecs = theoryMarcaSecs(t.html, t.slug);
   if (porApartados){ body.innerHTML = head; theorySplitParts(body, htmlSecs, trocear); }
   else body.innerHTML = head + htmlSecs;
   if (typeof wireRelated === "function") wireRelated(body);
@@ -395,23 +422,24 @@ function loadTheory(k){
   if (porApartados){
     /* índice = selector de apartado (en «tema entero», salta al ancla como antes) */
     toc.innerHTML = '<div class="toc-title">فقرات الموضوع</div><ol>' +
-      hs.map((h, i) => '<li><a href="#th-' + i + '" data-thpart="' + i + '">' + h.textContent + '</a></li>').join("") + '</ol>';
+      hs.map((h, i) => '<li><a href="' + theoryDirApartado(k, h, i) + '" data-th="th-' + i + '" data-thpart="' + i + '">' + h.textContent + '</a></li>').join("") + '</ol>';
     toc.querySelectorAll("[data-thpart]").forEach(a => a.addEventListener("click", ev => {
-      if (theoryWhole) return;
       ev.preventDefault();
+      if (theoryWhole){ theoryIrApartado(k, hs[+a.dataset.thpart], +a.dataset.thpart); return; }
       theoryShowPart(body, +a.dataset.thpart, true);
       theoryApuntaApartado(body);
     }));
     theoryShowPart(body, theoryPart, false);
-    if (_sec){ const h = body.querySelector('h2[data-sec="' + _sec + '"]'), parts = [...body.querySelectorAll(".th-part")], pi = h ? parts.indexOf(h.closest(".th-part")) : -1;
+    if (_sec){ const h = theorySecH(body, _sa), parts = [...body.querySelectorAll(".th-part")], pi = h ? parts.indexOf(h.closest(".th-part")) : -1;
       if (pi >= 0){ theoryShowPart(body, pi, false); h.scrollIntoView({ block: "start" }); } }
   } else {
     toc.innerHTML = '<div class="toc-title">في هذا الموضوع</div><ol>' +
-      hs.map((h, i) => '<li><a href="#th-' + i + '">' + h.textContent + '</a></li>').join("") + '</ol>';
-    if (_sec){ const h = body.querySelector('h2[data-sec="' + _sec + '"]'); if (h) h.scrollIntoView({ block: "start" }); }
+      hs.map((h, i) => '<li><a href="' + theoryDirApartado(k, h, i) + '" data-th="th-' + i + '">' + h.textContent + '</a></li>').join("") + '</ol>';
+    toc.querySelectorAll("a[data-th]").forEach((a, i) => a.addEventListener("click", ev => { ev.preventDefault(); theoryIrApartado(k, hs[i], i); }));
+    if (_sec){ const h = theorySecH(body, _sa); if (h) h.scrollIntoView({ block: "start" }); }
   }
   if (window.Previos) window.Previos.enToc(toc, k);   // (01-11, sesión 110) «Antes de empezar: ¿qué recuerdas…?», primera línea del índice
-  body.querySelectorAll("h2[data-sec]").forEach(h => h.insertAdjacentHTML("beforeend", ' <a class="th-sec" href="#teoria/' + k + '/' + h.dataset.sec + '" title="رابط إلى هذه الفقرة" aria-label="§' + h.dataset.sec + ' · ' + "رابط إلى هذه الفقرة" + '">§' + h.dataset.sec + '</a>'));   // (02-11, la 116) sin opacity:.55 (2,2:1) y con el nombre accesible empezando por el «N» visible   // tras el índice: el «§» no entra en sus títulos
+  body.querySelectorAll("h2[data-sec]").forEach(h => h.insertAdjacentHTML("beforeend", ' <a class="th-sec" href="#teoria/' + k + '/' + (h.dataset.ap || h.dataset.sec) + '" title="رابط إلى هذه الفقرة" aria-label="§' + h.dataset.sec + ' · ' + "رابط إلى هذه الفقرة" + '">§' + h.dataset.sec + '</a>'));   // (02-11, la 116) sin opacity:.55 (2,2:1) y con el nombre accesible empezando por el «N» visible   // tras el índice: el «§» no entra en sus títulos
   // (02-11, la 116) la esquina vacía de las tablas de doble entrada es una celda, no un encabezado sin texto (axe empty-table-header)
   body.querySelectorAll("table").forEach(t => { t.tabIndex = 0; });   // (02-11, la 116) en el móvil las tablas anchas se desplazan: con foco, también con el teclado
   body.querySelectorAll("thead th:empty").forEach(th => { const td = document.createElement("td"); td.className = "th-esquina"; th.replaceWith(td); });

@@ -26,6 +26,8 @@
   var DEFAULT_SUBJECT = "fil";                 // materia por defecto al abrir la página
   /* (22-12-2026) sin recuerdo entre visitas: se borra el que dejaron las versiones anteriores */
   try { localStorage.removeItem("aula.ctxSubject"); } catch (e){}
+  try { localStorage.removeItem("aula.resume"); } catch (e){}   // (27-12-2026) lo que guardaba «Continuar donde lo dejaste», ya quitada
+  try { localStorage.removeItem("aula-clases"); } catch (e){}   // (27-12-2026) la última clase abierta, de la tira «Sigue por aquí», ya quitada
   function save(){}
 
   var ctx = { subject: DEFAULT_SUBJECT };

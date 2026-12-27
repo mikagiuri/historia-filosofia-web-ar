@@ -376,19 +376,6 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:24px 0 60px;colo
 .hubtile-l{font-size:.9rem;color:var(--muted)}
 .hubtile-s{font-size:.78rem;color:var(--muted)}   /* (02-11, la 116) sin opacity:.8, que la dejaba en 3,7:1 */
 
-/* ===== «Continuar donde lo dejaste» (Inicio) ===== */
-.resume{display:flex;align-items:center;gap:.8rem;margin:0 0 1.4rem;padding:.7rem .9rem;
-  background:var(--surface);border:1px solid var(--line);border-inline-start:3px solid var(--accent);border-radius:12px}
-.resume[hidden]{display:none}
-.resume-txt{display:flex;flex-direction:column;gap:.1rem;min-width:0}
-.resume-kick{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.resume-go{background:none;border:0;padding:0;font:600 1rem/1.25 var(--sans);color:var(--accent);cursor:pointer;
-  text-align:start;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.resume-go:hover{text-decoration:underline}
-.resume-x{margin-inline-start:auto;flex:none;background:none;border:0;color:var(--muted);font-size:1.1rem;line-height:1;
-  cursor:pointer;padding:.2rem .35rem;border-radius:8px}
-.resume-x:hover{background:var(--surface-2);color:var(--ink)}
-
 /* ===== Botón «Imprimir» (vistas de contenido) ===== */
 .print-row{display:flex;justify-content:flex-end;margin:.2rem 0 .8rem}
 .print-btn{cursor:pointer}
@@ -574,7 +561,7 @@ ol.itin-temas li.temas-exp li.temas-extra button{margin-inline-start:0;width:100
 /* ===== Impresión: deja solo el contenido de la vista activa ===== */
 @media print{
   /* cromo fijo y controles fuera */
-  .bar, .skiplink, #tabs, .navtoggle, #theme, #searchbtn, #searchoverlay, .resume,
+  .bar, .skiplink, #tabs, .navtoggle, #theme, #searchbtn, #searchoverlay,
   .toc, .print-row, #comentariolink, .lightbox, .gallb, .to-top { display:none !important; }
   /* dentro de la vista activa: intro genérica y filtros fuera (el título propio del
      contenido va dentro del cuerpo y sí se imprime) */

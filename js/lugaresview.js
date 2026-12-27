@@ -74,13 +74,15 @@ function lugGrupos(L){
 function lugEscuela(L, n){ return (L.grupos || []).findIndex(g => (g.paradas || []).includes(n)); }
 
 /* (15-11) la línea del tiempo (si las paradas traen «anio»): un número por parada, del color de su escuela, sobre un eje de
-   siglos antes de Cristo; los que caen cerca se apilan. Es un dibujo de apoyo: la lista ya dice lo mismo (aria-hidden) */
+   siglos (antes o después de Cristo); los que caen cerca se apilan. Es un dibujo de apoyo: la lista ya dice lo mismo (aria-hidden) */
 function lugLinea(L){
   const ps = L.paradas.map((s, i) => ({ n: i + 1, a: s.anio })).filter(x => typeof x.a === "number");
   // (15-11) una parada que con cierto grupo cuenta otro año (Samos: Meliso, hacia el 440) lleva otra marca, solo para ese grupo
   L.paradas.forEach((s, i) => Object.entries(s.anioGrupo || {}).forEach(([g, a]) => ps.push({ n: i + 1, a: a, g: +g })));
   if (!(L.grupos || []).length || ps.length < 2) return "";
-  const a0 = Math.floor(Math.min(...ps.map(x => x.a)) / 50) * 50, a1 = Math.ceil(Math.max(...ps.map(x => x.a)) / 50) * 50;
+  // (23-12) los mapas de época van después de Cristo y abarcan más siglos: las marcas del eje, cada 50, 100 o 200 años, para que no se pisen
+  const as = ps.map(x => x.a), tramo = Math.max(...as) - Math.min(...as), paso = tramo > 600 ? 200 : tramo > 250 ? 100 : 50;
+  const a0 = Math.floor(Math.min(...as) / paso) * paso, a1 = Math.ceil(Math.max(...as) / paso) * paso;
   const W = 400, x = a => 32 + (a - a0) / (a1 - a0 || 1) * (W - 64), filas = [];
   for (const q of ps.slice().sort((u, v) => u.a - v.a)){
     let f = filas.findIndex(ult => x(q.a) - ult >= 19); if (f < 0){ f = filas.length; filas.push(-1e9); }
@@ -88,7 +90,7 @@ function lugLinea(L){
   }
   const H = 16 + filas.length * 19 + 20, eje = H - 20;
   let sv = '<svg class="lg-linea" viewBox="0 0 ' + W + ' ' + H + '" aria-hidden="true" focusable="false"><path class="lg-eje" d="M16 ' + eje + 'H' + (W - 16) + '"/>';
-  for (let a = a0; a <= a1; a += 50) sv += '<path class="lg-eje" d="M' + x(a).toFixed(1) + ' ' + (eje - 3) + 'v6"/><text class="lg-tl-a" x="' + x(a).toFixed(1) + '" y="' + (eje + 16) + '" text-anchor="middle">' + LUG_T.ac.replace("{n}", -a) + '</text>';
+  for (let a = a0; a <= a1; a += paso) sv += '<path class="lg-eje" d="M' + x(a).toFixed(1) + ' ' + (eje - 3) + 'v6"/><text class="lg-tl-a" x="' + x(a).toFixed(1) + '" y="' + (eje + 16) + '" text-anchor="middle">' + (a < 0 ? LUG_T.ac.replace("{n}", -a) : a) + '</text>';
   for (const q of ps){
     const cy = eje - 12 - q.f * 19, k = lugEscuela(L, q.n);
     sv += '<g class="lg-tl-p' + (k >= 0 ? " lg-con-s lg-s" + k : "") + '" data-n="' + q.n + '"' + (q.g != null ? ' data-g="' + q.g + '" visibility="hidden"' : '') + ' transform="translate(' + x(q.a).toFixed(1) + ' ' + cy + ')"><path class="lg-tl-v" d="M0 8V' + (eje - cy) + '"/><circle class="lg-c" r="8.5"/><text class="lg-num" y="3.4" text-anchor="middle">' + q.n + '</text></g>';
