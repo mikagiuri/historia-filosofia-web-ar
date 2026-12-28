@@ -577,9 +577,6 @@ ol.itin-temas li.temas-exp li.temas-extra button{margin-inline-start:0;width:100
   a[href]{ color:#000 !important; text-decoration:none; }
 }
 
-/* Anexos dados en clase: mini-etiqueta «En clase» */
-.theory-head .en-clase{display:inline-block;margin-inline-start:.5rem;font-size:.6875rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--on-accent,#fff);background:var(--accent);border-radius:999px;padding:3px 10px;vertical-align:middle}
-.temas-anexo{display:inline-block;margin-inline-start:.4rem;font-size:.625rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 7px}
 /* (12-10, rediseño Lote 3 · H0) insignia «Lectura PAU» en los temas de HF con lectura de la prueba */
 .temas-pau{display:inline-block;margin-inline-start:.4rem;font-size:.625rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#7a5c12;background:#ffe9a8;border:1px solid #e5c35c;border-radius:999px;padding:1px 8px}
 
@@ -3952,7 +3949,6 @@ figure.mq .mq-ir{font-size:.85rem;font-weight:600;color:var(--accent);white-spac
 #biografias .bio-cit-o{color:var(--muted);font-style:italic;font-size:.9rem}
 #biografias .bio-cit-dest{border-inline-start-width:6px;background:linear-gradient(0deg,var(--surface),var(--surface-2))}
 #biografias .bio-cit-dest .bio-cit-q{font-size:1.3rem;font-style:normal;font-weight:500}
-#biografias .bio-cit-badge{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--on-accent,#fff);background:var(--accent);border-radius:999px;padding:3px 10px}
 /* (01-10) «Su vida en fechas» (iluVida en biografiasview.js): una línea vertical hacia abajo, con el color de la época */
 #biografias .vida-linea{list-style:none;margin:6px 0 0;padding:0 0 0 22px;position:relative}
 #biografias .vida-linea::before{content:"";position:absolute;inset-inline-start:6px;top:8px;bottom:8px;width:2px;background:var(--e);border-radius:1px}

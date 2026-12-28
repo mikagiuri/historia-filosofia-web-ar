@@ -1,15 +1,16 @@
 "use strict";
 /* ===== Registro de uso por grupo (P-062, Lote R del plan del agente 47; decisiones del 18-10 en docs/36) =====
    Solo en las webs publicadas de Bachillerato (fil, hf): build_subject.js inyecta window.USO_CONFIG
-   ({ url, grupos, version }) desde tools/uso_config.json. Sin USO_CONFIG o con url vacía, este módulo no hace
+   ({ url, version }) desde tools/uso_config.json. (28-12, orden del profesor: ninguna mención al curso en las webs
+   públicas) Los grupos ya no van en las webs: sin CFG.grupos no se pregunta ni se envía el grupo, y el uso se cuenta igual. Sin USO_CONFIG o con url vacía, este módulo no hace
    NADA: ni muestra la línea de la ficha ni envía datos (así quedan la web maestra, la ESO y las webs mientras el
    profesor no lo active).
    Opt-out (docs/36, cambio del 22-10): registra por defecto de forma anónima, con el botón «Dejar de compartir»
    y el enlace «Qué registra esta web» siempre a la vista; el alumno que guarde «off» no se registra en ese
    navegador. Antes (18-10) era opt-in. En todo lo demás sigue igual de restrictivo: sin identificador de visita
    ni de persona, sin aparato, sin cookies, sin IP (Apps
-   Script no la ve), sin texto escrito por el alumno; día y franja (mañana, tarde, noche) en vez de hora; grupo
-   opcional. Cada lote lleva los campos comunes una vez y una lista de eventos con claves de la web y números.
+   Script no la ve), sin texto escrito por el alumno; día y franja (mañana, tarde, noche) en vez de hora; el
+   grupo, solo si la configuración trae grupos. Cada lote lleva los campos comunes una vez y una lista de eventos con claves de la web y números.
    Eventos: vista (sección y pieza, del hash), caja_tema (bloque y destino del enlace pulsado), ampliar,
    pestana (del menú), conmutador, cuestionario (aciertos, total, números de las preguntas falladas), tarjetas
    (marcadas como sabidas en la baraja) y reto (puntos). Lo llaman quiz.js, flashcards.js y retosview.js con
@@ -34,6 +35,9 @@
   function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   /* solo claves de la web: letras, números, guiones, barras y puntos (nunca texto libre) */
   function clave(s){ s = String(s == null ? "" : s); try { s = decodeURIComponent(s); } catch (e){} return /^[\w.\/-]{1,80}$/.test(s) ? s : ""; }
+  /* grupos de esta web: ninguno en las publicadas; un grupo guardado antes en el navegador deja de enviarse */
+  function gruposDe(w){ return (CFG && CFG.grupos && CFG.grupos[w]) || []; }
+  function grupoDe(s){ return gruposDe(web()).indexOf(s.grupo) >= 0 ? s.grupo : ""; }
   function web(){ var S = typeof SUBJECTS !== "undefined" ? Object.keys(SUBJECTS) : []; return S.length === 1 ? S[0] : ""; }
   function franja(){ var h = new Date().getHours(); return h >= 6 && h < 14 ? "m" : h >= 14 && h < 21 ? "t" : "n"; }
   function hoy(){ var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
@@ -51,7 +55,7 @@
     var pend = leer(COLA, []).concat(cola); cola = [];
     if (!pend.length) return;
     var s = estado(), lote = pend.slice(0, MAX_LOTE), resto = pend.slice(MAX_LOTE);
-    var cuerpo = JSON.stringify({ v: 1, web: web(), lengua: (document.documentElement.lang || "es").slice(0, 2), grupo: s.grupo || "",
+    var cuerpo = JSON.stringify({ v: 1, web: web(), lengua: (document.documentElement.lang || "es").slice(0, 2), grupo: grupoDe(s),
       fecha: hoy(), franja: franja(), version: clave(CFG.version), sim: esPrueba() ? 1 : undefined, ev: lote });
     var ok = false;
     try { ok = navigator.sendBeacon && navigator.sendBeacon(CFG.url, new Blob([cuerpo], { type: "text/plain;charset=utf-8" })); } catch (e){ ok = false; }
@@ -84,17 +88,17 @@
     var w = web(), sec = w && document.getElementById(w); if (!sec) return;
     var p = sec.querySelector(":scope > .uso-linea");
     if (!p){ p = document.createElement("p"); p.className = "uso-linea"; sec.appendChild(p); }
-    var s = estado(), grupos = (CFG.grupos && CFG.grupos[w]) || [];
+    var s = estado(), grupos = gruposDe(w);
     var aviso = ' · <a href="#fuentes" class="uso-aviso-a">' + esc(TXT.queRegistra) + '</a>';
     if (!s.on){ p.innerHTML = '<span class="uso-l">' + esc(TXT.datos) + '</span> <button type="button" class="fbtn" data-uso="on">' + esc(TXT.compartir) + '</button>' + aviso; return; }
-    p.innerHTML = esc(TXT.compartes) + ' <span class="uso-l">' + esc(TXT.grupo) + '</span> ' +
-      grupos.concat([""]).map(function(g){ return '<button type="button" class="fbtn" data-uso-grupo="' + esc(g) + '" aria-pressed="' + (s.grupo === g) + '">' + esc(g || TXT.noDecir) + '</button>'; }).join(" ") +
+    p.innerHTML = esc(TXT.compartes) + (!grupos.length ? "" : ' <span class="uso-l">' + esc(TXT.grupo) + '</span> ' +
+      grupos.concat([""]).map(function(g){ return '<button type="button" class="fbtn" data-uso-grupo="' + esc(g) + '" aria-pressed="' + (s.grupo === g) + '">' + esc(g || TXT.noDecir) + '</button>'; }).join(" ")) +
       ' <button type="button" class="fbtn" data-uso="off">' + esc(TXT.dejar) + '</button>' + aviso;
   }
   document.addEventListener("click", function(e){
     if (!ACTIVO) return;
     var b = e.target.closest && e.target.closest("[data-uso], [data-uso-grupo]"); if (!b) return;
-    var s = estado(), w = web(), grupos = (CFG.grupos && CFG.grupos[w]) || [];
+    var s = estado(), grupos = gruposDe(web());
     if (b.dataset.uso === "on") s = { on: true, grupo: "" };
     else if (b.dataset.uso === "off"){ s = { on: false, grupo: "" }; cola = []; guardar(COLA, []); }
     else if (b.hasAttribute("data-uso-grupo")){ var g = b.getAttribute("data-uso-grupo"); s.grupo = grupos.indexOf(g) >= 0 ? g : ""; }

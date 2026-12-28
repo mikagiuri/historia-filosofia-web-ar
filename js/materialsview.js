@@ -1,14 +1,13 @@
 "use strict";
 /* ===== Vista de materiales ===== depende de: materials.js =====
-   Filtro por materia (solo en la web completa) y por BLOQUE (rutinas y gestión / trimestre), para
+   Filtro por materia (solo en la web completa) y por BLOQUE, para
    que la lista no sea una tira de 35 chips: cada material lleva en `tema` «Sesión N» (o «Gestión de
-   aula», «Dilemas», «Huella ecológica»), y de ahí sale su grupo. El grupo por defecto es el
-   trimestre en curso. Los «cuentos para pensar» (ipc-lec-*) tienen sección propia (cuentosview.js). */
+   aula», «Dilemas», «Huella ecológica»), y de ahí sale su grupo. Los «cuentos para pensar» (ipc-lec-*) tienen sección propia (cuentosview.js). */
 
 function matIsCuento(k){ return /^ipc-lec-/.test(k) && !/soluciones/.test(k); }
 
 const MATERIAL_SUBJECTS = { fil: "الفلسفة 1", hf: "تاريخ الفلسفة", ipc: "التفكير النقدي" };
-const MAT_GROUPS = { rutinas: "الروتين والتدبير", t1: "الفصل الأول (S1-S22)", t2: "الفصل الثاني (S23-S48)", t3: "الفصل الثالث (S49-S68)", otros: "أخرى" };
+const MAT_GROUPS = { rutinas: "الروتين والتدبير", t1: "1", t2: "2", t3: "3", otros: "أخرى" };
 
 /* número de sesión (primero del rango) y grupo de un material */
 function matSession(t){ const m = /Sesi[oó]n\s+(\d+)/i.exec(t.tema || ""); return m ? +m[1] : null; }
@@ -22,7 +21,6 @@ function matGroup(t){
   if (s == null) return "otros";
   return s <= 22 ? "t1" : s <= 48 ? "t2" : "t3";
 }
-/* trimestre en curso: sep-dic → 1.º, ene-mar → 2.º, abr-ago → 3.º */
 function matCurrentGroup(){ const m = new Date().getMonth() + 1; return m >= 9 ? "t1" : m <= 3 ? "t2" : "t3"; }
 function matLabel(k, t){ const s = matSession(t); const r = /Sesi[oó]n\s+([\d-]+)/i.exec(t.tema || ""); return (r ? "S" + r[1] + " · " : "") + t.title; }
 

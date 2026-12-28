@@ -387,7 +387,7 @@ function loadTheory(k){
   const t = THEORY[k], body = document.getElementById("theorybody");
   const relHtml = (typeof relatedStripHtml === "function") ? relatedStripHtml(k, "teoria") : "";
   const porApartados = theoryPorApartados(t), trocear = !THEORY_POR_APARTADOS.includes(t.subject);
-  const head = '<div class="theory-head"><span class="kick" style="color:var(--' + t.subject + ')">' + t.tema + '</span><h1>' + t.title + '</h1>' + (t.clase ? '<span class="en-clase">في القسم</span>' : '')   /* solo las exploraciones que el profesor ya ha trabajado en clase (campo clase:true en theory.js) */ + '</div>' + relHtml;
+  const head = '<div class="theory-head"><span class="kick" style="color:var(--' + t.subject + ')">' + t.tema + '</span><h1>' + t.title + '</h1>' + '</div>' + relHtml;
   /* (02-11, P-040) en las webs del alumnado el html de los temas llega bajo demanda (js/carga_diferida.js): mientras
      tanto se pintan ya los filtros y el título del tema, en su sitio, y al llegar el texto se abre el último tema pedido */
   if (typeof textosListos === "function" && !textosListos("theory", k)){

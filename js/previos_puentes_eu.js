@@ -964,7 +964,7 @@ window.PREVIOS_TR["eu"] = {
    "Etorkizuna jadanik orainaldia bezain errealki existitzen dela",
    "Identitate pertsonala zati denborazkoetara murrizten dela"
   ],
-  "fb": "1. Batxilergoan aurreratu zen Heideggerrek defendatzen duela gizakia bere historiatik eta bere heriotzara begira ulertzen dela; horregatik denborazkotasuna eta mugatasuna ez dira gehitutako xehetasunak.",
+  "fb": "1. Batxilergoko teoriak dio Heideggerrek defendatzen duela gizakia bere historiatik eta bere heriotzara begira ulertzen dela; horregatik denborazkotasuna eta mugatasuna ez dira gehitutako xehetasunak.",
   "pistas": [
    "Ez da fisikak denbora nola neurtzen duenaz ari.",
    "Giza existentziaren historiara eta mugatasunera jotzen du."
@@ -978,7 +978,7 @@ window.PREVIOS_TR["eu"] = {
    "Iragana eta orainaldia existitzen dira; etorkizuna oraindik ez",
    "Aurretik eta ondorengo harreman finkoak soilik daude"
   ],
-  "fb": "1. Batxilergoan aurkeztutako unibertso-bloke gorakorrak dio iragana eta orainaldia existitzen direla, etorkizuna, berriz, oraindik ez dela existitzen.",
+  "fb": "Unibertso-bloke gorakorrak dio iragana eta orainaldia existitzen direla, etorkizuna, berriz, oraindik ez dela existitzen.",
   "pistas": [
    "Ez da dena orainaldira murrizten duen jarrera.",
    "Presentismoaren eta eternalismoaren arteko tarteko aukera da."
@@ -1181,7 +1181,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-metafisica|hf-preso#p1": {
-  "q": "1. Batxilergoan ikusitakoaren arabera, Parmenidesek zentzumenek diotenaren eta arrazoiak dioenaren artean aukeratu beharko balu, zer egingo luke?",
+  "q": "1. Batxilergoko teoriaren arabera, Parmenidesek zentzumenek diotenaren eta arrazoiak dioenaren artean aukeratu beharko balu, zer egingo luke?",
   "o": [
    "Zentzumenei lehentasuna ematea eta arrazoia zuzentzea.",
    "Arrazoiari lehentasuna ematea eta sentigarria itxuratzat hartzea.",
@@ -1195,7 +1195,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-metafisica|hf-preso#p2": {
-  "q": "Zer galdera partekatzen dute Parmenidesek eta Platonek, 1. Batxilergoan ikusitakoaren arabera?",
+  "q": "Zer galdera partekatzen dute Parmenidesek eta Platonek, 1. Batxilergoko teoriaren arabera?",
   "o": [
    "Zentzumenek erakusten dutena benetako errealitatea den ala itxura soila den.",
    "Unibertso osoa beste zibilizazio batek sortutako simulazio bat izan ote daitekeen.",
@@ -2105,7 +2105,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t1|hf-historicidad#p1": {
-  "q": "Elkarrizketa batean norbaitek planteatzen du: «Zerk egiten du bizitza merezi izatea?». Pertsona batek dio datuekin ebazten dela eta beste batek lehentasun pertsonal hutsa dela. 1. Batxilergoan ikusitakoaren arabera, nola tratatu behar da?",
+  "q": "Elkarrizketa batean norbaitek planteatzen du: «Zerk egiten du bizitza merezi izatea?». Pertsona batek dio datuekin ebazten dela eta beste batek lehentasun pertsonal hutsa dela. 1. Batxilergoko teoriaren arabera, nola tratatu behar da?",
   "o": [
    "Galdera filosofiko gisa, oinarriei buruzko argudioekin eztabaidatuz",
    "Galdera zientifiko gisa, neurtuz eta behatuz erantzuna aurkitzeko",
@@ -2119,7 +2119,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t1|hf-historicidad#p2": {
-  "q": "1. Batxilergoan filosofia jarrera gisa eta jakintza gisa aurkeztu zen. Zer ezaugarritzen du jakintza hori?",
+  "q": "1. Batxilergoko teorian, filosofia jarrera gisa eta jakintza gisa aurkezten da. Zerk ezaugarritzen du jakintza hori?",
   "o": [
    "Galdera handiei buruzko hausnarketak eta arazoak biltzea, historikoki landuak",
    "Datu solteak pilatzea, elkarren artean lotu beharrik gabe",
@@ -2245,7 +2245,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t1|hf-mito#p1": {
-  "q": "Miletoko merkatari bat egiptoarrekin, lidiarrekin eta eszitekin harremanetan dago, eta ohartzen da bakoitzak munduaren jatorria bere erara kontatzen duela. 1. Batxilergoan ikasitakoaren arabera, zerk eragin zezakeen esperientzia hori?",
+  "q": "Miletoko merkatari bat egiptoarrekin, lidiarrekin eta eszitekin harremanetan dago, eta ohartzen da bakoitzak munduaren jatorria bere erara kontatzen duela. 1. Batxilergoko teoriaren arabera, zerk eragin zezakeen esperientzia hori?",
   "o": [
    "Beste azalpen desberdinak ikusita, bere kontakizuna posible zen bakarra ote zen zalantzan jartzera eraman zuen.",
    "Atzerriko mitoak aldatu gabe kopiatzera eta greziar kontakizuna erabat baztertzera eraman zuen.",
@@ -2259,7 +2259,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t1|hf-mito#p2": {
-  "q": "Atenas demokratikoan, isegoria batzarrean hitza hartzeko eskubidea zen. Zer harreman du ohitura horrek filosofiaren jaiotzarekin, 1. Batxilergoan ikusitakoaren arabera?",
+  "q": "Atenas demokratikoan, isegoria batzarrean hitza hartzeko eskubidea zen. Zer harreman du ohitura horrek filosofiaren jaiotzarekin, 1. Batxilergoko teoriaren arabera?",
   "o": [
    "Berdinen aurrean arrazoiak ematera ohitu zuen, eta horrek filosofiaren jaiotza erraztu zuen.",
    "Poetei gorde zien jarduera filosofikoa, mito tradizionalak transmititzeaz arduratzen baitziren.",
@@ -2329,7 +2329,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t1|hf-preso#p1": {
-  "q": "1. Batxilergoan ikasitakoaren arabera, zer bilatzen zuen Tales Miletokoak *arkhe*az galdetzean?",
+  "q": "1. Batxilergoko teoriaren arabera, zer bilatzen zuen Tales Miletokoak *arkhe*az galdetzean?",
   "o": [
    "Jainkoengana jo gabe, dena beregandik datorren printzipio edo elementu komun bat",
    "Bere hiriko errituei zentzua ematen zien narrazio sakratua",
@@ -2343,7 +2343,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t1|hf-preso#p2": {
-  "q": "Pertsona batek ikusten du eguzkiaren irteera, mareak eta urtaroak erregulartasunez errepikatzen direla eta ez dirudiela inongo jainkozko borondateren mende daudenik. Nola azalduko luke erregulartasun hori 1. Batxilergoan ikasitakoaren arabera?",
+  "q": "Pertsona batek ikusten du eguzkiaren irteera, mareak eta urtaroak erregulartasunez errepikatzen direla eta ez dirudiela inongo jainkozko borondateren mende daudenik. Nola azalduko luke erregulartasun hori 1. Batxilergoko teoriaren arabera?",
   "o": [
    "Kausa naturalen eta lege erregularren bidez",
    "Giza emozioak dituzten jainkoei buruzko kontakizun tradizionalen bidez",
@@ -3169,21 +3169,21 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t2|hf-analitica#p1": {
-  "q": "Errusieraz eta gaztelaniaz hitz egiten duen pertsona batek ohartzen da errusieraz azkarrago bereizten dituela urdin argi bat eta ilun bat. Zein da 1. gaiko ideia, esperientzia hori hoberen azaltzen duena?",
+  "q": "Errusieraz eta gaztelaniaz hitz egiten duen pertsona bat ohartzen da errusieraz azkarrago bereizten dituela urdin argi bat eta ilun bat. 1. Batxilergoko teoriako zein ideiak azaltzen du hobekien esperientzia hori?",
   "o": [
    "Hizkuntzak arreta bideratzen du eta zenbait ñabardura bereizten laguntzen du",
    "Pertzepzioak sentsazioak objektu osoetan antolatzen ditu",
    "Artikulazio bikoitzak ahalbidetzen du hitz infinituak sortzea fonema gutxirekin",
    "Pentsamendu abstraktua eragiketa formalen etapan bakarrik agertzen da"
   ],
-  "fb": "1. gaiko teoriak Sapir-Whorfen bertsio moderatua aurkezten du: hizkuntzak ez du pentsamendua ixten, baina arreta bideratzen du; horregatik errusieradunek tonu horiek zertxobait azkarrago bereizten dituzte.",
+  "fb": "1. Batxilergoko teoriak Sapir-Whorfen bertsio moderatua aurkezten du: hizkuntzak ez du pentsamendua ixten, baina arreta bideratzen du; horregatik errusieradunek tonu horiek zertxobait azkarrago bereizten dituzte.",
   "pistas": [
-   "Gogoratu zer dioen 1. gaiko teoriak urdinerako oinarrizko bi hitz dituzten hizkuntzei buruz.",
+   "Gogoratu zer dioen 1. Batxilergoko teoriak urdinerako oinarrizko bi hitz dituzten hizkuntzei buruz.",
    "Ez da garapen-etapen kontua, ezta fonemen kontua ere: hizkuntzak pertzepzioan duen eragina da."
   ]
  },
  "fil-t2|hf-analitica#p2": {
-  "q": "Haur batek hitzak konbinatzen ditu lehenago entzun ez duen plan bat kontatzeko: Martera joateko ontzi bat eraiki nahi du. Zein dira bere esaldian agertzen diren giza hizkuntzaren bi ezaugarriak, 1. gaian aipatuak?",
+  "q": "Haur batek hitzak konbinatzen ditu lehenago entzun ez duen plan bat kontatzeko: Martera joateko ontzi bat eraiki nahi du. 1. Batxilergoko teoriaren arabera, giza hizkuntzaren zein bi ezaugarri agertzen dira haren esaldian?",
   "o": [
    "Produktibitatea eta lekualdatzea",
    "Sentsazioa eta pertzepzioa",
@@ -3225,7 +3225,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t2|hf-etica-deber#p1": {
-  "q": "1. Batxilergoan ikusitakoaren arabera, zer ezaugarri du duintasuna duenak prezioa duenaren aldean?",
+  "q": "1. Batxilergoko teoriaren arabera, zer ezaugarri du duintasuna duenak prezioa duenaren aldean?",
   "o": [
    "Prezioa duena zerbait baliokideagatik ordez daiteke; duintasuna duenak ez du baliokiderik onartzen",
    "Prezioa duena objektu materialei dagokie; duintasuna duena izaki bizidunei dagokie",
@@ -3281,7 +3281,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t2|hf-existencialismo#p1": {
-  "q": "Pertsona batek dio ez garela forma finko batekin jaiotzen, baizik eta bakoitzak berea ematen diola bere erabakien bidez. 1. Batxilergoan ikasitako tradizioen artetik, zeinek jaso zuen lehenago ideia hori?",
+  "q": "Pertsona batek dio ez garela forma finko batekin jaiotzen, baizik eta bakoitzak berea ematen diola bere erabakien bidez. 1. Batxilergoko teoriaren arabera, zein tradiziok jaso zuen lehenago ideia hori?",
   "o": [
    "Ekialdeko tradizioa, arima igarokorraren ideiagatik",
    "Tradizio humanista, bere burua egitearen ideiagatik",
@@ -3295,7 +3295,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t2|hf-existencialismo#p2": {
-  "q": "1. Batxilergoan Agustinen «engainatzen banaiz, existitzen naiz» esaldia irakurtzean, ikasle batek autoerreferentziarekin lotzen du. Zer erakusten du esaldi horrek?",
+  "q": "Agustinen «engainatzen banaiz, existitzen naiz» esaldia irakurtzean, ikasle batek autoerreferentziarekin lotzen du. Zer erakusten du esaldi horrek?",
   "o": [
    "Egia norbere adimenetik kanpo bakarrik aurkitzen dela",
    "Oker egoteko existitu behar dela, eta niak bere burua atzematen duela",
@@ -3477,21 +3477,21 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t2|hf-racionalismo#p1": {
-  "q": "Norbaitek, nota garrantzitsu baten zain dagoela, urduri dagoela ohartzen da eta bere buruari galdetzen dio zergatik eragiten dion hainbeste. 1. Batxilergoan ikasitako gaitasunen artetik, zein ari da praktikan jartzen?",
+  "q": "Norbaitek, nota garrantzitsu baten zain dagoela, urduri dagoela ohartzen da eta bere buruari galdetzen dio zergatik eragiten dion hainbeste. 1. Batxilergoko teoriaren arabera, zer gaitasun ari da praktikan jartzen?",
   "o": [
    "Introspekzioa, norberaren sentimenduak aztertzean",
    "Hizkuntza sinbolikoa, sentitzen duena izendatzean",
    "Sentsazioa, barne-estimulu bat jasotzean",
    "Pertzepzioa, bere emozioak figura gisa antolatzean"
   ],
-  "fb": "Bere baitara itzultzen ari da bere sentimenduak aztertzeko, eta horixe da, hain zuzen, 1. Batxilergoan introspekzioa edo barne-begirada deitu zena.",
+  "fb": "Bere baitara itzultzen ari da bere sentimenduak aztertzeko, eta horixe da, hain zuzen, 1. Batxilergoko teoriak introspekzioa edo barne-begirada deitzen diona.",
   "pistas": [
    "Ez da nahikoa emozio bat nabaritzea: barrura begiratu eta berrikusi behar da.",
    "Gakoa norberaren sentimenduak aztertzea da, ez izendatzea edo antolatzea."
   ]
  },
  "fil-t2|hf-racionalismo#p2": {
-  "q": "Norbaitek hautematen duen guztiaz zalantza egiten du, baina konturatzen da, zalantzan ari bada, pentsatzen ari dela, eta horregatik existitzen dela. Zer ideia ari da aplikatzen 1. Batxilergoan ikasitakoen artetik?",
+  "q": "Norbaitek hautematen duen guztiaz zalantza egiten du, baina konturatzen da, zalantzan ari bada, pentsatzen ari dela, eta horregatik existitzen dela. Zer ideia ari da aplikatzen 1. Batxilergoko teoriatik?",
   "o": [
    "Descartesen «pentsatzen dut, beraz banaiz»",
    "Chomskyren gramatika unibertsala",
@@ -4457,7 +4457,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t3|hf-analitica#p1": {
-  "q": "Pertsona batek leihotik begiratu eta dio: «Euria ari du». Kalean benetan euria ari badu, nola kalifikatu behar da haren enuntziatua 1. Batxilergoan ikasitako egiaren nozioaren arabera?",
+  "q": "Pertsona batek leihotik begiratu eta dio: «Euria ari du». Kalean benetan euria ari badu, nola kalifikatu behar da haren enuntziatua 1. Batxilergoko teoriako egiaren nozioaren arabera?",
   "o": [
    "Egiazkoa da, pertsonak ziurtasunez eta zalantzarik gabe baieztatzen duelako.",
    "Egiazkoa da, esaten duena errealitatearekin bat datorrelako.",
@@ -4541,7 +4541,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t3|hf-ilustracion#p1": {
-  "q": "Mutil batek sare sozialetan harro dio ez dela «komunikabide ofizialez» fidatzen, eta txerto bat arriskutsua dela dioen bideo bat partekatzen du. Frogak eskatzen dizkiotenean, «ikusten ez duena lo dago» erantzuten du. 1. Batxilergoan ikasitakoaren arabera, nola deitzen da jarrera hori?",
+  "q": "Mutil batek sare sozialetan harro dio ez dela «komunikabide ofizialez» fidatzen, eta txerto bat arriskutsua dela dioen bideo bat partekatzen du. Frogak eskatzen dizkiotenean, «ikusten ez duena lo dago» erantzuten du. 1. Batxilergoko teoriaren arabera, nola deitzen da jarrera hori?",
   "o": [
    "Sapere aude indibidualista",
    "Arrazoiaren erabilera publikoa",
@@ -4597,7 +4597,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t3|hf-mito#p1": {
-  "q": "Pertsona batek natura aurreikusi ezin den kaosa dela eta ez duela merezi printzipio komun bat bilatzea sostengatzen du. 1. Batxilergoan ikusitako zein ideia presokratikok kontraesaten du jarrera hori?",
+  "q": "Pertsona batek natura aurreikusi ezin den kaosa dela eta ez duela merezi printzipio komun bat bilatzea sostengatzen du. 1. Batxilergoko teoriaren arabera, zein ideia presokratikok kontraesaten du jarrera hori?",
   "o": [
    "Phýsis-a kósmos ordenatu eta arrazional bat dela",
    "Phýsis-a loturarik gabeko jainko-apeten multzoa dela",
@@ -4611,7 +4611,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t3|hf-mito#p2": {
-  "q": "Kultura-jardunaldi batean mahai-inguru bat dago fisikari batekin eta filosofo batekin. 1. Batxilergoan ikusitako zein baieztapenek ahalbidetzen du haiek jakintza desberdin baina jatorri komun bateko gisa aurkeztea?",
+  "q": "Kultura-jardunaldi batean mahai-inguru bat dago fisikari batekin eta filosofo batekin. 1. Batxilergoko teoriako zein baieztapenek ahalbidetzen du haiek jakintza desberdin baina jatorri komun bateko gisa aurkeztea?",
   "o": [
    "Elkarrekin jaio ziren, baina gaur egun modu desberdinetan galdetzen dute",
    "Metodo zehatz berak erabiltzen dituzte eta helburu berak lortu nahi dituzte",
@@ -4681,7 +4681,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t3|hf-posmodernidad#p1": {
-  "q": "Sare sozialetako erabiltzaile batek txerto bat deskreditatzen du, hura garatu zuen laborategiak irabaziak lortzen dituelako. 1. Batxilergoan ikasitakoaren arabera, zer errore egiten du «txertoa eraginkorra da» baieztapena horrela epaitzean?",
+  "q": "Sare sozialetako erabiltzaile batek txerto bat deskreditatzen du, hura garatu zuen laborategiak irabaziak lortzen dituelako. 1. Batxilergoko teoriaren arabera, zer errore egiten du «txertoa eraginkorra da» baieztapena horrela epaitzean?",
   "o": [
    "Falazia genetiko bat egiten du.",
    "Autoritate-irizpidea gaizki aplikatzen du.",
@@ -4695,7 +4695,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t3|hf-posmodernidad#p2": {
-  "q": "Elkarrizketa batean diruaren balioa dinosauroen desagerpenarekin parekatzen da: biak berdin errealak lirateke. 1. Batxilergoan jasotako Searleren bereizketaren arabera, zer argitu beharko litzateke?",
+  "q": "Elkarrizketa batean diruaren balioa dinosauroen desagerpenarekin parekatzen da: biak berdin errealak lirateke. 1. Batxilergoko teoriak jasotzen duen Searleren bereizketaren arabera, zer argitu beharko litzateke?",
   "o": [
    "Diruaren balioa eta desagerpena egitate gordinak dira, biak egiazta daitezkeelako.",
    "Diruaren balioa egitate instituzionala da; desagerpena, egitate gordina.",
@@ -4765,7 +4765,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t3|hf-sospecha#p1": {
-  "q": "Mutil bat harro dago bere kabuz pentsatzeaz, eta ez du bere ideiak kontrastatu beharrik sentitzen; gainera, gustatzen ez zaionari ezinezko frogak eskatzen dizkio, baina gustatzen zaiona frogarik gabe onartzen du. Kanten 1. Batxilergoan ikusitako maximen arabera, zer falta zaio?",
+  "q": "Mutil bat harro dago bere kabuz pentsatzeaz, eta ez du bere ideiak kontrastatu beharrik sentitzen; gainera, gustatzen ez zaionari ezinezko frogak eskatzen dizkio, baina gustatzen zaiona frogarik gabe onartzen du. 1. Batxilergoko teoriak jasotzen dituen Kanten maximen arabera, zer falta zaio?",
   "o": [
    "Gehiengoak berekin eraman dezan uztea, bakarrik ez geratzeko.",
    "Erakunde guztiez salbuespenik gabe mesfidatzea.",
@@ -4786,7 +4786,7 @@ window.PREVIOS_TR["eu"] = {
    "Bai, susmoa komunikabideen eta erakunde ofizialen kontra bideratzen bada.",
    "Ez, kritikoki pentsatzea gaian autoritate gehien duenaz beti fidatzea delako."
   ],
-  "fb": "1. Batxilergoan ikusi zenuen autonomia ez dela inorekin ez fidatzea: kontrastatu egin behar da eta norbere judizioa zuzentzeko prest egon behar da. Konspirazioaren auto-zigiluak kontrakoa egiten du.",
+  "fb": "1. Batxilergoko teoriak dio autonomia ez dela inorekin ez fidatzea: kontrastatu egin behar da eta norbere judizioa zuzentzeko prest egon behar da. Konspirazioaren auto-zigiluak kontrakoa egiten du.",
   "pistas": [
    "Gogoratu audioa, «ez da albisteetan agertuko, estaltzen baitute» esanez amaitzen zena.",
    "Galde iezaiozu zeure buruari susmo hori froga batekin zuzendu ote litekeen."
@@ -5549,7 +5549,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t4|hf-analitica#p1": {
-  "q": "Ikasle batek hizkuntza naturalean esaldi bat idazten du, eta beste batek bi modu desberdinetan interpretatzen du. Zer irtenbide ematen du 1. Batxilergoan ikasitakoak arazo hori saihesteko?",
+  "q": "Ikasle batek hizkuntza naturalean esaldi bat idazten du, eta beste batek bi modu desberdinetan interpretatzen du. Zer irtenbide ematen du 1. Batxilergoko teoriak arazo hori saihesteko?",
   "o": [
    "Klaseko kasu guztiak berrikustea, ondorioa beharrezkoa izan dadin",
    "Ohituran oinarritzea, esanahia aldatuko ez dela esperatzeko",
@@ -5563,14 +5563,14 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t4|hf-analitica#p2": {
-  "q": "Programatzaile batek dio gaur egungo programazio-lengoaiak Fregeren eta Russellen logikatik datozela. Zer 1. Batxilergoko informaziok eusten dio baieztapen horri?",
+  "q": "Programatzaile batek dio gaur egungo programazio-lengoaiak Fregeren eta Russellen logikatik datozela. 1. Batxilergoko teoriako zer informaziok eusten dio baieztapen horri?",
   "o": [
    "Fregek lehen ordenako logika sortu zuen, eta Russellek eta Whitehead-ek aritmetika logikatik eratortzen saiatu ziren",
    "Fregek eta Russellek aritmetikaren kasu guztiak egiaztatu zituzten eta horrela seguru bihurtu zuten",
    "Fregek eta Russellek erakutsi zuten indukzio osatugabeak ondorio probableak baino ez dituela ematen",
    "Fregek eta Russellek azaldu zuten etorkizuna esperatzea ohituragatik dela"
   ],
-  "fb": "1. Batxilergoan ikusi zen Fregek lehen ordenako logika sortu zuela eta Russellek eta Whitehead-ek aritmetika logikara murrizten saiatu zirela.",
+  "fb": "1. Batxilergoko teoriak dio Fregek lehen ordenako logika sortu zuela eta Russellek eta Whitehead-ek aritmetika logikara murrizten saiatu zirela.",
   "pistas": [
    "Ez du zerikusirik kasuak egiaztatzearekin edo ohiturarekin, logika formalarekin baizik.",
    "Gogoratu zein bi ekarpen lotzen zaizkien Fregeri eta Russell-i puntu horretan."
@@ -5591,7 +5591,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t4|hf-fe-razon#p2": {
-  "q": "Eztabaida batean, norbaitek dio: «Unibertsoa erloju bat bezala ordenatuta dago; beraz, diseinatzaile bat izan behar du». 1. Batxilergoan ikusitako analogian oinarritutako zein kritika litzateke egokiena?",
+  "q": "Eztabaida batean, norbaitek dio: «Unibertsoa erloju bat bezala ordenatuta dago; beraz, diseinatzaile bat izan behar du». 1. Batxilergoko teoriaren arabera, analogian oinarritutako zein kritika litzateke egokiena?",
   "o": [
    "Analogiek beti bermatzen dute ondorioa, adibide ezagunak erabiltzen badira.",
    "Unibertsoaren eta erlojuaren arteko antzekotasunak garrantzitsuak diren eta desberdintasun erabakigarririk ez dagoen aztertu beharko litzateke.",
@@ -6235,7 +6235,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t5/2#4": {
-  "q": "Ekintza hauetatik zein epaitu daiteke moralki aztertutako hiru betekizunen arabera?",
+  "q": "Ekintza hauetatik zein epaitu daiteke moralki teoriako hiru betekizunen arabera?",
   "o": [
    "Gelan doministikua egitea, saihestu ezinik.",
    "Eskailerak jaistean estropezu egitea konturatu gabe.",
@@ -6893,7 +6893,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t5|hf-beauvoir#p1": {
-  "q": "1. Batxilergoan ikasitakoaren arabera, zer arrisku aipatzen ditu justiziaren nagusitasuna zaintzaren etikaren aldean defendatzen duenak?",
+  "q": "1. Batxilergoko teoriaren arabera, zer arrisku aipatzen ditu justiziaren nagusitasuna zaintzaren etikaren aldean defendatzen duenak?",
   "o": [
    "Inpartzialtasuna sustatzea eta harreman zehatzak alde batera uztea.",
    "Partzialtasunean, paternalismoan eta zaintzailearen esplotazioan erortzea.",
@@ -7075,7 +7075,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t5|hf-historicidad#p2": {
-  "q": "Ikasle bat ez da galdetzen nola irabazi dirua, baizik eta zer bizimodu motak merezi duen benetan. Zer galdera mota planteatzen ari da, 1. Batxilergoan jasotako galdera sokratikoaren arabera?",
+  "q": "Ikasle bat ez da galdetzen nola irabazi dirua, baizik eta zer bizimodu motak merezi duen benetan. Zer galdera mota planteatzen ari da, 1. Batxilergoko teoriak jasotzen duen galdera sokratikoaren arabera?",
   "o": [
    "Galdera teknikoa, emandako helburu baterako baliabide bat bilatzen duelako",
    "Galdera juridikoa, aginte batek idatzitako arauen araberakoa delako",
@@ -7117,7 +7117,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t5|hf-platon#p1": {
-  "q": "1. Batxilergoan ikusi zen Platonek uste duela arrazoiak ongia aurkitzen duela eta ez duela asmatzen. Zer ondorio dakar horrek objektibismo moralarentzat?",
+  "q": "1. Batxilergoko teoriak dio Platonek uste duela arrazoiak ongia aurkitzen duela eta ez duela asmatzen. Zer ondorio dakar horrek objektibismo moralarentzat?",
   "o": [
    "Ongia existitzen da, nahiz eta gizarte batek ez onartu",
    "Ongia kultura bakoitzaren eraikuntza da, arrazoiak antolatzen duena",
@@ -7243,7 +7243,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t5|hf-sofistas#p2": {
-  "q": "1. Batxilergoan ikusitakoaren arabera, zer dakar justiziarako Protagorasen baieztapen honek: «gauza guztien neurria gizakia da»?",
+  "q": "1. Batxilergoko teoriaren arabera, zer dakar justiziarako Protagorasen baieztapen honek: «gauza guztien neurria gizakia da»?",
   "o": [
    "Hiri bakoitzak bere justizia du eta bat ere ez da bestea baino egiazkoagoa",
    "Justizia hiri guztietan berdina den errealitate naturala da",
@@ -7285,7 +7285,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t5|hf-utilitarismo#p1": {
-  "q": "Bizilagun talde batek eskatu du isuna jartzea pertsona bati, parkeko banku batean telefonoarekin orduak jolasean ematen dituelako, nahiz eta ez duen inori trabarik egiten. Ikasi zenuen Benthamen jarrera erreformatzailearen arabera, zer egin beharko litzateke?",
+  "q": "Bizilagun talde batek eskatu du isuna jartzea pertsona bati, parkeko banku batean telefonoarekin orduak jolasean ematen dituelako, nahiz eta ez duen inori trabarik egiten. Benthamen jarrera erreformatzailearen arabera, zer egin beharko litzateke?",
   "o": [
    "Isuna jartzea, plazer hori irakurtzearena edo musika entzutearena baino apalagoa delako.",
    "Ez zigortzea, ez diolako inori kalterik egiten ari.",
@@ -7299,7 +7299,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t5|hf-utilitarismo#p2": {
-  "q": "Kalkulu utilitarista batek onartzen du pertsona batek asko sufritzea beste askok pixka bat irabazteko. 1. Batxilergoan ikasitako Rawlsen zein kritikak jasotzen du arazo hori?",
+  "q": "Kalkulu utilitarista batek onartzen du pertsona batek asko sufritzea beste askok pixka bat irabazteko. 1. Batxilergoko teoriaren arabera, Rawlsen zein kritikak jasotzen du arazo hori?",
   "o": [
    "Ez dituela benetan bereizten pertsonak.",
    "Ez dituela bereizten goi-mailako plazerak eta behe-mailakoak.",
@@ -8055,7 +8055,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t6|hf-contrato#p2": {
-  "q": "Sare sozial batean, argitalpen batek ziurtatzen du naturazko egoera lehen gizarteek igaro zuten benetako etapa historikoa izan zela. Ikasitakoaren arabera, nola ulertu behar da naturazko egoera hori?",
+  "q": "Sare sozial batean, argitalpen batek ziurtatzen du naturazko egoera lehen gizarteek igaro zuten benetako etapa historikoa izan zela. 1. Batxilergoko teoriaren arabera, nola ulertu behar da naturazko egoera hori?",
   "o": [
    "Inperioen aurreko gertakari historiko gisa",
    "Boterea oinarritzeko hipotesi gisa",
@@ -8937,7 +8937,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-capitalismo#p1": {
-  "q": "Bideo-plataforma batek enpresa iragarle handi bat kritikatzen duen artista baten kontua ezabatzen du. Ikasitakoaren arabera, zergatik murriztu daiteke Gobernu baten zentsurarekiko aldea?",
+  "q": "Bideo-plataforma batek enpresa iragarle handi bat kritikatzen duen artista baten kontua ezabatzen du. 1. Batxilergoko teoriaren arabera, zergatik murriztu daiteke Gobernu baten zentsurarekiko aldea?",
   "o": [
    "Gobernuak lege baten bidez plataforma kontu kritikoak kentzera behartzen duelako.",
    "Oso enpresa gutxik kontzentratzen dutelako elkarrizketa publikoaren kontrola.",
@@ -8951,7 +8951,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-capitalismo#p2": {
-  "q": "Banku handi batek pobrezia salatzen duen argazki-erakusketa bat finantzatzen du. Ikasitakoaren arabera, zer komeni da bereiztea obra hori baloratzean?",
+  "q": "Banku handi batek pobrezia salatzen duen argazki-erakusketa bat finantzatzen du. 1. Batxilergoko teoriaren arabera, zer komeni da bereiztea obra hori baloratzean?",
   "o": [
    "Obra enkargatzen duenaren asmoa, ondoren dituen efektuetatik.",
    "Argazkien prezioa, haien apaingarri-balioaren aldean.",
@@ -9049,7 +9049,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-politica#p1": {
-  "q": "Greziar polis batean, tenplu baterako erliebe bat enkargatzen da, hiritarrek hiria defendatzen duten eszenak dituena. 1. Batxilergoan ikasitakoaren arabera, zer egiten du politikoki obra horrek?",
+  "q": "Greziar polis batean, tenplu baterako erliebe bat enkargatzen da, hiritarrek hiria defendatzen duten eszenak dituena. 1. Batxilergoko teoriaren arabera, zer egiten du politikoki obra horrek?",
   "o": [
    "Legea ordezkatzen du bizitza publikoa antolatzeko tresna gisa.",
    "Arteak plazer estetikoa soilik sortzen duela frogatzen du, ez baliorik.",
@@ -9063,7 +9063,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-politica#p2": {
-  "q": "Polis bateko gobernari batek debekatu egiten du jainkoak gezurretan ari direla erakusten duten tragediak antzeztea. 1. Batxilergoan ikusitakoaren arabera, zergatik beldur diezaieke?",
+  "q": "Polis bateko gobernari batek debekatu egiten du jainkoak gezurretan ari direla erakusten duten tragediak antzeztea. 1. Batxilergoko teoriaren arabera, zergatik beldur diezaieke?",
   "o": [
    "Istorio erlijiosoek ez dutelako eraginik jendearen sinesmenetan.",
    "Antzerkia arteagatik arteari dagokiolako eta ez lukeelako jainkoez hitz egin behar.",
@@ -9077,7 +9077,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-posmodernidad#p1": {
-  "q": "Norbait museo batean sartzen da eta eskultura gisa sinatuta eta erakusgai dagoen portzelanazko pixaleku bat ikusten du. Zer erakutsi zuen Duchampek keinu horrekin, 1. Batxilergoan ikasitakoaren arabera?",
+  "q": "Norbait museo batean sartzen da eta eskultura gisa sinatuta eta erakusgai dagoen portzelanazko pixaleku bat ikusten du. Zer erakutsi zuen Duchampek keinu horrekin, 1. Batxilergoko teoriaren arabera?",
   "o": [
    "Arteak trebetasun, edertasun edo imitazio izateari uzten diola eta galdera eta keinu bihurtzen dela.",
    "Industria-objektuek edertasunean eskultura klasikoak gainditzen dituztela eta erakutsi behar direla.",
@@ -9091,7 +9091,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-posmodernidad#p2": {
-  "q": "Pertsona batek koadro ospetsu baten lamina identiko bat erosten du, baina hala ere museora bidaiatzen du originala ikusteko eta mugikorrarekin grabatzen du. Benjaminen zein ideia jasotzen du hobekien 1. Batxilergoan ikasitakoak?",
+  "q": "Pertsona batek koadro ospetsu baten lamina identiko bat erosten du, baina hala ere museora bidaiatzen du originala ikusteko eta mugikorrarekin grabatzen du. 1. Batxilergoko teoriaren arabera, zer erakusten du kasu honek Benjaminek aipatzen zuen auraz?",
   "o": [
    "Kopiak jatorrizkoarekiko interesa erabat suntsitzen duela eta baliorik gabe uzten duela.",
    "Erreprodukzioak ez du aura ezabatu, baizik eta jatorrizkoa ospetsu bihurtzen duela.",
@@ -9133,7 +9133,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-racionalismo#p1": {
-  "q": "Elkarrizketa batean, pertsona batek dio: «Niri asko gustatzen zait abesti hau; beraz, ona da». Ikasi zenuen Humeren bereizketaren arabera, zer gertatzen ari da?",
+  "q": "Elkarrizketa batean, pertsona batek dio: «Niri asko gustatzen zait abesti hau; beraz, ona da». Humeren bereizketaren arabera, zer gertatzen ari da?",
   "o": [
    "Hobespen bat adierazten ari da eta, gainera, arrazoiak dituen judizio bat.",
    "Hobespen bat arrazoiak onartzen dituen judizio batekin nahasten ari da.",
@@ -9161,7 +9161,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-siglo21#p1": {
-  "q": "Pertsona bat museo batera joan eta egiaztatzen du, artelana milioika pantailetan erreproduzitzen den arren, aretoa beteta dagoela eta ia denek mugikorraren bidez begiratzen diotela. Zer ondorio ateratzen da 1. Batxilergoan ikasitakotik?",
+  "q": "Pertsona bat museo batera joan eta egiaztatzen du, artelana milioika pantailetan erreproduzitzen den arren, aretoa beteta dagoela eta ia denek mugikorraren bidez begiratzen diotela. Zer ondorio ateratzen da 1. Batxilergoko teoriatik?",
   "o": [
    "Erreprodukzioak aura ezabatu du eta jatorrizkoak ez du jadanik interesik.",
    "Erreprodukzioak ez du aura suntsitu; agian jatorrizkoa ospetsu bihurtu du.",
@@ -9175,7 +9175,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-siglo21#p2": {
-  "q": "Adimen artifizial batek irudi bat sortzen du ehunka probaren ondoren eta sari bat jasotzen du. Ikasitakoaren arabera, horrelako kasuek batez ere zer galdera irekitzen dituzte berriro?",
+  "q": "Adimen artifizial batek irudi bat sortzen du ehunka probaren ondoren eta sari bat jasotzen du. 1. Batxilergoko teoriaren arabera, horrelako kasuek batez ere zer galdera irekitzen dituzte berriro?",
   "o": [
    "Zenbat ordaindu behar den irudi digital batengatik eta nork sal dezakeen.",
    "Teknika tradizionala makina batek sortutako irudia baino hobea den.",
@@ -9189,7 +9189,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-sospecha#p1": {
-  "q": "Ikasitakoaren arabera, zer harreman du artelan batek bere aroko balioekin?",
+  "q": "1. Batxilergoko teoriaren arabera, zer harreman du artelan batek bere aroko balioekin?",
   "o": [
    "Balioak erabat baztertzen ditu, edertasuna bakarrik bilatzeko",
    "Balioak transmititu edo eztabaidatu egiten ditu",
@@ -9203,7 +9203,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t7|hf-sospecha#p2": {
-  "q": "Zinema-jaialdi batek dokumental bat erretiratzen du, bere babesle nagusiak dirua kenduko duela mehatxatzen duelako. Ikasitakoaren arabera, nola interpretatu behar da erabaki hori?",
+  "q": "Zinema-jaialdi batek dokumental bat erretiratzen du, bere babesle nagusiak dirua kenduko duela mehatxatzen duelako. 1. Batxilergoko teoriaren arabera, nola interpretatu behar da erabaki hori?",
   "o": [
    "Gobernuak lege bidez ezarritako zentsura gisa",
    "Interesekin zerikusirik ez duen erabaki erabat artistiko gisa",

@@ -5800,7 +5800,7 @@ window.PREVIOS_BANCO = {
  "fil-t5/2#4": {
   "ap": 2,
   "id": "fil-t5/2#4",
-  "q": "¿Cuál de estas acciones puede juzgarse moralmente según los tres requisitos estudiados?",
+  "q": "¿Cuál de estas acciones puede juzgarse moralmente según los tres requisitos de la teoría?",
   "o": [
    "Estornudar en clase sin haberlo podido evitar",
    "Tropezar al bajar una escalera sin darse cuenta",
@@ -8561,7 +8561,7 @@ Object.assign(window.PREVIOS, {
      "Que la identidad personal se reduce a partes temporales"
     ],
     "a": 0,
-    "fb": "En 1.º se adelantó que Heidegger sostiene que el ser humano se comprende desde su historia y hacia su propia muerte; por eso la temporalidad y la finitud no son detalles añadidos.",
+    "fb": "Según la teoría de 1.º, Heidegger sostiene que el ser humano se comprende desde su historia y hacia su propia muerte; por eso la temporalidad y la finitud no son detalles añadidos.",
     "pistas": [
      "No se refiere a cómo mide el tiempo la física.",
      "Apela a la historia y a la finitud de la existencia humana."
@@ -8579,7 +8579,7 @@ Object.assign(window.PREVIOS, {
      "Solo hay relaciones fijas de antes y después"
     ],
     "a": 2,
-    "fb": "El universo de bloque creciente, presentado en 1.º, afirma que pasado y presente existen, mientras que el futuro todavía no.",
+    "fb": "El universo de bloque creciente afirma que pasado y presente existen, mientras que el futuro todavía no.",
     "pistas": [
      "No es la postura que reduce todo al presente.",
      "Es una opción intermedia entre presentismo y eternalismo."
@@ -8953,7 +8953,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 2,
     "id": "fil-metafisica|hf-preso#p1",
-    "q": "Según lo visto en 1.º, si Parménides tuviera que elegir entre lo que le dicen los sentidos y lo que le dice la razón, ¿qué haría?",
+    "q": "Según la teoría de 1.º, si Parménides tuviera que elegir entre lo que le dicen los sentidos y lo que le dice la razón, ¿qué haría?",
     "o": [
      "Dar prioridad a los sentidos y corregir a la razón",
      "Dar prioridad a la razón y tratar lo sensible como apariencia",
@@ -8971,7 +8971,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 2,
     "id": "fil-metafisica|hf-preso#p2",
-    "q": "¿Qué pregunta comparten Parménides y Platón, según lo visto en 1.º?",
+    "q": "¿Qué pregunta comparten Parménides y Platón, según la teoría de 1.º?",
     "o": [
      "Si lo que muestran los sentidos es la verdadera realidad o solo apariencia.",
      "Si el universo entero podría ser una simulación creada por otra civilización.",
@@ -9203,7 +9203,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 1,
     "id": "fil-t1|hf-historicidad#p1",
-    "q": "En una conversación alguien plantea: «¿Qué hace que una vida valga la pena?». Una persona dice que se resuelve con datos y otra que es solo una preferencia personal. Según lo visto en 1.º, ¿cómo debe tratarse?",
+    "q": "En una conversación alguien plantea: «¿Qué hace que una vida valga la pena?». Una persona dice que se resuelve con datos y otra que es solo una preferencia personal. Según la teoría de 1.º, ¿cómo debe tratarse?",
     "o": [
      "Como pregunta filosófica, debatiéndola con argumentos sobre sus fundamentos",
      "Como pregunta científica, midiendo y observando para hallar la respuesta",
@@ -9221,7 +9221,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 1,
     "id": "fil-t1|hf-historicidad#p2",
-    "q": "En 1.º se presentó la filosofía como actitud y como saber. ¿Qué caracteriza a ese saber?",
+    "q": "En la teoría de 1.º se presenta la filosofía como actitud y como saber. ¿Qué caracteriza a ese saber?",
     "o": [
      "Reunir reflexiones y problemas sobre grandes cuestiones elaborados históricamente",
      "Acumular datos sueltos sin necesidad de relacionarlos entre sí",
@@ -9453,7 +9453,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 2,
     "id": "fil-t1|hf-mito#p1",
-    "q": "Un mercader de Mileto trata con egipcios, lidios y escitas y observa que cada uno narra el origen del mundo a su manera. Según lo estudiado en 1.º, ¿qué pudo provocar esa experiencia?",
+    "q": "Un mercader de Mileto trata con egipcios, lidios y escitas y observa que cada uno narra el origen del mundo a su manera. Según la teoría de 1.º, ¿qué pudo provocar esa experiencia?",
     "o": [
      "Le hizo dudar de que su relato fuera el único posible al ver otras explicaciones distintas.",
      "Le llevó a copiar sin cambios los mitos extranjeros y a abandonar por completo el relato griego.",
@@ -9471,7 +9471,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 2,
     "id": "fil-t1|hf-mito#p2",
-    "q": "En la Atenas democrática, la isegoría era el derecho a tomar la palabra en la asamblea. ¿Qué relación guarda esa costumbre con el nacimiento de la filosofía, según lo visto en 1.º?",
+    "q": "En la Atenas democrática, la isegoría era el derecho a tomar la palabra en la asamblea. ¿Qué relación guarda esa costumbre con el nacimiento de la filosofía, según la teoría de 1.º?",
     "o": [
      "Acostumbró a dar razones ante iguales, y eso ayudó a que naciera la filosofía.",
      "Reservó la actividad filosófica a los poetas, encargados de transmitir los mitos tradicionales.",
@@ -9511,7 +9511,7 @@ Object.assign(window.PREVIOS, {
      "Que la obra era un tratado de teología, no de ciencia."
     ],
     "a": 0,
-    "fb": "La física se llamó filosofía natural durante siglos y que encontró su método propio con la Revolución Científica del siglo XVII. Por eso Newton conserva todavía ese título.",
+    "fb": "La física se llamó filosofía natural durante siglos y encontró su método propio con la Revolución Científica del siglo XVII. Por eso Newton conserva todavía ese título.",
     "pistas": [
      "Fíjate en que el título de 1687 conserva una etiqueta antigua para una disciplina que estaba cambiando.",
      "Ese saber no se había separado aún del tronco común del que venía."
@@ -9603,7 +9603,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 2,
     "id": "fil-t1|hf-preso#p1",
-    "q": "Según lo estudiado en 1.º, ¿qué buscaba Tales de Mileto al preguntarse por el arché?",
+    "q": "Según la teoría de 1.º, ¿qué buscaba Tales de Mileto al preguntarse por el arché?",
     "o": [
      "Un principio o elemento común del que todo procede, sin recurrir a los dioses",
      "Una narración sagrada que diera sentido a los ritos de su ciudad",
@@ -9621,7 +9621,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 2,
     "id": "fil-t1|hf-preso#p2",
-    "q": "Una persona observa que la salida del sol, las mareas y las estaciones se repiten con regularidad y no parecen depender de ninguna voluntad divina. ¿Cómo explicaría esa regularidad según lo estudiado en 1.º?",
+    "q": "Una persona observa que la salida del sol, las mareas y las estaciones se repiten con regularidad y no parecen depender de ninguna voluntad divina. ¿Cómo explicaría esa regularidad según la teoría de 1.º?",
     "o": [
      "Mediante causas naturales y leyes regulares",
      "Mediante relatos tradicionales sobre dioses con emociones humanas",
@@ -9721,7 +9721,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 6,
     "id": "fil-t2|hf-analitica#p2",
-    "q": "Un niño combina palabras para contar un plan que no ha oído antes: quiere construir una nave para ir a Marte. ¿Qué dos rasgos del lenguaje humano, mencionados en 1.º, aparecen en su frase?",
+    "q": "Un niño combina palabras para contar un plan que no ha oído antes: quiere construir una nave para ir a Marte. Según la teoría de 1.º, ¿qué dos rasgos del lenguaje humano aparecen en su frase?",
     "o": [
      "Productividad y desplazamiento",
      "Sensación y percepción",
@@ -9803,7 +9803,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 6,
     "id": "fil-t2|hf-etica-deber#p1",
-    "q": "Según lo visto en 1.º, ¿qué caracteriza a lo que tiene dignidad frente a lo que tiene precio?",
+    "q": "Según la teoría de 1.º, ¿qué caracteriza a lo que tiene dignidad frente a lo que tiene precio?",
     "o": [
      "Lo que tiene precio puede sustituirse por algo equivalente; lo que tiene dignidad no admite equivalente",
      "Lo que tiene precio es propio de los objetos materiales; lo que tiene dignidad es propio de los seres vivos",
@@ -9903,7 +9903,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 1,
     "id": "fil-t2|hf-existencialismo#p1",
-    "q": "Una persona afirma que no nacemos con una forma fija, sino que cada cual se da la suya con sus decisiones. ¿Qué tradición de las estudiadas en 1.º recoge antes esa idea?",
+    "q": "Una persona afirma que no nacemos con una forma fija, sino que cada cual se da la suya con sus decisiones. Según la teoría de 1.º, ¿qué tradición recoge antes esa idea?",
     "o": [
      "La tradición oriental, por su idea del alma de paso",
      "La tradición humanista, con su idea de hacerse a sí mismo",
@@ -9921,7 +9921,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 1,
     "id": "fil-t2|hf-existencialismo#p2",
-    "q": "Al leer en 1.º la frase de Agustín «si me engaño, existo», un alumno la relaciona con la autorreferencia. ¿Qué muestra esa frase?",
+    "q": "Al leer la frase de Agustín «si me engaño, existo», un alumno la relaciona con la autorreferencia. ¿Qué muestra esa frase?",
     "o": [
      "Que la verdad solo se encuentra fuera de la propia mente",
      "Que para equivocarse hay que existir, y el yo se capta a sí mismo",
@@ -10253,7 +10253,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 6,
     "id": "fil-t2|hf-racionalismo#p1",
-    "q": "Mientras espera una nota importante, alguien se da cuenta de que está nervioso y se pregunta por qué le afecta tanto. ¿Qué capacidad de las estudiadas en 1.º está poniendo en práctica?",
+    "q": "Mientras espera una nota importante, alguien se da cuenta de que está nervioso y se pregunta por qué le afecta tanto. Según la teoría de 1.º, ¿qué capacidad está poniendo en práctica?",
     "o": [
      "La introspección, al examinar sus propios sentimientos",
      "El lenguaje simbólico, al nombrar lo que siente",
@@ -10261,7 +10261,7 @@ Object.assign(window.PREVIOS, {
      "La percepción, al organizar sus emociones como figura"
     ],
     "a": 0,
-    "fb": "Está volviéndose sobre sí mismo para examinar sus propios sentimientos, que es justo lo que en 1.º se llamó introspección o mirada interior.",
+    "fb": "Está volviéndose sobre sí mismo para examinar sus propios sentimientos, que es justo lo que la teoría de 1.º llama introspección o mirada interior.",
     "pistas": [
      "No basta con notar una emoción: hay que mirar hacia dentro y revisarla.",
      "La clave está en examinar los propios sentimientos, no en nombrarlos ni organizarlos."
@@ -10271,7 +10271,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 6,
     "id": "fil-t2|hf-racionalismo#p2",
-    "q": "Alguien duda de todo lo que percibe, pero se da cuenta de que, si está dudando, está pensando, y por eso existe. ¿Qué idea estudiada en 1.º está aplicando?",
+    "q": "Alguien duda de todo lo que percibe, pero se da cuenta de que, si está dudando, está pensando, y por eso existe. ¿Qué idea de la teoría de 1.º está aplicando?",
     "o": [
      "El «pienso, luego existo» de Descartes",
      "La gramática universal de Chomsky",
@@ -10403,7 +10403,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 4,
     "id": "fil-t3|hf-analitica#p1",
-    "q": "Una persona mira por la ventana y dice: «Está lloviendo». Si en la calle está lloviendo de verdad, ¿cómo hay que calificar su enunciado según la noción de verdad estudiada en 1.º?",
+    "q": "Una persona mira por la ventana y dice: «Está lloviendo». Si en la calle está lloviendo de verdad, ¿cómo hay que calificar su enunciado según la noción de verdad de la teoría de 1.º?",
     "o": [
      "Verdadero, porque la persona lo afirma con seguridad y sin dudar",
      "Verdadero, porque lo que dice concuerda con la realidad",
@@ -10553,7 +10553,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 9,
     "id": "fil-t3|hf-ilustracion#p1",
-    "q": "Un chico presume en redes de que no se fía de «los medios oficiales» y comparte un vídeo que afirma que una vacuna es peligrosa. Cuando le piden pruebas, responde que «quien no lo ve está dormido». Según lo estudiado en 1.º, ¿cómo se llama esa actitud?",
+    "q": "Un chico presume en redes de que no se fía de «los medios oficiales» y comparte un vídeo que afirma que una vacuna es peligrosa. Cuando le piden pruebas, responde que «quien no lo ve está dormido». Según la teoría de 1.º, ¿cómo se llama esa actitud?",
     "o": [
      "Sapere aude individualista",
      "Uso público de la razón",
@@ -10653,7 +10653,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 9,
     "id": "fil-t3|hf-mito#p1",
-    "q": "Una persona sostiene que la naturaleza es un caos imprevisible y que no merece la pena buscar un principio común. ¿Qué idea de los presocráticos, vista en 1.º, contradice esa postura?",
+    "q": "Una persona sostiene que la naturaleza es un caos imprevisible y que no merece la pena buscar un principio común. Según la teoría de 1.º, ¿qué idea de los presocráticos contradice esa postura?",
     "o": [
      "Que la phýsis es un kósmos ordenado y racional",
      "Que la phýsis es un conjunto de caprichos divinos sin conexión",
@@ -10803,7 +10803,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 4,
     "id": "fil-t3|hf-posmodernidad#p1",
-    "q": "Un usuario de redes desacredita una vacuna porque el laboratorio que la desarrolló obtiene beneficios. Según lo estudiado en 1.º, ¿qué error comete al juzgar así la afirmación «la vacuna es eficaz»?",
+    "q": "Un usuario de redes desacredita una vacuna porque el laboratorio que la desarrolló obtiene beneficios. Según la teoría de 1.º, ¿qué error comete al juzgar así la afirmación «la vacuna es eficaz»?",
     "o": [
      "Comete una falacia genética.",
      "Aplica mal el criterio de autoridad.",
@@ -10821,7 +10821,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 4,
     "id": "fil-t3|hf-posmodernidad#p2",
-    "q": "En una conversación se equipara el valor del dinero con la extinción de los dinosaurios: ambos serían igual de reales. Según la distinción de Searle recogida en 1.º, ¿qué habría que aclarar?",
+    "q": "En una conversación se equipara el valor del dinero con la extinción de los dinosaurios: ambos serían igual de reales. Según la distinción de Searle que recoge la teoría de 1.º, ¿qué habría que aclarar?",
     "o": [
      "El valor del dinero y la extinción son hechos brutos, porque ambos pueden comprobarse.",
      "El valor del dinero es un hecho institucional; la extinción, un hecho bruto.",
@@ -10953,7 +10953,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 9,
     "id": "fil-t3|hf-sospecha#p1",
-    "q": "Un chico presume de pensar por su cuenta y no necesita contrastar sus ideas; además, pide pruebas imposibles a lo que no le gusta, pero acepta sin pruebas lo que le agrada. Según las máximas de Kant vistas en 1.º, ¿qué le falta?",
+    "q": "Un chico presume de pensar por su cuenta y no necesita contrastar sus ideas; además, pide pruebas imposibles a lo que no le gusta, pero acepta sin pruebas lo que le agrada. Según las máximas de Kant que recoge la teoría de 1.º, ¿qué le falta?",
     "o": [
      "Dejarse llevar por la mayoría para no quedar aislado.",
      "Desconfiar de todas las instituciones sin excepción.",
@@ -10979,7 +10979,7 @@ Object.assign(window.PREVIOS, {
      "No, porque pensar críticamente consiste en fiarse siempre de quien tiene más autoridad en el tema."
     ],
     "a": 1,
-    "fb": "En 1.º viste que la autonomía no consiste en no fiarse de nadie: hay que contrastar y estar abierto a corregir el propio juicio. El autosellado conspirativo hace lo contrario.",
+    "fb": "Según la teoría de 1.º, la autonomía no consiste en no fiarse de nadie: hay que contrastar y estar abierto a corregir el propio juicio. El autosellado conspirativo hace lo contrario.",
     "pistas": [
      "Recuerda el audio que acababa diciendo «no saldrá en las noticias, porque lo tapan».",
      "Pregúntate si esa sospecha podría corregirse con alguna prueba."
@@ -11003,7 +11003,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 5,
     "id": "fil-t4|hf-analitica#p1",
-    "q": "Un alumno escribe una frase en lenguaje natural y otro la interpreta de dos maneras distintas. ¿Qué solución da lo estudiado en primero para evitar ese problema?",
+    "q": "Un alumno escribe una frase en lenguaje natural y otro la interpreta de dos maneras distintas. ¿Qué solución da la teoría de 1.º para evitar ese problema?",
     "o": [
      "Revisar todos los casos de la clase para que la conclusión sea necesaria",
      "Apoyarse en la costumbre para esperar que el significado no cambie",
@@ -11021,7 +11021,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 5,
     "id": "fil-t4|hf-analitica#p2",
-    "q": "Un programador afirma que los lenguajes de programación actuales descienden de la lógica de Frege y Russell. ¿Qué información de primero apoya esa afirmación?",
+    "q": "Un programador afirma que los lenguajes de programación actuales descienden de la lógica de Frege y Russell. ¿Qué información de la teoría de 1.º apoya esa afirmación?",
     "o": [
      "Frege creó la lógica de primer orden y Russell y Whitehead intentaron derivar la aritmética de la lógica",
      "Frege y Russell comprobaron todos los casos de la aritmética y así la hicieron segura",
@@ -11029,7 +11029,7 @@ Object.assign(window.PREVIOS, {
      "Frege y Russell explicaron que esperar el futuro se debe a la costumbre"
     ],
     "a": 0,
-    "fb": "En primero se vio que Frege creó la lógica de primer orden y que Russell y Whitehead intentaron reducir la aritmética a la lógica.",
+    "fb": "Según la teoría de 1.º, Frege creó la lógica de primer orden y Russell y Whitehead intentaron reducir la aritmética a la lógica.",
     "pistas": [
      "No tiene que ver con comprobar casos ni con la costumbre, sino con la lógica formal.",
      "Recuerda qué dos aportaciones se asocian a Frege y a Russell en ese punto."
@@ -11071,7 +11071,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 19,
     "id": "fil-t4|hf-fe-razon#p2",
-    "q": "En un debate, alguien afirma: «El universo está ordenado como un reloj; por tanto, debe tener un diseñador». ¿Qué crítica basada en la analogía, vista en 1.º, sería más adecuada?",
+    "q": "En un debate, alguien afirma: «El universo está ordenado como un reloj; por tanto, debe tener un diseñador». Según la teoría de 1.º, ¿qué crítica basada en la analogía sería más adecuada?",
     "o": [
      "Las analogías siempre garantizan la conclusión si se usan ejemplos conocidos.",
      "Habría que examinar si las semejanzas entre el universo y un reloj son relevantes y si no hay diferencias decisivas.",
@@ -11403,7 +11403,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 11,
     "id": "fil-t5|hf-beauvoir#p1",
-    "q": "Según lo estudiado en 1.º, ¿qué riesgos señala quien defiende la primacía de la justicia frente a la ética del cuidado?",
+    "q": "Según la teoría de 1.º, ¿qué riesgos señala quien defiende la primacía de la justicia frente a la ética del cuidado?",
     "o": [
      "Favorecer la imparcialidad y descuidar las relaciones concretas.",
      "Caer en la parcialidad, el paternalismo y la explotación de quien cuida.",
@@ -11721,7 +11721,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 1,
     "id": "fil-t5|hf-historicidad#p2",
-    "q": "Una alumna se pregunta no cómo ganar dinero, sino qué tipo de vida merece de verdad la pena. ¿Qué tipo de pregunta está planteando, según la pregunta socrática recogida en 1.º?",
+    "q": "Una alumna se pregunta no cómo ganar dinero, sino qué tipo de vida merece de verdad la pena. ¿Qué tipo de pregunta está planteando, según la pregunta socrática que recoge la teoría de 1.º?",
     "o": [
      "Una pregunta técnica, porque busca un medio para un fin ya dado",
      "Una pregunta jurídica, porque depende de normas escritas por una autoridad",
@@ -11803,7 +11803,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 7,
     "id": "fil-t5|hf-platon#p1",
-    "q": "En 1.º se vio que Platón piensa que la razón descubre el Bien y no lo inventa. ¿Qué implicación tiene eso para el objetivismo moral?",
+    "q": "Según la teoría de 1.º, Platón piensa que la razón descubre el Bien y no lo inventa. ¿Qué implicación tiene eso para el objetivismo moral?",
     "o": [
      "El Bien existe aunque una sociedad no lo acepte",
      "El Bien es una construcción de cada cultura que la razón ordena",
@@ -12021,7 +12021,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 7,
     "id": "fil-t5|hf-sofistas#p2",
-    "q": "Según lo visto en 1.º, ¿qué implica para la justicia la afirmación de Protágoras de que «de todas las cosas la medida es el hombre»?",
+    "q": "Según la teoría de 1.º, ¿qué implica para la justicia la afirmación de Protágoras de que «de todas las cosas la medida es el hombre»?",
     "o": [
      "Cada ciudad posee su propia justicia y ninguna es más verdadera que otra",
      "La justicia es una realidad natural idéntica en todas las ciudades",
@@ -12103,7 +12103,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 9,
     "id": "fil-t5|hf-utilitarismo#p1",
-    "q": "Un grupo de vecinos pide que se multe a una persona por pasar horas jugando con el teléfono en un banco del parque, aunque no molesta a nadie. Según la postura reformadora de Bentham que estudiaste, ¿qué habría que hacer?",
+    "q": "Un grupo de vecinos pide que se multe a una persona por pasar horas jugando con el teléfono en un banco del parque, aunque no molesta a nadie. Según la postura reformadora de Bentham, ¿qué habría que hacer?",
     "o": [
      "Multarla, porque ese placer es inferior al de leer o escuchar música.",
      "No castigarla, porque no está dañando a nadie.",
@@ -12121,7 +12121,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 9,
     "id": "fil-t5|hf-utilitarismo#p2",
-    "q": "Un cálculo utilitarista acepta que una persona sufra mucho para que muchas otras ganen un poco. ¿Qué crítica de Rawls estudiada en 1.º recoge ese problema?",
+    "q": "Un cálculo utilitarista acepta que una persona sufra mucho para que muchas otras ganen un poco. Según la teoría de 1.º, ¿qué crítica de Rawls recoge ese problema?",
     "o": [
      "Que no distingue de verdad entre las personas.",
      "Que no separa los placeres superiores de los inferiores.",
@@ -12271,7 +12271,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 2,
     "id": "fil-t6|hf-contrato#p2",
-    "q": "En una red social, una publicación asegura que el estado de naturaleza fue una etapa histórica real por la que pasaron las primeras sociedades. Según lo estudiado, ¿cómo debe entenderse ese estado de naturaleza?",
+    "q": "En una red social, una publicación asegura que el estado de naturaleza fue una etapa histórica real por la que pasaron las primeras sociedades. Según la teoría de 1.º, ¿cómo debe entenderse ese estado de naturaleza?",
     "o": [
      "Como un hecho histórico anterior a los imperios",
      "Como una hipótesis para fundamentar el poder",
@@ -12653,7 +12653,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 7,
     "id": "fil-t7|hf-capitalismo#p1",
-    "q": "Una plataforma de vídeo elimina la cuenta de un artista que critica a una gran empresa anunciante. Según lo estudiado, ¿por qué la diferencia con la censura de un Gobierno puede estrecharse?",
+    "q": "Una plataforma de vídeo elimina la cuenta de un artista que critica a una gran empresa anunciante. Según la teoría de 1.º, ¿por qué la diferencia con la censura de un Gobierno puede estrecharse?",
     "o": [
      "Porque el Gobierno obliga a la plataforma a retirar las cuentas críticas mediante una ley.",
      "Porque muy pocas empresas concentran el control de la conversación pública.",
@@ -12671,7 +12671,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 7,
     "id": "fil-t7|hf-capitalismo#p2",
-    "q": "Un gran banco financia una exposición de fotografía que denuncia la pobreza. Según lo estudiado, ¿qué conviene distinguir al valorar esa obra?",
+    "q": "Un gran banco financia una exposición de fotografía que denuncia la pobreza. Según la teoría de 1.º, ¿qué conviene distinguir al valorar esa obra?",
     "o": [
      "La intención de quien encarga la obra de los efectos que tiene después.",
      "El precio de las fotografías de su valor decorativo.",
@@ -12853,7 +12853,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 7,
     "id": "fil-t7|hf-politica#p1",
-    "q": "En una polis griega se encarga un relieve para un templo con escenas de ciudadanos defendiendo la ciudad. Según lo estudiado en 1.º, ¿qué hace políticamente esa obra?",
+    "q": "En una polis griega se encarga un relieve para un templo con escenas de ciudadanos defendiendo la ciudad. Según la teoría de 1.º, ¿qué hace políticamente esa obra?",
     "o": [
      "Sustituye a la ley como instrumento para organizar la vida pública.",
      "Demuestra que el arte solo produce placer estético, no valores.",
@@ -12871,7 +12871,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 7,
     "id": "fil-t7|hf-politica#p2",
-    "q": "Un gobernante de una polis prohíbe representar tragedias que muestran a los dioses mintiendo. Según lo visto en 1.º, ¿por qué puede temerlas?",
+    "q": "Un gobernante de una polis prohíbe representar tragedias que muestran a los dioses mintiendo. Según la teoría de 1.º, ¿por qué puede temerlas?",
     "o": [
      "Porque las historias religiosas no influyen en las creencias de la gente.",
      "Porque el teatro pertenece al arte por el arte y no debe hablar de dioses.",
@@ -12903,7 +12903,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 8,
     "id": "fil-t7|hf-posmodernidad#p1",
-    "q": "Alguien entra en un museo y ve un urinario de loza firmado y expuesto como escultura. ¿Qué mostró Duchamp con ese gesto, según lo estudiado en 1.º?",
+    "q": "Alguien entra en un museo y ve un urinario de loza firmado y expuesto como escultura. ¿Qué mostró Duchamp con ese gesto, según la teoría de 1.º?",
     "o": [
      "Que el arte deja de ser habilidad, belleza o imitación y se vuelve pregunta y gesto.",
      "Que los objetos industriales superan en belleza a las esculturas clásicas y deben exponerse.",
@@ -12921,7 +12921,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 8,
     "id": "fil-t7|hf-posmodernidad#p2",
-    "q": "Una persona compra una lámina idéntica de un cuadro famoso, pero aun así viaja al museo para ver el original y lo graba con el móvil. ¿Qué idea de Benjamin recoge mejor lo estudiado en 1.º?",
+    "q": "Una persona compra una lámina idéntica de un cuadro famoso, pero aun así viaja al museo para ver el original y lo graba con el móvil. Según la teoría de 1.º, ¿qué muestra este caso sobre el aura de la que hablaba Benjamin?",
     "o": [
      "Que la copia destruye por completo el interés por el original y lo deja sin valor.",
      "Que la reproducción no ha eliminado el aura, sino que la convierte en una celebridad.",
@@ -13003,7 +13003,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 3,
     "id": "fil-t7|hf-racionalismo#p1",
-    "q": "En una conversación, una persona dice: «A mí me gusta mucho esta canción; por tanto, es buena». Según la distinción de Hume que estudiaste, ¿qué está pasando?",
+    "q": "En una conversación, una persona dice: «A mí me gusta mucho esta canción; por tanto, es buena». Según la distinción de Hume, ¿qué está pasando?",
     "o": [
      "Está expresando una preferencia y, además, un juicio con razones.",
      "Está confundiendo una preferencia con un juicio que admite razones.",
@@ -13053,7 +13053,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 8,
     "id": "fil-t7|hf-siglo21#p1",
-    "q": "Una persona visita un museo y comprueba que, aunque la obra está reproducida en millones de pantallas, la sala sigue llena y casi todos la miran a través del móvil. ¿Qué conclusión se desprende de lo estudiado en 1.º?",
+    "q": "Una persona visita un museo y comprueba que, aunque la obra está reproducida en millones de pantallas, la sala sigue llena y casi todos la miran a través del móvil. ¿Qué conclusión se desprende de la teoría de 1.º?",
     "o": [
      "La reproducción ha eliminado el aura y el original ya no interesa.",
      "La reproducción no ha destruido el aura; quizá ha convertido el original en celebridad.",
@@ -13071,7 +13071,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 8,
     "id": "fil-t7|hf-siglo21#p2",
-    "q": "Una inteligencia artificial produce una imagen después de cientos de pruebas y recibe un premio. Según lo estudiado, este tipo de casos reabre sobre todo qué preguntas.",
+    "q": "Una inteligencia artificial produce una imagen después de cientos de pruebas y recibe un premio. Según la teoría de 1.º, ¿qué preguntas reabre sobre todo este tipo de casos?",
     "o": [
      "Cuánto debe pagarse por una imagen digital y quién puede venderla.",
      "Si la técnica tradicional es superior a la imagen generada por una máquina.",
@@ -13103,7 +13103,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 7,
     "id": "fil-t7|hf-sospecha#p1",
-    "q": "Según lo estudiado, ¿qué relación tiene una obra de arte con los valores de su época?",
+    "q": "Según la teoría de 1.º, ¿qué relación tiene una obra de arte con los valores de su época?",
     "o": [
      "Los ignora por completo para buscar solo la belleza",
      "Los transmite o los discute",
@@ -13121,7 +13121,7 @@ Object.assign(window.PREVIOS, {
    {
     "ap": 7,
     "id": "fil-t7|hf-sospecha#p2",
-    "q": "Un festival de cine retira un documental porque su patrocinador principal amenaza con retirar el dinero. Según lo estudiado, ¿cómo conviene interpretar esa decisión?",
+    "q": "Un festival de cine retira un documental porque su patrocinador principal amenaza con retirar el dinero. Según la teoría de 1.º, ¿cómo conviene interpretar esa decisión?",
     "o": [
      "Como una censura impuesta por el Gobierno mediante una ley",
      "Como una decisión puramente artística, sin relación con intereses",

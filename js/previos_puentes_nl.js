@@ -964,7 +964,7 @@ window.PREVIOS_TR["nl"] = {
    "Dat de toekomst al net zo werkelijk bestaat als het heden",
    "Dat persoonlijke identiteit te herleiden is tot tijdelijke delen"
   ],
-  "fb": "In het 1e jaar werd al aangegeven dat Heidegger stelt dat de mens zichzelf begrijpt vanuit zijn geschiedenis en naar zijn eigen dood toe; daarom zijn tijdelijkheid en eindigheid geen bijkomstige details.",
+  "fb": "Volgens de theorie van het 1e jaar stelt Heidegger dat de mens zichzelf begrijpt vanuit zijn geschiedenis en naar zijn eigen dood toe; daarom zijn tijdelijkheid en eindigheid geen bijkomstige details.",
   "pistas": [
    "Het gaat niet over hoe de natuurkunde de tijd meet.",
    "Het doet een beroep op de geschiedenis en de eindigheid van het menselijk bestaan."
@@ -978,7 +978,7 @@ window.PREVIOS_TR["nl"] = {
    "Verleden en heden bestaan; de toekomst nog niet",
    "Er zijn alleen vaste relaties van eerder en later"
   ],
-  "fb": "Het groeiende blokuniversum, dat in het 1e jaar is gepresenteerd, stelt dat verleden en heden bestaan, terwijl de toekomst dat nog niet doet.",
+  "fb": "Het groeiende blokuniversum stelt dat verleden en heden bestaan, terwijl de toekomst dat nog niet doet.",
   "pistas": [
    "Het is niet het standpunt dat alles tot het heden herleidt.",
    "Het is een tussenoptie tussen presentisme en eternalisme."
@@ -1181,7 +1181,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-metafisica|hf-preso#p1": {
-  "q": "Volgens wat je in het 1e jaar hebt gezien, wat zou Parmenides doen als hij moest kiezen tussen wat de zintuigen hem zeggen en wat de rede hem zegt?",
+  "q": "Volgens de theorie van het 1e jaar, wat zou Parmenides doen als hij moest kiezen tussen wat de zintuigen hem zeggen en wat de rede hem zegt?",
   "o": [
    "Voorrang geven aan de zintuigen en de rede corrigeren",
    "Voorrang geven aan de rede en het zintuiglijke als schijn behandelen",
@@ -1195,7 +1195,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-metafisica|hf-preso#p2": {
-  "q": "Welke vraag delen Parmenides en Plato volgens wat je in het 1e jaar hebt gezien?",
+  "q": "Welke vraag delen Parmenides en Plato volgens de theorie van het 1e jaar?",
   "o": [
    "Of wat de zintuigen tonen de ware werkelijkheid is of alleen schijn.",
    "Of het hele universum een simulatie zou kunnen zijn die door een andere beschaving is gemaakt.",
@@ -2105,7 +2105,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t1|hf-historicidad#p1": {
-  "q": "In een gesprek stelt iemand: “Wat maakt een leven de moeite waard?”. De ene persoon zegt dat het met gegevens kan worden opgelost en de andere dat het slechts een persoonlijke voorkeur is. Hoe moet dit volgens wat je in het 1e jaar hebt gezien worden aangepakt?",
+  "q": "In een gesprek stelt iemand: “Wat maakt een leven de moeite waard?”. De ene persoon zegt dat het met gegevens kan worden opgelost en de andere dat het slechts een persoonlijke voorkeur is. Hoe moet dit volgens de theorie van het 1e jaar worden aangepakt?",
   "o": [
    "Als filosofische vraag, door erover te debatteren met argumenten over de grondslagen ervan",
    "Als wetenschappelijke vraag, door te meten en te observeren om het antwoord te vinden",
@@ -2119,7 +2119,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t1|hf-historicidad#p2": {
-  "q": "In het 1e jaar werd filosofie gepresenteerd als houding en als weten. Wat kenmerkt dat weten?",
+  "q": "In de theorie van het 1e jaar wordt filosofie gepresenteerd als houding en als weten. Wat kenmerkt dat weten?",
   "o": [
    "Het samenbrengen van reflecties en problemen over grote vragen die in de loop van de geschiedenis zijn uitgewerkt",
    "Het verzamelen van losse gegevens zonder ze met elkaar te hoeven verbinden",
@@ -2245,7 +2245,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t1|hf-mito#p1": {
-  "q": "Een koopman uit Milete handelt met Egyptenaren, Lydiërs en Scythen en merkt dat ieder volk de oorsprong van de wereld op zijn eigen manier vertelt. Wat kon die ervaring volgens wat in het 1e jaar is bestudeerd teweegbrengen?",
+  "q": "Een koopman uit Milete handelt met Egyptenaren, Lydiërs en Scythen en merkt dat ieder volk de oorsprong van de wereld op zijn eigen manier vertelt. Wat kon die ervaring volgens de theorie van het 1e jaar teweegbrengen?",
   "o": [
    "Het deed hem eraan twijfelen dat zijn verhaal het enige mogelijke was toen hij andere, verschillende verklaringen zag.",
    "Het bracht hem ertoe buitenlandse mythen ongewijzigd over te nemen en het Griekse verhaal volledig op te geven.",
@@ -2259,7 +2259,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t1|hf-mito#p2": {
-  "q": "In het democratische Athene was isegoría het recht om in de volksvergadering het woord te nemen. Welke relatie heeft die gewoonte met het ontstaan van de filosofie, volgens wat in het 1e jaar is behandeld?",
+  "q": "In het democratische Athene was isegoría het recht om in de volksvergadering het woord te nemen. Welke relatie heeft die gewoonte met het ontstaan van de filosofie, volgens de theorie van het 1e jaar?",
   "o": [
    "Het wende eraan om tegenover gelijken redenen te geven, en dat hielp de filosofie te doen ontstaan.",
    "Het behield de filosofische activiteit voor aan de dichters, die belast waren met het doorgeven van de traditionele mythen.",
@@ -2329,7 +2329,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t1|hf-preso#p1": {
-  "q": "Wat zocht Thales van Milete volgens wat in het 1e jaar is bestudeerd, toen hij naar de arché vroeg?",
+  "q": "Wat zocht Thales van Milete volgens de theorie van het 1e jaar, toen hij naar de arché vroeg?",
   "o": [
    "Een gemeenschappelijk principe of element waaruit alles voortkomt, zonder een beroep op de goden te doen.",
    "Een heilig verhaal dat betekenis gaf aan de rituelen van zijn stad.",
@@ -2343,7 +2343,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t1|hf-preso#p2": {
-  "q": "Een persoon merkt dat zonsopgang, getijden en seizoenen zich met regelmaat herhalen en niet van enige goddelijke wil lijken af te hangen. Hoe zou je die regelmaat verklaren volgens wat je in het 1e jaar hebt geleerd?",
+  "q": "Een persoon merkt dat zonsopgang, getijden en seizoenen zich met regelmaat herhalen en niet van enige goddelijke wil lijken af te hangen. Hoe zou je die regelmaat verklaren volgens de theorie van het 1e jaar?",
   "o": [
    "Door natuurlijke oorzaken en regelmatige wetten",
    "Door traditionele verhalen over goden met menselijke emoties",
@@ -3183,7 +3183,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t2|hf-analitica#p2": {
-  "q": "Een kind combineert woorden om een plan te vertellen dat het nog nooit eerder heeft gehoord: het wil een ruimteschip bouwen om naar Mars te gaan. Welke twee kenmerken van de menselijke taal, genoemd in 1e, komen in zijn zin voor?",
+  "q": "Een kind combineert woorden om een plan te vertellen dat het nog nooit eerder heeft gehoord: het wil een ruimteschip bouwen om naar Mars te gaan. Welke twee kenmerken van de menselijke taal komen volgens de theorie van het 1e jaar in zijn zin voor?",
   "o": [
    "Productiviteit en verplaatsing",
    "Gewaarwording en waarneming",
@@ -3225,7 +3225,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t2|hf-etica-deber#p1": {
-  "q": "Volgens wat in 1e is behandeld, wat kenmerkt datgene wat waardigheid heeft tegenover datgene wat een prijs heeft?",
+  "q": "Wat kenmerkt volgens de theorie van het 1e jaar datgene wat waardigheid heeft tegenover datgene wat een prijs heeft?",
   "o": [
    "Wat een prijs heeft, kan door iets gelijkwaardigs worden vervangen; wat waardigheid heeft, laat geen equivalent toe",
    "Wat een prijs heeft, is eigen aan materiële objecten; wat waardigheid heeft, is eigen aan levende wezens",
@@ -3281,7 +3281,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t2|hf-existencialismo#p1": {
-  "q": "Iemand beweert dat we niet met een vaste vorm geboren worden, maar dat ieder zichzelf zijn eigen vorm geeft met zijn beslissingen. Welke traditie die in het 1e jaar is bestudeerd, bevat dit idee al eerder?",
+  "q": "Iemand beweert dat we niet met een vaste vorm geboren worden, maar dat ieder zichzelf zijn eigen vorm geeft met zijn beslissingen. Welke traditie bevat dit idee volgens de theorie van het 1e jaar al eerder?",
   "o": [
    "De oosterse traditie, vanwege haar idee van de ziel op doorreis.",
    "De humanistische traditie, met haar idee van jezelf maken.",
@@ -3295,7 +3295,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t2|hf-existencialismo#p2": {
-  "q": "Wanneer een leerling in het 1e jaar de zin van Augustinus “als ik me vergis, besta ik” leest, legt hij een verband met zelfreferentie. Wat laat deze zin zien?",
+  "q": "Wanneer een leerling de zin van Augustinus “als ik me vergis, besta ik” leest, legt hij een verband met zelfreferentie. Wat laat deze zin zien?",
   "o": [
    "Dat de waarheid alleen buiten de eigen geest te vinden is.",
    "Dat je om je te vergissen moet bestaan, en het ik vat zichzelf.",
@@ -3477,21 +3477,21 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t2|hf-racionalismo#p1": {
-  "q": "Iemand wacht op een belangrijk cijfer, merkt dat hij nerveus is en vraagt zich af waarom het hem zo raakt. Welke vaardigheid uit het 1e jaar past hij hier toe?",
+  "q": "Iemand wacht op een belangrijk cijfer, merkt dat hij nerveus is en vraagt zich af waarom het hem zo raakt. Welke vaardigheid past hij hier toe volgens de theorie van het 1e jaar?",
   "o": [
    "Introspectie, door zijn eigen gevoelens te onderzoeken",
    "Symbolische taal, door te benoemen wat hij voelt",
    "De gewaarwording, door een interne prikkel te registreren",
    "De waarneming, door zijn emoties als figuur te ordenen"
   ],
-  "fb": "Hij keert in zichzelf om zijn eigen gevoelens te onderzoeken, en dat is precies wat in het 1e jaar introspectie of innerlijke blik werd genoemd.",
+  "fb": "Hij keert in zichzelf om zijn eigen gevoelens te onderzoeken, en dat is precies wat de theorie van het 1e jaar introspectie of innerlijke blik noemt.",
   "pistas": [
    "Het is niet genoeg om een emotie op te merken: je moet naar binnen kijken en die emotie onderzoeken.",
    "De sleutel ligt bij het onderzoeken van de eigen gevoelens, niet bij het benoemen of ordenen ervan."
   ]
  },
  "fil-t2|hf-racionalismo#p2": {
-  "q": "Iemand twijfelt aan alles wat hij waarneemt, maar beseft dat hij, als hij twijfelt, denkt, en dus bestaat. Welk idee dat in het 1e jaar is bestudeerd, past hij hier toe?",
+  "q": "Iemand twijfelt aan alles wat hij waarneemt, maar beseft dat hij, als hij twijfelt, denkt, en dus bestaat. Welk idee uit de theorie van het 1e jaar past hij hier toe?",
   "o": [
    "Het “ik denk, dus ik besta” van Descartes",
    "De universele grammatica van Chomsky",
@@ -4457,7 +4457,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t3|hf-analitica#p1": {
-  "q": "Iemand kijkt uit het raam en zegt: “Het regent.” Als het buiten echt regent, hoe moet je die uitspraak dan beoordelen volgens het begrip waarheid dat in het 1e jaar is bestudeerd?",
+  "q": "Iemand kijkt uit het raam en zegt: “Het regent.” Als het buiten echt regent, hoe moet je die uitspraak dan beoordelen volgens het begrip waarheid uit de theorie van het 1e jaar?",
   "o": [
    "Waar, omdat de persoon het met zekerheid en zonder twijfel beweert",
    "Waar, omdat wat hij/zij zegt overeenkomt met de werkelijkheid",
@@ -4541,7 +4541,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t3|hf-ilustracion#p1": {
-  "q": "Een jongen pocht op sociale media dat hij “de officiële media” niet vertrouwt en deelt een video waarin wordt beweerd dat een vaccin gevaarlijk is. Als hem om bewijs wordt gevraagd, antwoordt hij dat “wie het niet ziet, slaapt”. Hoe heet die houding volgens wat je in het 1e jaar hebt geleerd?",
+  "q": "Een jongen pocht op sociale media dat hij “de officiële media” niet vertrouwt en deelt een video waarin wordt beweerd dat een vaccin gevaarlijk is. Als hem om bewijs wordt gevraagd, antwoordt hij dat “wie het niet ziet, slaapt”. Hoe heet die houding volgens de theorie van het 1e jaar?",
   "o": [
    "Individualistisch sapere aude",
    "Publiek gebruik van de rede",
@@ -4597,7 +4597,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t3|hf-mito#p1": {
-  "q": "Iemand beweert dat de natuur een onvoorspelbare chaos is en dat het niet de moeite waard is om naar een gemeenschappelijk principe te zoeken. Welk idee van de presocraten, gezien in het 1e jaar, spreekt die opvatting tegen?",
+  "q": "Iemand beweert dat de natuur een onvoorspelbare chaos is en dat het niet de moeite waard is om naar een gemeenschappelijk principe te zoeken. Welk idee van de presocraten spreekt die opvatting volgens de theorie van het 1e jaar tegen?",
   "o": [
    "Dat de phýsis een geordende en rationele kósmos is",
    "Dat de phýsis een verzameling losse goddelijke grillen is",
@@ -4681,7 +4681,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t3|hf-posmodernidad#p1": {
-  "q": "Een socialemediagebruiker diskwalificeert een vaccin omdat het laboratorium dat het ontwikkelde winst maakt. Welke fout maakt hij volgens wat in het 1e jaar is bestudeerd door de bewering “het vaccin is effectief” zo te beoordelen?",
+  "q": "Een socialemediagebruiker diskwalificeert een vaccin omdat het laboratorium dat het ontwikkelde winst maakt. Welke fout maakt hij volgens de theorie van het 1e jaar door de bewering “het vaccin is effectief” zo te beoordelen?",
   "o": [
    "Hij begaat een genetische drogreden.",
    "Hij past het criterium van autoriteit verkeerd toe.",
@@ -4695,7 +4695,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t3|hf-posmodernidad#p2": {
-  "q": "In een gesprek wordt de waarde van geld gelijkgesteld aan het uitsterven van de dinosauriërs: beide zouden even werkelijk zijn. Wat zou er volgens het onderscheid van Searle dat in het 1e jaar is behandeld, moeten worden verduidelijkt?",
+  "q": "In een gesprek wordt de waarde van geld gelijkgesteld aan het uitsterven van de dinosauriërs: beide zouden even werkelijk zijn. Wat zou er volgens het onderscheid van Searle uit de theorie van het 1e jaar moeten worden verduidelijkt?",
   "o": [
    "De waarde van geld en het uitsterven zijn brute feiten, omdat beide kunnen worden vastgesteld.",
    "De waarde van geld is een institutioneel feit; het uitsterven een bruut feit.",
@@ -4765,7 +4765,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t3|hf-sospecha#p1": {
-  "q": "Een jongen schept erover op dat hij zelfstandig denkt en zijn ideeën niet hoeft te toetsen; bovendien eist hij onmogelijke bewijzen voor wat hem niet bevalt, maar accepteert hij zonder bewijs wat hem wel bevalt. Wat ontbreekt hem volgens de stelregels van Kant die je in het 1e jaar hebt gezien?",
+  "q": "Een jongen schept erover op dat hij zelfstandig denkt en zijn ideeën niet hoeft te toetsen; bovendien eist hij onmogelijke bewijzen voor wat hem niet bevalt, maar accepteert hij zonder bewijs wat hem wel bevalt. Wat ontbreekt hem volgens de stelregels van Kant uit de theorie van het 1e jaar?",
   "o": [
    "Zich laten meeslepen door de meerderheid om niet geïsoleerd te raken.",
    "Zonder uitzondering alle instellingen wantrouwen.",
@@ -4786,7 +4786,7 @@ window.PREVIOS_TR["nl"] = {
    "Ja, mits de achterdocht gericht is tegen de media en de officiële instellingen.",
    "Nee, want kritisch denken bestaat eruit altijd te vertrouwen op degene die het meeste gezag over het onderwerp heeft."
   ],
-  "fb": "In het 1e jaar heb je gezien dat autonomie niet betekent niemand te vertrouwen: je moet toetsen en openstaan om je eigen oordeel te corrigeren. Het complotdenken dat zichzelf afsluit, doet het tegenovergestelde.",
+  "fb": "De theorie van het 1e jaar zegt dat autonomie niet betekent niemand te vertrouwen: je moet toetsen en openstaan om je eigen oordeel te corrigeren. Het complotdenken dat zichzelf afsluit, doet het tegenovergestelde.",
   "pistas": [
    "Denk aan de audio die eindigde met “het komt niet in het nieuws, omdat ze het in de doofpot stoppen”.",
    "Vraag je af of die achterdocht met enig bewijs gecorrigeerd zou kunnen worden."
@@ -5549,7 +5549,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t4|hf-analitica#p1": {
-  "q": "Een leerling schrijft een zin in natuurlijke taal en een ander interpreteert die op twee verschillende manieren. Welke oplossing biedt wat in het eerste jaar is bestudeerd om dat probleem te vermijden?",
+  "q": "Een leerling schrijft een zin in natuurlijke taal en een ander interpreteert die op twee verschillende manieren. Welke oplossing biedt de theorie van het 1e jaar om dat probleem te vermijden?",
   "o": [
    "Alle gevallen van de klasse bekijken zodat de conclusie noodzakelijk is",
    "Vertrouwen op gewoonte om te verwachten dat de betekenis niet verandert",
@@ -5563,14 +5563,14 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t4|hf-analitica#p2": {
-  "q": "Een programmeur beweert dat de huidige programmeertalen afstammen van de logica van Frege en Russell. Welke informatie uit het eerste jaar ondersteunt die bewering?",
+  "q": "Een programmeur beweert dat de huidige programmeertalen afstammen van de logica van Frege en Russell. Welke informatie uit de theorie van het 1e jaar ondersteunt die bewering?",
   "o": [
    "Frege ontwikkelde de eerste-ordelogica en Russell en Whitehead probeerden de rekenkunde uit de logica af te leiden.",
    "Frege en Russell controleerden alle gevallen van de rekenkunde en maakten deze zo betrouwbaar.",
    "Frege en Russell lieten zien dat onvolledige inductie alleen waarschijnlijke conclusies oplevert.",
    "Frege en Russell legden uit dat het verwachten van de toekomst op gewoonte berust."
   ],
-  "fb": "In het eerste jaar hebben we gezien dat Frege de eerste-ordelogica ontwikkelde en dat Russell en Whitehead probeerden de rekenkunde tot logica te herleiden.",
+  "fb": "De theorie van het 1e jaar zegt dat Frege de eerste-ordelogica ontwikkelde en dat Russell en Whitehead probeerden de rekenkunde tot logica te herleiden.",
   "pistas": [
    "Het heeft niets te maken met het controleren van gevallen of met gewoonte, maar met formele logica.",
    "Denk terug aan welke twee bijdragen daar met Frege en Russell worden geassocieerd."
@@ -5591,7 +5591,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t4|hf-fe-razon#p2": {
-  "q": "In een debat beweert iemand: ‘Het universum is geordend als een klok; daarom moet het een ontwerper hebben.’ Welke kritiek op basis van analogie, behandeld in het 1e jaar, zou het meest geschikt zijn?",
+  "q": "In een debat beweert iemand: ‘Het universum is geordend als een klok; daarom moet het een ontwerper hebben.’ Welke kritiek op basis van analogie zou volgens de theorie van het 1e jaar het meest geschikt zijn?",
   "o": [
    "Analogieën garanderen altijd de conclusie als er bekende voorbeelden worden gebruikt.",
    "Je zou moeten nagaan of de overeenkomsten tussen het universum en een klok relevant zijn en of er geen beslissende verschillen zijn.",
@@ -6235,7 +6235,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t5/2#4": {
-  "q": "Welke van deze handelingen kan moreel beoordeeld worden volgens de drie bestudeerde voorwaarden?",
+  "q": "Welke van deze handelingen kan moreel beoordeeld worden volgens de drie voorwaarden uit de theorie?",
   "o": [
    "Niezen in de klas zonder het te hebben kunnen vermijden",
    "Struikelen bij het aflopen van een trap zonder het te merken",
@@ -6893,7 +6893,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t5|hf-beauvoir#p1": {
-  "q": "Volgens wat in het 1e jaar is behandeld: welke risico's wijst degene die de voorrang van rechtvaardigheid boven de zorgethiek verdedigt aan?",
+  "q": "Volgens de theorie van het 1e jaar: welke risico's wijst degene die de voorrang van rechtvaardigheid boven de zorgethiek verdedigt aan?",
   "o": [
    "De onpartijdigheid bevorderen en de concrete relaties verwaarlozen.",
    "Vervallen in partijdigheid, paternalisme en uitbuiting van degene die zorgt.",
@@ -7075,7 +7075,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t5|hf-historicidad#p2": {
-  "q": "Een leerlinge vraagt zich niet af hoe ze geld kan verdienen, maar wat voor soort leven echt de moeite waard is. Wat voor soort vraag stelt ze, volgens de socratische vraag uit het 1e jaar?",
+  "q": "Een leerlinge vraagt zich niet af hoe ze geld kan verdienen, maar wat voor soort leven echt de moeite waard is. Wat voor soort vraag stelt ze, volgens de socratische vraag uit de theorie van het 1e jaar?",
   "o": [
    "Een technische vraag, omdat ze een middel zoekt voor een al gegeven doel",
    "Een juridische vraag, omdat die afhangt van normen die door een autoriteit zijn vastgelegd",
@@ -7117,7 +7117,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t5|hf-platon#p1": {
-  "q": "In het 1e jaar zagen we dat Plato denkt dat de rede het Goede ontdekt en het niet uitvindt. Welke implicatie heeft dat voor het moreel objectivisme?",
+  "q": "Volgens de theorie van het 1e jaar denkt Plato dat de rede het Goede ontdekt en het niet uitvindt. Welke implicatie heeft dat voor het moreel objectivisme?",
   "o": [
    "Het Goede bestaat ook al aanvaardt een samenleving het niet",
    "Het Goede is een constructie van elke cultuur die de rede ordent",
@@ -7243,7 +7243,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t5|hf-sofistas#p2": {
-  "q": "Volgens wat je in het eerste jaar hebt gezien, wat impliceert voor de rechtvaardigheid de bewering van Protagoras dat “de mens de maat van alle dingen is”?",
+  "q": "Volgens de theorie van het 1e jaar, wat impliceert voor de rechtvaardigheid de bewering van Protagoras dat “de mens de maat van alle dingen is”?",
   "o": [
    "Elke stad heeft haar eigen rechtvaardigheid en geen enkele is meer waar dan een andere.",
    "De rechtvaardigheid is een natuurlijke werkelijkheid die in alle steden identiek is.",
@@ -7285,7 +7285,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t5|hf-utilitarismo#p1": {
-  "q": "Een groep buren vraagt om iemand een boete te geven omdat hij urenlang op een bankje in het park met zijn telefoon speelt, hoewel hij niemand stoort. Wat zou er volgens de hervormende opvatting van Bentham die je hebt bestudeerd moeten gebeuren?",
+  "q": "Een groep buren vraagt om iemand een boete te geven omdat hij urenlang op een bankje in het park met zijn telefoon speelt, hoewel hij niemand stoort. Wat zou er volgens de hervormende opvatting van Bentham moeten gebeuren?",
   "o": [
    "Haar een boete geven, omdat dat genot minderwaardig is aan het genot van lezen of naar muziek luisteren.",
    "Haar niet straffen, omdat ze niemand schade berokkent.",
@@ -7299,7 +7299,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t5|hf-utilitarismo#p2": {
-  "q": "Een utilitaristische berekening accepteert dat één persoon veel lijdt zodat vele anderen een beetje winnen. Welke kritiek van Rawls die je in het eerste jaar hebt bestudeerd vat dat probleem samen?",
+  "q": "Een utilitaristische berekening accepteert dat één persoon veel lijdt zodat vele anderen een beetje winnen. Welke kritiek van Rawls vat dat probleem volgens de theorie van het 1e jaar samen?",
   "o": [
    "Dat het niet echt onderscheid maakt tussen personen.",
    "Dat het hogere en lagere genietingen niet van elkaar scheidt.",
@@ -8055,7 +8055,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t6|hf-contrato#p2": {
-  "q": "Op een sociaal netwerk beweert een bericht dat de natuurtoestand een echte historische fase was die de eerste samenlevingen hebben doorgemaakt. Hoe moet die natuurtoestand volgens wat je hebt geleerd worden opgevat?",
+  "q": "Op een sociaal netwerk beweert een bericht dat de natuurtoestand een echte historische fase was die de eerste samenlevingen hebben doorgemaakt. Hoe moet die natuurtoestand volgens de theorie van het 1e jaar worden opgevat?",
   "o": [
    "Als een historisch feit van vóór de rijken",
    "Als een hypothese om de macht te funderen",
@@ -8937,7 +8937,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-capitalismo#p1": {
-  "q": "Een videoplatform verwijdert het account van een kunstenaar die kritiek levert op een groot adverterend bedrijf. Waarom kan volgens wat je hebt bestudeerd het verschil met censuur door een overheid kleiner worden?",
+  "q": "Een videoplatform verwijdert het account van een kunstenaar die kritiek levert op een groot adverterend bedrijf. Waarom kan volgens de theorie van het 1e jaar het verschil met censuur door een overheid kleiner worden?",
   "o": [
    "Omdat de overheid het platform via een wet verplicht kritische accounts te verwijderen.",
    "Omdat heel weinig bedrijven de controle over het publieke debat in handen hebben.",
@@ -8951,7 +8951,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-capitalismo#p2": {
-  "q": "Een grote bank financiert een fototentoonstelling die armoede aanklaagt. Wat moet je volgens wat je hebt bestudeerd onderscheiden bij het beoordelen van dat werk?",
+  "q": "Een grote bank financiert een fototentoonstelling die armoede aanklaagt. Wat moet je volgens de theorie van het 1e jaar onderscheiden bij het beoordelen van dat werk?",
   "o": [
    "De bedoeling van degene die het werk bestelt, van de effecten die het later heeft.",
    "De prijs van de foto's van hun decoratieve waarde.",
@@ -9049,7 +9049,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-politica#p1": {
-  "q": "In een Griekse polis wordt een reliëf voor een tempel besteld met taferelen van burgers die de stad verdedigen. Wat doet dat werk volgens wat je in het 1e jaar hebt geleerd politiek gezien?",
+  "q": "In een Griekse polis wordt een reliëf voor een tempel besteld met taferelen van burgers die de stad verdedigen. Wat doet dat werk volgens de theorie van het 1e jaar politiek gezien?",
   "o": [
    "Vervangt de wet als instrument om het openbare leven te organiseren.",
    "Toont aan dat kunst alleen esthetisch genot voortbrengt, geen waarden.",
@@ -9063,7 +9063,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-politica#p2": {
-  "q": "Een heerser van een polis verbiedt het opvoeren van tragedies die goden tonen die liegen. Volgens wat in het 1e jaar is behandeld, waarom kan hij die vrezen?",
+  "q": "Een heerser van een polis verbiedt het opvoeren van tragedies die goden tonen die liegen. Volgens de theorie van het 1e jaar, waarom kan hij die vrezen?",
   "o": [
    "Omdat religieuze verhalen geen invloed hebben op de overtuigingen van de mensen.",
    "Omdat theater tot de kunst om de kunst behoort en niet over goden mag gaan.",
@@ -9077,7 +9077,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-posmodernidad#p1": {
-  "q": "Iemand komt een museum binnen en ziet een gesigneerd aardewerken urinoir dat als sculptuur wordt tentoongesteld. Wat liet Duchamp met dat gebaar zien, volgens wat in het 1e jaar is bestudeerd?",
+  "q": "Iemand komt een museum binnen en ziet een gesigneerd aardewerken urinoir dat als sculptuur wordt tentoongesteld. Wat liet Duchamp met dat gebaar zien, volgens de theorie van het 1e jaar?",
   "o": [
    "Dat kunst ophoudt vaardigheid, schoonheid of imitatie te zijn en een vraag en een gebaar wordt.",
    "Dat industriële voorwerpen klassieke sculpturen in schoonheid overtreffen en tentoongesteld moeten worden.",
@@ -9091,7 +9091,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-posmodernidad#p2": {
-  "q": "Iemand koopt een identieke afbeelding van een beroemd schilderij, maar reist toch naar het museum om het origineel te zien en neemt het op met zijn mobiel. Welk idee van Benjamin geeft het beste weer wat in het 1e jaar is bestudeerd?",
+  "q": "Iemand koopt een identieke afbeelding van een beroemd schilderij, maar reist toch naar het museum om het origineel te zien en neemt het op met zijn mobiel. Wat laat dit geval volgens de theorie van het 1e jaar zien over de aura waarover Benjamin sprak?",
   "o": [
    "Dat de kopie de belangstelling voor het origineel volledig vernietigt en het waardeloos maakt.",
    "Dat de reproductie de aura niet heeft doen verdwijnen, maar haar in een beroemdheid verandert.",
@@ -9133,7 +9133,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-racionalismo#p1": {
-  "q": "In een gesprek zegt iemand: “Ik vind dit nummer erg mooi; dus het is goed.” Volgens het onderscheid van Hume dat je hebt bestudeerd, wat gebeurt er?",
+  "q": "In een gesprek zegt iemand: “Ik vind dit nummer erg mooi; dus het is goed.” Wat gebeurt er volgens het onderscheid van Hume?",
   "o": [
    "De persoon drukt een voorkeur uit en bovendien een oordeel met redenen.",
    "De persoon verwart een voorkeur met een oordeel dat redenen toelaat.",
@@ -9161,7 +9161,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-siglo21#p1": {
-  "q": "Iemand bezoekt een museum en merkt dat, hoewel het werk op miljoenen schermen is gereproduceerd, de zaal nog steeds vol is en bijna iedereen ernaar kijkt via de mobiele telefoon. Welke conclusie volgt uit wat je in 1. hebt bestudeerd?",
+  "q": "Iemand bezoekt een museum en merkt dat, hoewel het werk op miljoenen schermen is gereproduceerd, de zaal nog steeds vol is en bijna iedereen ernaar kijkt via de mobiele telefoon. Welke conclusie volgt uit de theorie van het 1e jaar?",
   "o": [
    "De reproductie heeft de aura geëlimineerd en het origineel boeit niet meer.",
    "De reproductie heeft de aura niet vernietigd; misschien heeft ze van het origineel een beroemdheid gemaakt.",
@@ -9175,7 +9175,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-siglo21#p2": {
-  "q": "Een kunstmatige intelligentie produceert een beeld na honderden pogingen en krijgt een prijs. Volgens wat je hebt bestudeerd, roept dit soort gevallen vooral welke vragen opnieuw op?",
+  "q": "Een kunstmatige intelligentie produceert een beeld na honderden pogingen en krijgt een prijs. Welke vragen roept dit soort gevallen volgens de theorie van het 1e jaar vooral opnieuw op?",
   "o": [
    "Hoeveel er voor een digitaal beeld moet worden betaald en wie het mag verkopen.",
    "Of de traditionele techniek superieur is aan het door een machine gegenereerde beeld.",
@@ -9189,7 +9189,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-sospecha#p1": {
-  "q": "Volgens wat je hebt bestudeerd, welke relatie heeft een kunstwerk met de waarden van zijn tijd?",
+  "q": "Welke relatie heeft een kunstwerk volgens de theorie van het 1e jaar met de waarden van zijn tijd?",
   "o": [
    "Het negeert ze volledig om alleen maar schoonheid na te streven.",
    "Het draagt ze over of stelt ze ter discussie.",
@@ -9203,7 +9203,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t7|hf-sospecha#p2": {
-  "q": "Een filmfestival trekt een documentaire terug omdat de hoofdsponsor dreigt het geld in te trekken. Hoe moet die beslissing volgens de leerstof worden geïnterpreteerd?",
+  "q": "Een filmfestival trekt een documentaire terug omdat de hoofdsponsor dreigt het geld in te trekken. Hoe moet die beslissing volgens de theorie van het 1e jaar worden geïnterpreteerd?",
   "o": [
    "Als censuur die door de overheid via een wet wordt opgelegd",
    "Als een puur artistieke beslissing, zonder verband met belangen",

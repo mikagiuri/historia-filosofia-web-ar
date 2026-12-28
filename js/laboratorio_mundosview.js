@@ -1,6 +1,6 @@
 "use strict";
 /* ===== Rincón de lógica · Laboratorio · mesa «Mundos posibles» (en desarrollo, 21-10-2026): motor y vista =====
-   FICHERO GENERADO: no editar aquí. Fuente en lab_iesmdb\proyectos\mundos_posibles\laboratorio_web\
+   FICHERO GENERADO: no editar aquí. Fuente en documentación interna
    (motor_mundos.js + vista_mesa_web.js; construir_mesa_web.py). El motor busca contramodelos finitos con un
    resolutor SAT propio y está comprobado contra Isabelle/HOL: tools/test_lab_mundos.js. */
 // Motor del Laboratorio spinozista: busca mundos finitos (como Nitpick) que cumplan

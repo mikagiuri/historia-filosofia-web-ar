@@ -964,7 +964,7 @@ window.PREVIOS_TR["fr"] = {
    "Que le futur existe déjà aussi réellement que le présent",
    "Que l'identité personnelle se réduit à des parties temporelles"
   ],
-  "fb": "En 1re année, on a avancé que Heidegger soutient que l'être humain se comprend à partir de son histoire et vers sa propre mort ; c'est pourquoi la temporalité et la finitude ne sont pas des détails ajoutés.",
+  "fb": "Selon la théorie de 1re année, Heidegger soutient que l'être humain se comprend à partir de son histoire et vers sa propre mort ; c'est pourquoi la temporalité et la finitude ne sont pas des détails ajoutés.",
   "pistas": [
    "Elle ne renvoie pas à la façon dont la physique mesure le temps.",
    "Elle fait appel à l'histoire et à la finitude de l'existence humaine."
@@ -978,7 +978,7 @@ window.PREVIOS_TR["fr"] = {
    "Le passé et le présent existent ; le futur n'existe pas encore",
    "Il n'existe que des relations fixes d'avant et d'après"
   ],
-  "fb": "L'univers de bloc croissant, présenté en 1re année, affirme que le passé et le présent existent, tandis que le futur n'existe pas encore.",
+  "fb": "L'univers de bloc croissant affirme que le passé et le présent existent, tandis que le futur n'existe pas encore.",
   "pistas": [
    "Ce n'est pas la position qui réduit tout au présent.",
    "C'est une option intermédiaire entre présentisme et éternalisme."
@@ -1181,7 +1181,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-metafisica|hf-preso#p1": {
-  "q": "D'après ce qui a été vu en 1re année, si Parménide devait choisir entre ce que lui disent les sens et ce que lui dit la raison, que ferait-il ?",
+  "q": "D'après la théorie de 1re année, si Parménide devait choisir entre ce que lui disent les sens et ce que lui dit la raison, que ferait-il ?",
   "o": [
    "Donner la priorité aux sens et corriger la raison",
    "Donner la priorité à la raison et traiter le sensible comme une apparence",
@@ -1195,7 +1195,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-metafisica|hf-preso#p2": {
-  "q": "Quelle question Parménide et Platon partagent-ils, d'après ce qui a été vu en 1re année ?",
+  "q": "Quelle question Parménide et Platon partagent-ils, d'après la théorie de 1re année ?",
   "o": [
    "Si ce que montrent les sens est la véritable réalité ou seulement une apparence.",
    "Si l'univers entier pourrait être une simulation créée par une autre civilisation.",
@@ -2105,7 +2105,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t1|hf-historicidad#p1": {
-  "q": "Dans une conversation, quelqu'un pose la question : « Qu'est-ce qui fait qu'une vie vaut la peine d'être vécue ? ». Une personne dit que cela se résout avec des données et une autre que ce n'est qu'une préférence personnelle. D'après ce qui a été vu en 1re, comment doit-on la traiter ?",
+  "q": "Dans une conversation, quelqu'un pose la question : « Qu'est-ce qui fait qu'une vie vaut la peine d'être vécue ? ». Une personne dit que cela se résout avec des données et une autre que ce n'est qu'une préférence personnelle. D'après la théorie de 1re année, comment doit-on la traiter ?",
   "o": [
    "Comme une question philosophique, en la débattant avec des arguments sur ses fondements",
    "Comme une question scientifique, en mesurant et en observant pour trouver la réponse",
@@ -2119,7 +2119,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t1|hf-historicidad#p2": {
-  "q": "En 1re, la philosophie a été présentée comme attitude et comme savoir. Qu'est-ce qui caractérise ce savoir ?",
+  "q": "Dans la théorie de 1re année, la philosophie est présentée comme attitude et comme savoir. Qu'est-ce qui caractérise ce savoir ?",
   "o": [
    "Rassembler des réflexions et des problèmes sur de grandes questions élaborés historiquement",
    "Accumuler des données éparses sans nécessité de les relier entre elles",
@@ -2245,7 +2245,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t1|hf-mito#p2": {
-  "q": "Dans l'Athènes démocratique, l'iségorie était le droit de prendre la parole à l'assemblée. Quel rapport cette coutume entretient-elle avec la naissance de la philosophie, d'après ce que tu as vu en 1re année ?",
+  "q": "Dans l'Athènes démocratique, l'iségorie était le droit de prendre la parole à l'assemblée. Quel rapport cette coutume entretient-elle avec la naissance de la philosophie, d'après la théorie de 1re année ?",
   "o": [
    "A habitué à donner des raisons devant des égaux, et cela a aidé la philosophie à naître.",
    "A réservé l'activité philosophique aux poètes, chargés de transmettre les mythes traditionnels.",
@@ -2259,7 +2259,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t1|hf-mito#p1": {
-  "q": "Un marchand de Milet commerce avec des Égyptiens, des Lydiens et des Scythes et observe que chacun raconte l'origine du monde à sa manière. D'après ce qui a été étudié en 1re année, qu'est-ce que cette expérience a pu provoquer ?",
+  "q": "Un marchand de Milet commerce avec des Égyptiens, des Lydiens et des Scythes et observe que chacun raconte l'origine du monde à sa manière. D'après la théorie de 1re année, qu'est-ce que cette expérience a pu provoquer ?",
   "o": [
    "Cela l'a amené à douter que son récit soit le seul possible en voyant d'autres explications différentes.",
    "Cela l'a conduit à copier sans modifications les mythes étrangers et à abandonner complètement le récit grec.",
@@ -2329,7 +2329,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t1|hf-preso#p1": {
-  "q": "D'après ce qui a été étudié en 1re année, que cherchait Thalès de Milet en s'interrogeant sur l'archè ?",
+  "q": "D'après la théorie de 1re année, que cherchait Thalès de Milet en s'interrogeant sur l'archè ?",
   "o": [
    "Un principe ou élément commun dont tout procède, sans recourir aux dieux",
    "Un récit sacré qui donnerait sens aux rites de sa cité",
@@ -2343,7 +2343,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t1|hf-preso#p2": {
-  "q": "Une personne observe que le lever du soleil, les marées et les saisons se répètent avec régularité et ne semblent dépendre d'aucune volonté divine. Comment expliquerait-elle cette régularité d'après ce qui a été étudié en 1re année ?",
+  "q": "Une personne observe que le lever du soleil, les marées et les saisons se répètent avec régularité et ne semblent dépendre d'aucune volonté divine. Comment expliquerait-elle cette régularité d'après la théorie de 1re année ?",
   "o": [
    "Par des causes naturelles et des lois régulières",
    "Par des récits traditionnels sur des dieux ayant des émotions humaines",
@@ -3183,7 +3183,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t2|hf-analitica#p2": {
-  "q": "Un enfant combine des mots pour raconter un plan qu'il n'a jamais entendu : il veut construire un vaisseau pour aller sur Mars. Quels sont les deux traits du langage humain, mentionnés en 1re année de Bachillerato, qui apparaissent dans sa phrase ?",
+  "q": "Un enfant combine des mots pour raconter un plan qu'il n'a jamais entendu : il veut construire un vaisseau pour aller sur Mars. D'après la théorie de 1re année, quels sont les deux traits du langage humain qui apparaissent dans sa phrase ?",
   "o": [
    "Productivité et déplacement",
    "Sensation et perception",
@@ -3225,7 +3225,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t2|hf-etica-deber#p1": {
-  "q": "D'après ce qui a été vu en 1re, qu'est-ce qui caractérise ce qui a de la dignité par rapport à ce qui a un prix ?",
+  "q": "D'après la théorie de 1re année, qu'est-ce qui caractérise ce qui a de la dignité par rapport à ce qui a un prix ?",
   "o": [
    "Ce qui a un prix peut être remplacé par quelque chose d'équivalent ; ce qui a de la dignité n'admet pas d'équivalent.",
    "Ce qui a un prix est propre aux objets matériels ; ce qui a de la dignité est propre aux êtres vivants.",
@@ -3281,7 +3281,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t2|hf-existencialismo#p1": {
-  "q": "Une personne affirme que nous ne naissons pas avec une forme fixe, mais que chacun se donne la sienne par ses décisions. Quelle tradition parmi celles étudiées en 1re reprend d'abord cette idée ?",
+  "q": "Une personne affirme que nous ne naissons pas avec une forme fixe, mais que chacun se donne la sienne par ses décisions. D'après la théorie de 1re année, quelle tradition exprimait déjà cette idée ?",
   "o": [
    "La tradition orientale, par son idée de l'âme de passage",
    "La tradition humaniste, avec son idée de se faire soi-même",
@@ -3295,7 +3295,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t2|hf-existencialismo#p2": {
-  "q": "En lisant en 1re la phrase d'Augustin « si je me trompe, j'existe », un élève la relie à l'autoréférence. Que montre cette phrase ?",
+  "q": "En lisant la phrase d'Augustin « si je me trompe, j'existe », un élève la relie à l'autoréférence. Que montre cette phrase ?",
   "o": [
    "Que la vérité ne se trouve qu'en dehors de son propre esprit",
    "Que pour se tromper il faut exister, et que le moi se saisit lui-même",
@@ -3477,21 +3477,21 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t2|hf-racionalismo#p1": {
-  "q": "Alors qu'il attend une note importante, quelqu'un se rend compte qu'il est nerveux et se demande pourquoi cela l'affecte autant. Quelle capacité étudiée en 1re année met-il en pratique ?",
+  "q": "Alors qu'il attend une note importante, quelqu'un se rend compte qu'il est nerveux et se demande pourquoi cela l'affecte autant. D'après la théorie de 1re année, quelle capacité met-il en pratique ?",
   "o": [
    "L'introspection, en examinant ses propres sentiments",
    "Le langage symbolique, en nommant ce qu'il ressent",
    "La sensation, en enregistrant un stimulus interne",
    "La perception, en organisant ses émotions comme figure"
   ],
-  "fb": "Il se tourne vers lui-même pour examiner ses propres sentiments, ce qui est précisément ce qu'en 1re année on a appelé introspection ou regard intérieur.",
+  "fb": "Il se tourne vers lui-même pour examiner ses propres sentiments, ce qui est précisément ce que la théorie de 1re année appelle introspection ou regard intérieur.",
   "pistas": [
    "Il ne suffit pas de remarquer une émotion : il faut regarder à l'intérieur et l'examiner.",
    "La clé est d'examiner ses propres sentiments, et non de les nommer ni de les organiser."
   ]
  },
  "fil-t2|hf-racionalismo#p2": {
-  "q": "Quelqu'un doute de tout ce qu'il perçoit, mais il se rend compte que, s'il doute, il pense, et qu'il existe donc. Quelle idée étudiée en 1re année applique-t-il ?",
+  "q": "Quelqu'un doute de tout ce qu'il perçoit, mais il se rend compte que, s'il doute, il pense, et qu'il existe donc. Quelle idée de la théorie de 1re année applique-t-il ?",
   "o": [
    "Le « je pense, donc je suis » de Descartes",
    "La grammaire universelle de Chomsky",
@@ -4457,7 +4457,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t3|hf-analitica#p1": {
-  "q": "Une personne regarde par la fenêtre et dit : « Il pleut ». Si dehors il pleut vraiment, comment faut-il qualifier son énoncé selon la notion de vérité étudiée en 1re année de Bachillerato ?",
+  "q": "Une personne regarde par la fenêtre et dit : « Il pleut ». Si dehors il pleut vraiment, comment faut-il qualifier son énoncé selon la notion de vérité de la théorie de 1re année ?",
   "o": [
    "Vrai, parce que la personne l'affirme avec assurance et sans douter",
    "Vrai, parce que ce qu'elle dit concorde avec la réalité",
@@ -4541,7 +4541,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t3|hf-ilustracion#p1": {
-  "q": "D'après ce qui a été étudié en 1re année, comment s'appelle cette attitude ?",
+  "q": "D'après la théorie de 1re année, comment s'appelle cette attitude ?",
   "o": [
    "Sapere aude individualiste",
    "Usage public de la raison",
@@ -4597,7 +4597,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t3|hf-mito#p1": {
-  "q": "Une personne soutient que la nature est un chaos imprévisible et qu'il ne vaut pas la peine de chercher un principe commun. Quelle idée des présocratiques, vue en 1re année, contredit cette position ?",
+  "q": "Une personne soutient que la nature est un chaos imprévisible et qu'il ne vaut pas la peine de chercher un principe commun. D'après la théorie de 1re année, quelle idée des présocratiques contredit cette position ?",
   "o": [
    "Que la phýsis est un kósmos ordonné et rationnel",
    "Que la phýsis est un ensemble de caprices divins sans lien",
@@ -4681,7 +4681,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t3|hf-posmodernidad#p1": {
-  "q": "Un utilisateur de réseaux sociaux discrédite un vaccin parce que le laboratoire qui l'a développé en tire des bénéfices. D'après ce qui a été étudié en 1re année, quelle erreur commet-il en jugeant ainsi l'affirmation « le vaccin est efficace » ?",
+  "q": "Un utilisateur de réseaux sociaux discrédite un vaccin parce que le laboratoire qui l'a développé en tire des bénéfices. D'après la théorie de 1re année, quelle erreur commet-il en jugeant ainsi l'affirmation « le vaccin est efficace » ?",
   "o": [
    "Il commet un sophisme génétique.",
    "Il applique mal le critère d'autorité.",
@@ -4695,7 +4695,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t3|hf-posmodernidad#p2": {
-  "q": "Dans une conversation, on met sur le même plan la valeur de l'argent et l'extinction des dinosaures : les deux seraient tout aussi réels. D'après la distinction de Searle vue en 1re année, que faudrait-il clarifier ?",
+  "q": "Dans une conversation, on met sur le même plan la valeur de l'argent et l'extinction des dinosaures : les deux seraient tout aussi réels. D'après la distinction de Searle que reprend la théorie de 1re année, que faudrait-il clarifier ?",
   "o": [
    "La valeur de l'argent et l'extinction sont des faits bruts, parce que les deux peuvent être vérifiés.",
    "La valeur de l'argent est un fait institutionnel ; l'extinction, un fait brut.",
@@ -4765,7 +4765,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t3|hf-sospecha#p1": {
-  "q": "Un garçon se vante de penser par lui-même et de ne pas avoir besoin de confronter ses idées ; de plus, il exige des preuves impossibles pour ce qui ne lui plaît pas, mais accepte sans preuve ce qui lui plaît. D'après les maximes de Kant vues en 1re année, que lui manque-t-il ?",
+  "q": "Un garçon se vante de penser par lui-même et de ne pas avoir besoin de confronter ses idées ; de plus, il exige des preuves impossibles pour ce qui ne lui plaît pas, mais accepte sans preuve ce qui lui plaît. D'après les maximes de Kant que reprend la théorie de 1re année, que lui manque-t-il ?",
   "o": [
    "Se laisser porter par la majorité pour ne pas rester isolé.",
    "Se méfier de toutes les institutions sans exception.",
@@ -4786,7 +4786,7 @@ window.PREVIOS_TR["fr"] = {
    "Oui, à condition que le soupçon se dirige contre les médias et les institutions officielles.",
    "Non, parce que faire preuve d'esprit critique consiste à toujours se fier à celui qui a le plus d'autorité sur le sujet."
   ],
-  "fb": "En 1re année, tu as vu que l'autonomie ne consiste pas à ne se fier à personne : il faut confronter et être ouvert à corriger son propre jugement. L'auto-confirmation complotiste fait le contraire.",
+  "fb": "Selon la théorie de 1re année, l'autonomie ne consiste pas à ne se fier à personne : il faut confronter et être ouvert à corriger son propre jugement. L'auto-confirmation complotiste fait le contraire.",
   "pistas": [
    "Rappelle-toi l'audio qui finissait par dire : « ça ne passera pas aux informations, parce qu'on le cache ».",
    "Demande-toi si ce soupçon pourrait être corrigé par une preuve quelconque."
@@ -5549,7 +5549,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t4|hf-analitica#p1": {
-  "q": "Quelle solution apporte ce qui a été étudié en 1re année de Bachillerato pour éviter ce problème ?",
+  "q": "Quelle solution apporte la théorie de 1re année pour éviter ce problème ?",
   "o": [
    "Revoir tous les cas de la classe pour que la conclusion soit nécessaire",
    "S'appuyer sur l'habitude pour espérer que le sens ne change pas",
@@ -5563,14 +5563,14 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t4|hf-analitica#p2": {
-  "q": "Un programmeur affirme que les langages de programmation actuels descendent de la logique de Frege et Russell. Quelle information de 1re année de Bachillerato appuie cette affirmation ?",
+  "q": "Un programmeur affirme que les langages de programmation actuels descendent de la logique de Frege et Russell. Quelle information de la théorie de 1re année appuie cette affirmation ?",
   "o": [
    "Frege a créé la logique du premier ordre et Russell et Whitehead ont tenté de dériver l'arithmétique de la logique",
    "Frege et Russell ont vérifié tous les cas de l'arithmétique et l'ont ainsi rendue sûre",
    "Frege et Russell ont montré que l'induction incomplète ne donne que des conclusions probables",
    "Frege et Russell ont expliqué que l'attente du futur est due à l'habitude"
   ],
-  "fb": "En 1re année de Bachillerato, on a vu que Frege a créé la logique du premier ordre et que Russell et Whitehead ont tenté de réduire l'arithmétique à la logique.",
+  "fb": "Selon la théorie de 1re année, Frege a créé la logique du premier ordre et Russell et Whitehead ont tenté de réduire l'arithmétique à la logique.",
   "pistas": [
    "Cela n'a rien à voir avec la vérification de cas ni avec l'habitude, mais avec la logique formelle.",
    "Rappelle-toi les deux contributions associées à Frege et à Russell sur ce point."
@@ -5591,7 +5591,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t4|hf-fe-razon#p2": {
-  "q": "En un débat, quelqu'un affirme : « L'univers est ordonné comme une horloge ; par conséquent, il doit avoir un concepteur ». Quelle critique fondée sur l'analogie, vue en 1re année, serait la plus appropriée ?",
+  "q": "Dans un débat, quelqu'un affirme : « L'univers est ordonné comme une horloge ; par conséquent, il doit avoir un concepteur ». D'après la théorie de 1re année, quelle critique fondée sur l'analogie serait la plus appropriée ?",
   "o": [
    "Les analogies garantissent toujours la conclusion si l'on utilise des exemples connus.",
    "Il faudrait examiner si les ressemblances entre l'univers et une horloge sont pertinentes et s'il n'y a pas de différences décisives.",
@@ -6235,7 +6235,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t5/2#4": {
-  "q": "Laquelle de ces actions peut être jugée moralement selon les trois conditions étudiées ?",
+  "q": "Laquelle de ces actions peut être jugée moralement selon les trois conditions de la théorie ?",
   "o": [
    "Éternuer en classe sans avoir pu l'éviter",
    "Trébucher en descendant un escalier sans s'en rendre compte",
@@ -6585,7 +6585,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t5/6#5": {
-  "q": "En un débat, quelqu’un affirme que dire « copier à un examen, c’est mal » ne décrit pas un fait ni n’est vrai ou faux : cela exprime seulement un rejet et invite les autres à le partager. Quels auteurs soutiennent cette double idée ?",
+  "q": "Dans un débat, quelqu’un affirme que dire « copier à un examen, c’est mal » ne décrit pas un fait ni n’est vrai ou faux : cela exprime seulement un rejet et invite les autres à le partager. Quels auteurs soutiennent cette double idée ?",
   "o": [
    "Kant et Spinoza",
    "Hume et Schopenhauer",
@@ -6893,7 +6893,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t5|hf-beauvoir#p1": {
-  "q": "D'après ce qui a été étudié en 1re année, quels risques signale celui qui défend la primauté de la justice face à l'éthique du care ?",
+  "q": "D'après la théorie de 1re année, quels risques signale celui qui défend la primauté de la justice face à l'éthique du care ?",
   "o": [
    "Favoriser l'impartialité et négliger les relations concrètes.",
    "Tomber dans la partialité, le paternalisme et l'exploitation de celle qui prend soin.",
@@ -7075,7 +7075,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t5|hf-historicidad#p2": {
-  "q": "Une élève se demande non pas comment gagner de l'argent, mais quel type de vie mérite vraiment la peine. Quel type de question pose-t-elle, selon la question socratique reprise en 1re ?",
+  "q": "Une élève se demande non pas comment gagner de l'argent, mais quel type de vie mérite vraiment la peine. Quel type de question pose-t-elle, selon la question socratique que reprend la théorie de 1re année ?",
   "o": [
    "Une question technique, parce qu'elle cherche un moyen pour une fin déjà donnée",
    "Une question juridique, parce qu'elle dépend de normes écrites par une autorité",
@@ -7117,7 +7117,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t5|hf-platon#p1": {
-  "q": "En 1re année, on a vu que Platon pense que la raison découvre le Bien et ne l'invente pas. Quelle implication cela a-t-il pour l'objectivisme moral ?",
+  "q": "Selon la théorie de 1re année, Platon pense que la raison découvre le Bien et ne l'invente pas. Quelle implication cela a-t-il pour l'objectivisme moral ?",
   "o": [
    "Le Bien existe même si une société ne l'accepte pas",
    "Le Bien est une construction de chaque culture que la raison ordonne",
@@ -7243,7 +7243,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t5|hf-sofistas#p2": {
-  "q": "D'après ce qui a été vu en 1re année, qu'implique pour la justice l'affirmation de Protagoras selon laquelle « de toutes choses, l'homme est la mesure » ?",
+  "q": "D'après la théorie de 1re année, qu'implique pour la justice l'affirmation de Protagoras selon laquelle « de toutes choses, l'homme est la mesure » ?",
   "o": [
    "Chaque cité possède sa propre justice et aucune n'est plus vraie qu'une autre",
    "La justice est une réalité naturelle identique dans toutes les cités",
@@ -7285,7 +7285,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t5|hf-utilitarismo#p1": {
-  "q": "Un groupe de voisins demande que l'on inflige une amende à une personne qui passe des heures à jouer avec son téléphone sur un banc du parc, bien qu'elle ne dérange personne. Selon la position réformatrice de Bentham que tu as étudiée, que faudrait-il faire ?",
+  "q": "Un groupe de voisins demande que l'on inflige une amende à une personne qui passe des heures à jouer avec son téléphone sur un banc du parc, bien qu'elle ne dérange personne. Selon la position réformatrice de Bentham, que faudrait-il faire ?",
   "o": [
    "Lui infliger une amende, parce que ce plaisir est inférieur à celui de lire ou d'écouter de la musique.",
    "Ne pas la punir, parce qu'elle ne fait de mal à personne.",
@@ -7299,7 +7299,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t5|hf-utilitarismo#p2": {
-  "q": "Un calcul utilitariste accepte qu'une personne souffre beaucoup pour que beaucoup d'autres gagnent un peu. Quelle critique de Rawls étudiée en 1re année reprend ce problème ?",
+  "q": "Un calcul utilitariste accepte qu'une personne souffre beaucoup pour que beaucoup d'autres gagnent un peu. D'après la théorie de 1re année, quelle critique de Rawls reprend ce problème ?",
   "o": [
    "Qu'il ne fait pas vraiment de distinction entre les personnes.",
    "Qu'il ne sépare pas les plaisirs supérieurs des plaisirs inférieurs.",
@@ -8055,7 +8055,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t6|hf-contrato#p2": {
-  "q": "Sur un réseau social, une publication affirme que l'état de nature a été une étape historique réelle par laquelle seraient passées les premières sociétés. D'après ce qui a été étudié, comment faut-il comprendre cet état de nature ?",
+  "q": "Sur un réseau social, une publication affirme que l'état de nature a été une étape historique réelle par laquelle seraient passées les premières sociétés. D'après la théorie de 1re année, comment faut-il comprendre cet état de nature ?",
   "o": [
    "Comme un fait historique antérieur aux empires",
    "Comme une hypothèse pour fonder le pouvoir",
@@ -8937,7 +8937,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-capitalismo#p1": {
-  "q": "Une plateforme vidéo supprime le compte d’un artiste qui critique une grande entreprise annonceuse. D’après ce qui a été étudié, pourquoi la différence avec la censure d’un gouvernement peut-elle se réduire ?",
+  "q": "Une plateforme vidéo supprime le compte d’un artiste qui critique une grande entreprise annonceuse. D’après la théorie de 1re année, pourquoi la différence avec la censure d’un gouvernement peut-elle se réduire ?",
   "o": [
    "Parce que le gouvernement oblige la plateforme à retirer les comptes critiques par une loi.",
    "Parce que très peu d’entreprises concentrent le contrôle de la conversation publique.",
@@ -8951,7 +8951,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-capitalismo#p2": {
-  "q": "Une grande banque finance une exposition de photographie qui dénonce la pauvreté. D’après ce qui a été étudié, que convient-il de distinguer pour évaluer cette œuvre ?",
+  "q": "Une grande banque finance une exposition de photographie qui dénonce la pauvreté. D’après la théorie de 1re année, que convient-il de distinguer pour évaluer cette œuvre ?",
   "o": [
    "L’intention de celui qui commande l’œuvre des effets qu’elle produit ensuite.",
    "Le prix des photographies de leur valeur décorative.",
@@ -9049,7 +9049,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-politica#p1": {
-  "q": "Dans une polis grecque, on commande un relief pour un temple avec des scènes de citoyens défendant la cité. D'après ce que tu as étudié en 1re année, que fait politiquement cette œuvre ?",
+  "q": "Dans une polis grecque, on commande un relief pour un temple avec des scènes de citoyens défendant la cité. D'après la théorie de 1re année, que fait politiquement cette œuvre ?",
   "o": [
    "Elle remplace la loi comme instrument pour organiser la vie publique.",
    "Elle démontre que l'art ne produit que du plaisir esthétique, pas de valeurs.",
@@ -9063,7 +9063,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-politica#p2": {
-  "q": "Un gouvernant d'une polis interdit de représenter des tragédies qui montrent les dieux en train de mentir. D'après ce que tu as vu en 1re année, pourquoi peut-il les craindre ?",
+  "q": "Un gouvernant d'une polis interdit de représenter des tragédies qui montrent les dieux en train de mentir. D'après la théorie de 1re année, pourquoi peut-il les craindre ?",
   "o": [
    "Parce que les histoires religieuses n'influencent pas les croyances des gens.",
    "Parce que le théâtre appartient à l'art pour l'art et ne doit pas parler des dieux.",
@@ -9077,7 +9077,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-posmodernidad#p1": {
-  "q": "Quelqu'un entre dans un musée et voit un urinoir en faïence signé et exposé comme une sculpture. Qu'a montré Duchamp par ce geste, d'après ce qui a été étudié en 1re année de Bachillerato ?",
+  "q": "Quelqu'un entre dans un musée et voit un urinoir en faïence signé et exposé comme une sculpture. Qu'a montré Duchamp par ce geste, d'après la théorie de 1re année ?",
   "o": [
    "Que l'art cesse d'être habileté, beauté ou imitation et devient question et geste.",
    "Que les objets industriels surpassent en beauté les sculptures classiques et doivent être exposés.",
@@ -9091,7 +9091,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-posmodernidad#p2": {
-  "q": "Une personne achète une reproduction identique d'un tableau célèbre, mais elle voyage quand même au musée pour voir l'original et le filme avec son portable. Quelle idée de Benjamin correspond le mieux à ce qui a été étudié en 1re année de Bachillerato ?",
+  "q": "Une personne achète une reproduction identique d'un tableau célèbre, mais elle voyage quand même au musée pour voir l'original et le filme avec son portable. D'après la théorie de 1re année, que montre ce cas sur l'aura dont parlait Benjamin ?",
   "o": [
    "Que la copie détruit complètement l'intérêt pour l'original et le laisse sans valeur.",
    "Que la reproduction n'a pas éliminé l'aura, mais qu'elle la transforme en célébrité.",
@@ -9133,7 +9133,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-racionalismo#p1": {
-  "q": "Dans une conversation, une personne dit : « J'aime beaucoup cette chanson ; par conséquent, elle est bonne ». Selon la distinction de Hume que tu as étudiée, que se passe-t-il ?",
+  "q": "Dans une conversation, une personne dit : « J'aime beaucoup cette chanson ; par conséquent, elle est bonne ». Selon la distinction de Hume, que se passe-t-il ?",
   "o": [
    "Elle exprime une préférence et, de plus, un jugement avec des raisons.",
    "Elle confond une préférence avec un jugement qui admet des raisons.",
@@ -9161,7 +9161,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-siglo21#p1": {
-  "q": "Une personne visite un musée et constate que, bien que l'œuvre soit reproduite sur des millions d'écrans, la salle reste pleine et presque tout le monde la regarde à travers son portable. Quelle conclusion se dégage de ce qui a été étudié en 1re ?",
+  "q": "Une personne visite un musée et constate que, bien que l'œuvre soit reproduite sur des millions d'écrans, la salle reste pleine et presque tout le monde la regarde à travers son portable. Quelle conclusion se dégage de la théorie de 1re année ?",
   "o": [
    "La reproduction a éliminé l'aura et l'original n'intéresse plus.",
    "La reproduction n'a pas détruit l'aura ; elle a peut-être transformé l'original en célébrité.",
@@ -9175,7 +9175,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-siglo21#p2": {
-  "q": "Une intelligence artificielle produit une image après des centaines d'essais et reçoit un prix. D'après ce qui a été étudié, quelles questions ce type de cas rouvre-t-il surtout ?",
+  "q": "Une intelligence artificielle produit une image après des centaines d'essais et reçoit un prix. D'après la théorie de 1re année, quelles questions ce type de cas rouvre-t-il surtout ?",
   "o": [
    "Combien il faut payer pour une image numérique et qui peut la vendre.",
    "Si la technique traditionnelle est supérieure à l'image générée par une machine.",
@@ -9189,7 +9189,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-sospecha#p1": {
-  "q": "D'après ce que tu as étudié, quelle relation une œuvre d'art entretient-elle avec les valeurs de son époque ?",
+  "q": "D'après la théorie de 1re année, quelle relation une œuvre d'art entretient-elle avec les valeurs de son époque ?",
   "o": [
    "Elle les ignore complètement pour rechercher uniquement la beauté",
    "Elle les transmet ou les discute",
@@ -9203,7 +9203,7 @@ window.PREVIOS_TR["fr"] = {
   ]
  },
  "fil-t7|hf-sospecha#p2": {
-  "q": "Un festival de cinéma retire un documentaire parce que son sponsor principal menace de retirer l'argent. D'après ce que tu as étudié, comment faut-il interpréter cette décision ?",
+  "q": "Un festival de cinéma retire un documentaire parce que son sponsor principal menace de retirer l'argent. D'après la théorie de 1re année, comment faut-il interpréter cette décision ?",
   "o": [
    "Comme une censure imposée par le gouvernement au moyen d'une loi",
    "Comme une décision purement artistique, sans lien avec des intérêts",

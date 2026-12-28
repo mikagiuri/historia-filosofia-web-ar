@@ -2,7 +2,7 @@
 /* ===== Conocimientos previos (01-11, sesión 110; MUESTRA, solo web local) ===== depende de: previos.js (PREVIOS), theory.js
    Un cuestionario corto por puente sobre lo que el alumnado debería traer del curso anterior. Se abre en una ventana
    superpuesta (<dialog>), así que no desplaza el contenido del tema (regla 4.1 de docs/35). Dos puertas:
-   la caja del puente («Lo volverás a ver en 2.º» / «Ya lo viste en 1.º», itinerario.js) y el índice del tema de destino
+   la caja del puente («En Historia de la Filosofía de 2.º» / «En Filosofía de 1.º», itinerario.js) y el índice del tema de destino
    (theoryview.js). Dos modos: «En clase» (sin pistas, letra grande para proyectar) y «Por mi cuenta» (con pistas
    graduadas y remisión al apartado del curso anterior). El resultado se guarda en este navegador (aula-previos-<clave>). */
 (function(){
@@ -10,13 +10,13 @@
   /* textos de interfaz: cadenas enteras (así los traduce web_i18n/ui/<lang>.json) */
   const TX = {
     titulo: "المعارف السابقة", boton: "ماذا تتذكر؟ استبيان قبلي",
-    toc1: "قبل البدء: ماذا تتذكرون من السنة الأولى؟", toc4: "قبل البدء: ماذا تتذكر من السنة الرابعة ESO؟",
-    elige: "يوجد استبيان لكل موضوع من مواضيع السنة السابقة يرتبط بهذا الموضوع. اختاروا واحدًا أو أنجزوها كلها معًا.",
+    toc1: "قبل البدء: ماذا تتذكرون؟", toc4: "قبل البدء: ماذا تتذكرون؟",
+    elige: "يوجد استبيان لكل موضوع يرتبط بهذا الموضوع. اختاروا واحدًا أو أنجزوها كلها معًا.",
     todos: "كلها معًا", modo: "كيف ستنجزونه؟",
     grupo: "في القسم، ضمن مجموعة", grupoD: "بدون تلميحات وبخط كبير، للعرض على الشاشة. تجيبون جميعًا وتصححون فورًا.",
-    solo: "بمفردي، مع تلميحات", soloD: "كل سؤال له تلميحات تظهر واحدة تلو الأخرى ويخبرك أين رأيته. اطلبوا فقط ما تحتاجونه.",
+    solo: "بمفردي، مع تلميحات", soloD: "كل سؤال له تلميحات تظهر واحدة تلو الأخرى ويخبركم في أيّ فقرة يُشرَح. اطلبوا فقط ما تحتاجونه.",
     preg: "السؤال {n} من {t}", pista: "أحتاج إلى تلميح", otra: "تلميح آخر", pistaN: "تلميح {n}",
-    donde: "أين رأيته؟", lovi: "رأيتموه في", noEs: "ليست هذه. اطلبوا تلميحًا أو أعيدوا المحاولة.",
+    donde: "أين يُشرَح؟", lovi: "يُشرَح في", noEs: "ليست هذه. اطلبوا تلميحًا أو أعيدوا المحاولة.",
     mostrar: "إظهار الإجابة", sig: "التالي", fin: "عرض النتيجة", cerrar: "إغلاق",
     repetir: "البدء من جديد", otroModo: "تغيير الوضع",
     resSolo: "{p} من {m} نقطة", resGrupo: "{p} من {t} صحيحة من أول محاولة",

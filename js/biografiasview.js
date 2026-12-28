@@ -228,13 +228,13 @@ function bioTemaChips(p){
 }
 
 /* (29-09) Sus frases (citas.js, enlazadas por «id»), con el estilo de la sección Frases */
-const ILU_FRASES = "أقوال", ILU_CLASE = "في القسم";
+const ILU_FRASES = "أقوال";
 function bioCitas(p){
   if (typeof CITAS === "undefined") return "";
   const cs = CITAS.filter(c => c.id === p.id).sort((a, b) => (b.dest ? 1 : 0) - (a.dest ? 1 : 0));
   if (!cs.length) return "";
   return '<div class="bio-sec bio-cits"><h3>' + ILU_FRASES + '</h3>' + cs.map(c =>
-    '<figure class="bio-cit' + (c.dest ? ' bio-cit-dest' : '') + '">' + (c.dest ? '<span class="bio-cit-badge">' + ILU_CLASE + '</span>' : '') +
+    '<figure class="bio-cit' + (c.dest ? ' bio-cit-dest' : '') + '">' + 
     '<blockquote class="bio-cit-q">' + bioEsc(c.c) + '</blockquote>' +
     (c.o ? '<figcaption class="bio-cit-o">' + bioEsc(c.o) + '</figcaption>' : '') + '</figure>').join("") + '</div>';
 }

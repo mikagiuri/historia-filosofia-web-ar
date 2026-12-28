@@ -964,7 +964,7 @@ window.PREVIOS_TR["en"] = {
    "That the future already exists as really as the present",
    "That personal identity is reduced to temporal parts"
   ],
-  "fb": "In Year 1 it was anticipated that Heidegger maintains that the human being understands themselves from their history and towards their own death; therefore temporality and finitude are not added details.",
+  "fb": "According to the Year 1 theory, Heidegger maintains that the human being understands themselves from their history and towards their own death; therefore temporality and finitude are not added details.",
   "pistas": [
    "It does not refer to how physics measures time.",
    "It appeals to the history and the finitude of human existence."
@@ -978,7 +978,7 @@ window.PREVIOS_TR["en"] = {
    "Past and present exist; the future does not yet",
    "There are only fixed relations of before and after"
   ],
-  "fb": "The growing block universe, presented in Year 1, states that the past and present exist, while the future does not yet.",
+  "fb": "The growing block universe states that the past and present exist, while the future does not yet.",
   "pistas": [
    "It is not the position that reduces everything to the present.",
    "It is an intermediate option between presentism and eternalism."
@@ -1181,7 +1181,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-metafisica|hf-preso#p1": {
-  "q": "According to what we saw in Year 1, if Parmenides had to choose between what the senses tell him and what reason tells him, what would he do?",
+  "q": "According to the Year 1 theory, if Parmenides had to choose between what the senses tell him and what reason tells him, what would he do?",
   "o": [
    "Give priority to the senses and correct reason",
    "Give priority to reason and treat sensory experience as appearance",
@@ -1195,7 +1195,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-metafisica|hf-preso#p2": {
-  "q": "According to what we saw in Year 1, what question do Parmenides and Plato share?",
+  "q": "According to the Year 1 theory, what question do Parmenides and Plato share?",
   "o": [
    "Whether what the senses show is the true reality or only appearance.",
    "Whether the whole universe could be a simulation created by another civilisation.",
@@ -2105,7 +2105,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t1|hf-historicidad#p1": {
-  "q": "In a conversation someone asks: ‘What makes a life worth living?’ One person says it is resolved with data and another that it is just a personal preference. According to what you covered in Year 1, how should it be treated?",
+  "q": "In a conversation someone asks: ‘What makes a life worth living?’ One person says it is resolved with data and another that it is just a personal preference. According to the Year 1 theory, how should it be treated?",
   "o": [
    "As a philosophical question, debating it with arguments about its foundations",
    "As a scientific question, measuring and observing to find the answer",
@@ -2119,7 +2119,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t1|hf-historicidad#p2": {
-  "q": "In Year 1 philosophy was presented as an attitude and as a form of knowledge. What characterises that knowledge?",
+  "q": "In the Year 1 theory, philosophy is presented as an attitude and as a form of knowledge. What characterises that knowledge?",
   "o": [
    "Gathering reflections and problems about great questions developed historically",
    "Accumulating scattered data without needing to relate them to each other",
@@ -2245,7 +2245,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t1|hf-mito#p1": {
-  "q": "A merchant from Miletus deals with Egyptians, Lydians and Scythians and observes that each one tells the origin of the world in their own way. According to what was studied in Year 1, what might that experience have caused?",
+  "q": "A merchant from Miletus deals with Egyptians, Lydians and Scythians and observes that each one tells the origin of the world in their own way. According to the Year 1 theory, what might that experience have caused?",
   "o": [
    "It made him doubt that his account was the only possible one when he saw other different explanations.",
    "It led him to copy foreign myths without changes and to abandon the Greek account completely.",
@@ -2259,7 +2259,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t1|hf-mito#p2": {
-  "q": "In democratic Athens, isegoria was the right to speak in the assembly. What relationship does that custom have with the birth of philosophy, according to what was seen in Year 1?",
+  "q": "In democratic Athens, isegoria was the right to speak in the assembly. What relationship does that custom have with the birth of philosophy, according to the Year 1 theory?",
   "o": [
    "It accustomed people to giving reasons before equals, and that helped philosophy to be born.",
    "It reserved philosophical activity for poets, who were responsible for transmitting traditional myths.",
@@ -2329,7 +2329,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t1|hf-preso#p1": {
-  "q": "According to what you studied in Year 1 of Bachillerato, what was Thales of Miletus looking for when he asked about the arkhé?",
+  "q": "According to the Year 1 theory, what was Thales of Miletus looking for when he asked about the arkhé?",
   "o": [
    "A first principle or common element from which everything comes, without appealing to the gods",
    "A sacred narrative that gave meaning to the rites of his city",
@@ -2343,7 +2343,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t1|hf-preso#p2": {
-  "q": "A person observes that the sunrise, the tides, and the seasons repeat regularly and do not seem to depend on any divine will. According to what you studied in Year 1, how would they explain that regularity?",
+  "q": "A person observes that the sunrise, the tides, and the seasons repeat regularly and do not seem to depend on any divine will. According to the Year 1 theory, how would they explain that regularity?",
   "o": [
    "Through natural causes and regular laws",
    "Through traditional stories about gods with human emotions",
@@ -3183,7 +3183,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t2|hf-analitica#p2": {
-  "q": "A child combines words to describe a plan they have not heard before: they want to build a spaceship to go to Mars. Which two features of human language, mentioned in Year 1, appear in their sentence?",
+  "q": "A child combines words to describe a plan they have not heard before: they want to build a spaceship to go to Mars. According to the Year 1 theory, which two features of human language appear in their sentence?",
   "o": [
    "Productivity and displacement",
    "Sensation and perception",
@@ -3225,7 +3225,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t2|hf-etica-deber#p1": {
-  "q": "According to what you saw in Year 1, what characterises that which has dignity as opposed to that which has a price?",
+  "q": "According to the Year 1 theory, what characterises that which has dignity as opposed to that which has a price?",
   "o": [
    "What has a price can be replaced by something equivalent; what has dignity has no equivalent.",
    "What has a price belongs to material objects; what has dignity belongs to living beings.",
@@ -3281,7 +3281,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t2|hf-existencialismo#p1": {
-  "q": "A person claims that we are not born with a fixed form, but that each of us gives ourselves our own form through our decisions. Which of the traditions studied in Year 1 of Bachillerato already captures this idea?",
+  "q": "A person claims that we are not born with a fixed form, but that each of us gives ourselves our own form through our decisions. According to the Year 1 theory, which tradition already captures this idea?",
   "o": [
    "The Eastern tradition, with its idea of the soul as something passing through",
    "The humanist tradition, with its idea of making oneself",
@@ -3295,7 +3295,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t2|hf-existencialismo#p2": {
-  "q": "When reading Augustine’s phrase ‘if I am mistaken, I exist’ in Year 1 of Bachillerato, a student relates it to self-reference. What does this phrase show?",
+  "q": "When reading Augustine’s phrase ‘if I am mistaken, I exist’, a student relates it to self-reference. What does this phrase show?",
   "o": [
    "That truth is only found outside one's own mind",
    "That in order to be mistaken one must exist, and the self grasps itself",
@@ -3477,21 +3477,21 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t2|hf-racionalismo#p1": {
-  "q": "While waiting for an important mark, someone notices that they are nervous and wonders why it affects them so much. Which capacity studied in Year 1 are they putting into practice?",
+  "q": "While waiting for an important mark, someone notices that they are nervous and wonders why it affects them so much. According to the Year 1 theory, which capacity are they putting into practice?",
   "o": [
    "Introspection, by examining their own feelings",
    "Symbolic language, by naming what they feel",
    "Sensation, by registering an internal stimulus",
    "Perception, by organising their emotions as a figure"
   ],
-  "fb": "They are turning inwards to examine their own feelings, which is exactly what in Year 1 was called introspection or the inward gaze.",
+  "fb": "They are turning inwards to examine their own feelings, which is exactly what the Year 1 theory calls introspection or the inward gaze.",
   "pistas": [
    "It is not enough to notice an emotion: you have to look inwards and examine it.",
    "The key is examining your own feelings, not naming or organising them."
   ]
  },
  "fil-t2|hf-racionalismo#p2": {
-  "q": "Someone doubts everything they perceive, but realises that, if they are doubting, they are thinking, and therefore they exist. Which idea studied in Year 1 are they applying?",
+  "q": "Someone doubts everything they perceive, but realises that, if they are doubting, they are thinking, and therefore they exist. Which idea from the Year 1 theory are they applying?",
   "o": [
    "The ‘I think, therefore I am’ of Descartes",
    "Chomsky’s universal grammar",
@@ -4457,7 +4457,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t3|hf-analitica#p1": {
-  "q": "A person looks out of the window and says: ‘It is raining’. If it really is raining outside, how should their statement be classified according to the notion of truth studied in Year 1?",
+  "q": "A person looks out of the window and says: ‘It is raining’. If it really is raining outside, how should their statement be classified according to the notion of truth from the Year 1 theory?",
   "o": [
    "True, because the person asserts it confidently and without hesitation",
    "True, because what they say corresponds to reality",
@@ -4541,7 +4541,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t3|hf-ilustracion#p1": {
-  "q": "A boy boasts on social media that he does not trust ‘the official media’ and shares a video claiming that a vaccine is dangerous. When asked for evidence, he replies that ‘whoever does not see it is asleep’. According to what you studied in Year 1, what is this attitude called?",
+  "q": "A boy boasts on social media that he does not trust ‘the official media’ and shares a video claiming that a vaccine is dangerous. When asked for evidence, he replies that ‘whoever does not see it is asleep’. According to the Year 1 theory, what is this attitude called?",
   "o": [
    "Individualist sapere aude",
    "Public use of reason",
@@ -4597,7 +4597,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t3|hf-mito#p1": {
-  "q": "A person maintains that nature is an unpredictable chaos and that it is not worth seeking a common principle. Which idea of the Presocratics, seen in Year 1 of Bachillerato, contradicts that position?",
+  "q": "A person maintains that nature is an unpredictable chaos and that it is not worth seeking a common principle. According to the Year 1 theory, which idea of the Presocratics contradicts that position?",
   "o": [
    "That phýsis is an ordered and rational kósmos",
    "That phýsis is a set of unconnected divine whims",
@@ -4681,7 +4681,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t3|hf-posmodernidad#p1": {
-  "q": "A social media user discredits a vaccine because the laboratory that developed it makes a profit. According to what was studied in Year 1 of Bachillerato, what error does he make when judging the statement ‘the vaccine is effective’ in this way?",
+  "q": "A social media user discredits a vaccine because the laboratory that developed it makes a profit. According to the Year 1 theory, what error does he make when judging the statement ‘the vaccine is effective’ in this way?",
   "o": [
    "He commits a genetic fallacy.",
    "He misapplies the criterion of authority.",
@@ -4695,7 +4695,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t3|hf-posmodernidad#p2": {
-  "q": "In a conversation, the value of money is equated with the extinction of the dinosaurs: both would be equally real. According to Searle's distinction covered in Year 1 of Bachillerato, what would need to be clarified?",
+  "q": "In a conversation, the value of money is equated with the extinction of the dinosaurs: both would be equally real. According to Searle's distinction, as presented in the Year 1 theory, what would need to be clarified?",
   "o": [
    "The value of money and the extinction are brute facts, because both can be verified.",
    "The value of money is an institutional fact; the extinction is a brute fact.",
@@ -4765,7 +4765,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t3|hf-sospecha#p1": {
-  "q": "A boy boasts of thinking for himself and not needing to contrast his ideas with others; furthermore, he demands impossible proof for what he dislikes, but accepts without evidence what pleases him. According to Kant's maxims seen in Year 1, what is he lacking?",
+  "q": "A boy boasts of thinking for himself and not needing to contrast his ideas with others; furthermore, he demands impossible proof for what he dislikes, but accepts without evidence what pleases him. According to Kant's maxims, as presented in the Year 1 theory, what is he lacking?",
   "o": [
    "Going along with the majority so as not to be isolated.",
    "Distrusting all institutions without exception.",
@@ -4786,7 +4786,7 @@ window.PREVIOS_TR["en"] = {
    "Yes, as long as the suspicion is directed against the media and official institutions.",
    "No, because thinking critically consists of always trusting whoever has the most authority on the subject."
   ],
-  "fb": "In Year 1 you saw that autonomy does not consist of trusting no one: you have to contrast and be open to correcting your own judgement. The conspiratorial self-sealing does the opposite.",
+  "fb": "According to the Year 1 theory, autonomy does not consist of trusting no one: you have to contrast and be open to correcting your own judgement. The conspiratorial self-sealing does the opposite.",
   "pistas": [
    "Remember the audio that ended by saying 'it won't be on the news, because they cover it up'.",
    "Ask yourself whether that suspicion could be corrected by any evidence."
@@ -5549,7 +5549,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t4|hf-analitica#p1": {
-  "q": "A student writes a sentence in natural language and another interprets it in two different ways. What solution does what you studied in first year give to avoid this problem?",
+  "q": "A student writes a sentence in natural language and another interprets it in two different ways. What solution does the Year 1 theory give to avoid this problem?",
   "o": [
    "Check all the cases of the class so that the conclusion is necessary",
    "Rely on custom to expect that the meaning does not change",
@@ -5563,14 +5563,14 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t4|hf-analitica#p2": {
-  "q": "A programmer claims that current programming languages descend from the logic of Frege and Russell. What information from first year supports that claim?",
+  "q": "A programmer claims that current programming languages descend from the logic of Frege and Russell. What information from the Year 1 theory supports that claim?",
   "o": [
    "Frege created first-order logic and Russell and Whitehead attempted to derive arithmetic from logic",
    "Frege and Russell checked all cases of arithmetic and thus made it secure",
    "Frege and Russell showed that incomplete induction only gives probable conclusions",
    "Frege and Russell explained that expecting the future is due to custom"
   ],
-  "fb": "In first year you learned that Frege created first-order logic and that Russell and Whitehead attempted to reduce arithmetic to logic.",
+  "fb": "According to the Year 1 theory, Frege created first-order logic and Russell and Whitehead attempted to reduce arithmetic to logic.",
   "pistas": [
    "It has nothing to do with checking cases or with custom, but with formal logic.",
    "Remember which two contributions are associated with Frege and Russell on that point."
@@ -5591,7 +5591,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t4|hf-fe-razon#p2": {
-  "q": "In a debate, someone claims: ‘The universe is ordered like a clock; therefore, it must have a designer.’ What criticism based on analogy, seen in Year 1, would be most appropriate?",
+  "q": "In a debate, someone claims: ‘The universe is ordered like a clock; therefore, it must have a designer.’ According to the Year 1 theory, what criticism based on analogy would be most appropriate?",
   "o": [
    "Analogies always guarantee the conclusion if familiar examples are used.",
    "It would be necessary to examine whether the similarities between the universe and a clock are relevant and whether there are no decisive differences.",
@@ -5780,7 +5780,7 @@ window.PREVIOS_TR["en"] = {
    "Epicurus",
    "كانط"
   ],
-  "fb": "The Year 1 course attributes to Socrates the question about ends: what is truly worth wanting.",
+  "fb": "The Year 1 theory attributes to Socrates the question about ends: what is truly worth wanting.",
   "pistas": [
    "He is a Greek philosopher known for his dialogues.",
    "He was not asking about a technique, but about the good life."
@@ -5808,7 +5808,7 @@ window.PREVIOS_TR["en"] = {
    "She breaks a social convention, not a legal norm.",
    "It is amoral because there is no one to harm."
   ],
-  "fb": "The Year 1 course uses this example to show that a legal norm can be broken without there being a serious moral duty.",
+  "fb": "The Year 1 theory uses this example to show that a legal norm can be broken without there being a serious moral duty.",
   "pistas": [
    "Think about the difference between a legal norm and a moral norm.",
    "No one is harmed, but there is still a written rule."
@@ -5822,7 +5822,7 @@ window.PREVIOS_TR["en"] = {
    "Religious",
    "Naturalistic"
   ],
-  "fb": "It is the answer that appeals to inherited custom; the Year 1 course warns that it explains the origin, not whether the norm is good.",
+  "fb": "It is the answer that appeals to inherited custom; the Year 1 theory warns that it explains the origin, not whether the norm is good.",
   "pistas": [
    "It does not mention God, nature, or examinable reasons.",
    "It relies on the custom of one's ancestors."
@@ -5843,7 +5843,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t5/1#8": {
-  "q": "A boy helps a classmate and says: ‘I do it because it makes me feel good’. A psychological egoist would use it as proof. What objection does the Year 1 course mention?",
+  "q": "A boy helps a classmate and says: ‘I do it because it makes me feel good’. A psychological egoist would use it as proof. What objection does the Year 1 theory mention?",
   "o": [
    "That well-being does not exist; it is just an excuse.",
    "The pleasure of helping presupposes that he previously cared about the other person.",
@@ -6235,7 +6235,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t5/2#4": {
-  "q": "Which of these actions can be judged morally according to the three requirements studied?",
+  "q": "Which of these actions can be judged morally according to the three requirements in the theory?",
   "o": [
    "Sneezing in class without having been able to avoid it",
    "Stumbling down a staircase without realising",
@@ -6893,7 +6893,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t5|hf-beauvoir#p1": {
-  "q": "According to what you studied in Year 1, what risks are pointed out by those who defend the primacy of justice over the ethics of care?",
+  "q": "According to the Year 1 theory, what risks are pointed out by those who defend the primacy of justice over the ethics of care?",
   "o": [
    "Favouring impartiality and neglecting concrete relationships.",
    "Falling into partiality, paternalism and the exploitation of the carer.",
@@ -7075,7 +7075,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t5|hf-historicidad#p2": {
-  "q": "A student asks herself not how to earn money, but what kind of life is truly worth living. What kind of question is she raising, according to the Socratic question discussed in Year 1?",
+  "q": "A student asks herself not how to earn money, but what kind of life is truly worth living. What kind of question is she raising, according to the Socratic question presented in the Year 1 theory?",
   "o": [
    "A technical question, because she seeks a means to an already given end",
    "A legal question, because it depends on norms written by an authority",
@@ -7117,7 +7117,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t5|hf-platon#p1": {
-  "q": "In Year 1 we saw that Plato thinks reason discovers the Good and does not invent it. What implication does that have for moral objectivism?",
+  "q": "According to the Year 1 theory, Plato thinks reason discovers the Good and does not invent it. What implication does that have for moral objectivism?",
   "o": [
    "The Good exists even if a society does not accept it",
    "The Good is a construction of each culture that reason organises",
@@ -7243,7 +7243,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t5|hf-sofistas#p2": {
-  "q": "According to what was seen in Year 1, what does Protagoras' claim that ‘of all things the measure is man’ imply for justice?",
+  "q": "According to the Year 1 theory, what does Protagoras' claim that ‘of all things the measure is man’ imply for justice?",
   "o": [
    "Each city has its own justice and none is truer than another",
    "Justice is a natural reality identical in all cities",
@@ -7285,7 +7285,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t5|hf-utilitarismo#p1": {
-  "q": "A group of neighbours asks for a person to be fined for spending hours playing on their phone on a park bench, even though they are not bothering anyone. According to Bentham's reformist position that you studied, what should be done?",
+  "q": "A group of neighbours asks for a person to be fined for spending hours playing on their phone on a park bench, even though they are not bothering anyone. According to Bentham's reformist position, what should be done?",
   "o": [
    "Fine her, because that pleasure is inferior to reading or listening to music.",
    "Do not punish her, because she is not harming anyone.",
@@ -7299,7 +7299,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t5|hf-utilitarismo#p2": {
-  "q": "A utilitarian calculation accepts that one person suffers a lot so that many others gain a little. Which criticism by Rawls studied in Year 1 captures this problem?",
+  "q": "A utilitarian calculation accepts that one person suffers a lot so that many others gain a little. According to the Year 1 theory, which criticism by Rawls captures this problem?",
   "o": [
    "That it does not genuinely distinguish between persons.",
    "That it does not separate higher pleasures from lower ones.",
@@ -8055,7 +8055,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t6|hf-contrato#p2": {
-  "q": "On a social network, a post claims that the state of nature was a real historical stage through which early societies passed. According to what you have studied, how should that state of nature be understood?",
+  "q": "On a social network, a post claims that the state of nature was a real historical stage through which early societies passed. According to the Year 1 theory, how should that state of nature be understood?",
   "o": [
    "As a historical fact prior to the empires",
    "As a hypothesis to ground power",
@@ -8937,7 +8937,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-capitalismo#p1": {
-  "q": "A video platform deletes the account of an artist who criticises a large advertiser. Based on what you have studied, why might the difference between this and government censorship narrow?",
+  "q": "A video platform deletes the account of an artist who criticises a large advertiser. According to the Year 1 theory, why might the difference between this and government censorship narrow?",
   "o": [
    "Because the government forces the platform to remove critical accounts by law.",
    "Because very few companies concentrate control over public conversation.",
@@ -8951,7 +8951,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-capitalismo#p2": {
-  "q": "A large bank funds a photography exhibition that denounces poverty. Based on what you have studied, what should be distinguished when assessing that work?",
+  "q": "A large bank funds a photography exhibition that denounces poverty. According to the Year 1 theory, what should be distinguished when assessing that work?",
   "o": [
    "The intention of the person who commissions the work from the effects it has afterwards.",
    "The price of the photographs from their decorative value.",
@@ -9049,7 +9049,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-politica#p1": {
-  "q": "In a Greek polis, a relief is commissioned for a temple showing scenes of citizens defending the city. According to what you studied in Year 1 of Bachillerato, what does that work do politically?",
+  "q": "In a Greek polis, a relief is commissioned for a temple showing scenes of citizens defending the city. According to the Year 1 theory, what does that work do politically?",
   "o": [
    "It replaces law as an instrument for organising public life.",
    "It shows that art only produces aesthetic pleasure, not values.",
@@ -9063,7 +9063,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-politica#p2": {
-  "q": "A ruler of a polis bans performances of tragedies that show the gods lying. According to what you studied in Year 1 of Bachillerato, why might he fear them?",
+  "q": "A ruler of a polis bans performances of tragedies that show the gods lying. According to the Year 1 theory, why might he fear them?",
   "o": [
    "Because religious stories do not influence people's beliefs.",
    "Because theatre belongs to art for art's sake and should not speak about the gods.",
@@ -9077,7 +9077,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-posmodernidad#p1": {
-  "q": "Someone enters a museum and sees a signed porcelain urinal displayed as a sculpture. What did Duchamp show with that gesture, according to what you studied in Year 1 of Bachillerato?",
+  "q": "Someone enters a museum and sees a signed porcelain urinal displayed as a sculpture. What did Duchamp show with that gesture, according to the Year 1 theory?",
   "o": [
    "That art stops being skill, beauty or imitation and becomes question and gesture.",
    "That industrial objects surpass classical sculptures in beauty and should be exhibited.",
@@ -9091,7 +9091,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-posmodernidad#p2": {
-  "q": "A person buys an identical print of a famous painting, yet still travels to the museum to see the original and films it with their phone. Which idea of Benjamin best captures what you studied in Year 1 of Bachillerato?",
+  "q": "A person buys an identical print of a famous painting, yet still travels to the museum to see the original and films it with their phone. According to the Year 1 theory, what does this case show about the aura that Benjamin spoke of?",
   "o": [
    "That the copy completely destroys interest in the original and leaves it without value.",
    "That reproduction has not eliminated the aura, but turns it into a celebrity.",
@@ -9133,7 +9133,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-racionalismo#p1": {
-  "q": "In a conversation, someone says: ‘I really like this song; therefore, it is good.’ According to Hume's distinction that you studied, what is happening?",
+  "q": "In a conversation, someone says: ‘I really like this song; therefore, it is good.’ According to Hume's distinction, what is happening?",
   "o": [
    "They are expressing a preference and, in addition, a judgement with reasons.",
    "They are confusing a preference with a judgement that admits reasons.",
@@ -9161,7 +9161,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-siglo21#p1": {
-  "q": "A person visits a museum and finds that, although the work is reproduced on millions of screens, the room is still full and almost everyone looks at it through their mobile phone. What conclusion follows from what was studied in Year 1?",
+  "q": "A person visits a museum and finds that, although the work is reproduced on millions of screens, the room is still full and almost everyone looks at it through their mobile phone. What conclusion follows from the Year 1 theory?",
   "o": [
    "Reproduction has eliminated the aura and the original no longer interests anyone.",
    "Reproduction has not destroyed the aura; perhaps it has turned the original into a celebrity.",
@@ -9175,7 +9175,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-siglo21#p2": {
-  "q": "An artificial intelligence produces an image after hundreds of trials and receives a prize. According to what was studied, this type of case reopens above all which questions.",
+  "q": "An artificial intelligence produces an image after hundreds of trials and receives a prize. According to the Year 1 theory, which questions does this type of case reopen above all?",
   "o": [
    "How much should be paid for a digital image and who can sell it.",
    "Whether traditional technique is superior to the image generated by a machine.",
@@ -9189,7 +9189,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-sospecha#p1": {
-  "q": "According to what you have studied, what relationship does a work of art have with the values of its time?",
+  "q": "According to the Year 1 theory, what relationship does a work of art have with the values of its time?",
   "o": [
    "It completely ignores them in order to seek only beauty",
    "It transmits or discusses them",
@@ -9203,7 +9203,7 @@ window.PREVIOS_TR["en"] = {
   ]
  },
  "fil-t7|hf-sospecha#p2": {
-  "q": "A film festival withdraws a documentary because its main sponsor threatens to withdraw funding. According to what you have studied, how should this decision be interpreted?",
+  "q": "A film festival withdraws a documentary because its main sponsor threatens to withdraw funding. According to the Year 1 theory, how should this decision be interpreted?",
   "o": [
    "As censorship imposed by the government through a law",
    "As a purely artistic decision, unrelated to interests",
