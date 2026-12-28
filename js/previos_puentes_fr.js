@@ -2742,7 +2742,7 @@ window.PREVIOS_TR["fr"] = {
    "Les deux sont des processus exclusivement génétiques.",
    "L'humanisation est antérieure à l'hominisation."
   ],
-  "fb": "L'hominisation a conduit des premiers primates à l'Homo sapiens ; sur elle s'édifie l'humanisation grâce à la culture.",
+  "fb": "L'hominisation est le changement du corps depuis que notre branche s'est séparée de celle des chimpanzés ; l'humanisation, le changement qu'apporte la culture. Les deux s'influencent.",
   "pistas": [
    "L'une se reconnaît par les os et les outils ; l'autre, par des traits comme les symboles ou la moralité.",
    "L'une est le support biologique ; l'autre, la formation culturelle."

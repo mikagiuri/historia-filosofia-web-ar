@@ -2742,7 +2742,7 @@ window.PREVIOS_TR["eu"] = {
    "Biak erabat genetikoak diren prozesuak dira.",
    "Humanizazioa hominizazioa baino lehenagokoa da."
   ],
-  "fb": "Hominizazioak lehen primateengandik Homo sapienseraino eraman zuen; horren gainean eraikitzen da humanizazioa, kulturari esker.",
+  "fb": "Hominizazioa gorputzaren aldaketa da, gure adarra txinpantzeen adarretik bereizi zenetik; humanizazioa, kulturak dakarren aldaketa. Biek elkarri eragiten diote.",
   "pistas": [
    "Bata hezurrez eta tresnez ezagutzen da; bestea, sinboloak edo moraltasuna bezalako ezaugarriez.",
    "Bata euskarri biologikoa da; bestea, prestakuntza kulturala."

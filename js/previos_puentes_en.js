@@ -2742,7 +2742,7 @@ window.PREVIOS_TR["en"] = {
    "Both are exclusively genetic processes.",
    "Humanisation comes before hominisation."
   ],
-  "fb": "Hominisation led from the earliest primates to Homo sapiens; humanisation builds on it thanks to culture.",
+  "fb": "Hominisation is the change in the body since our branch separated from that of the chimpanzees; humanisation, the change brought by culture. The two influence each other.",
   "pistas": [
    "One is recognised by bones and tools; the other, by features such as symbols or morality.",
    "One is the biological basis; the other, cultural formation."

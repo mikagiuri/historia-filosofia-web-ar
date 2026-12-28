@@ -2496,7 +2496,7 @@ window.PREVIOS_BANCO = {
    "La humanización es anterior a la hominización."
   ],
   "a": 1,
-  "fb": "La hominización condujo de los primeros primates al Homo sapiens; sobre ella se monta la humanización gracias a la cultura.",
+  "fb": "La hominización es el cambio del cuerpo desde que nuestra rama se separó de la de los chimpancés; la humanización, el cambio que trae la cultura. Las dos se influyen.",
   "pistas": [
    "Una se reconoce por huesos y herramientas; la otra, por rasgos como los símbolos o la moralidad.",
    "Una es el soporte biológico; la otra, la formación cultural."

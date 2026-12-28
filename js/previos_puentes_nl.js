@@ -2742,7 +2742,7 @@ window.PREVIOS_TR["nl"] = {
    "Beide zijn uitsluitend genetische processen.",
    "De humanisatie gaat vooraf aan de hominisatie."
   ],
-  "fb": "De hominisatie leidde van de eerste primaten tot Homo sapiens; daarop bouwt de humanisatie voort dankzij de cultuur.",
+  "fb": "De hominisatie is de verandering van het lichaam sinds onze tak zich afsplitste van de tak van de chimpansees; de humanisatie is de verandering die de cultuur brengt. De twee beïnvloeden elkaar.",
   "pistas": [
    "De ene herken je aan botten en werktuigen; de andere aan kenmerken zoals symbolen of moraliteit.",
    "De ene is de biologische basis; de andere de culturele vorming."

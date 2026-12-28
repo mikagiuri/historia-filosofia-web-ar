@@ -891,8 +891,13 @@
     function boton(k, sec, num, label, ga){
       return '<li' + (ga || "") + '><button type="button" data-igo="teoria" data-iarg="' + esc(sec ? k + "/" + sec : k) + '"><span class="temas-n">' + esc(num) + '</span><span class="temas-t">' + esc(label) + '</span></button></li>';
     }
+    /* (28-12, petición del profesor) las dos partes del ser humano son un solo bloque: «Bloque 2.1» y «Bloque 2.2»; los demás conservan su número */
+    var SEGUNDA = { "fil-t2-ciencias": "fil-t2" }, seq = 0;
     var html = FIL_BLOQUES.filter(function(b){ return T[b[0]]; }).map(function(b, i){
-      var n = i + 1, ga = ' data-rama="' + b[1] + '"', out = "", j = 0, a = 0, aps = {}, re = /<h2\b[^>]*>([\s\S]*?)<\/h2>/g, m;
+      var n, ga;
+      if (SEGUNDA[b[0]] && T[SEGUNDA[b[0]]]) n = seq + ".2";
+      else { seq++; n = Object.keys(SEGUNDA).some(function(k){ return SEGUNDA[k] === b[0] && T[k]; }) ? seq + ".1" : seq; }
+      ga = ' data-rama="' + b[1] + '"'; var out = "", j = 0, a = 0, aps = {}, re = /<h2\b[^>]*>([\s\S]*?)<\/h2>/g, m;
       usadas[b[0]] = 1;
       while ((m = re.exec(T[b[0]].html || ""))) {
         var tit = strip(m[1]).replace(/^\s*\d+\.\s*/, ""); a++;
