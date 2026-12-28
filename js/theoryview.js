@@ -335,10 +335,12 @@ document.head.insertAdjacentHTML("beforeend",
    original, aunque el tema se lea por páginas; cada apartado lleva un «§» con su enlace. */
 /* (22-12-2026) el apartado se nombra por su nombre fijo (#teoria/<tema>/<nombre>, campo «slug» del tema: tools/apartados.js,
    docs/42_apartados.json), el mismo en todas las lenguas. Las direcciones antiguas con número (#teoria/<tema>/3) siguen
-   valiendo: «secn» dice a qué nombre llevan si el orden cambió; si no, es el apartado n.º n. sec = número, ap = nombre. */
+   valiendo: «secn» dice a qué nombre llevan si el orden cambió; si no, es el apartado n.º n. sec = número, ap = nombre.
+   (27-12-2026) «movidos»: apartados que se mudaron a otra entrada; su dirección vieja, con nombre o con número, abre la nueva. */
 function theorySecArg(k){
   const m = /^(.*?)(?:\/|§)([\w-]+)$/.exec(k || ""), t = m && THEORY[m[1]];
   if (!t) return { k: k, sec: null, ap: null };
+  const mv = t.movidos && t.movidos[m[2].replace(/-p\d+$/, "")]; if (mv) return theorySecArg(mv);
   if (/^\d+$/.test(m[2])){ const ap = t.secn && t.secn[m[2]]; return ap ? { k: m[1], sec: null, ap: ap } : { k: m[1], sec: +m[2], ap: null }; }
   return { k: m[1], sec: null, ap: m[2] };
 }

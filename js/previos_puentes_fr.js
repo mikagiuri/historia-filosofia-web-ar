@@ -28,7 +28,7 @@ window.PREVIOS_TR["fr"] = {
    }
   },
   "fil-t2": {
-   "lab": "Philosophie · Thème 2 · Qu'est-ce que l'être humain ?",
+   "lab": "Philosophie · Thème 2",
    "aps": {
     "1": "Manières philosophiques de comprendre l'être humain à travers l'histoire",
     "2": "Le corps et l'esprit : sommes-nous corps, âme, ou les deux ?",

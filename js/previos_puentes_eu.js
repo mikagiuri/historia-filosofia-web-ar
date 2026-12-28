@@ -28,7 +28,7 @@ window.PREVIOS_TR["eu"] = {
    }
   },
   "fil-t2": {
-   "lab": "Filosofia · 2. gaia · Zer da gizakia?",
+   "lab": "Filosofia · 2. gaia",
    "aps": {
     "1": "Gizakia historian zehar ulertzeko modu filosofikoak",
     "2": "Gorputza eta gogoa: gorputza gara, arima, ala biak?",

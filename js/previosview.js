@@ -42,12 +42,16 @@
     const t = tr[k] || {}; return { lab: t.lab || es.lab, aps: Object.assign({}, es.aps, t.aps) }; }
   function apTitulo(k, ap, defecto){
     const o = T()[k]; if (!o || !o.html) return titulos(k).aps[ap] || defecto || "";
+    /* (27-12-2026) ap = número que tenía el apartado al escribir las preguntas: «movidos» (se mudó a otra entrada) y «secn»
+       (cambió el orden) dicen cuál es hoy (tools/apartados.js) */
+    const mv = o.movidos && o.movidos[ap]; if (mv){ const d = mv.split("/"), n = T()[d[0]]; return n && n.slug ? apTitulo(d[0], n.slug.indexOf(d[1]) + 1, defecto) : defecto || ""; }
+    if (o.secn && o.secn[ap]) ap = o.slug.indexOf(o.secn[ap]) + 1;
     const hs = (o.html.match(/<h2[^>]*>[\s\S]*?<\/h2>/g) || []).map(h => h.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim()).filter(t => t && !/^diccionario/i.test(t));
     return (hs[ap - 1] || defecto || "").replace(/^\d+\.\s*/, "");
   }
   /* «1.º: Filosofía · Tema 1 · …»; sin repetir el curso si el título del tema ya lo dice («Filosofía 4.º ESO · Tema 1.1 · …») */
   function donde(k){ const t = temaLab(k); return t.indexOf(CURSO(k)) >= 0 ? t : CURSO(k) + ": " + t; }
-  function temaLab(k){ const o = T()[k]; return o ? (o.tema ? String(o.tema).replace(/<[^>]+>/g, "") + " · " : "") + String(o.title).replace(/<[^>]+>/g, "") : (titulos(k).lab || k); }
+  function temaLab(k){ const o = T()[k]; return o && o.movidos ? String(o.tema).replace(/<[^>]+>/g, "") : o ? (o.tema ? String(o.tema).replace(/<[^>]+>/g, "") + " · " : "") + String(o.title).replace(/<[^>]+>/g, "") : (titulos(k).lab || k); }
   function apLink(q, it){
     const href = apHref(q.origen, it.ap), ext = /^https?:/.test(href);
     return '<a class="prev-ap" href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + '>' + esc(TX.lovi + " " + donde(q.origen) + " · §" + it.ap + " " + apTitulo(q.origen, it.ap, it.ap === q.ap ? q.apTit : "")) + (ext ? " ↗" : "") + '</a>';

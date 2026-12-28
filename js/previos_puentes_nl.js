@@ -28,7 +28,7 @@ window.PREVIOS_TR["nl"] = {
    }
   },
   "fil-t2": {
-   "lab": "Filosofie · Thema 2 · Wat is de mens?",
+   "lab": "Filosofie · Thema 2",
    "aps": {
     "1": "Filosofische manieren om de mens door de geschiedenis heen te begrijpen",
     "2": "Het lichaam en de geest: zijn we lichaam, ziel, of allebei?",

@@ -8362,7 +8362,7 @@ window.PREVIOS_TEMAS = {
   }
  },
  "fil-t2": {
-  "lab": "Filosofía · Tema 2 · ¿Qué es el ser humano?",
+  "lab": "Filosofía · Tema 2",
   "aps": {
    "1": "Maneras filosóficas de entender al ser humano a través de la historia",
    "2": "El cuerpo y la mente: ¿somos cuerpo, alma, o las dos cosas?",

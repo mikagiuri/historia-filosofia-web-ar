@@ -28,7 +28,7 @@ window.PREVIOS_TR["en"] = {
    }
   },
   "fil-t2": {
-   "lab": "Philosophy · Topic 2 · What is the human being?",
+   "lab": "Philosophy · Topic 2",
    "aps": {
     "1": "Philosophical ways of understanding the human being throughout history",
     "2": "Body and mind: are we body, soul, or both?",

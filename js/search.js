@@ -115,7 +115,7 @@
       function flush(){
         var text = strip(buf.join(" ")); buf = [];
         if (!text) return;
-        add(out, { type: "الفقرة", label: (title || t.title), meta: t.title + " · " + t.tema, go: "teoria", arg: sec ? k + "/" + sec : k, text: text });
+        add(out, { type: "الفقرة", label: (title || t.title), meta: t.title + " · " + t.tema, go: "teoria", arg: sec ? k + "/" + ((t.slug || [])[sec - 1] || sec) : k, text: text });
       }
       [].forEach.call(d.children, function(n){
         if (n.tagName === "H2"){ flush(); sec++; title = strip(n.textContent); }
