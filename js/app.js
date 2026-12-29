@@ -165,6 +165,7 @@ window.addEventListener("hashchange", routeFromHash);
     if (!volver || !(y > 0)) return;
     apuntar = false;   // que el salto al principio de show() no pise lo apuntado mientras se recupera
     const ir = () => window.scrollTo(0, y);
+    ir();              // (29-12) ya, sin esperar al siguiente fotograma: la vista está repintada, y un navegador cargado puede tardar segundos en darlo
     requestAnimationFrame(() => { ir(); requestAnimationFrame(() => { ir(); apuntar = true; }); });
   });
 })();

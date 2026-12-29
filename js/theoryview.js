@@ -190,7 +190,7 @@ function theoryShowPart(body, i, scroll){
   body.querySelectorAll(".th-partnav").forEach(nav => { nav.hidden = theoryWhole; });
   body.querySelectorAll("[data-thprev]").forEach(b => { b.disabled = theoryPart === 0; });
   body.querySelectorAll("[data-thnext]").forEach(b => { b.disabled = theoryPart === parts.length - 1; });
-  body.querySelectorAll(".th-partpos").forEach(s => { s.textContent = "Apartado " + (theoryPart + 1) + " de " + parts.length; });
+  body.querySelectorAll(".th-partpos").forEach(s => { s.textContent = "الفقرة " + (theoryPart + 1) + " من " + parts.length; });
   body.querySelectorAll("[data-thwhole]").forEach(b => { b.textContent = theoryWhole ? "عرض حسب الفقرات" : "عرض الموضوع كاملًا"; b.setAttribute("aria-pressed", theoryWhole); });
   document.querySelectorAll("#toc [data-thpart]").forEach(a => a.classList.toggle("on", !theoryWhole && +a.dataset.thpart === theoryPart));
   if (scroll) body.scrollIntoView({ block: "start" });

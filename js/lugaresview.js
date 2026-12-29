@@ -132,7 +132,7 @@ function lugaresActivar(caja){
   caja.querySelectorAll(".bio-lug[data-lug]").forEach(sec => {
     const D = lugDatos(sec.dataset.lug); if (!D) return;
     const L = D.L, ficha = sec.querySelector(".lg-ficha"), btnRepaso = sec.querySelector(".lg-repaso");
-    const tramos = [...sec.querySelectorAll(".lg-tramo[data-a]")], svg = sec.querySelector(".lg-svg");
+    const tramos = [...sec.querySelectorAll(".lg-tramo[data-a]")], svg = sec.querySelector(".lg-svg"), nudos = [...sec.querySelectorAll("[data-nudo]")];
     const marcas = [...sec.querySelectorAll(".lg-m[data-n]")], filas = [...sec.querySelectorAll(".lg-p[data-n]")];
     let sel = +sec.dataset.sel || 0, repaso = false, grp = -1;   // sel: en la ficha de un pensador de un mapa de varios, su ciudad; grp: la escuela pulsada (-1: todas)
     const botonesG = [...sec.querySelectorAll(".lg-g[data-g]")], gdesc = sec.querySelector(".lg-gdesc");
@@ -162,6 +162,7 @@ function lugaresActivar(caja){
       const hayTramo = tramos.some(t => +t.dataset.a === sel);
       if (svg) svg.classList.toggle("lg-con-tramo", hayTramo);
       tramos.forEach(t => t.classList.toggle("on", +t.dataset.a === sel));
+      nudos.forEach(t => t.classList.toggle("on", +t.dataset.nudo === sel));   // (29-12) y su número, en el nudo del mapa general
       // (15-11) la escuela elegida: sus ciudades a la vista; las demás, atenuadas en el mapa y fuera de la lista
       botonesG.forEach(b => b.setAttribute("aria-pressed", +b.dataset.g === grp));
       if (gdesc){ const g = (L.grupos || [])[grp]; gdesc.hidden = !g; gdesc.innerHTML = g ? '<b>' + lugEsc(g.t) + '.</b> ' + g.d : ""; }

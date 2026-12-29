@@ -2,7 +2,7 @@
 // Generado por tools/build_previos.js desde tools/previos/datos/ — no editar a mano.
 window.PREVIOS_BANCO = {
  "fil-metafisica/1#1": {
-  "ap": 1,
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "id": "fil-metafisica/1#1",
   "q": "¿Qué crítica hizo Kant a la metafísica en la Crítica de la razón pura (1781)?",
   "o": [
@@ -20,7 +20,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#2"
  },
  "fil-metafisica/1#2": {
-  "ap": 1,
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "id": "fil-metafisica/1#2",
   "q": "¿De dónde procede el nombre «metafísica»?",
   "o": [
@@ -38,7 +38,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/1#3": {
-  "ap": 1,
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "id": "fil-metafisica/1#3",
   "q": "Según Aristóteles, «el ser se dice de muchas maneras». ¿Qué implica que no sea unívoco ni equívoco?",
   "o": [
@@ -56,7 +56,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/1#4": {
-  "ap": 1,
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "id": "fil-metafisica/1#4",
   "q": "Una investigadora mide cuánto tarda en crecer un cultivo de bacterias y da por hecho que las bacterias siguen ahí aunque nadie las mire, que su crecimiento tiene causas y que lo observado hoy valdrá mañana. Según la teoría de 1.º, ¿qué muestra este caso?",
   "o": [
@@ -74,7 +74,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/1#5": {
-  "ap": 1,
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "id": "fil-metafisica/1#5",
   "q": "Después de un partido, tres amigos cuentan una jugada polémica de formas incompatibles y discuten; para resolverlo, quieren volver a ver la repetición. ¿Qué supuesto metafísico está implícito en esa decisión?",
   "o": [
@@ -92,7 +92,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/1#6": {
-  "ap": 1,
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "id": "fil-metafisica/1#6",
   "q": "En Ser y tiempo, Heidegger acusa a la filosofía de haber olvidado una pregunta. ¿Cuál?",
   "o": [
@@ -110,7 +110,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/1#7": {
-  "ap": 1,
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "id": "fil-metafisica/1#7",
   "q": "Un estudiante lee que Carnap criticó la metafísica porque frases como «la nada misma nadea» no son comprobables ni verdades lógicas. Su profesor le responde que el criterio de Carnap, «solo tiene sentido lo comprobable por la experiencia», tampoco es comprobable por la experiencia. ¿Qué se sigue de esa respuesta?",
   "o": [
@@ -128,7 +128,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/1#8": {
-  "ap": 1,
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "id": "fil-metafisica/1#8",
   "q": "¿Qué tienen en común las críticas de Marx, Nietzsche y Foucault contra la metafísica?",
   "o": [
@@ -146,7 +146,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/1#9": {
-  "ap": 1,
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "id": "fil-metafisica/1#9",
   "q": "Quien defiende la metafísica responde que las críticas de Marx, Nietzsche y Foucault no escapan de ella. ¿Por qué?",
   "o": [
@@ -164,7 +164,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/2#1": {
-  "ap": 2,
+  "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
   "id": "fil-metafisica/2#1",
   "q": "¿Por qué concluyó Parménides que el cambio es mera apariencia?",
   "o": [
@@ -182,7 +182,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#3"
  },
  "fil-metafisica/2#2": {
-  "ap": 2,
+  "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
   "id": "fil-metafisica/2#2",
   "q": "Para Platón, ¿qué es más real?",
   "o": [
@@ -200,7 +200,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#4"
  },
  "fil-metafisica/2#3": {
-  "ap": 2,
+  "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
   "id": "fil-metafisica/2#3",
   "q": "Para Ortega y Gasset, ¿cuál es la realidad radical?",
   "o": [
@@ -218,7 +218,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/2#4": {
-  "ap": 2,
+  "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
   "id": "fil-metafisica/2#4",
   "q": "¿Cuándo considera Zubiri que algo es real?",
   "o": [
@@ -236,7 +236,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/2#5": {
-  "ap": 2,
+  "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
   "id": "fil-metafisica/2#5",
   "q": "Según Duns Escoto, dentro de una misma persona, ser animal y ser racional se distinguen…",
   "o": [
@@ -254,7 +254,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/2#6": {
-  "ap": 2,
+  "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
   "id": "fil-metafisica/2#6",
   "q": "Un estudiante lee sobre el argumento de la simulación y concluye: «Entonces seguro que vivimos en una simulación». ¿Qué le corregiría Bostrom?",
   "o": [
@@ -272,7 +272,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/2#7": {
-  "ap": 2,
+  "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
   "id": "fil-metafisica/2#7",
   "q": "Alguien cree que las imágenes de una pantalla son todo lo que existe y no sospecha que haya objetos fuera de ella. ¿Con qué idea de Platón encaja mejor?",
   "o": [
@@ -290,7 +290,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/2#8": {
-  "ap": 2,
+  "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
   "id": "fil-metafisica/2#8",
   "q": "Una persona defiende que un paisaje solo es real cuando aparece en su vida y que no tiene sentido hablar de él al margen de ella. ¿Qué filósofo respaldaría mejor su postura?",
   "o": [
@@ -308,7 +308,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/3#1": {
-  "ap": 3,
+  "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
   "id": "fil-metafisica/3#1",
   "q": "El monismo, el dualismo y el pluralismo responden a cuántas realidades básicas hay. ¿A qué responden el materialismo y el idealismo?",
   "o": [
@@ -326,7 +326,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#6"
  },
  "fil-metafisica/3#2": {
-  "ap": 3,
+  "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
   "id": "fil-metafisica/3#2",
   "q": "Spinoza sostuvo que el pensamiento y la extensión son dos atributos de una única sustancia, «Dios o la Naturaleza». ¿Qué postura es esta?",
   "o": [
@@ -344,7 +344,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#5"
  },
  "fil-metafisica/3#3": {
-  "ap": 3,
+  "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
   "id": "fil-metafisica/3#3",
   "q": "Una persona escucha una canción y afirma que solo existen vibraciones del aire, impulsos cerebrales y datos de un archivo; la experiencia de escucharla sería un producto de esa materia. ¿Qué postura ejemplifica?",
   "o": [
@@ -362,7 +362,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/3#4": {
-  "ap": 3,
+  "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
   "id": "fil-metafisica/3#4",
   "q": "En una conversación, una persona dice que en un mundo con tres individuos no hay una sola respuesta correcta a cuántos objetos existen: pueden ser tres o siete según el esquema conceptual elegido. ¿Qué postura recoge esta idea?",
   "o": [
@@ -380,7 +380,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/3#5": {
-  "ap": 3,
+  "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
   "id": "fil-metafisica/3#5",
   "q": "Una persona afirma que una mesa es el conjunto de percepciones que tenemos de ella y que, si nadie la mira, sigue existiendo porque Dios la percibe. ¿Qué postura representa?",
   "o": [
@@ -398,7 +398,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/3#6": {
-  "ap": 3,
+  "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
   "id": "fil-metafisica/3#6",
   "q": "William James y Bertrand Russell defendieron que el material básico del mundo no es ni mente ni materia, sino algo más primitivo que ambas. ¿Qué nombre recibe esta postura?",
   "o": [
@@ -416,7 +416,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/3#7": {
-  "ap": 3,
+  "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
   "id": "fil-metafisica/3#7",
   "q": "Hume y Russell sostienen que, si ya hemos explicado cada parte de una cadena de causas, pedir además una causa del conjunto es una exigencia arbitraria. ¿Qué actitud ante la realidad defienden?",
   "o": [
@@ -434,7 +434,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/3#8": {
-  "ap": 3,
+  "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
   "id": "fil-metafisica/3#8",
   "q": "Los conceptos muy generales con los que conocemos, ordenamos y expresamos cualquier cosa —como cantidad, cualidad, relación, lugar o tiempo—, ¿cómo se llaman?",
   "o": [
@@ -452,7 +452,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/4#1": {
-  "ap": 4,
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "id": "fil-metafisica/4#1",
   "q": "En una estatua de bronce, ¿qué es la forma según Aristóteles?",
   "o": [
@@ -470,7 +470,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#8"
  },
  "fil-metafisica/4#2": {
-  "ap": 4,
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "id": "fil-metafisica/4#2",
   "q": "«Puedes saber qué es un dragón sin que exista ninguno.» ¿Qué distinción ilustra este ejemplo?",
   "o": [
@@ -488,7 +488,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#10"
  },
  "fil-metafisica/4#3": {
-  "ap": 4,
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "id": "fil-metafisica/4#3",
   "q": "¿Cómo respondió Aristóteles a Parménides sobre el cambio?",
   "o": [
@@ -506,7 +506,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#9"
  },
  "fil-metafisica/4#4": {
-  "ap": 4,
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "id": "fil-metafisica/4#4",
   "q": "Tu móvil concreto es una sustancia. ¿Qué son, para Aristóteles, su color, su funda o la batería que le queda?",
   "o": [
@@ -524,7 +524,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#7"
  },
  "fil-metafisica/4#5": {
-  "ap": 4,
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "id": "fil-metafisica/4#5",
   "q": "Una chica cambia la funda y el color de su móvil, pero dice que sigue siendo el mismo teléfono. Según Aristóteles, ¿qué es lo que, si se perdiera, haría que dejara de ser un teléfono?",
   "o": [
@@ -542,7 +542,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/4#6": {
-  "ap": 4,
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "id": "fil-metafisica/4#6",
   "q": "Al desmontar un móvil, alguien separa vidrio, metal y plástico. En el hilemorfismo, ¿qué está identificando?",
   "o": [
@@ -560,7 +560,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/4#7": {
-  "ap": 4,
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "id": "fil-metafisica/4#7",
   "q": "Un chico entrena en una trainera y dice que existe para competir en la regata. ¿Qué tipo de causa señala?",
   "o": [
@@ -578,7 +578,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/4#8": {
-  "ap": 4,
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "id": "fil-metafisica/4#8",
   "q": "Dos pottokas son distintas, pero ambas son caballo. La pregunta por si ese «caballo» común existe aparte de ellas es...",
   "o": [
@@ -596,7 +596,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/5#1": {
-  "ap": 5,
+  "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
   "id": "fil-metafisica/5#1",
   "q": "¿Cuál es la gran dificultad del dualismo de sustancias de Descartes?",
   "o": [
@@ -614,7 +614,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#11"
  },
  "fil-metafisica/5#2": {
-  "ap": 5,
+  "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
   "id": "fil-metafisica/5#2",
   "q": "Un pulpo, con un sistema nervioso muy distinto del nuestro, también parece sentir dolor. ¿Qué teoría pone en apuros este caso?",
   "o": [
@@ -632,7 +632,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#12"
  },
  "fil-metafisica/5#3": {
-  "ap": 5,
+  "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
   "id": "fil-metafisica/5#3",
   "q": "Una máquina conversa por escrito y no la distinguimos de una persona. ¿Qué respondería Searle con el argumento de la habitación china?",
   "o": [
@@ -650,7 +650,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#13"
  },
  "fil-metafisica/5#4": {
-  "ap": 5,
+  "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
   "id": "fil-metafisica/5#4",
   "q": "¿Qué es el «problema difícil de la conciencia», según David Chalmers?",
   "o": [
@@ -668,7 +668,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#14"
  },
  "fil-metafisica/5#5": {
-  "ap": 5,
+  "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
   "id": "fil-metafisica/5#5",
   "q": "¿En qué se diferencia el aprendizaje automático de la IA simbólica?",
   "o": [
@@ -686,7 +686,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica-ampliacion#2"
  },
  "fil-metafisica/5#6": {
-  "ap": 5,
+  "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
   "id": "fil-metafisica/5#6",
   "q": "¿Qué es una IA débil o estrecha?",
   "o": [
@@ -704,7 +704,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica-ampliacion#3"
  },
  "fil-metafisica/5#7": {
-  "ap": 5,
+  "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
   "id": "fil-metafisica/5#7",
   "q": "¿Qué quiere ilustrar el ejemplo de Nick Bostrom de la IA que fabrica clips?",
   "o": [
@@ -722,7 +722,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica-ampliacion#5"
  },
  "fil-metafisica/5#8": {
-  "ap": 5,
+  "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
   "id": "fil-metafisica/5#8",
   "q": "Un modelo de lenguaje encadena palabras con mucha fluidez, pero sin conectar con lo que significan. ¿Qué nombre dan Emily Bender y sus coautoras a estos sistemas?",
   "o": [
@@ -740,7 +740,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/6#1": {
-  "ap": 6,
+  "ap": "fil-metafisica/el-tiempo-y-el-cambio",
   "id": "fil-metafisica/6#1",
   "q": "¿Para qué formuló Zenón de Elea paradojas como la de Aquiles y la tortuga?",
   "o": [
@@ -758,7 +758,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#15"
  },
  "fil-metafisica/6#2": {
-  "ap": 6,
+  "ap": "fil-metafisica/el-tiempo-y-el-cambio",
   "id": "fil-metafisica/6#2",
   "q": "¿Qué diferencia a Newton de Leibniz en su idea del tiempo?",
   "o": [
@@ -776,7 +776,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#16"
  },
  "fil-metafisica/6#3": {
-  "ap": 6,
+  "ap": "fil-metafisica/el-tiempo-y-el-cambio",
   "id": "fil-metafisica/6#3",
   "q": "Alguien sustituye poco a poco todas las piezas de su bicicleta y se pregunta si sigue siendo la misma. ¿Qué problema filosófico está planteando?",
   "o": [
@@ -794,7 +794,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/6#4": {
-  "ap": 6,
+  "ap": "fil-metafisica/el-tiempo-y-el-cambio",
   "id": "fil-metafisica/6#4",
   "q": "Una persona despierta de una anestesia general y siente que no ha pasado tiempo. ¿Qué idea ilustra esta experiencia?",
   "o": [
@@ -812,7 +812,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/6#5": {
-  "ap": 6,
+  "ap": "fil-metafisica/el-tiempo-y-el-cambio",
   "id": "fil-metafisica/6#5",
   "q": "Los relojes de los satélites GPS se ajustan para corregir desfases. ¿Qué idea da razón de ese ajuste?",
   "o": [
@@ -830,7 +830,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/6#6": {
-  "ap": 6,
+  "ap": "fil-metafisica/el-tiempo-y-el-cambio",
   "id": "fil-metafisica/6#6",
   "q": "¿Qué sostiene el eternalismo sobre el pasado y el futuro?",
   "o": [
@@ -848,7 +848,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/6#7": {
-  "ap": 6,
+  "ap": "fil-metafisica/el-tiempo-y-el-cambio",
   "id": "fil-metafisica/6#7",
   "q": "Según McTaggart, ¿por qué la serie A resulta problemática para la realidad del tiempo?",
   "o": [
@@ -866,7 +866,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/6#8": {
-  "ap": 6,
+  "ap": "fil-metafisica/el-tiempo-y-el-cambio",
   "id": "fil-metafisica/6#8",
   "q": "¿Cómo explica el cuatridimensionalismo o perdurantismo que algo cambie sin caer en contradicción?",
   "o": [
@@ -884,7 +884,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/7#1": {
-  "ap": 7,
+  "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
   "id": "fil-metafisica/7#1",
   "q": "¿Qué sostiene el determinismo?",
   "o": [
@@ -902,7 +902,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#17"
  },
  "fil-metafisica/7#2": {
-  "ap": 7,
+  "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
   "id": "fil-metafisica/7#2",
   "q": "Si la física cuántica describe procesos que solo pueden predecirse en términos de probabilidad, ¿queda probado que somos libres?",
   "o": [
@@ -920,7 +920,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#18"
  },
  "fil-metafisica/7#3": {
-  "ap": 7,
+  "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
   "id": "fil-metafisica/7#3",
   "q": "Hobbes y Hume dicen que ser libre es actuar según tus propios deseos y razones, sin que nadie te obligue, aunque tus actos tengan causas. ¿Qué postura es esta?",
   "o": [
@@ -938,7 +938,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-metafisica#19"
  },
  "fil-metafisica/7#4": {
-  "ap": 7,
+  "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
   "id": "fil-metafisica/7#4",
   "q": "Un joven explica que no puede dejar el móvil porque su cerebro y su inconsciente le empujan a mirarlo. ¿Qué tipo de determinismo está usando?",
   "o": [
@@ -956,7 +956,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/7#5": {
-  "ap": 7,
+  "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
   "id": "fil-metafisica/7#5",
   "q": "Una estudiante quiere cursar Artes, pero en su instituto no se oferta y no puede cambiarse de centro. ¿Qué idea sobre la libertad refleja mejor su caso?",
   "o": [
@@ -974,7 +974,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/7#6": {
-  "ap": 7,
+  "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
   "id": "fil-metafisica/7#6",
   "q": "Un rasgo como la estatura tiene una heredabilidad alta, pero los jóvenes de hoy son más altos que sus abuelos. ¿Qué muestra este contraste?",
   "o": [
@@ -992,7 +992,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/7#7": {
-  "ap": 7,
+  "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
   "id": "fil-metafisica/7#7",
   "q": "Una chica dona parte de su paga a una ONG porque quiere ayudar, aunque sabe que su generosidad viene de su educación. Según el compatibilismo, ¿actúa libremente?",
   "o": [
@@ -1010,7 +1010,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-metafisica/7#8": {
-  "ap": 7,
+  "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
   "id": "fil-metafisica/7#8",
   "q": "Un meteorólogo dice que su modelo no deja nada al azar, pero no acierta la lluvia de dentro de un mes. ¿Qué idea explica mejor su caso?",
   "o": [
@@ -1028,7 +1028,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/1#1": {
-  "ap": 1,
+  "ap": "fil-t1/que-es-la-filosofia",
   "id": "fil-t1/1#1",
   "q": "La etimología de «filosofía» ya da una pista sobre la figura del filósofo. ¿Cuál?",
   "o": [
@@ -1046,7 +1046,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#1]"
  },
  "fil-t1/1#2": {
-  "ap": 1,
+  "ap": "fil-t1/que-es-la-filosofia",
   "id": "fil-t1/1#2",
   "q": "¿A quién se atribuye la invención de la palabra «filosofía», porque prefería llamarse «amante del saber» y no «sabio»?",
   "o": [
@@ -1064,7 +1064,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#2]"
  },
  "fil-t1/1#3": {
-  "ap": 1,
+  "ap": "fil-t1/que-es-la-filosofia",
   "id": "fil-t1/1#3",
   "q": "Un estudiante ha memorizado los pasos de una receta de marmitako y la sigue sin fallos, pero no sabría improvisar si faltara un ingrediente. Según la teoría de 1.º, ¿qué le ocurre?",
   "o": [
@@ -1082,7 +1082,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/1#4": {
-  "ap": 1,
+  "ap": "fil-t1/que-es-la-filosofia",
   "id": "fil-t1/1#4",
   "q": "En el mercado, alguien elige una fruta solo por su color brillante y no la palpa. Según la teoría de 1.º, ¿qué modelo de conocimiento está siguiendo?",
   "o": [
@@ -1100,7 +1100,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/1#5": {
-  "ap": 1,
+  "ap": "fil-t1/que-es-la-filosofia",
   "id": "fil-t1/1#5",
   "q": "¿Qué es el asombro para el nacimiento de la filosofía?",
   "o": [
@@ -1118,7 +1118,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1#9]"
  },
  "fil-t1/1#6": {
-  "ap": 1,
+  "ap": "fil-t1/que-es-la-filosofia",
   "id": "fil-t1/1#6",
   "q": "Junto al asombro y la curiosidad, el tema señala la duda como motor de la filosofía. ¿En qué consiste la duda?",
   "o": [
@@ -1136,7 +1136,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#5]"
  },
  "fil-t1/1#7": {
-  "ap": 1,
+  "ap": "fil-t1/que-es-la-filosofia",
   "id": "fil-t1/1#7",
   "q": "Alguien presume de que ya lo sabe todo sobre un debate y deja de escuchar. Según la actitud que la teoría de 1.º atribuye a Sócrates, ¿qué le está pasando?",
   "o": [
@@ -1154,7 +1154,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/1#8": {
-  "ap": 1,
+  "ap": "fil-t1/que-es-la-filosofia",
   "id": "fil-t1/1#8",
   "q": "Un amigo dice: «¿Es justo que unas personas nazcan ricas y otras pobres?» Según la teoría de 1.º, ¿qué tipo de pregunta es?",
   "o": [
@@ -1172,7 +1172,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/2#1": {
-  "ap": 2,
+  "ap": "fil-t1/del-mito-al-logos",
   "id": "fil-t1/2#1",
   "q": "¿Qué significan en griego las palabras «mythos» y «logos»?",
   "o": [
@@ -1190,7 +1190,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#6]"
  },
  "fil-t1/2#2": {
-  "ap": 2,
+  "ap": "fil-t1/del-mito-al-logos",
   "id": "fil-t1/2#2",
   "q": "Que el pensamiento mítico sea antropomórfico significa que…",
   "o": [
@@ -1208,7 +1208,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#7]"
  },
  "fil-t1/2#3": {
-  "ap": 2,
+  "ap": "fil-t1/del-mito-al-logos",
   "id": "fil-t1/2#3",
   "q": "Que el pensamiento mítico sea «indeterminista o arbitrario» significa que…",
   "o": [
@@ -1226,7 +1226,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-repaso#8]"
  },
  "fil-t1/2#4": {
-  "ap": 2,
+  "ap": "fil-t1/del-mito-al-logos",
   "id": "fil-t1/2#4",
   "q": "Según la matización de Hegel, ¿qué cambia realmente al pasar del mito a la filosofía?",
   "o": [
@@ -1244,7 +1244,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-repaso#1]"
  },
  "fil-t1/2#5": {
-  "ap": 2,
+  "ap": "fil-t1/del-mito-al-logos",
   "id": "fil-t1/2#5",
   "q": "¿Por qué se considera a Tales de Mileto el primer filósofo, aunque su respuesta (el agua) no fuera acertada?",
   "o": [
@@ -1262,7 +1262,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#39]"
  },
  "fil-t1/2#6": {
-  "ap": 2,
+  "ap": "fil-t1/del-mito-al-logos",
   "id": "fil-t1/2#6",
   "q": "A una persona su abuela le cuenta que los terremotos ocurren porque un gigante se revuelve bajo la tierra, y lo cree porque siempre se ha contado así. ¿Qué describe mejor esa explicación?",
   "o": [
@@ -1280,7 +1280,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#27]"
  },
  "fil-t1/2#7": {
-  "ap": 2,
+  "ap": "fil-t1/del-mito-al-logos",
   "id": "fil-t1/2#7",
   "q": "Un chico dice que un chihuahua, un pastor alemán y un mastín son todos perros, aunque no se parecen en tamaño ni en carácter. ¿Qué operación mental realiza al decirlo?",
   "o": [
@@ -1298,7 +1298,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/2#8": {
-  "ap": 2,
+  "ap": "fil-t1/del-mito-al-logos",
   "id": "fil-t1/2#8",
   "q": "En una conversación, alguien sostiene que no hay que discutir una historia sagrada porque la revelaron los dioses; otra persona pide argumentos que cualquiera pueda examinar. ¿Qué rasgo del mito muestra la primera postura?",
   "o": [
@@ -1316,7 +1316,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/3#1": {
-  "ap": 3,
+  "ap": "fil-t1/los-tipos-de-saber",
   "id": "fil-t1/3#1",
   "q": "¿En qué se diferencian lo que buscan el saber científico y el saber filosófico?",
   "o": [
@@ -1334,7 +1334,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#17]"
  },
  "fil-t1/3#2": {
-  "ap": 3,
+  "ap": "fil-t1/los-tipos-de-saber",
   "id": "fil-t1/3#2",
   "q": "Según la tabla de los tipos de saber, ¿cómo procede el saber filosófico?",
   "o": [
@@ -1352,7 +1352,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-repaso#11]"
  },
  "fil-t1/3#3": {
-  "ap": 3,
+  "ap": "fil-t1/los-tipos-de-saber",
   "id": "fil-t1/3#3",
   "q": "Una médica investiga qué virus causa una enfermedad concreta analizando muestras en el laboratorio. ¿Qué tipo de saber practica?",
   "o": [
@@ -1370,7 +1370,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#28]"
  },
  "fil-t1/3#4": {
-  "ap": 3,
+  "ap": "fil-t1/los-tipos-de-saber",
   "id": "fil-t1/3#4",
   "q": "¿Qué limitación tiene el saber común o sentido común?",
   "o": [
@@ -1388,7 +1388,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#9]"
  },
  "fil-t1/3#5": {
-  "ap": 3,
+  "ap": "fil-t1/los-tipos-de-saber",
   "id": "fil-t1/3#5",
   "q": "¿Qué es una cosmovisión, lo que busca el saber filosófico?",
   "o": [
@@ -1406,7 +1406,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#10]"
  },
  "fil-t1/3#6": {
-  "ap": 3,
+  "ap": "fil-t1/los-tipos-de-saber",
   "id": "fil-t1/3#6",
   "q": "¿Por qué se dice que el saber científico es un saber parcial?",
   "o": [
@@ -1424,7 +1424,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/3#7": {
-  "ap": 3,
+  "ap": "fil-t1/los-tipos-de-saber",
   "id": "fil-t1/3#7",
   "q": "Un chico repite una costumbre de su familia sin cuestionarla y dice que siempre se ha hecho así. ¿Qué rasgo del saber común está mostrando?",
   "o": [
@@ -1442,7 +1442,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/3#8": {
-  "ap": 3,
+  "ap": "fil-t1/los-tipos-de-saber",
   "id": "fil-t1/3#8",
   "q": "Una estudiante se pregunta qué es la justicia y si existen principios válidos para todas las sociedades. ¿Qué tipo de saber está poniendo en práctica?",
   "o": [
@@ -1460,7 +1460,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/4#1": {
-  "ap": 4,
+  "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
   "id": "fil-t1/4#1",
   "q": "¿Qué quiere decir que la filosofía es un saber abierto e histórico?",
   "o": [
@@ -1478,7 +1478,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t1-banco#13"
  },
  "fil-t1/4#2": {
-  "ap": 4,
+  "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
   "id": "fil-t1/4#2",
   "q": "¿Qué significa que el saber filosófico sea «sistemático»?",
   "o": [
@@ -1496,7 +1496,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t1-repaso#2"
  },
  "fil-t1/4#3": {
-  "ap": 4,
+  "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
   "id": "fil-t1/4#3",
   "q": "¿Por qué se dice que la filosofía es radical?",
   "o": [
@@ -1514,7 +1514,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t1-banco#11"
  },
  "fil-t1/4#4": {
-  "ap": 4,
+  "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
   "id": "fil-t1/4#4",
   "q": "Alguien oye que «todo el mundo sabe» que cierta dieta es la mejor y, antes de aceptarlo, decide examinar las razones. ¿Qué rasgo del saber filosófico muestra?",
   "o": [
@@ -1532,7 +1532,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t1-banco#29"
  },
  "fil-t1/4#5": {
-  "ap": 4,
+  "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
   "id": "fil-t1/4#5",
   "q": "La filosofía es también un saber práctico. ¿Qué disciplinas surgen de esa dimensión?",
   "o": [
@@ -1550,7 +1550,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t1-banco#12"
  },
  "fil-t1/4#6": {
-  "ap": 4,
+  "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
   "id": "fil-t1/4#6",
   "q": "¿Qué rasgo del saber filosófico permite que, en principio, cualquier persona pueda filosofar?",
   "o": [
@@ -1568,7 +1568,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/4#7": {
-  "ap": 4,
+  "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
   "id": "fil-t1/4#7",
   "q": "Un estudiante, en lugar de limitarse a describir qué actos se consideran malos, se pregunta por qué existe el mal. ¿Qué rasgo del saber filosófico está mostrando?",
   "o": [
@@ -1586,7 +1586,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/4#8": {
-  "ap": 4,
+  "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
   "id": "fil-t1/4#8",
   "q": "Alguien piensa que la filosofía solo debe ocuparse de la mente y no del arte, la sociedad o la ciencia. ¿Qué rasgo está ignorando?",
   "o": [
@@ -1604,7 +1604,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/5#1": {
-  "ap": 5,
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "id": "fil-t1/5#1",
   "q": "¿Por qué la filosofía se divide en ramas?",
   "o": [
@@ -1622,7 +1622,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-ramas-q#12]"
  },
  "fil-t1/5#2": {
-  "ap": 5,
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "id": "fil-t1/5#2",
   "q": "La rama que investiga qué es el conocimiento, de dónde procede y qué es la verdad se llama…",
   "o": [
@@ -1640,7 +1640,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-ramas-q#2]"
  },
  "fil-t1/5#3": {
-  "ap": 5,
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "id": "fil-t1/5#3",
   "q": "¿Qué rama de la filosofía estudia qué es lo real y el «ser» de las cosas?",
   "o": [
@@ -1658,7 +1658,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-ramas-q#1]"
  },
  "fil-t1/5#4": {
-  "ap": 5,
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "id": "fil-t1/5#4",
   "q": "En clase se debate si una escultura hecha con basura puede ser bella y en qué se basa ese juicio. ¿Qué rama de la filosofía se ocupa de esta cuestión?",
   "o": [
@@ -1676,7 +1676,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#30]"
  },
  "fil-t1/5#5": {
-  "ap": 5,
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "id": "fil-t1/5#5",
   "q": "La rama que piensa el poder, la justicia y la mejor organización de la sociedad es…",
   "o": [
@@ -1694,7 +1694,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-ramas-q#4]"
  },
  "fil-t1/5#6": {
-  "ap": 5,
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "id": "fil-t1/5#6",
   "q": "La rama que analiza la corrección de los razonamientos (distinguir los válidos de las falacias) es…",
   "o": [
@@ -1712,7 +1712,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-ramas-q#6]"
  },
  "fil-t1/5#7": {
-  "ap": 5,
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "id": "fil-t1/5#7",
   "q": "En un foro se debate si un robot con inteligencia artificial puede considerarse persona. ¿Qué rama de la filosofía se ocupa directamente de esta pregunta?",
   "o": [
@@ -1730,7 +1730,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/5#8": {
-  "ap": 5,
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "id": "fil-t1/5#8",
   "q": "Alguien se plantea si mentir para evitar un daño mayor es moralmente aceptable. ¿Desde qué rama se aborda esta cuestión?",
   "o": [
@@ -1748,7 +1748,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/6#1": {
-  "ap": 6,
+  "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
   "id": "fil-t1/6#1",
   "q": "¿En qué se parecen y en qué se diferencian la filosofía y la religión?",
   "o": [
@@ -1766,7 +1766,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t1-banco#19"
  },
  "fil-t1/6#2": {
-  "ap": 6,
+  "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
   "id": "fil-t1/6#2",
   "q": "¿Qué comparten la filosofía y el arte, y en qué se diferencian?",
   "o": [
@@ -1784,7 +1784,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t1-banco#20"
  },
  "fil-t1/6#3": {
-  "ap": 6,
+  "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
   "id": "fil-t1/6#3",
   "q": "Ante la pregunta «¿qué es el ser humano?», alguien responde: «Una criatura con un sentido y un destino trascendente». ¿Qué saber responde así y con qué método?",
   "o": [
@@ -1802,7 +1802,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t1-banco#31"
  },
  "fil-t1/6#4": {
-  "ap": 6,
+  "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
   "id": "fil-t1/6#4",
   "q": "¿En qué se distingue la filosofía de las ciencias?",
   "o": [
@@ -1820,7 +1820,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t1#8"
  },
  "fil-t1/6#5": {
-  "ap": 6,
+  "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
   "id": "fil-t1/6#5",
   "q": "¿Qué expresa la idea de que filosofía y ciencia son «las dos caras de una misma moneda»?",
   "o": [
@@ -1838,7 +1838,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t1-banco#21"
  },
  "fil-t1/6#6": {
-  "ap": 6,
+  "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
   "id": "fil-t1/6#6",
   "q": "¿Cuál de estas preguntas es conceptual y no empírica?",
   "o": [
@@ -1856,7 +1856,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/6#7": {
-  "ap": 6,
+  "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
   "id": "fil-t1/6#7",
   "q": "Un estudio mide que un adolescente pierde horas de sueño por dormir con el móvil. Alguien concluye: «por tanto, deberíamos prohibir el móvil por la noche». ¿Qué necesita esa conclusión para estar justificada?",
   "o": [
@@ -1874,7 +1874,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/6#8": {
-  "ap": 6,
+  "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
   "id": "fil-t1/6#8",
   "q": "En 2006, sin descubrir nada nuevo sobre Plutón, la Unión Astronómica Internacional decidió que dejaba de ser planeta. ¿Qué tipo de decisión fue?",
   "o": [
@@ -1892,7 +1892,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/8#1": {
-  "ap": 8,
+  "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
   "id": "fil-t1/8#1",
   "q": "Una persona analiza un anuncio y descubre que usa promesas falsas para que el público compre sin pensar. ¿Qué función de la filosofía está ejerciendo?",
   "o": [
@@ -1910,7 +1910,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#32]"
  },
  "fil-t1/8#2": {
-  "ap": 8,
+  "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
   "id": "fil-t1/8#2",
   "q": "¿Qué función de la filosofía consiste en pensar el mundo no solo tal como es, sino también tal como podría ser?",
   "o": [
@@ -1928,7 +1928,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-repaso#6]"
  },
  "fil-t1/8#3": {
-  "ap": 8,
+  "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
   "id": "fil-t1/8#3",
   "q": "¿Por qué la UNESCO considera la filosofía una «escuela de libertad y de solidaridad»?",
   "o": [
@@ -1946,7 +1946,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#16]"
  },
  "fil-t1/8#4": {
-  "ap": 8,
+  "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
   "id": "fil-t1/8#4",
   "q": "«Sapere aude: ten el valor de servirte de tu propia razón». ¿De quién es esta consigna?",
   "o": [
@@ -1964,7 +1964,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t1-banco#36]"
  },
  "fil-t1/8#5": {
-  "ap": 8,
+  "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
   "id": "fil-t1/8#5",
   "q": "Según Kant, ¿qué se puede aprender propiamente en filosofía?",
   "o": [
@@ -1982,7 +1982,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/8#6": {
-  "ap": 8,
+  "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
   "id": "fil-t1/8#6",
   "q": "Un niño pregunta si todo lo que vive podría ser un sueño. Según Gareth B. Matthews, esa pregunta...",
   "o": [
@@ -2000,7 +2000,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/8#7": {
-  "ap": 8,
+  "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
   "id": "fil-t1/8#7",
   "q": "Un instituto debate si un programa que redacta trabajos escolares ha «entendido» algo. ¿A qué tipo de preguntas remite esa cuestión?",
   "o": [
@@ -2018,7 +2018,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t1/8#8": {
-  "ap": 8,
+  "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
   "id": "fil-t1/8#8",
   "q": "Alguien afirma que la filosofía no sirve para nada. Para responder, conviene diferenciar...",
   "o": [
@@ -2036,7 +2036,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/1#1": {
-  "ap": 1,
+  "ap": "fil-t2/el-cristianismo-criatura-e-imagen-de-dios",
   "id": "fil-t2/1#1",
   "q": "¿Por qué en la Edad Media se atribuye una dignidad especial al ser humano?",
   "o": [
@@ -2054,7 +2054,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#39"
  },
  "fil-t2/1#2": {
-  "ap": 1,
+  "ap": "fil-t2/descartes-soy-una-cosa-que-piensa",
   "id": "fil-t2/1#2",
   "q": "¿Qué problema intenta resolver Descartes al poner el «pienso, luego existo» como base de su filosofía?",
   "o": [
@@ -2072,7 +2072,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#40"
  },
  "fil-t2/1#3": {
-  "ap": 1,
+  "ap": "fil-t2/para-ampliar-sartre-y-beauvoir-la-libertad-sin-dios",
   "id": "fil-t2/1#3",
   "q": "Alguien dice: «Nadie nace valiente o cobarde; cada uno se va haciendo con lo que decide». ¿Con qué corriente encaja mejor?",
   "o": [
@@ -2090,7 +2090,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#33"
  },
  "fil-t2/1#4": {
-  "ap": 1,
+  "ap": "fil-t2/marx-el-ser-que-se-hace-trabajando",
   "id": "fil-t2/1#4",
   "q": "¿Qué denuncia Marx con el concepto de alienación?",
   "o": [
@@ -2108,7 +2108,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#15"
  },
  "fil-t2/1#5": {
-  "ap": 1,
+  "ap": "fil-t2/nietzsche-crear-valores-tras-la-muerte-de-dios",
   "id": "fil-t2/1#5",
   "q": "En las tres imágenes del camino hacia el superhombre, ¿qué representa el niño de Nietzsche?",
   "o": [
@@ -2126,7 +2126,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-repaso#15"
  },
  "fil-t2/1#6": {
-  "ap": 1,
+  "ap": "fil-t2/grecia-razon-alma-y-ciudad",
   "id": "fil-t2/1#6",
   "q": "Un grupo de estudiantes debate si una norma es justa. Una profesora comenta que, para Aristóteles, poder discutir con palabras lo justo y lo injusto es lo que distingue al ser humano de otros animales. ¿Qué concepto recoge esa idea?",
   "o": [
@@ -2144,7 +2144,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/1#7": {
-  "ap": 1,
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "id": "fil-t2/1#7",
   "q": "Una alumna dice que quitarse los zapatos al entrar en casa es una costumbre aprendida, mientras que dormir es algo natural. ¿Qué distinción está aplicando?",
   "o": [
@@ -2162,7 +2162,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/1#8": {
-  "ap": 1,
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "id": "fil-t2/1#8",
   "q": "Una persona pasa sus días en tareas repetitivas que no dejan nada nuevo; otra se forma para escribir una novela. Según Beauvoir, la primera queda atrapada en la...",
   "o": [
@@ -2180,7 +2180,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/2#1": {
-  "ap": 2,
+  "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
   "id": "fil-t2/2#1",
   "q": "El dualismo sobre el ser humano sostiene que…",
   "o": [
@@ -2198,7 +2198,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2#4]"
  },
  "fil-t2/2#2": {
-  "ap": 2,
+  "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
   "id": "fil-t2/2#2",
   "q": "¿Qué defiende el monismo materialista?",
   "o": [
@@ -2216,7 +2216,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2#5]"
  },
  "fil-t2/2#3": {
-  "ap": 2,
+  "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
   "id": "fil-t2/2#3",
   "q": "¿Qué partes distinguió Platón en el alma humana?",
   "o": [
@@ -2234,7 +2234,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#21]"
  },
  "fil-t2/2#4": {
-  "ap": 2,
+  "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
   "id": "fil-t2/2#4",
   "q": "Aristóteles rechazó separar el alma del cuerpo y distinguió en ella tres funciones. ¿Cuáles son?",
   "o": [
@@ -2252,7 +2252,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-repaso#1]"
  },
  "fil-t2/2#5": {
-  "ap": 2,
+  "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
   "id": "fil-t2/2#5",
   "q": "Platón y Descartes son dualistas, pero ven el cuerpo de forma distinta. ¿Cómo?",
   "o": [
@@ -2270,7 +2270,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#23]"
  },
  "fil-t2/2#6": {
-  "ap": 2,
+  "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
   "id": "fil-t2/2#6",
   "q": "Una neurocientífica afirma que nuestras alegrías, recuerdos y decisiones son procesos del cerebro, y que no hay un alma aparte. ¿Qué postura defiende?",
   "o": [
@@ -2288,7 +2288,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#31]"
  },
  "fil-t2/2#7": {
-  "ap": 2,
+  "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
   "id": "fil-t2/2#7",
   "q": "Un chico tiene mucha sed y ve una bebida, pero no la prueba porque sabe que le sentará mal. Según el argumento del conflicto de Platón, ¿qué dos partes del alma están actuando?",
   "o": [
@@ -2306,7 +2306,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/2#8": {
-  "ap": 2,
+  "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
   "id": "fil-t2/2#8",
   "q": "Una chica oye un golpe fuerte en su casa por la noche. Su corazón se acelera y, justo después, siente miedo. ¿Qué teoría de la emoción explicaría ese orden?",
   "o": [
@@ -2324,7 +2324,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/3#1": {
-  "ap": 3,
+  "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
   "id": "fil-t2/3#1",
   "q": "¿Por qué se dice que el ser humano es a la vez sujeto y objeto de la pregunta antropológica?",
   "o": [
@@ -2342,7 +2342,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#1"
  },
  "fil-t2/3#2": {
-  "ap": 3,
+  "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
   "id": "fil-t2/3#2",
   "q": "¿En qué se diferencia la antropología filosófica de la antropología científica o cultural?",
   "o": [
@@ -2360,7 +2360,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#2"
  },
  "fil-t2/3#3": {
-  "ap": 3,
+  "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
   "id": "fil-t2/3#3",
   "q": "¿Quién afirmó que «el ser humano es la medida de todas las cosas»?",
   "o": [
@@ -2378,7 +2378,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#3"
  },
  "fil-t2/3#4": {
-  "ap": 3,
+  "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
   "id": "fil-t2/3#4",
   "q": "¿Qué quiere decir la frase «el ser humano es la medida de todas las cosas»?",
   "o": [
@@ -2396,7 +2396,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#4"
  },
  "fil-t2/3#5": {
-  "ap": 3,
+  "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
   "id": "fil-t2/3#5",
   "q": "Una estudiante duda de una noticia que le ha llegado al móvil; un amigo no sabe si contar un secreto que le confiaron; otra piensa qué será de su vida dentro de diez años. ¿Qué tres preguntas de Kant están activas, en ese orden?",
   "o": [
@@ -2414,7 +2414,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/3#6": {
-  "ap": 3,
+  "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
   "id": "fil-t2/3#6",
   "q": "Un chico está furioso con un amigo, pero decide callar en lugar de insultarlo; además se interesa por un número primo que no le sirve para nada. ¿Qué idea de la teoría ilustra mejor su conducta?",
   "o": [
@@ -2432,7 +2432,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/3#7": {
-  "ap": 3,
+  "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
   "id": "fil-t2/3#7",
   "q": "Alguien pinta en una pared un caballo que no tiene delante y otra persona dibuja un trazo para representar un río en un mapa. ¿Qué facultad común muestran?",
   "o": [
@@ -2450,7 +2450,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/3#8": {
-  "ap": 3,
+  "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
   "id": "fil-t2/3#8",
   "q": "Un chico afirma que su forma de ser ya está del todo decidida por sus genes; una compañera replica que lo propiamente humano se va haciendo a lo largo de una vida y de una historia. ¿Qué idea de la teoría apoya la réplica?",
   "o": [
@@ -2468,7 +2468,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/4#1": {
-  "ap": 4,
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "id": "fil-t2/4#1",
   "q": "¿Qué afirma la idea de que somos «naturaleza y cultura»?",
   "o": [
@@ -2486,7 +2486,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2#1"
  },
  "fil-t2/4#2": {
-  "ap": 4,
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "id": "fil-t2/4#2",
   "q": "¿Qué diferencia hay entre hominización y humanización?",
   "o": [
@@ -2504,7 +2504,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2#9"
  },
  "fil-t2/4#3": {
-  "ap": 4,
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "id": "fil-t2/4#3",
   "q": "Entre los cambios de la hominización, ¿qué es la encefalización?",
   "o": [
@@ -2522,7 +2522,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#8"
  },
  "fil-t2/4#4": {
-  "ap": 4,
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "id": "fil-t2/4#4",
   "q": "¿Por qué se dice que el lenguaje es la «bisagra» entre hominización y humanización?",
   "o": [
@@ -2540,7 +2540,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#9"
  },
  "fil-t2/4#5": {
-  "ap": 4,
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "id": "fil-t2/4#5",
   "q": "¿Qué significa que el ser humano nace biológicamente «inacabado»?",
   "o": [
@@ -2558,7 +2558,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#11"
  },
  "fil-t2/4#6": {
-  "ap": 4,
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "id": "fil-t2/4#6",
   "q": "Un panadero medieval amasa, controla la levadura y decide cuándo sacar la hogaza del horno; un operario actual solo vigila una máquina que produce miles de barras. ¿Qué distingue estas dos situaciones según Ortega?",
   "o": [
@@ -2576,7 +2576,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/4#7": {
-  "ap": 4,
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "id": "fil-t2/4#7",
   "q": "Un anuncio asegura que un producto es bueno porque solo contiene ingredientes naturales. ¿Qué error de razonamiento se comete?",
   "o": [
@@ -2594,7 +2594,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/4#8": {
-  "ap": 4,
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "id": "fil-t2/4#8",
   "q": "Un chico dice que su prima toca tan bien el piano porque lo lleva en los genes, no por lo que ha aprendido. ¿Con qué postura encaja?",
   "o": [
@@ -2612,7 +2612,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#27"
  },
  "fil-t2/6#1": {
-  "ap": 6,
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "id": "fil-t2/6#1",
   "q": "En filosofía, ¿qué significa ser persona?",
   "o": [
@@ -2630,7 +2630,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#17]"
  },
  "fil-t2/6#2": {
-  "ap": 6,
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "id": "fil-t2/6#2",
   "q": "¿Qué diferencia la autoconciencia de la simple conciencia?",
   "o": [
@@ -2648,7 +2648,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#26]"
  },
  "fil-t2/6#3": {
-  "ap": 6,
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "id": "fil-t2/6#3",
   "q": "¿Qué significa que los signos lingüísticos son convencionales y arbitrarios?",
   "o": [
@@ -2666,7 +2666,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#18]"
  },
  "fil-t2/6#4": {
-  "ap": 6,
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "id": "fil-t2/6#4",
   "q": "¿Qué designaba originalmente la palabra latina persona?",
   "o": [
@@ -2684,7 +2684,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-repaso#9]"
  },
  "fil-t2/6#5": {
-  "ap": 6,
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "id": "fil-t2/6#5",
   "q": "¿Qué capacidad nos permite hablar de lo que no está presente, imaginar el futuro y pensar de forma abstracta?",
   "o": [
@@ -2702,7 +2702,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-repaso#11]"
  },
  "fil-t2/6#6": {
-  "ap": 6,
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "id": "fil-t2/6#6",
   "q": "Una empresa prueba un medicamento en sus empleados sin informarles, solo para ahorrar costes. ¿Qué idea del tema explica mejor por qué es inaceptable?",
   "o": [
@@ -2720,7 +2720,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#32]"
  },
  "fil-t2/6#7": {
-  "ap": 6,
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "id": "fil-t2/6#7",
   "q": "Un loro puede repetir «gato», pero no cambiar un fonema para decir «pato» ni descomponer la palabra en unidades más pequeñas. ¿Qué rasgo del lenguaje humano le falta?",
   "o": [
@@ -2738,7 +2738,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/6#8": {
-  "ap": 6,
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "id": "fil-t2/6#8",
   "q": "Un niño dice «yo cabo» o «he rompido» sin haberlo oído nunca. ¿Qué conclusión saca Chomsky de errores así?",
   "o": [
@@ -2756,7 +2756,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/7#1": {
-  "ap": 7,
+  "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
   "id": "fil-t2/7#1",
   "q": "¿Qué defiende el transhumanismo?",
   "o": [
@@ -2774,7 +2774,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#19]"
  },
  "fil-t2/7#2": {
-  "ap": 7,
+  "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
   "id": "fil-t2/7#2",
   "q": "¿Qué criterio de identidad enlaza lo que fui, lo que soy y lo que quiero llegar a ser?",
   "o": [
@@ -2792,7 +2792,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-repaso#17]"
  },
  "fil-t2/7#3": {
-  "ap": 7,
+  "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
   "id": "fil-t2/7#3",
   "q": "Alguien dice que sigue siendo la misma persona que a los cinco años porque recuerda aquel verano en la playa y se reconoce en él. ¿Qué criterio de identidad usa?",
   "o": [
@@ -2810,7 +2810,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#34]"
  },
  "fil-t2/7#4": {
-  "ap": 7,
+  "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
   "id": "fil-t2/7#4",
   "q": "El «barco de Teseo», al que se le cambian todas las tablas, ilustra el problema de…",
   "o": [
@@ -2828,7 +2828,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2#8]"
  },
  "fil-t2/7#5": {
-  "ap": 7,
+  "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
   "id": "fil-t2/7#5",
   "q": "¿De quién es la frase «Yo soy yo y mi circunstancia»?",
   "o": [
@@ -2846,7 +2846,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#38]"
  },
  "fil-t2/7#6": {
-  "ap": 7,
+  "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
   "id": "fil-t2/7#6",
   "q": "«El yo no es más que un conjunto de percepciones y estados que se suceden.» ¿Qué autor defendió esta idea?",
   "o": [
@@ -2864,7 +2864,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t2-banco#36]"
  },
  "fil-t2/7#7": {
-  "ap": 7,
+  "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
   "id": "fil-t2/7#7",
   "q": "Una persona entra en una cabina que registra y destruye su cuerpo; en Marte se construye una copia idéntica con sus recuerdos y planes. Según Derek Parfit, ¿qué importa de verdad para que esa persona considere que ha sobrevivido?",
   "o": [
@@ -2882,7 +2882,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/7#8": {
-  "ap": 7,
+  "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
   "id": "fil-t2/7#8",
   "q": "A alguien le dicen que mañana le torturarán, pero que antes borrarán sus recuerdos y le pondrán los de otra persona. ¿Qué criterio de identidad explica que siga temiendo por su cuerpo?",
   "o": [
@@ -2900,7 +2900,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/8#1": {
-  "ap": 8,
+  "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
   "id": "fil-t2/8#1",
   "q": "¿Qué diferencia el sentido trascendente de la vida del sentido inmanente?",
   "o": [
@@ -2918,7 +2918,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#25"
  },
  "fil-t2/8#2": {
-  "ap": 8,
+  "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
   "id": "fil-t2/8#2",
   "q": "¿Cómo se llama la sensación de sinsentido y de aburrimiento profundo que describieron algunos psicólogos?",
   "o": [
@@ -2936,7 +2936,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-repaso#13"
  },
  "fil-t2/8#3": {
-  "ap": 8,
+  "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
   "id": "fil-t2/8#3",
   "q": "Un voluntario encuentra el sentido de su vida en cuidar la naturaleza, trabajar y ayudar a los demás, sin pensar en otra vida. ¿Qué tipo de sentido es?",
   "o": [
@@ -2954,7 +2954,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-banco#35"
  },
  "fil-t2/8#4": {
-  "ap": 8,
+  "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
   "id": "fil-t2/8#4",
   "q": "¿Qué filósofo comparó la vida absurda con el mito de Sísifo, condenado a empujar una roca sin fin?",
   "o": [
@@ -2972,7 +2972,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-repaso#12"
  },
  "fil-t2/8#5": {
-  "ap": 8,
+  "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
   "id": "fil-t2/8#5",
   "q": "¿Qué propone la tercera respuesta ante la pregunta por el sentido de la vida?",
   "o": [
@@ -2990,7 +2990,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t2-repaso#14"
  },
  "fil-t2/8#6": {
-  "ap": 8,
+  "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
   "id": "fil-t2/8#6",
   "q": "¿Cuál es la diferencia entre preguntarse por el sentido de la vida y preguntarse por el sentido en la vida?",
   "o": [
@@ -3008,7 +3008,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/8#7": {
-  "ap": 8,
+  "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
   "id": "fil-t2/8#7",
   "q": "Una chica dedica cada tarde, con auténtico entusiasmo, a contar las briznas de hierba del parque. Según Susan Wolf, ¿qué le falta a su vida para tener sentido?",
   "o": [
@@ -3026,7 +3026,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t2/8#8": {
-  "ap": 8,
+  "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
   "id": "fil-t2/8#8",
   "q": "Un estudiante padece una enfermedad grave, pero resiste porque quiere terminar una novela que empezó y siente que su familia lo espera. ¿Qué idea de Viktor Frankl ilustra su actitud?",
   "o": [
@@ -3044,7 +3044,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/1#1": {
-  "ap": 1,
+  "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
   "id": "fil-t3/1#1",
   "q": "En su forma más básica, conocer es una relación entre…",
   "o": [
@@ -3062,7 +3062,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-banco#1"
  },
  "fil-t3/1#2": {
-  "ap": 1,
+  "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
   "id": "fil-t3/1#2",
   "q": "Al ver algo rojo y redondo en el frutero, una persona reconoce enseguida que es una manzana. ¿Qué nivel de conocimiento describe el ejemplo?",
   "o": [
@@ -3080,7 +3080,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-banco#3"
  },
  "fil-t3/1#3": {
-  "ap": 1,
+  "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
   "id": "fil-t3/1#3",
   "q": "¿Cómo se forma un concepto como «árbol»?",
   "o": [
@@ -3098,7 +3098,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-banco#4"
  },
  "fil-t3/1#4": {
-  "ap": 1,
+  "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
   "id": "fil-t3/1#4",
   "q": "En sentido estricto, ¿en qué se diferencian la gnoseología y la epistemología?",
   "o": [
@@ -3116,7 +3116,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-banco#5"
  },
  "fil-t3/1#5": {
-  "ap": 1,
+  "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
   "id": "fil-t3/1#5",
   "q": "Dos amigos discuten: uno dice que vemos las cosas exactamente como son; el otro, que nuestro conocimiento es parcial y corregible. ¿Qué posturas representan?",
   "o": [
@@ -3134,7 +3134,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/1#6": {
-  "ap": 1,
+  "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
   "id": "fil-t3/1#6",
   "q": "¿Qué mostró Frederic Bartlett al pedir que se contara de nuevo el relato «La guerra de los fantasmas»?",
   "o": [
@@ -3152,7 +3152,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-ampliacion#3"
  },
  "fil-t3/1#7": {
-  "ap": 1,
+  "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
   "id": "fil-t3/1#7",
   "q": "¿Qué mostró el experimento del gorila de Simons y Chabris?",
   "o": [
@@ -3170,7 +3170,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-ampliacion#1"
  },
  "fil-t3/1#8": {
-  "ap": 1,
+  "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
   "id": "fil-t3/1#8",
   "q": "Un joven sabe explicar que Bilbao está a orillas de la ría del Nervión, pero no sabe explicar cómo mantiene el equilibrio al montar en bici. Según Gilbert Ryle, ¿qué distinción ilustra?",
   "o": [
@@ -3188,7 +3188,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/2#1": {
-  "ap": 2,
+  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
   "id": "fil-t3/2#1",
   "q": "Según Kant, ¿qué aporta cada fuente al conocimiento?",
   "o": [
@@ -3206,7 +3206,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#10]"
  },
  "fil-t3/2#2": {
-  "ap": 2,
+  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
   "id": "fil-t3/2#2",
   "q": "Descartes puso en duda todo para hallar algo indudable. ¿Qué acabó reconociendo como punto de partida?",
   "o": [
@@ -3224,7 +3224,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-repaso#4]"
  },
  "fil-t3/2#3": {
-  "ap": 2,
+  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
   "id": "fil-t3/2#3",
   "q": "Según Kant, ¿cuál es el límite de nuestro conocimiento?",
   "o": [
@@ -3242,7 +3242,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#11]"
  },
  "fil-t3/2#4": {
-  "ap": 2,
+  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
   "id": "fil-t3/2#4",
   "q": "¿En qué coinciden Locke y Hume frente a Descartes?",
   "o": [
@@ -3260,7 +3260,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#13]"
  },
  "fil-t3/2#5": {
-  "ap": 2,
+  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
   "id": "fil-t3/2#5",
   "q": "Una panadera sabe por el tacto cuándo la masa está lista, pero no sabría explicar la reacción química. Según la clasificación, su saber es…",
   "o": [
@@ -3278,7 +3278,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/2#6": {
-  "ap": 2,
+  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
   "id": "fil-t3/2#6",
   "q": "Un chico mide los ángulos de varios triángulos y todos suman 180°. Su profesora le dice que eso no prueba que en todo triángulo sumen exactamente 180°. ¿Qué filósofo explicaría mejor esa advertencia?",
   "o": [
@@ -3296,7 +3296,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/2#7": {
-  "ap": 2,
+  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
   "id": "fil-t3/2#7",
   "q": "Alguien, ante una palabra filosófica que le resulta sospechosa, pregunta de qué impresión procede su idea; si no aparece ninguna, concluye que probablemente no significa nada. ¿Qué principio está aplicando?",
   "o": [
@@ -3314,7 +3314,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/2#8": {
-  "ap": 2,
+  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
   "id": "fil-t3/2#8",
   "q": "Según el empirismo, la mente al nacer es…",
   "o": [
@@ -3332,7 +3332,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3#2]"
  },
  "fil-t3/3#1": {
-  "ap": 3,
+  "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
   "id": "fil-t3/3#1",
   "q": "¿Qué riesgo tiene el dogmatismo?",
   "o": [
@@ -3350,7 +3350,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#15]"
  },
  "fil-t3/3#2": {
-  "ap": 3,
+  "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
   "id": "fil-t3/3#2",
   "q": "Para los escépticos como Pirrón de Elis, ¿a qué conduce suspender el juicio?",
   "o": [
@@ -3368,7 +3368,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-repaso#5]"
  },
  "fil-t3/3#3": {
-  "ap": 3,
+  "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
   "id": "fil-t3/3#3",
   "q": "¿Por qué se dice que un escepticismo total se vuelve contra sí mismo?",
   "o": [
@@ -3386,7 +3386,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#16]"
  },
  "fil-t3/3#4": {
-  "ap": 3,
+  "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
   "id": "fil-t3/3#4",
   "q": "La frase «El ser humano es la medida de todas las cosas» es de…",
   "o": [
@@ -3404,7 +3404,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#17]"
  },
  "fil-t3/3#5": {
-  "ap": 3,
+  "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
   "id": "fil-t3/3#5",
   "q": "En un debate, alguien zanja cualquier discusión: «Cada uno tiene su verdad y todas valen lo mismo». ¿Qué problema tiene esa postura?",
   "o": [
@@ -3422,7 +3422,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#18]"
  },
  "fil-t3/3#6": {
-  "ap": 3,
+  "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
   "id": "fil-t3/3#6",
   "q": "Alguien propone: «Antes de afirmar nada, veamos qué podemos saber realmente y hasta dónde llegan nuestras pruebas». ¿Qué postura refleja?",
   "o": [
@@ -3440,7 +3440,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#20]"
  },
  "fil-t3/3#7": {
-  "ap": 3,
+  "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
   "id": "fil-t3/3#7",
   "q": "Alguien evita decir «la miel es dulce» y prefiere decir «la miel me parece dulce». ¿Qué actitud refleja esa forma de hablar?",
   "o": [
@@ -3458,7 +3458,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/3#8": {
-  "ap": 3,
+  "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
   "id": "fil-t3/3#8",
   "q": "¿Qué buscaba Descartes con su duda metódica?",
   "o": [
@@ -3476,7 +3476,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#8]"
  },
  "fil-t3/4#1": {
-  "ap": 4,
+  "ap": "fil-t3/la-cuestion-de-la-verdad",
   "id": "fil-t3/4#1",
   "q": "Cuando se afirma que algo es «verdadero» porque realmente existe, ¿en qué sentido se usa la palabra?",
   "o": [
@@ -3494,7 +3494,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-repaso#7]"
  },
  "fil-t3/4#2": {
-  "ap": 4,
+  "ap": "fil-t3/la-cuestion-de-la-verdad",
   "id": "fil-t3/4#2",
   "q": "En sentido gnoseológico, la verdad es…",
   "o": [
@@ -3512,7 +3512,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#22]"
  },
  "fil-t3/4#3": {
-  "ap": 4,
+  "ap": "fil-t3/la-cuestion-de-la-verdad",
   "id": "fil-t3/4#3",
   "q": "Decimos que una compañera es una persona «veraz» porque nunca miente. ¿En qué sentido usamos aquí la idea de verdad?",
   "o": [
@@ -3530,7 +3530,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#23]"
  },
  "fil-t3/4#4": {
-  "ap": 4,
+  "ap": "fil-t3/la-cuestion-de-la-verdad",
   "id": "fil-t3/4#4",
   "q": "Según Platón, ¿de dónde procede la opinión (doxa) y qué alcanza?",
   "o": [
@@ -3548,7 +3548,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#24]"
  },
  "fil-t3/4#5": {
-  "ap": 4,
+  "ap": "fil-t3/la-cuestion-de-la-verdad",
   "id": "fil-t3/4#5",
   "q": "Un ingeniero da por verdadero un modelo de cálculo porque, cada vez que lo aplica, los puentes resisten sin problemas. ¿Qué teoría de la verdad usa?",
   "o": [
@@ -3566,7 +3566,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#26]"
  },
  "fil-t3/4#6": {
-  "ap": 4,
+  "ap": "fil-t3/la-cuestion-de-la-verdad",
   "id": "fil-t3/4#6",
   "q": "Según la teoría del consenso (Habermas), una afirmación es verdadera cuando…",
   "o": [
@@ -3584,7 +3584,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#25]"
  },
  "fil-t3/4#7": {
-  "ap": 4,
+  "ap": "fil-t3/la-cuestion-de-la-verdad",
   "id": "fil-t3/4#7",
   "q": "¿Qué pareja autor-teoría de la verdad es correcta?",
   "o": [
@@ -3602,7 +3602,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#27]"
  },
  "fil-t3/4#8": {
-  "ap": 4,
+  "ap": "fil-t3/la-cuestion-de-la-verdad",
   "id": "fil-t3/4#8",
   "q": "En una comida familiar, alguien suelta que «el euskera es la lengua más antigua de Europa». Al aplicar los criterios de verdad, ¿cuál falla principalmente en esa afirmación?",
   "o": [
@@ -3620,7 +3620,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/5#1": {
-  "ap": 5,
+  "ap": "fil-t3/la-posverdad-y-las-fake-news",
   "id": "fil-t3/5#1",
   "q": "¿Qué caracteriza a la «posverdad»?",
   "o": [
@@ -3638,7 +3638,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3#5]"
  },
  "fil-t3/5#2": {
-  "ap": 5,
+  "ap": "fil-t3/la-posverdad-y-las-fake-news",
   "id": "fil-t3/5#2",
   "q": "¿En qué consiste el sesgo de confirmación?",
   "o": [
@@ -3656,7 +3656,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3#9]"
  },
  "fil-t3/5#3": {
-  "ap": 5,
+  "ap": "fil-t3/la-posverdad-y-las-fake-news",
   "id": "fil-t3/5#3",
   "q": "¿Qué diferencia una cámara de eco de una burbuja de filtros?",
   "o": [
@@ -3674,7 +3674,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-ampliacion#8]"
  },
  "fil-t3/5#4": {
-  "ap": 5,
+  "ap": "fil-t3/la-posverdad-y-las-fake-news",
   "id": "fil-t3/5#4",
   "q": "Según Harry Frankfurt, ¿qué distingue al charlatán del mentiroso?",
   "o": [
@@ -3692,7 +3692,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-ampliacion#7]"
  },
  "fil-t3/5#5": {
-  "ap": 5,
+  "ap": "fil-t3/la-posverdad-y-las-fake-news",
   "id": "fil-t3/5#5",
   "q": "¿Qué advirtió Hannah Arendt sobre la relación entre la verdad y el poder?",
   "o": [
@@ -3710,7 +3710,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#28]"
  },
  "fil-t3/5#6": {
-  "ap": 5,
+  "ap": "fil-t3/la-posverdad-y-las-fake-news",
   "id": "fil-t3/5#6",
   "q": "Un chico recibe una noticia inventada sobre un político que se comparte miles de veces en una hora. ¿Qué está circulando?",
   "o": [
@@ -3728,7 +3728,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/5#7": {
-  "ap": 5,
+  "ap": "fil-t3/la-posverdad-y-las-fake-news",
   "id": "fil-t3/5#7",
   "q": "Una chica solo sigue en redes a gente que opina como ella, y el algoritmo le muestra más de lo mismo. Está convencida de que «todo el mundo» piensa igual. ¿Qué la explica principalmente?",
   "o": [
@@ -3746,7 +3746,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#29]"
  },
  "fil-t3/5#8": {
-  "ap": 5,
+  "ap": "fil-t3/la-posverdad-y-las-fake-news",
   "id": "fil-t3/5#8",
   "q": "Ante una noticia dudosa en redes, lo más crítico es…",
   "o": [
@@ -3764,7 +3764,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-ciencia-q#10]"
  },
  "fil-t3/6#1": {
-  "ap": 6,
+  "ap": "fil-t3/el-saber-cientifico",
   "id": "fil-t3/6#1",
   "q": "Tras observar cientos de cisnes blancos, un naturalista concluye que todos los cisnes son blancos. ¿Qué método usa y cuál es su punto débil?",
   "o": [
@@ -3782,7 +3782,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-banco#31"
  },
  "fil-t3/6#2": {
-  "ap": 6,
+  "ap": "fil-t3/el-saber-cientifico",
   "id": "fil-t3/6#2",
   "q": "Según Popper, ¿cómo avanza la ciencia?",
   "o": [
@@ -3800,7 +3800,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-repaso#14"
  },
  "fil-t3/6#3": {
-  "ap": 6,
+  "ap": "fil-t3/el-saber-cientifico",
   "id": "fil-t3/6#3",
   "q": "¿Cómo demuestran sus enunciados las ciencias formales, como la lógica o las matemáticas?",
   "o": [
@@ -3818,7 +3818,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-banco#30"
  },
  "fil-t3/6#4": {
-  "ap": 6,
+  "ap": "fil-t3/el-saber-cientifico",
   "id": "fil-t3/6#4",
   "q": "¿Cómo contrastan sus afirmaciones las ciencias empíricas?",
   "o": [
@@ -3836,7 +3836,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-repaso#19"
  },
  "fil-t3/6#5": {
-  "ap": 6,
+  "ap": "fil-t3/el-saber-cientifico",
   "id": "fil-t3/6#5",
   "q": "Un vendedor de pulseras «de equilibrio» afirma que funcionan porque nadie ha demostrado que no funcionen. ¿Qué error comete ese razonamiento?",
   "o": [
@@ -3854,7 +3854,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/6#6": {
-  "ap": 6,
+  "ap": "fil-t3/el-saber-cientifico",
   "id": "fil-t3/6#6",
   "q": "En un experimento para comprobar si la temperatura del agua influye en la germinación, se usan dos bandejas iguales en todo salvo en la temperatura del agua. ¿Qué es la temperatura del agua?",
   "o": [
@@ -3872,7 +3872,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/6#7": {
-  "ap": 6,
+  "ap": "fil-t3/el-saber-cientifico",
   "id": "fil-t3/6#7",
   "q": "Un científico del siglo XVIII afirma que arder es soltar flogisto; otro, que es combinarse con oxígeno. ¿Qué concepto de Kuhn ilustra esta diferencia?",
   "o": [
@@ -3890,7 +3890,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/6#8": {
-  "ap": 6,
+  "ap": "fil-t3/el-saber-cientifico",
   "id": "fil-t3/6#8",
   "q": "En el método hipotético-deductivo, ¿qué se hace después de formular la hipótesis?",
   "o": [
@@ -3908,7 +3908,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-banco#32"
  },
  "fil-t3/8#1": {
-  "ap": 8,
+  "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
   "id": "fil-t3/8#1",
   "q": "En el triángulo del conocimiento de Ortega, además del sujeto y el objeto, ¿qué tercer elemento se sitúa entre ambos?",
   "o": [
@@ -3926,7 +3926,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/8#2": {
-  "ap": 8,
+  "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
   "id": "fil-t3/8#2",
   "q": "¿Qué quiere decir Ortega al afirmar que nadie conoce «desde ningún sitio»?",
   "o": [
@@ -3944,7 +3944,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/8#3": {
-  "ap": 8,
+  "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
   "id": "fil-t3/8#3",
   "q": "Una estudiante comenta que su punto de vista personal no le impide captar la verdad, sino que le permite ver una parte real del asunto que otros no ven. ¿Qué concepto de Ortega aplica?",
   "o": [
@@ -3962,7 +3962,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/8#4": {
-  "ap": 8,
+  "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
   "id": "fil-t3/8#4",
   "q": "Un chico sostiene que cada cual ve las cosas a su manera y que, por eso, todas las opiniones valen lo mismo. ¿Qué postura expresa?",
   "o": [
@@ -3980,7 +3980,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/8#5": {
-  "ap": 8,
+  "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
   "id": "fil-t3/8#5",
   "q": "Alguien explica que su forma de pensar no puede separarse de su época, su lengua y su historia personal. ¿A qué concepto de Ortega se refiere?",
   "o": [
@@ -3998,7 +3998,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/8#6": {
-  "ap": 8,
+  "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
   "id": "fil-t3/8#6",
   "q": "¿Por qué, según Ortega, las perspectivas no se contradicen sino que se suman?",
   "o": [
@@ -4016,7 +4016,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/8#7": {
-  "ap": 8,
+  "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
   "id": "fil-t3/8#7",
   "q": "La propuesta del raciovitalismo consiste en...",
   "o": [
@@ -4034,7 +4034,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/8#8": {
-  "ap": 8,
+  "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
   "id": "fil-t3/8#8",
   "q": "¿Qué expresa la frase de Ortega «yo soy yo y mi circunstancia»?",
   "o": [
@@ -4052,7 +4052,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/9#1": {
-  "ap": 9,
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "id": "fil-t3/9#1",
   "q": "Una profesora anima a su clase a no creer nada solo porque lo diga ella y a pensar por su cuenta. ¿Qué lema recoge mejor esa idea?",
   "o": [
@@ -4070,7 +4070,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t3-banco#40"
  },
  "fil-t3/9#2": {
-  "ap": 9,
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "id": "fil-t3/9#2",
   "q": "La física calcula la caída de una piedra. Según la teoría de 1.º, ¿cuál de estas preguntas sobre la misma piedra correspondería a la filosofía?",
   "o": [
@@ -4088,7 +4088,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/9#3": {
-  "ap": 9,
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "id": "fil-t3/9#3",
   "q": "Un estudiante quiere comprobar si una web es fiable. En lugar de quedarse en ella, abre otras pestañas para ver qué dicen otros sitios. ¿Qué estrategia está usando?",
   "o": [
@@ -4106,7 +4106,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/9#4": {
-  "ap": 9,
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "id": "fil-t3/9#4",
   "q": "Alguien recibe un mensaje que le produce mucha indignación y prisa por reenviarlo. ¿Cuál es el primer paso que recomienda SIFT?",
   "o": [
@@ -4124,7 +4124,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/9#5": {
-  "ap": 9,
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "id": "fil-t3/9#5",
   "q": "Una web tiene un diseño serio y una sección «quiénes somos» convincente. Según SIFT, ¿qué debería hacer alguien antes de fiarse?",
   "o": [
@@ -4142,7 +4142,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/9#6": {
-  "ap": 9,
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "id": "fil-t3/9#6",
   "q": "Un audio alarmante termina diciendo: «No saldrá en las noticias, porque lo tapan». ¿Qué recurso muestra ese remate?",
   "o": [
@@ -4160,7 +4160,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/9#7": {
-  "ap": 9,
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "id": "fil-t3/9#7",
   "q": "Una persona presume de pensar por sí misma, pero no contrasta sus ideas con las de los demás y exige pruebas imposibles a lo que no le gusta. Según Kant, ¿qué le falta?",
   "o": [
@@ -4178,7 +4178,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t3/9#8": {
-  "ap": 9,
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "id": "fil-t3/9#8",
   "q": "Un oficial cumple una orden en su puesto y, después, escribe un artículo para el público criticando fallos del servicio. ¿Cómo llama Kant a cada uso de la razón?",
   "o": [
@@ -4196,7 +4196,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/1#1": {
-  "ap": 1,
+  "ap": "fil-t4/que-es-la-logica",
   "id": "fil-t4/1#1",
   "q": "¿De qué se ocupa la lógica, según la teoría?",
   "o": [
@@ -4214,7 +4214,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-repaso#8"
  },
  "fil-t4/1#2": {
-  "ap": 1,
+  "ap": "fil-t4/que-es-la-logica",
   "id": "fil-t4/1#2",
   "q": "¿Cuándo considera la lógica que un argumento es válido?",
   "o": [
@@ -4232,7 +4232,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/1#3": {
-  "ap": 1,
+  "ap": "fil-t4/que-es-la-logica",
   "id": "fil-t4/1#3",
   "q": "¿Qué aportación se atribuye a Aristóteles?",
   "o": [
@@ -4250,7 +4250,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/1#4": {
-  "ap": 1,
+  "ap": "fil-t4/que-es-la-logica",
   "id": "fil-t4/1#4",
   "q": "¿Qué defiende la hipótesis de la relatividad lingüística de Sapir y Whorf?",
   "o": [
@@ -4268,7 +4268,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/1#5": {
-  "ap": 1,
+  "ap": "fil-t4/que-es-la-logica",
   "id": "fil-t4/1#5",
   "q": "Un chico aprende una lengua que distingue dos tipos de nieve con palabras distintas y empieza a fijarse más en esa diferencia. ¿Con qué versión de la relatividad lingüística encaja mejor su caso?",
   "o": [
@@ -4286,7 +4286,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/1#6": {
-  "ap": 1,
+  "ap": "fil-t4/que-es-la-logica",
   "id": "fil-t4/1#6",
   "q": "Alguien evalúa un razonamiento con premisas falsas y observa que, si se aceptaran, la conclusión se seguiría correctamente. Según la lógica descrita, ¿qué diría?",
   "o": [
@@ -4304,7 +4304,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/1#7": {
-  "ap": 1,
+  "ap": "fil-t4/que-es-la-logica",
   "id": "fil-t4/1#7",
   "q": "En un debate, una persona afirma que si desaparece una lengua no se pierde solo un código de comunicación, sino también una forma de ver el mundo. ¿A qué autor se aproxima más esta idea?",
   "o": [
@@ -4322,7 +4322,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/1#8": {
-  "ap": 1,
+  "ap": "fil-t4/que-es-la-logica",
   "id": "fil-t4/1#8",
   "q": "¿Qué se dice hoy de la versión fuerte de la hipótesis de la relatividad lingüística?",
   "o": [
@@ -4340,7 +4340,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/12#1": {
-  "ap": 12,
+  "ap": "fil-t4/las-falacias",
   "id": "fil-t4/12#1",
   "q": "En verano suben a la vez las ventas de helados y los ahogamientos en las playas. Alguien concluye que comer helado provoca ahogamientos. ¿Qué error comete?",
   "o": [
@@ -4358,7 +4358,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-banco#15"
  },
  "fil-t4/12#2": {
-  "ap": 12,
+  "ap": "fil-t4/las-falacias",
   "id": "fil-t4/12#2",
   "q": "En un anuncio, un futbolista famoso asegura que un jarabe cura la gripe en un día, y mucha gente lo compra por eso. ¿Qué falacia hay?",
   "o": [
@@ -4376,7 +4376,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-banco#14"
  },
  "fil-t4/12#3": {
-  "ap": 12,
+  "ap": "fil-t4/las-falacias",
   "id": "fil-t4/12#3",
   "q": "En un debate, alguien responde: «¿Cómo va a tener razón esa persona sobre el horario del instituto, si siempre llega tarde a todo?». ¿Qué falacia comete?",
   "o": [
@@ -4394,7 +4394,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-banco#12"
  },
  "fil-t4/12#4": {
-  "ap": 12,
+  "ap": "fil-t4/las-falacias",
   "id": "fil-t4/12#4",
   "q": "Tras conocer a dos personas muy amables de una ciudad, alguien concluye: «La gente de esa ciudad es muy amable». ¿Qué falacia comete?",
   "o": [
@@ -4412,7 +4412,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-repaso#6"
  },
  "fil-t4/12#5": {
-  "ap": 12,
+  "ap": "fil-t4/las-falacias",
   "id": "fil-t4/12#5",
   "q": "¿En qué se diferencian un sesgo y una falacia?",
   "o": [
@@ -4430,7 +4430,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-ampliacion#4"
  },
  "fil-t4/12#6": {
-  "ap": 12,
+  "ap": "fil-t4/las-falacias",
   "id": "fil-t4/12#6",
   "q": "Alguien razona: «Si llueve, el suelo se moja; el suelo está mojado; luego ha llovido». ¿Qué falacia formal comete?",
   "o": [
@@ -4448,7 +4448,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/12#7": {
-  "ap": 12,
+  "ap": "fil-t4/las-falacias",
   "id": "fil-t4/12#7",
   "q": "Un estudiante dice: «O apruebo todas en junio o he perdido el curso». ¿Qué falacia aparece?",
   "o": [
@@ -4466,7 +4466,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/12#8": {
-  "ap": 12,
+  "ap": "fil-t4/las-falacias",
   "id": "fil-t4/12#8",
   "q": "Alguien dice: «Nadie ha demostrado que no existan los fantasmas; por tanto, existen». ¿Qué falacia comete?",
   "o": [
@@ -4484,7 +4484,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/19#1": {
-  "ap": 19,
+  "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
   "id": "fil-t4/19#1",
   "q": "¿Cuál de los siguientes NO es un criterio que se suele usar para decidir que una explicación es la mejor?",
   "o": [
@@ -4502,7 +4502,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/19#2": {
-  "ap": 19,
+  "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
   "id": "fil-t4/19#2",
   "q": "Tu móvil se apaga con un 30 % de batería cada vez que hace frío. ¿Cuál de estas explicaciones ilustra mejor la navaja de Ockham?",
   "o": [
@@ -4520,7 +4520,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/19#3": {
-  "ap": 19,
+  "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
   "id": "fil-t4/19#3",
   "q": "Tu móvil ha pasado la noche enchufado y sigue al 5 %. Sospechas que la causa es el cable pelado y piensas: «con el cargador de mi hermana cargará». ¿Qué tipo de razonamiento es ese paso?",
   "o": [
@@ -4538,7 +4538,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/19#4": {
-  "ap": 19,
+  "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
   "id": "fil-t4/19#4",
   "q": "Tras probar tu hipótesis con varios aparatos y ver que los resultados encajan, tu confianza aumenta pero no llega a certeza. ¿Qué tipo de razonamiento describe ese proceso?",
   "o": [
@@ -4556,7 +4556,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/19#5": {
-  "ap": 19,
+  "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
   "id": "fil-t4/19#5",
   "q": "Dos cosas se parecen en varios rasgos; una de ellas tiene además cierta propiedad; luego probablemente la otra también la tiene. Este esquema es propio de...",
   "o": [
@@ -4574,7 +4574,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/19#6": {
-  "ap": 19,
+  "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
   "id": "fil-t4/19#6",
   "q": "Un tribunal resuelve un caso nuevo apoyándose en otro caso parecido ya juzgado. ¿Qué tipo de razonamiento está empleando?",
   "o": [
@@ -4592,7 +4592,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/19#7": {
-  "ap": 19,
+  "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
   "id": "fil-t4/19#7",
   "q": "«Un país es como una familia, así que debe gobernarse como un padre gobierna a sus hijos». ¿Por qué es una falsa analogía?",
   "o": [
@@ -4610,7 +4610,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/19#8": {
-  "ap": 19,
+  "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
   "id": "fil-t4/19#8",
   "q": "Paley comparó los seres vivos con un reloj encontrado en el campo. ¿Qué pretendía argumentar con esa analogía?",
   "o": [
@@ -4628,7 +4628,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/22#1": {
-  "ap": 22,
+  "ap": "fil-t4/definir-y-distinguir",
   "id": "fil-t4/22#1",
   "q": "¿Qué dos elementos componen la definición clásica de raíz aristotélica?",
   "o": [
@@ -4646,7 +4646,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/22#2": {
-  "ap": 22,
+  "ap": "fil-t4/definir-y-distinguir",
   "id": "fil-t4/22#2",
   "q": "Alguien define «deporte» como «juego con balón». ¿Qué defecto tiene esta definición?",
   "o": [
@@ -4664,7 +4664,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/22#3": {
-  "ap": 22,
+  "ap": "fil-t4/definir-y-distinguir",
   "id": "fil-t4/22#3",
   "q": "En una discusión, una persona afirma que una ley es injusta y otra responde que es legal. Según la teoría de 1.º, ¿qué convendría hacer?",
   "o": [
@@ -4682,7 +4682,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/22#4": {
-  "ap": 22,
+  "ap": "fil-t4/definir-y-distinguir",
   "id": "fil-t4/22#4",
   "q": "Tener dieciocho años es necesario para votar en las elecciones generales en España. Esto significa que…",
   "o": [
@@ -4700,7 +4700,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/22#5": {
-  "ap": 22,
+  "ap": "fil-t4/definir-y-distinguir",
   "id": "fil-t4/22#5",
   "q": "Una persona dice que ser cuadrado es suficiente para ser rectángulo. ¿Qué implica esa afirmación?",
   "o": [
@@ -4718,7 +4718,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/22#6": {
-  "ap": 22,
+  "ap": "fil-t4/definir-y-distinguir",
   "id": "fil-t4/22#6",
   "q": "Un actor dice en el escenario algo que sabe falso. Según el análisis, ¿por qué no se le considera mentiroso?",
   "o": [
@@ -4736,7 +4736,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/22#7": {
-  "ap": 22,
+  "ap": "fil-t4/definir-y-distinguir",
   "id": "fil-t4/22#7",
   "q": "En una campaña de vacunación, se muestran datos sobre los ingresos hospitalarios que evita la vacuna cada invierno. ¿Qué vía de persuasión predomina?",
   "o": [
@@ -4754,7 +4754,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/22#8": {
-  "ap": 22,
+  "ap": "fil-t4/definir-y-distinguir",
   "id": "fil-t4/22#8",
   "q": "En un debate, una médica inspira confianza porque explica con calma y reconoce lo que no sabe. ¿Qué vía de persuasión está usando?",
   "o": [
@@ -4772,7 +4772,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/3#1": {
-  "ap": 3,
+  "ap": "fil-t4/deduccion-e-induccion",
   "id": "fil-t4/3#1",
   "q": "¿Qué modo de razonar es típico de las matemáticas y cuál de las ciencias empíricas?",
   "o": [
@@ -4790,7 +4790,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-banco#7"
  },
  "fil-t4/3#2": {
-  "ap": 3,
+  "ap": "fil-t4/deduccion-e-induccion",
   "id": "fil-t4/3#2",
   "q": "«He visto trescientos cisnes y todos eran blancos; luego todos los cisnes son blancos.» ¿Qué clase de razonamiento es y qué le pasa?",
   "o": [
@@ -4808,7 +4808,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-validez-q#5"
  },
  "fil-t4/3#3": {
-  "ap": 3,
+  "ap": "fil-t4/deduccion-e-induccion",
   "id": "fil-t4/3#3",
   "q": "Un chico ha visto cientos de gatos y todos tenían bigotes, así que concluye: «Todos los gatos tienen bigotes». ¿Qué tipo de razonamiento usa?",
   "o": [
@@ -4826,7 +4826,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-banco#8"
  },
  "fil-t4/3#4": {
-  "ap": 3,
+  "ap": "fil-t4/deduccion-e-induccion",
   "id": "fil-t4/3#4",
   "q": "¿Qué caracteriza a la deducción frente a la inducción?",
   "o": [
@@ -4844,7 +4844,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-repaso#11"
  },
  "fil-t4/3#5": {
-  "ap": 3,
+  "ap": "fil-t4/deduccion-e-induccion",
   "id": "fil-t4/3#5",
   "q": "¿Por qué la conclusión de una inducción es solo probable y no segura?",
   "o": [
@@ -4862,7 +4862,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-banco#10"
  },
  "fil-t4/3#6": {
-  "ap": 3,
+  "ap": "fil-t4/deduccion-e-induccion",
   "id": "fil-t4/3#6",
   "q": "En «Todos los mamíferos respiran; la ballena es un mamífero; por tanto, la ballena respira», ¿por qué es una deducción?",
   "o": [
@@ -4880,7 +4880,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-repaso#12"
  },
  "fil-t4/5#1": {
-  "ap": 5,
+  "ap": "fil-t4/la-logica-formal-y-simbolica",
   "id": "fil-t4/5#1",
   "q": "¿Quiénes intentaron derivar toda la aritmética de la lógica en los Principia Mathematica?",
   "o": [
@@ -4898,7 +4898,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-banco#27"
  },
  "fil-t4/5#2": {
-  "ap": 5,
+  "ap": "fil-t4/la-logica-formal-y-simbolica",
   "id": "fil-t4/5#2",
   "q": "¿A quién se debe la lógica de primer orden (o de predicados), creada a finales del siglo XIX y base de la lógica actual?",
   "o": [
@@ -4916,7 +4916,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-banco#26"
  },
  "fil-t4/5#3": {
-  "ap": 5,
+  "ap": "fil-t4/la-logica-formal-y-simbolica",
   "id": "fil-t4/5#3",
   "q": "¿Por qué la lógica moderna emplea un lenguaje formal con símbolos en lugar del lenguaje corriente?",
   "o": [
@@ -4934,7 +4934,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-banco#28"
  },
  "fil-t4/5#4": {
-  "ap": 5,
+  "ap": "fil-t4/la-logica-formal-y-simbolica",
   "id": "fil-t4/5#4",
   "q": "¿Por qué la lógica simbólica tiene tanta importancia fuera de la filosofía?",
   "o": [
@@ -4952,7 +4952,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t4-banco#22"
  },
  "fil-t4/5#5": {
-  "ap": 5,
+  "ap": "fil-t4/la-logica-formal-y-simbolica",
   "id": "fil-t4/5#5",
   "q": "Una tutora comprueba, alumno por alumno, que los veinticinco de su grupo tienen taquilla asignada y concluye que todos la tienen. ¿Qué tipo de inducción ha realizado?",
   "o": [
@@ -4970,7 +4970,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/5#6": {
-  "ap": 5,
+  "ap": "fil-t4/la-logica-formal-y-simbolica",
   "id": "fil-t4/5#6",
   "q": "Pruebas tres naranjas de una caja, las tres están dulces, y concluyes que todas lo están. ¿Cómo es esa inducción?",
   "o": [
@@ -4988,7 +4988,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/5#7": {
-  "ap": 5,
+  "ap": "fil-t4/la-logica-formal-y-simbolica",
   "id": "fil-t4/5#7",
   "q": "Un pavo comprueba cada mañana que le dan de comer y concluye que también se lo darán al día siguiente, pero ese día es la víspera de Navidad. ¿Qué ilustra este ejemplo?",
   "o": [
@@ -5006,7 +5006,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/5#8": {
-  "ap": 5,
+  "ap": "fil-t4/la-logica-formal-y-simbolica",
   "id": "fil-t4/5#8",
   "q": "Según Hume, si esperamos que el sol salga mañana no es por una prueba, sino por...",
   "o": [
@@ -5024,7 +5024,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/6#1": {
-  "ap": 6,
+  "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
   "id": "fil-t4/6#1",
   "q": "«Algún deportista no es zurdo» es una proposición de tipo…",
   "o": [
@@ -5042,7 +5042,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-venn-q#2"
  },
  "fil-t4/6#2": {
-  "ap": 6,
+  "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
   "id": "fil-t4/6#2",
   "q": "Las vocales A e I se tomaron de la palabra latina…; E y O, de…",
   "o": [
@@ -5060,7 +5060,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/6#3": {
-  "ap": 6,
+  "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
   "id": "fil-t4/6#3",
   "q": "En la lógica actual, la forma «Todo S es P» se expresa como…",
   "o": [
@@ -5078,7 +5078,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/6#4": {
-  "ap": 6,
+  "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
   "id": "fil-t4/6#4",
   "q": "¿Qué forma categórica solo dice que, si algo es S, entonces es P, sin afirmar que exista S?",
   "o": [
@@ -5096,7 +5096,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/6#5": {
-  "ap": 6,
+  "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
   "id": "fil-t4/6#5",
   "q": "Un cartel en un acuario dice: «Ningún pez es mamífero». ¿Qué tipo de proposición es?",
   "o": [
@@ -5114,7 +5114,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/6#6": {
-  "ap": 6,
+  "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
   "id": "fil-t4/6#6",
   "q": "Un comentario en redes dice: «Algún famoso no contrasta sus fuentes». Esto es una proposición…",
   "o": [
@@ -5132,7 +5132,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/6#7": {
-  "ap": 6,
+  "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
   "id": "fil-t4/6#7",
   "q": "En la notación actual, ¿qué proposiciones empiezan por «existe al menos un x»?",
   "o": [
@@ -5150,7 +5150,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t4/6#8": {
-  "ap": 6,
+  "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
   "id": "fil-t4/6#8",
   "q": "Una etiqueta de un producto dice: «Todo envase compostable es biodegradable». ¿Qué tipo de proposición es?",
   "o": [
@@ -5168,7 +5168,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/1#1": {
-  "ap": 1,
+  "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
   "id": "fil-t5/1#1",
   "q": "¿Por qué se llama a la ética también «filosofía moral»?",
   "o": [
@@ -5186,7 +5186,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-repaso#17"
  },
  "fil-t5/1#2": {
-  "ap": 1,
+  "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
   "id": "fil-t5/1#2",
   "q": "¿Qué diferencia hay entre ética y moral?",
   "o": [
@@ -5204,7 +5204,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-etica-q#1"
  },
  "fil-t5/1#3": {
-  "ap": 1,
+  "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
   "id": "fil-t5/1#3",
   "q": "¿Quién formuló la pregunta «¿cómo debemos vivir?», central para la ética?",
   "o": [
@@ -5222,7 +5222,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#25"
  },
  "fil-t5/1#4": {
-  "ap": 1,
+  "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
   "id": "fil-t5/1#4",
   "q": "Un chico dice que alguien que actúa contra las normas que conoce «no tiene moral». Según la distinción, ¿cómo habría que responder?",
   "o": [
@@ -5240,7 +5240,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/1#5": {
-  "ap": 1,
+  "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
   "id": "fil-t5/1#5",
   "q": "Una conductora cruza un semáforo en rojo a las tres de la mañana en una calle vacía. Según la clasificación, ¿cómo se valora mejor su acción?",
   "o": [
@@ -5258,7 +5258,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/1#6": {
-  "ap": 1,
+  "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
   "id": "fil-t5/1#6",
   "q": "Alguien justifica no mentir diciendo: «porque así lo han hecho siempre nuestros mayores». ¿Qué tipo de apoyo está usando?",
   "o": [
@@ -5276,7 +5276,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/1#7": {
-  "ap": 1,
+  "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
   "id": "fil-t5/1#7",
   "q": "¿Qué pregunta plantea el dilema del anillo de Giges?",
   "o": [
@@ -5294,7 +5294,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/1#8": {
-  "ap": 1,
+  "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
   "id": "fil-t5/1#8",
   "q": "Un chico ayuda a un compañero y dice: «Lo hago porque me siento bien». Un egoísta psicológico lo usaría como prueba. ¿Qué objeción recoge la teoría de 1.º?",
   "o": [
@@ -5312,7 +5312,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/10#1": {
-  "ap": 10,
+  "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
   "id": "fil-t5/10#1",
   "q": "Según Nietzsche, ¿cuál es la diferencia de origen entre la moral de señores y la moral de esclavos?",
   "o": [
@@ -5330,7 +5330,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/10#2": {
-  "ap": 10,
+  "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
   "id": "fil-t5/10#2",
   "q": "Una persona no logra un ascenso y empieza a publicar que quienes ascienden son explotadores y que conformarse es más digno. ¿Qué tipo de valoración describe Nietzsche?",
   "o": [
@@ -5348,7 +5348,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/10#3": {
-  "ap": 10,
+  "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
   "id": "fil-t5/10#3",
   "q": "En un grupo se margina a quien destaca por un proyecto exigente; se valora no llamar la atención y que nadie moleste. ¿Cómo llama Nietzsche a esa moral?",
   "o": [
@@ -5366,7 +5366,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/10#4": {
-  "ap": 10,
+  "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
   "id": "fil-t5/10#4",
   "q": "En la fábula de los corderos y las aves de presa, ¿qué supuesto permite culpar a las aves?",
   "o": [
@@ -5384,7 +5384,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/10#5": {
-  "ap": 10,
+  "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
   "id": "fil-t5/10#5",
   "q": "¿Qué señala Nietzsche con la escena del loco que grita que Dios ha muerto?",
   "o": [
@@ -5402,7 +5402,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/10#6": {
-  "ap": 10,
+  "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
   "id": "fil-t5/10#6",
   "q": "Tras una crisis personal, alguien deja de seguir la moral heredada sin caer en el «nada vale»; crea sus propios valores y afirma su vida. ¿Cómo llama Nietzsche a esa salida?",
   "o": [
@@ -5420,7 +5420,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/10#7": {
-  "ap": 10,
+  "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
   "id": "fil-t5/10#7",
   "q": "¿Qué ofrece el sacerdote ascético ante el sufrimiento, según Nietzsche?",
   "o": [
@@ -5438,7 +5438,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/10#8": {
-  "ap": 10,
+  "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
   "id": "fil-t5/10#8",
   "q": "Alguien comete una falta grave justificándose con una teoría que le otorga permiso por ser «extraordinario», pero luego la culpa lo hunde. Desde Nietzsche, ese caso se parece al de Raskólnikov porque...",
   "o": [
@@ -5456,7 +5456,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/11#1": {
-  "ap": 11,
+  "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
   "id": "fil-t5/11#1",
   "q": "Según la ética del cuidado (Noddings, Tronto), ¿de qué se parte al pensar la moral?",
   "o": [
@@ -5474,7 +5474,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-cuidado-cortina#4"
  },
  "fil-t5/11#2": {
-  "ap": 11,
+  "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
   "id": "fil-t5/11#2",
   "q": "¿Cuáles son los cuatro principios de la bioética de Beauchamp y Childress?",
   "o": [
@@ -5492,7 +5492,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-cuidado-cortina#5"
  },
  "fil-t5/11#3": {
-  "ap": 11,
+  "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
   "id": "fil-t5/11#3",
   "q": "Peter Singer llama «especismo» a…",
   "o": [
@@ -5510,7 +5510,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-cuidado-cortina#6"
  },
  "fil-t5/11#4": {
-  "ap": 11,
+  "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
   "id": "fil-t5/11#4",
   "q": "¿Qué hace falta para que un problema sea de ética aplicada?",
   "o": [
@@ -5528,7 +5528,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-ampliacion#13"
  },
  "fil-t5/11#5": {
-  "ap": 11,
+  "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
   "id": "fil-t5/11#5",
   "q": "¿Qué imperativo nuevo propuso Hans Jonas para la técnica moderna?",
   "o": [
@@ -5546,7 +5546,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-ampliacion#15"
  },
  "fil-t5/11#6": {
-  "ap": 11,
+  "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
   "id": "fil-t5/11#6",
   "q": "En clase se debate si es justo usar la inteligencia artificial para vigilar a los trabajadores. ¿En qué campo de la ética se sitúa ese debate?",
   "o": [
@@ -5564,7 +5564,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#28"
  },
  "fil-t5/11#7": {
-  "ap": 11,
+  "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
   "id": "fil-t5/11#7",
   "q": "Un médico pide a un paciente firmar un consentimiento para una operación, pero no le explica los riesgos ni las alternativas. ¿Qué condición del consentimiento informado no se cumple?",
   "o": [
@@ -5582,7 +5582,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/11#8": {
-  "ap": 11,
+  "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
   "id": "fil-t5/11#8",
   "q": "Una auxiliar de residencia no solo baña a una anciana, sino que le pregunta cómo se ha sentido con el trato y ajusta su manera de cuidarla a partir de su respuesta. ¿Qué cualidad del cuidado de Tronto está aplicando?",
   "o": [
@@ -5600,7 +5600,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/13#1": {
-  "ap": 13,
+  "ap": "fil-t5/la-etica-civica-de-adela-cortina",
   "id": "fil-t5/13#1",
   "q": "¿Qué es, para Cortina, una ética cívica?",
   "o": [
@@ -5618,7 +5618,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t5-cuidado-cortina#8]"
  },
  "fil-t5/13#2": {
-  "ap": 13,
+  "ap": "fil-t5/la-etica-civica-de-adela-cortina",
   "id": "fil-t5/13#2",
   "q": "¿Qué nombra el término «aporofobia», acuñado por Adela Cortina?",
   "o": [
@@ -5636,7 +5636,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t5-cuidado-cortina#10]"
  },
  "fil-t5/13#3": {
-  "ap": 13,
+  "ap": "fil-t5/la-etica-civica-de-adela-cortina",
   "id": "fil-t5/13#3",
   "q": "Una compañera dice: «la ética de mínimos de Cortina es una moral floja, de poco esfuerzo, para conformarse con poco». ¿Qué ha entendido mal?",
   "o": [
@@ -5654,7 +5654,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t5-cuidado-cortina#7]"
  },
  "fil-t5/13#4": {
-  "ap": 13,
+  "ap": "fil-t5/la-etica-civica-de-adela-cortina",
   "id": "fil-t5/13#4",
   "q": "Según la ética dialógica (Apel y Habermas), ¿cuándo es justa una norma?",
   "o": [
@@ -5672,7 +5672,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t5-cuidado-cortina#9]"
  },
  "fil-t5/13#5": {
-  "ap": 13,
+  "ap": "fil-t5/la-etica-civica-de-adela-cortina",
   "id": "fil-t5/13#5",
   "q": "En una asamblea para fijar la fecha de un examen, el delegado lo pacta antes con sus amigos, se ridiculiza a quien discrepa en el grupo de WhatsApp y quienes trabajan por las tardes no pueden asistir. ¿Qué concluiría Habermas?",
   "o": [
@@ -5690,7 +5690,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/13#6": {
-  "ap": 13,
+  "ap": "fil-t5/la-etica-civica-de-adela-cortina",
   "id": "fil-t5/13#6",
   "q": "Alguien interviene en un debate y afirma: «Nadie tiene derecho a llevarme la contraria». Para Apel, ¿qué ocurre?",
   "o": [
@@ -5708,7 +5708,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/13#7": {
-  "ap": 13,
+  "ap": "fil-t5/la-etica-civica-de-adela-cortina",
   "id": "fil-t5/13#7",
   "q": "Cortina añade a la ética del discurso que el diálogo no debe ser solo cálculo frío. ¿Qué nombre da a ese añadido?",
   "o": [
@@ -5726,7 +5726,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/13#8": {
-  "ap": 13,
+  "ap": "fil-t5/la-etica-civica-de-adela-cortina",
   "id": "fil-t5/13#8",
   "q": "Un estadio aplaude a un futbolista extranjero, pero algunas personas no quieren como vecino a un inmigrante pobre del mismo país. ¿Qué concepto de Cortina explica mejor esa actitud?",
   "o": [
@@ -5744,7 +5744,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/2#1": {
-  "ap": 2,
+  "ap": "fil-t5/la-libertad-condicion-de-la-moral",
   "id": "fil-t5/2#1",
   "q": "Según la teoría, ¿por qué la libertad es condición de la moral?",
   "o": [
@@ -5762,7 +5762,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t5-banco#2]"
  },
  "fil-t5/2#2": {
-  "ap": 2,
+  "ap": "fil-t5/la-libertad-condicion-de-la-moral",
   "id": "fil-t5/2#2",
   "q": "Kant denomina heteronomía a…",
   "o": [
@@ -5780,7 +5780,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t5-repaso#2]"
  },
  "fil-t5/2#3": {
-  "ap": 2,
+  "ap": "fil-t5/la-libertad-condicion-de-la-moral",
   "id": "fil-t5/2#3",
   "q": "¿Qué autor distingue entre autonomía y heteronomía moral?",
   "o": [
@@ -5798,7 +5798,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t5-banco#26]"
  },
  "fil-t5/2#4": {
-  "ap": 2,
+  "ap": "fil-t5/la-libertad-condicion-de-la-moral",
   "id": "fil-t5/2#4",
   "q": "¿Cuál de estas acciones puede juzgarse moralmente según los tres requisitos de la teoría?",
   "o": [
@@ -5816,7 +5816,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/2#5": {
-  "ap": 2,
+  "ap": "fil-t5/la-libertad-condicion-de-la-moral",
   "id": "fil-t5/2#5",
   "q": "Un conductor, ante una emergencia, decide arrojar la carga de su camión para evitar un accidente mayor. Según la clasificación de Aristóteles, su acto es…",
   "o": [
@@ -5834,7 +5834,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/2#6": {
-  "ap": 2,
+  "ap": "fil-t5/la-libertad-condicion-de-la-moral",
   "id": "fil-t5/2#6",
   "q": "Una persona que ha crecido en un ambiente violento comete una agresión. Según la teoría de 1.º, al juzgarla lo justo es…",
   "o": [
@@ -5852,7 +5852,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/2#7": {
-  "ap": 2,
+  "ap": "fil-t5/la-libertad-condicion-de-la-moral",
   "id": "fil-t5/2#7",
   "q": "En el experimento de Frankfurt, una persona vota a un candidato por motivos propios; un mecanismo oculto le habría forzado si se inclinaba por otro. Según Frankfurt, esa persona…",
   "o": [
@@ -5870,7 +5870,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/2#8": {
-  "ap": 2,
+  "ap": "fil-t5/la-libertad-condicion-de-la-moral",
   "id": "fil-t5/2#8",
   "q": "¿Qué teoría justifica el castigo solo si evita delitos futuros y debe ser proporcionado?",
   "o": [
@@ -5888,7 +5888,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/4#1": {
-  "ap": 4,
+  "ap": "fil-t5/las-grandes-eticas-materiales",
   "id": "fil-t5/4#1",
   "q": "Para Aristóteles, la felicidad (eudaimonía) es…",
   "o": [
@@ -5906,7 +5906,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#10"
  },
  "fil-t5/4#2": {
-  "ap": 4,
+  "ap": "fil-t5/las-grandes-eticas-materiales",
   "id": "fil-t5/4#2",
   "q": "Alguien es valiente: no huye ante el peligro, pero tampoco se lanza a él sin pensar. ¿Qué idea de Aristóteles ilustra?",
   "o": [
@@ -5924,7 +5924,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#9"
  },
  "fil-t5/4#3": {
-  "ap": 4,
+  "ap": "fil-t5/las-grandes-eticas-materiales",
   "id": "fil-t5/4#3",
   "q": "¿Qué diferencia hay entre la eudaimonía de Aristóteles y la ataraxia de Epicuro?",
   "o": [
@@ -5942,7 +5942,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-repaso#13"
  },
  "fil-t5/4#4": {
-  "ap": 4,
+  "ap": "fil-t5/las-grandes-eticas-materiales",
   "id": "fil-t5/4#4",
   "q": "Según Epicuro, ¿qué miedos innecesarios nos impiden vivir con serenidad?",
   "o": [
@@ -5960,7 +5960,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#13"
  },
  "fil-t5/4#5": {
-  "ap": 4,
+  "ap": "fil-t5/las-grandes-eticas-materiales",
   "id": "fil-t5/4#5",
   "q": "Alguien suspende el examen de conducir. En vez de enfadarse, piensa: «El resultado ya no depende de mí; lo que sí depende de mí es cómo me lo tomo». ¿Qué escuela refleja su actitud?",
   "o": [
@@ -5978,7 +5978,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-helenismo-banco#8"
  },
  "fil-t5/4#6": {
-  "ap": 4,
+  "ap": "fil-t5/las-grandes-eticas-materiales",
   "id": "fil-t5/4#6",
   "q": "¿En qué se diferencian el hedonismo de Epicuro y el utilitarismo?",
   "o": [
@@ -5996,7 +5996,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#14"
  },
  "fil-t5/4#7": {
-  "ap": 4,
+  "ap": "fil-t5/las-grandes-eticas-materiales",
   "id": "fil-t5/4#7",
   "q": "¿Cuáles son las cuatro caras de la virtud estoica?",
   "o": [
@@ -6014,7 +6014,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-ampliacion#6"
  },
  "fil-t5/4#8": {
-  "ap": 4,
+  "ap": "fil-t5/las-grandes-eticas-materiales",
   "id": "fil-t5/4#8",
   "q": "Una empresa decide no retirar un producto defectuoso porque calcula que pagar las demandas costará menos que retirarlo. ¿Qué criterio está aplicando?",
   "o": [
@@ -6032,7 +6032,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/5#1": {
-  "ap": 5,
+  "ap": "fil-t5/la-etica-formal-de-kant",
   "id": "fil-t5/5#1",
   "q": "¿Cuál de estos rasgos pertenece a la estructura de las éticas del deber?",
   "o": [
@@ -6050,7 +6050,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-ampliacion#11"
  },
  "fil-t5/5#2": {
-  "ap": 5,
+  "ap": "fil-t5/la-etica-formal-de-kant",
   "id": "fil-t5/5#2",
   "q": "Alguien no copia en un examen solo porque teme que lo pillen y lo castiguen. Según Kant, su conducta es…",
   "o": [
@@ -6068,7 +6068,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#3"
  },
  "fil-t5/5#3": {
-  "ap": 5,
+  "ap": "fil-t5/la-etica-formal-de-kant",
   "id": "fil-t5/5#3",
   "q": "Un tendero cobra el precio justo a un niño solo porque le conviene tener fama de honrado. Según Kant, ¿cómo actúa?",
   "o": [
@@ -6086,7 +6086,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-ampliacion#9"
  },
  "fil-t5/5#4": {
-  "ap": 5,
+  "ap": "fil-t5/la-etica-formal-de-kant",
   "id": "fil-t5/5#4",
   "q": "Para Kant, ¿dónde está lo que hace buena una acción?",
   "o": [
@@ -6104,7 +6104,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-ampliacion#12"
  },
  "fil-t5/5#5": {
-  "ap": 5,
+  "ap": "fil-t5/la-etica-formal-de-kant",
   "id": "fil-t5/5#5",
   "q": "¿Por qué el imperativo de Kant se llama «categórico»?",
   "o": [
@@ -6122,7 +6122,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#20"
  },
  "fil-t5/5#6": {
-  "ap": 5,
+  "ap": "fil-t5/la-etica-formal-de-kant",
   "id": "fil-t5/5#6",
   "q": "¿Por qué critica Kant las éticas materiales?",
   "o": [
@@ -6140,7 +6140,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#18"
  },
  "fil-t5/5#7": {
-  "ap": 5,
+  "ap": "fil-t5/la-etica-formal-de-kant",
   "id": "fil-t5/5#7",
   "q": "Alguien piensa mentir para salir de un apuro, pero se pregunta: «¿y si todo el mundo mintiera cuando le conviene?». ¿Qué está aplicando?",
   "o": [
@@ -6158,7 +6158,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#21"
  },
  "fil-t5/5#8": {
-  "ap": 5,
+  "ap": "fil-t5/la-etica-formal-de-kant",
   "id": "fil-t5/5#8",
   "q": "Una aplicación gratuita está diseñada para enganchar al usuario y vender sus datos; el usuario acepta sin leer las condiciones. Según la fórmula de la humanidad de Kant, ¿qué problema hay?",
   "o": [
@@ -6176,7 +6176,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/6#1": {
-  "ap": 6,
+  "ap": "fil-t5/emotivismo-y-etica-aplicada",
   "id": "fil-t5/6#1",
   "q": "¿Por qué surge hoy la llamada ética aplicada?",
   "o": [
@@ -6194,7 +6194,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-banco#27"
  },
  "fil-t5/6#2": {
-  "ap": 6,
+  "ap": "fil-t5/emotivismo-y-etica-aplicada",
   "id": "fil-t5/6#2",
   "q": "¿qué preguntas reaparecen en todos los ámbitos de la ética aplicada?",
   "o": [
@@ -6212,7 +6212,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-repaso#9"
  },
  "fil-t5/6#3": {
-  "ap": 6,
+  "ap": "fil-t5/emotivismo-y-etica-aplicada",
   "id": "fil-t5/6#3",
   "q": "¿Cuáles de los siguientes ámbitos pertenecen a la ética aplicada?",
   "o": [
@@ -6230,7 +6230,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t5-repaso#8"
  },
  "fil-t5/6#4": {
-  "ap": 6,
+  "ap": "fil-t5/emotivismo-y-etica-aplicada",
   "id": "fil-t5/6#4",
   "q": "El emotivismo moral de Hume sostiene que…",
   "o": [
@@ -6248,7 +6248,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-etica-q#6"
  },
  "fil-t5/6#5": {
-  "ap": 6,
+  "ap": "fil-t5/emotivismo-y-etica-aplicada",
   "id": "fil-t5/6#5",
   "q": "En un debate, alguien afirma que decir «copiar en un examen está mal» no describe un hecho ni es verdadero o falso: solo expresa rechazo e invita a que los demás lo compartan. ¿Qué autores sostienen esta doble idea?",
   "o": [
@@ -6266,7 +6266,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/6#6": {
-  "ap": 6,
+  "ap": "fil-t5/emotivismo-y-etica-aplicada",
   "id": "fil-t5/6#6",
   "q": "Una estudiante se pregunta si participar en una protesta le dará más fuerza para actuar y alegría, en lugar de preguntarse qué norma debe obedecer. ¿Qué autor describiría su criterio como aumento de la potencia de obrar?",
   "o": [
@@ -6284,7 +6284,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/6#7": {
-  "ap": 6,
+  "ap": "fil-t5/emotivismo-y-etica-aplicada",
   "id": "fil-t5/6#7",
   "q": "Al enterarse de que una amiga ha copiado en un examen, una alumna se centra en cómo ayudarla sin romper la confianza entre ambas, en lugar de aplicar principios universales de justicia. ¿Qué enfoque describe mejor su reacción?",
   "o": [
@@ -6302,7 +6302,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/6#8": {
-  "ap": 6,
+  "ap": "fil-t5/emotivismo-y-etica-aplicada",
   "id": "fil-t5/6#8",
   "q": "¿Cómo considera Martha Nussbaum las emociones dentro de la moral?",
   "o": [
@@ -6320,7 +6320,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/7#1": {
-  "ap": 7,
+  "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
   "id": "fil-t5/7#1",
   "q": "¿Qué defiende el objetivismo moral según la teoría de 1.º?",
   "o": [
@@ -6338,7 +6338,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/7#2": {
-  "ap": 7,
+  "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
   "id": "fil-t5/7#2",
   "q": "Una persona sostiene: «Para mí, mentir está mal, pero si para ti no lo está, no hay un error que corregir». ¿Qué postura refleja?",
   "o": [
@@ -6356,7 +6356,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/7#3": {
-  "ap": 7,
+  "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
   "id": "fil-t5/7#3",
   "q": "Un alumno dice que no podemos llamar injusta la ablación porque en otra cultura es una tradición aprobada. ¿Qué problema del relativismo cultural aparece aquí?",
   "o": [
@@ -6374,7 +6374,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/7#4": {
-  "ap": 7,
+  "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
   "id": "fil-t5/7#4",
   "q": "En el relato de Darío con griegos y calatias, Heródoto concluye que...",
   "o": [
@@ -6392,7 +6392,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/7#5": {
-  "ap": 7,
+  "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
   "id": "fil-t5/7#5",
   "q": "Según James Rachels, la diferencia entre griegos y calatias al tratar a sus padres muertos se debe a que...",
   "o": [
@@ -6410,7 +6410,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/7#6": {
-  "ap": 7,
+  "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
   "id": "fil-t5/7#6",
   "q": "Un chico elige estudios comparando únicamente notas de corte, salidas laborales y sueldos para asegurar el máximo empleo. Según Weber, actúa por...",
   "o": [
@@ -6428,7 +6428,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/7#7": {
-  "ap": 7,
+  "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
   "id": "fil-t5/7#7",
   "q": "Si alguien define «bueno» como «lo que produce placer», Moore respondería con su pregunta abierta:",
   "o": [
@@ -6446,7 +6446,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/7#8": {
-  "ap": 7,
+  "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
   "id": "fil-t5/7#8",
   "q": "El universalismo contemporáneo, a diferencia del clásico, defiende...",
   "o": [
@@ -6464,7 +6464,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/9#1": {
-  "ap": 9,
+  "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
   "id": "fil-t5/9#1",
   "q": "Según Bentham, ¿qué dos amos gobiernan la naturaleza humana?",
   "o": [
@@ -6482,7 +6482,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/9#2": {
-  "ap": 9,
+  "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
   "id": "fil-t5/9#2",
   "q": "¿Cuál de estos criterios NO forma parte del cálculo felicífico de Bentham?",
   "o": [
@@ -6500,7 +6500,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/9#3": {
-  "ap": 9,
+  "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
   "id": "fil-t5/9#3",
   "q": "Un chico duda entre salir a un concierto la noche antes de un examen o quedarse estudiando. Según el cálculo de Bentham, ¿qué dimensión inclina la balanza a favor de estudiar?",
   "o": [
@@ -6518,7 +6518,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/9#4": {
-  "ap": 9,
+  "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
   "id": "fil-t5/9#4",
   "q": "Para Bentham, el interés de una comunidad es...",
   "o": [
@@ -6536,7 +6536,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/9#5": {
-  "ap": 9,
+  "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
   "id": "fil-t5/9#5",
   "q": "¿Qué quería defender Mill con la frase «más vale un Sócrates descontento que un tonto contento»?",
   "o": [
@@ -6554,7 +6554,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/9#6": {
-  "ap": 9,
+  "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
   "id": "fil-t5/9#6",
   "q": "Un ayuntamiento duda entre construir un polideportivo o ampliar la ayuda a domicilio para mayores. Según el utilitarismo descrito, ¿qué haría un utilitarista?",
   "o": [
@@ -6572,7 +6572,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/9#7": {
-  "ap": 9,
+  "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
   "id": "fil-t5/9#7",
   "q": "Durante la final de un Mundial, un técnico sufre un accidente y para rescatarlo hay que cortar la emisión un cuarto de hora. Según Scanlon, ¿cómo hay que decidir?",
   "o": [
@@ -6590,7 +6590,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t5/9#8": {
-  "ap": 9,
+  "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
   "id": "fil-t5/9#8",
   "q": "¿Qué muestra la máquina de experiencias de Nozick?",
   "o": [
@@ -6608,7 +6608,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/1#1": {
-  "ap": 1,
+  "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
   "id": "fil-t6/1#1",
   "q": "¿En qué se distingue la filosofía política de la sociología o la ciencia política?",
   "o": [
@@ -6626,7 +6626,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#1]"
  },
  "fil-t6/1#2": {
-  "ap": 1,
+  "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
   "id": "fil-t6/1#2",
   "q": "Dentro de las ramas de la filosofía, la filosofía política se sitúa como...",
   "o": [
@@ -6644,7 +6644,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-repaso#2]"
  },
  "fil-t6/1#3": {
-  "ap": 1,
+  "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
   "id": "fil-t6/1#3",
   "q": "Según Aristóteles, una persona capaz de vivir del todo aislada, sin necesitar de ninguna comunidad, sería...",
   "o": [
@@ -6662,7 +6662,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-repaso#1]"
  },
  "fil-t6/1#4": {
-  "ap": 1,
+  "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
   "id": "fil-t6/1#4",
   "q": "¿Qué quiere decir que el ser humano es un «animal político» (Aristóteles)?",
   "o": [
@@ -6680,7 +6680,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-politica-q#1]"
  },
  "fil-t6/1#5": {
-  "ap": 1,
+  "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
   "id": "fil-t6/1#5",
   "q": "En un centro educativo, el sector que organiza la limpieza empieza a decidir los contenidos de las clases y el profesorado impone el menú del comedor. Según el ideal de justicia de Platón, ese centro...",
   "o": [
@@ -6698,7 +6698,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/1#6": {
-  "ap": 1,
+  "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
   "id": "fil-t6/1#6",
   "q": "En un país actual, una sola persona concentra el poder y aprueba leyes para favorecer sus propios negocios. Según la clasificación de Aristóteles, ese régimen es...",
   "o": [
@@ -6716,7 +6716,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/1#7": {
-  "ap": 1,
+  "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
   "id": "fil-t6/1#7",
   "q": "Un gobernante firma decretos que benefician a su familia y reprime con violencia a quienes critican sus decisiones. Según Tomás de Aquino, ese gobernante...",
   "o": [
@@ -6734,7 +6734,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/1#8": {
-  "ap": 1,
+  "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
   "id": "fil-t6/1#8",
   "q": "Para Agustín de Hipona, la comunidad movida por el amor de sí se denomina...",
   "o": [
@@ -6752,7 +6752,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/12#1": {
-  "ap": 12,
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "id": "fil-t6/12#1",
   "q": "¿Cómo se define el feminismo?",
   "o": [
@@ -6770,7 +6770,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/12#2": {
-  "ap": 12,
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "id": "fil-t6/12#2",
   "q": "Olympe de Gouges razonaba que, si a una mujer se le podía aplicar la pena de muerte, con mayor razón debía reconocérsele el derecho a...",
   "o": [
@@ -6788,7 +6788,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/12#3": {
-  "ap": 12,
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "id": "fil-t6/12#3",
   "q": "Una chica ha sido educada solo para agradar, arreglarse y obedecer. Ya adulta, da una imagen superficial. Según Mary Wollstonecraft, ¿cuál es la causa principal?",
   "o": [
@@ -6806,7 +6806,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/12#4": {
-  "ap": 12,
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "id": "fil-t6/12#4",
   "q": "Una persona dedica su vida a tareas que se repiten sin dejar una obra propia, como limpiar lo que mañana volverá a ensuciarse. Simone de Beauvoir llamaría a esa situación...",
   "o": [
@@ -6824,7 +6824,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/12#5": {
-  "ap": 12,
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "id": "fil-t6/12#5",
   "q": "Para Kate Millett, ¿cuándo una relación puede llamarse política?",
   "o": [
@@ -6842,7 +6842,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/12#6": {
-  "ap": 12,
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "id": "fil-t6/12#6",
   "q": "Una empresa contrata mujeres blancas en oficinas y varones negros en la fábrica; no hay mujeres negras. El tribunal concluye que no hay discriminación por sexo ni por raza. ¿Qué concepto de Kimberlé Crenshaw muestra lo que el tribunal no ve?",
   "o": [
@@ -6860,7 +6860,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/12#7": {
-  "ap": 12,
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "id": "fil-t6/12#7",
   "q": "Antes de nacer, la frase 'es una niña' activa expectativas sobre ropa, gestos y forma de hablar. Para Judith Butler, el género así entendido es...",
   "o": [
@@ -6878,7 +6878,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/12#8": {
-  "ap": 12,
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "id": "fil-t6/12#8",
   "q": "Martha Nussbaum criticó a Judith Butler por un radicalismo de palabra que deja intactas las instituciones. ¿Qué defendía Nussbaum frente a esa estrategia?",
   "o": [
@@ -6896,7 +6896,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/13#1": {
-  "ap": 13,
+  "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
   "id": "fil-t6/13#1",
   "q": "Según Marx, ¿cuál es la base de una sociedad, de la que dependen leyes, política, religión e ideas?",
   "o": [
@@ -6914,7 +6914,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/13#2": {
-  "ap": 13,
+  "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
   "id": "fil-t6/13#2",
   "q": "En la crítica de Marx al capitalismo, ¿qué es la plusvalía?",
   "o": [
@@ -6932,7 +6932,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/13#3": {
-  "ap": 13,
+  "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
   "id": "fil-t6/13#3",
   "q": "Una persona trabaja en una cadena de montaje, no participa en las decisiones y siente que su actividad solo sirve para pagar facturas. ¿Qué concepto de Marx describe mejor su situación?",
   "o": [
@@ -6950,7 +6950,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/13#4": {
-  "ap": 13,
+  "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
   "id": "fil-t6/13#4",
   "q": "Un gobierno aprueba una ley que acelera los desahucios y envía a la policía a proteger edificios de grandes fondos de inversión. Desde la visión de Marx, ese Estado actúa como...",
   "o": [
@@ -6968,7 +6968,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/13#5": {
-  "ap": 13,
+  "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
   "id": "fil-t6/13#5",
   "q": "Alguien tiene legalmente derecho a montar una empresa, pero carece de dinero y de tiempo porque trabaja muchas horas por un salario bajo. Marx diría que su libertad es...",
   "o": [
@@ -6986,7 +6986,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/13#6": {
-  "ap": 13,
+  "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
   "id": "fil-t6/13#6",
   "q": "Según Marx, la historia de las sociedades hasta hoy es principalmente la historia de...",
   "o": [
@@ -7004,7 +7004,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/13#7": {
-  "ap": 13,
+  "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
   "id": "fil-t6/13#7",
   "q": "Un comentarista dice que Marx despreciaba a los creyentes porque llamó a la religión «el opio del pueblo». Según la teoría de 1.º, esa lectura es...",
   "o": [
@@ -7022,7 +7022,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/13#8": {
-  "ap": 13,
+  "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
   "id": "fil-t6/13#8",
   "q": "Una persona firma un contrato de trabajo con condiciones muy duras porque no tiene otra forma de conseguir comida. Para Marx, ese consentimiento es...",
   "o": [
@@ -7040,7 +7040,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/2#1": {
-  "ap": 2,
+  "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
   "id": "fil-t6/2#1",
   "q": "¿Qué diferencia a Aristóteles de los pensadores modernos sobre el origen de la comunidad política?",
   "o": [
@@ -7058,7 +7058,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#2]"
  },
  "fil-t6/2#2": {
-  "ap": 2,
+  "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
   "id": "fil-t6/2#2",
   "q": "¿Qué es el «estado de naturaleza» para los contractualistas?",
   "o": [
@@ -7076,7 +7076,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#3]"
  },
  "fil-t6/2#3": {
-  "ap": 2,
+  "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
   "id": "fil-t6/2#3",
   "q": "Hobbes y Rousseau imaginan el estado de naturaleza de forma casi opuesta. ¿Por qué?",
   "o": [
@@ -7094,7 +7094,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#11]"
  },
  "fil-t6/2#4": {
-  "ap": 2,
+  "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
   "id": "fil-t6/2#4",
   "q": "El pacto que describe Hobbes desemboca en un Estado que adopta la forma de...",
   "o": [
@@ -7112,7 +7112,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-repaso#4]"
  },
  "fil-t6/2#5": {
-  "ap": 2,
+  "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
   "id": "fil-t6/2#5",
   "q": "¿Qué admite el Estado liberal de Locke que NO admite el Leviatán de Hobbes?",
   "o": [
@@ -7130,7 +7130,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#9]"
  },
  "fil-t6/2#6": {
-  "ap": 2,
+  "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
   "id": "fil-t6/2#6",
   "q": "Una política defiende dividir el poder del Estado y que, si el gobierno viola los derechos, el pueblo pueda rebelarse. ¿Con qué autor encaja?",
   "o": [
@@ -7148,7 +7148,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#28]"
  },
  "fil-t6/2#7": {
-  "ap": 2,
+  "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
   "id": "fil-t6/2#7",
   "q": "En una asamblea, los vecinos deciden juntos buscando el bien común y luego todos obedecen lo acordado, sin jefes por encima. ¿Qué idea ilustra?",
   "o": [
@@ -7166,7 +7166,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#30]"
  },
  "fil-t6/2#8": {
-  "ap": 2,
+  "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
   "id": "fil-t6/2#8",
   "q": "Un grupo de vecinos organiza una patrulla armada para 'poner orden' en su barrio sin autorización de la policía. Según Weber, ¿qué característica del Estado moderno está siendo desafiada?",
   "o": [
@@ -7184,7 +7184,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/4#1": {
-  "ap": 4,
+  "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
   "id": "fil-t6/4#1",
   "q": "La idea de una ciudad justa en la que cada parte cumple su función en armonía procede de…",
   "o": [
@@ -7202,7 +7202,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#18]"
  },
  "fil-t6/4#2": {
-  "ap": 4,
+  "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
   "id": "fil-t6/4#2",
   "q": "Según el segundo principio de Rawls, ¿cuándo están justificadas las desigualdades?",
   "o": [
@@ -7220,7 +7220,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#20]"
  },
  "fil-t6/4#3": {
-  "ap": 4,
+  "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
   "id": "fil-t6/4#3",
   "q": "¿Qué se entiende por justicia en este tema?",
   "o": [
@@ -7238,7 +7238,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#19]"
  },
  "fil-t6/4#4": {
-  "ap": 4,
+  "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
   "id": "fil-t6/4#4",
   "q": "El «velo de ignorancia» de Rawls sirve para…",
   "o": [
@@ -7256,7 +7256,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-politica-q#5]"
  },
  "fil-t6/4#5": {
-  "ap": 4,
+  "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
   "id": "fil-t6/4#5",
   "q": "Un grupo redacta las normas de un nuevo barrio sin saber si vivirá en un piso de lujo o en una vivienda social. ¿Qué idea están aplicando?",
   "o": [
@@ -7274,7 +7274,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t6-banco#21]"
  },
  "fil-t6/4#6": {
-  "ap": 4,
+  "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
   "id": "fil-t6/4#6",
   "q": "Un juez debe resolver que una empresa compense a un cliente por un contrato incumplido, sin importar si el cliente es rico o pobre. ¿Qué tipo de justicia aplica?",
   "o": [
@@ -7292,7 +7292,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/4#7": {
-  "ap": 4,
+  "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
   "id": "fil-t6/4#7",
   "q": "Un instituto tiene cinco becas de comedor y diez solicitantes. Decide darlas a quienes tienen menos ingresos familiares. ¿Qué criterio de reparto está usando?",
   "o": [
@@ -7310,7 +7310,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/4#8": {
-  "ap": 4,
+  "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
   "id": "fil-t6/4#8",
   "q": "Una persona cobra el mismo sueldo que sus compañeros, pero sufre burlas constantes por su acento. ¿Cómo clasificaría Nancy Fraser esta injusticia?",
   "o": [
@@ -7328,7 +7328,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/7#1": {
-  "ap": 7,
+  "ap": "fil-t6/ideologias-y-retos-de-hoy",
   "id": "fil-t6/7#1",
   "q": "Según la teoría, una ideología es...",
   "o": [
@@ -7346,7 +7346,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t6-repaso#8"
  },
  "fil-t6/7#2": {
-  "ap": 7,
+  "ap": "fil-t6/ideologias-y-retos-de-hoy",
   "id": "fil-t6/7#2",
   "q": "¿En qué pone el acento el socialismo frente al liberalismo?",
   "o": [
@@ -7364,7 +7364,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t6-banco#26"
  },
  "fil-t6/7#3": {
-  "ap": 7,
+  "ap": "fil-t6/ideologias-y-retos-de-hoy",
   "id": "fil-t6/7#3",
   "q": "En todos los retos que la filosofía política afronta hoy, reaparece según la teoría una misma pregunta...",
   "o": [
@@ -7382,7 +7382,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t6-repaso#16"
  },
  "fil-t6/7#4": {
-  "ap": 7,
+  "ap": "fil-t6/ideologias-y-retos-de-hoy",
   "id": "fil-t6/7#4",
   "q": "¿Qué son los movimientos sociales?",
   "o": [
@@ -7400,7 +7400,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t6-ampliacion#17"
  },
  "fil-t6/7#5": {
-  "ap": 7,
+  "ap": "fil-t6/ideologias-y-retos-de-hoy",
   "id": "fil-t6/7#5",
   "q": "Una persona incumple en público, sin violencia y de forma deliberada una norma que considera injusta, y acepta la sanción prevista. ¿Cómo se denomina esta práctica?",
   "o": [
@@ -7418,7 +7418,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/7#6": {
-  "ap": 7,
+  "ap": "fil-t6/ideologias-y-retos-de-hoy",
   "id": "fil-t6/7#6",
   "q": "Una chica de Barakaldo quiere estudiar Medicina; ninguna ley se lo prohíbe, pero su familia no puede pagarle la matrícula. ¿Qué distinción permite discutir si es libre?",
   "o": [
@@ -7436,7 +7436,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/7#7": {
-  "ap": 7,
+  "ap": "fil-t6/ideologias-y-retos-de-hoy",
   "id": "fil-t6/7#7",
   "q": "Alguien pasa junto a un estanque poco hondo y ve a un niño pequeño ahogándose; sacarlo le estropearía la ropa y le haría llegar tarde. Según Singer, este ejemplo sirve para sostener que...",
   "o": [
@@ -7454,7 +7454,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t6/7#8": {
-  "ap": 7,
+  "ap": "fil-t6/ideologias-y-retos-de-hoy",
   "id": "fil-t6/7#8",
   "q": "¿Qué nueva pregunta plantea la crisis ecológica a la filosofía política?",
   "o": [
@@ -7472,7 +7472,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t6-banco#27"
  },
  "fil-t7/2#1": {
-  "ap": 2,
+  "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
   "id": "fil-t7/2#1",
   "q": "Alguien dice: «A mí esa canción me parece preciosa, a ti horrible, y los dos tenemos razón: sobre gustos no hay nada escrito». ¿Con qué concepción encaja?",
   "o": [
@@ -7490,7 +7490,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7-banco#7"
  },
  "fil-t7/2#2": {
-  "ap": 2,
+  "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
   "id": "fil-t7/2#2",
   "q": "¿Qué diferencia lo bello de lo simplemente agradable?",
   "o": [
@@ -7508,7 +7508,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7#4"
  },
  "fil-t7/2#3": {
-  "ap": 2,
+  "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
   "id": "fil-t7/2#3",
   "q": "¿Cuál de estas afirmaciones es correcta sobre la fealdad en la estética moderna?",
   "o": [
@@ -7526,7 +7526,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7-repaso#2"
  },
  "fil-t7/2#4": {
-  "ap": 2,
+  "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
   "id": "fil-t7/2#4",
   "q": "Si la belleza está en el objeto, como pensaban los griegos, ¿qué se sigue?",
   "o": [
@@ -7544,7 +7544,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7-banco#6"
  },
  "fil-t7/2#5": {
-  "ap": 2,
+  "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
   "id": "fil-t7/2#5",
   "q": "Según San Agustín y Santo Tomás, lo bello es lo que tiene…",
   "o": [
@@ -7562,7 +7562,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7-banco#5"
  },
  "fil-t7/2#6": {
-  "ap": 2,
+  "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
   "id": "fil-t7/2#6",
   "q": "Una chica dice que su mochila es bonita porque se ajusta bien a la espalda y cumple muy bien su función. ¿Qué idea clásica recuerda?",
   "o": [
@@ -7580,7 +7580,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/2#7": {
-  "ap": 2,
+  "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
   "id": "fil-t7/2#7",
   "q": "Alguien afirma que un cuadro le gusta aunque no le sirve para nada, no piensa comprarlo y no lo considera bueno para ningún fin. ¿Qué idea de Kant encaja?",
   "o": [
@@ -7598,7 +7598,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/2#8": {
-  "ap": 2,
+  "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
   "id": "fil-t7/2#8",
   "q": "Una canción mezcla estrofas muy ordenadas y claras con un estribillo lleno de gritos y caos. ¿Qué par de conceptos de Nietzsche ayuda a describir esa tensión?",
   "o": [
@@ -7616,7 +7616,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/3#1": {
-  "ap": 3,
+  "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
   "id": "fil-t7/3#1",
   "q": "¿Cuál de estos rasgos NO corresponde al juicio estético tal como lo analiza Kant?",
   "o": [
@@ -7634,7 +7634,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#13]"
  },
  "fil-t7/3#2": {
-  "ap": 3,
+  "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
   "id": "fil-t7/3#2",
   "q": "«El juicio de gusto es universal sin concepto» (Kant) significa que…",
   "o": [
@@ -7652,7 +7652,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7#7]"
  },
  "fil-t7/3#3": {
-  "ap": 3,
+  "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
   "id": "fil-t7/3#3",
   "q": "¿Cómo intenta Hume evitar un relativismo total en cuestiones de gusto?",
   "o": [
@@ -7670,7 +7670,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#10]"
  },
  "fil-t7/3#4": {
-  "ap": 3,
+  "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
   "id": "fil-t7/3#4",
   "q": "Para Hume, ¿qué cualidades tiene el crítico competente, el que posee buen gusto?",
   "o": [
@@ -7688,7 +7688,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#9]"
  },
  "fil-t7/3#5": {
-  "ap": 3,
+  "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
   "id": "fil-t7/3#5",
   "q": "Alguien juzga bello un hospital pensando en lo bien que su diseño sirve para atender a los enfermos. Según Kant, ¿qué belleza aprecia?",
   "o": [
@@ -7706,7 +7706,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#12]"
  },
  "fil-t7/3#6": {
-  "ap": 3,
+  "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
   "id": "fil-t7/3#6",
   "q": "Alguien odiaba una canción en junio y, tras oírla todo el verano, en septiembre le gusta. ¿Qué explica mejor ese cambio?",
   "o": [
@@ -7724,7 +7724,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/3#7": {
-  "ap": 3,
+  "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
   "id": "fil-t7/3#7",
   "q": "Alguien creció rodeado de libros y museos, y valora la forma por la forma, sin pedir utilidad al arte. ¿Qué concepto explica mejor esa mirada?",
   "o": [
@@ -7742,7 +7742,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/3#8": {
-  "ap": 3,
+  "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
   "id": "fil-t7/3#8",
   "q": "Según Kant, lo sublime nos hace sentir a la vez…",
   "o": [
@@ -7760,7 +7760,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#8]"
  },
  "fil-t7/4#1": {
-  "ap": 4,
+  "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
   "id": "fil-t7/4#1",
   "q": "¿Qué significaban en su origen la palabra griega téchne y la latina ars?",
   "o": [
@@ -7778,7 +7778,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#21]"
  },
  "fil-t7/4#2": {
-  "ap": 4,
+  "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
   "id": "fil-t7/4#2",
   "q": "Alguien opina que un retrato es mejor cuanto más se parece a la persona retratada. ¿Qué teoría del arte está aplicando?",
   "o": [
@@ -7796,7 +7796,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#17]"
  },
  "fil-t7/4#3": {
-  "ap": 4,
+  "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
   "id": "fil-t7/4#3",
   "q": "Según la teoría institucional (Danto, Dickie), algo es arte porque…",
   "o": [
@@ -7814,7 +7814,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7#9]"
  },
  "fil-t7/4#4": {
-  "ap": 4,
+  "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
   "id": "fil-t7/4#4",
   "q": "Para Clive Bell, ¿qué tienen en común las obras que de verdad nos conmueven como obras?",
   "o": [
@@ -7832,7 +7832,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/4#5": {
-  "ap": 4,
+  "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
   "id": "fil-t7/4#5",
   "q": "Una persona escucha una canción y dice que solo valora la melodía, el ritmo y cómo crece; la letra no añade nada. ¿Qué autor defendería mejor esta postura?",
   "o": [
@@ -7850,7 +7850,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/4#6": {
-  "ap": 4,
+  "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
   "id": "fil-t7/4#6",
   "q": "Para Collingwood, ¿qué distingue al artista del artesano?",
   "o": [
@@ -7868,7 +7868,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/4#7": {
-  "ap": 4,
+  "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
   "id": "fil-t7/4#7",
   "q": "Una canción se compone por encargo para un anuncio, con la emoción, la duración y el momento del estribillo fijados de antemano. Para Collingwood, esta canción es sobre todo…",
   "o": [
@@ -7886,7 +7886,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/4#8": {
-  "ap": 4,
+  "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
   "id": "fil-t7/4#8",
   "q": "¿Por qué plantean un problema para Collingwood las cantatas que Bach componía por obligación dominical o los retablos góticos encargados con todo fijado?",
   "o": [
@@ -7904,7 +7904,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/6#1": {
-  "ap": 6,
+  "ap": "fil-t7/arte-emociones-cultura-y-moral",
   "id": "fil-t7/6#1",
   "q": "¿Por qué el arte tiene un valor educativo en relación con las emociones?",
   "o": [
@@ -7922,7 +7922,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#31]"
  },
  "fil-t7/6#2": {
-  "ap": 6,
+  "ap": "fil-t7/arte-emociones-cultura-y-moral",
   "id": "fil-t7/6#2",
   "q": "¿Qué equilibrio busca la competencia estética?",
   "o": [
@@ -7940,7 +7940,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#32]"
  },
  "fil-t7/6#3": {
-  "ap": 6,
+  "ap": "fil-t7/arte-emociones-cultura-y-moral",
   "id": "fil-t7/6#3",
   "q": "Una alumna se atasca con una redacción, se va a dormir y, al día siguiente en el autobús, le viene el comienzo que buscaba. Según el modelo de Poincaré, ¿qué fase acaba de vivir?",
   "o": [
@@ -7958,7 +7958,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/6#4": {
-  "ap": 6,
+  "ap": "fil-t7/arte-emociones-cultura-y-moral",
   "id": "fil-t7/6#4",
   "q": "Alguien se siente dividido entre sus impulsos sensibles y sus exigencias racionales. Según Schiller, ¿qué le permitiría reconciliarlos y alcanzar su humanidad completa?",
   "o": [
@@ -7976,7 +7976,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/6#5": {
-  "ap": 6,
+  "ap": "fil-t7/arte-emociones-cultura-y-moral",
   "id": "fil-t7/6#5",
   "q": "¿Qué riesgo se atribuye al moralismo en el debate entre ética y estética?",
   "o": [
@@ -7994,7 +7994,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#34]"
  },
  "fil-t7/6#6": {
-  "ap": 6,
+  "ap": "fil-t7/arte-emociones-cultura-y-moral",
   "id": "fil-t7/6#6",
   "q": "¿Qué postura adopta hoy la mayoría en el debate sobre moral y valor artístico?",
   "o": [
@@ -8012,7 +8012,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#35]"
  },
  "fil-t7/6#7": {
-  "ap": 6,
+  "ap": "fil-t7/arte-emociones-cultura-y-moral",
   "id": "fil-t7/6#7",
   "q": "Un crítico reconoce que una película está muy bien rodada, pero le baja la nota porque hace apología de la crueldad. ¿Qué postura adopta?",
   "o": [
@@ -8030,7 +8030,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#33]"
  },
  "fil-t7/6#8": {
-  "ap": 6,
+  "ap": "fil-t7/arte-emociones-cultura-y-moral",
   "id": "fil-t7/6#8",
   "q": "En el debate ética/estética, el «autonomismo» («arte por el arte») sostiene que…",
   "o": [
@@ -8048,7 +8048,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7#15]"
  },
  "fil-t7/7#1": {
-  "ap": 7,
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "id": "fil-t7/7#1",
   "q": "¿por qué el arte nunca es del todo inocente?",
   "o": [
@@ -8066,7 +8066,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-repaso#10]"
  },
  "fil-t7/7#2": {
-  "ap": 7,
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "id": "fil-t7/7#2",
   "q": "¿qué es la propaganda?",
   "o": [
@@ -8084,7 +8084,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-repaso#12]"
  },
  "fil-t7/7#3": {
-  "ap": 7,
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "id": "fil-t7/7#3",
   "q": "¿Qué distingue al arte comprometido del arte por el arte?",
   "o": [
@@ -8102,7 +8102,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#36]"
  },
  "fil-t7/7#4": {
-  "ap": 7,
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "id": "fil-t7/7#4",
   "q": "¿Qué autor afirmó que el fascismo estetiza la política y propuso, frente a ello, politizar el arte?",
   "o": [
@@ -8120,7 +8120,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#37]"
  },
  "fil-t7/7#5": {
-  "ap": 7,
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "id": "fil-t7/7#5",
   "q": "«El arte difícil y autónomo es la última forma de resistencia frente a la propaganda y la industria cultural». ¿A quién corresponde esta idea?",
   "o": [
@@ -8138,7 +8138,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t7-banco#30]"
  },
  "fil-t7/7#6": {
-  "ap": 7,
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "id": "fil-t7/7#6",
   "q": "Un régimen autoritario prohíbe una obra de teatro porque muestra la corrupción de sus dirigentes. ¿Por qué actúa así, según la teoría de 1.º?",
   "o": [
@@ -8156,7 +8156,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/7#7": {
-  "ap": 7,
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "id": "fil-t7/7#7",
   "q": "Un grupo de vecinos pinta un mural en una pared pública para denunciar el desalojo de su barrio. ¿Con qué idea se relaciona esta acción?",
   "o": [
@@ -8174,7 +8174,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/7#8": {
-  "ap": 7,
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "id": "fil-t7/7#8",
   "q": "Una red social retira el vídeo de un artista porque incumple sus normas internas. Según la teoría de 1.º, ¿cómo debe entenderse esa acción?",
   "o": [
@@ -8192,7 +8192,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/8#1": {
-  "ap": 8,
+  "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
   "id": "fil-t7/8#1",
   "q": "¿Qué es la alfabetización visual que hace falta hoy?",
   "o": [
@@ -8210,7 +8210,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7-banco#41"
  },
  "fil-t7/8#2": {
-  "ap": 8,
+  "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
   "id": "fil-t7/8#2",
   "q": "¿Qué hicieron las vanguardias del siglo XX (cubismo, dadaísmo, surrealismo, arte abstracto)?",
   "o": [
@@ -8228,7 +8228,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7-repaso#13"
  },
  "fil-t7/8#3": {
-  "ap": 8,
+  "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
   "id": "fil-t7/8#3",
   "q": "¿qué efecto tiene la inteligencia artificial sobre la reflexión acerca del arte?",
   "o": [
@@ -8246,7 +8246,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7-repaso#15"
  },
  "fil-t7/8#4": {
-  "ap": 8,
+  "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
   "id": "fil-t7/8#4",
   "q": "Alguien pasa el día publicando y mirando fotos y vídeos; siente que su vida y sus amistades existen sobre todo como imágenes que se consumen. ¿Qué concepto lo describe mejor?",
   "o": [
@@ -8264,7 +8264,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7-banco#39"
  },
  "fil-t7/8#5": {
-  "ap": 8,
+  "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
   "id": "fil-t7/8#5",
   "q": "Alguien compra cuadros solo para revenderlos más caros y apenas mira lo que representan. ¿Qué tendencia estética describe mejor su actitud?",
   "o": [
@@ -8282,7 +8282,7 @@ window.PREVIOS_BANCO = {
   "من": "nueva"
  },
  "fil-t7/8#6": {
-  "ap": 8,
+  "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
   "id": "fil-t7/8#6",
   "q": "Según Walter Benjamin, cuando una obra puede reproducirse en masa (foto, cine, digital)…",
   "o": [
@@ -8300,7 +8300,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7#13"
  },
  "fil-t7/8#7": {
-  "ap": 8,
+  "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
   "id": "fil-t7/8#7",
   "q": "¿Qué rasgo caracteriza hoy a la imagen?",
   "o": [
@@ -8318,7 +8318,7 @@ window.PREVIOS_BANCO = {
   "من": "fil-t7-repaso#16"
  },
  "fil-t7/8#8": {
-  "ap": 8,
+  "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
   "id": "fil-t7/8#8",
   "q": "Un influencer usa un filtro que le crea un rostro que no existe, y sus seguidores acaban tomándolo como su cara real. ¿Qué concepto de Baudrillard encaja?",
   "o": [
@@ -8340,99 +8340,310 @@ window.PREVIOS_TEMAS = {
  "fil-metafisica": {
   "lab": "Filosofía · M · La realidad: ¿qué hay y cómo es? (Metafísica)",
   "aps": {
-   "1": "¿Qué es la metafísica? (y por qué la ciencia no la sustituye)",
-   "2": "Apariencia y realidad: ¿es el mundo lo que parece?",
-   "3": "¿De qué está hecho todo? Monismo y pluralismo; idealismo y materialismo",
-   "4": "Sustancia, esencia y existencia",
-   "5": "Mente y cuerpo hoy: ¿puede pensar una inteligencia artificial?",
-   "6": "El tiempo y el cambio",
-   "7": "¿Somos libres? Determinismo, indeterminismo, libertarismo y compatibilismo"
+   "que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye": {
+    "n": 1,
+    "t": "¿Qué es la metafísica? (y por qué la ciencia no la sustituye)"
+   },
+   "apariencia-y-realidad-es-el-mundo-lo-que-parece": {
+    "n": 2,
+    "t": "Apariencia y realidad: ¿es el mundo lo que parece?"
+   },
+   "de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y": {
+    "n": 3,
+    "t": "¿De qué está hecho todo? Monismo y pluralismo; idealismo y materialismo"
+   },
+   "sustancia-esencia-y-existencia": {
+    "n": 4,
+    "t": "Sustancia, esencia y existencia"
+   },
+   "mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial": {
+    "n": 5,
+    "t": "Mente y cuerpo hoy: ¿puede pensar una inteligencia artificial?"
+   },
+   "el-tiempo-y-el-cambio": {
+    "n": 6,
+    "t": "El tiempo y el cambio"
+   },
+   "somos-libres-determinismo-indeterminismo-libertarismo-y": {
+    "n": 7,
+    "t": "¿Somos libres? Determinismo, indeterminismo, libertarismo y compatibilismo"
+   }
   }
  },
  "fil-t1": {
   "lab": "Filosofía · Tema 1 · ¿Qué es la filosofía?",
   "aps": {
-   "1": "ما الفلسفة؟",
-   "2": "من الأسطورة إلى اللوغوس",
-   "3": "Los tipos de saber",
-   "4": "Las características del saber filosófico",
-   "5": "Las ramas de la filosofía",
-   "6": "La filosofía y los otros saberes",
-   "8": "Las funciones de la filosofía y su valor hoy"
+   "que-es-la-filosofia": {
+    "n": 1,
+    "t": "ما الفلسفة؟"
+   },
+   "del-mito-al-logos": {
+    "n": 2,
+    "t": "من الأسطورة إلى اللوغوس"
+   },
+   "los-tipos-de-saber": {
+    "n": 3,
+    "t": "Los tipos de saber"
+   },
+   "las-caracteristicas-del-saber-filosofico": {
+    "n": 4,
+    "t": "Las características del saber filosófico"
+   },
+   "las-ramas-de-la-filosofia": {
+    "n": 5,
+    "t": "Las ramas de la filosofía"
+   },
+   "la-filosofia-y-los-otros-saberes": {
+    "n": 6,
+    "t": "La filosofía y los otros saberes"
+   },
+   "las-funciones-de-la-filosofia-y-su-valor-hoy": {
+    "n": 8,
+    "t": "Las funciones de la filosofía y su valor hoy"
+   }
   }
  },
  "fil-t2": {
-  "lab": "Filosofía · Tema 2",
+  "lab": "Filosofía · Tema 2 · El ser humano: la mirada filosófica",
   "aps": {
-   "1": "Maneras filosóficas de entender al ser humano a través de la historia",
-   "2": "El cuerpo y la mente: ¿somos cuerpo, alma, o las dos cosas?",
-   "3": "El ser humano, un enigma para sí mismo",
-   "4": "¿Naturaleza o cultura? Un animal biológico y cultural",
-   "6": "Conciencia, lenguaje y persona",
-   "7": "El problema de la identidad personal",
-   "8": "El sentido de la existencia"
+   "el-cristianismo-criatura-e-imagen-de-dios": {
+    "n": 3,
+    "t": "El cristianismo: criatura e imagen de Dios"
+   },
+   "descartes-soy-una-cosa-que-piensa": {
+    "n": 5,
+    "t": "Descartes: soy una cosa que piensa"
+   },
+   "para-ampliar-sartre-y-beauvoir-la-libertad-sin-dios": {
+    "n": 16,
+    "t": "Para ampliar: Sartre y Beauvoir, la libertad sin Dios"
+   },
+   "marx-el-ser-que-se-hace-trabajando": {
+    "n": 12,
+    "t": "Marx: el ser que se hace trabajando"
+   },
+   "nietzsche-crear-valores-tras-la-muerte-de-dios": {
+    "n": 13,
+    "t": "Nietzsche: crear valores tras la muerte de Dios"
+   },
+   "grecia-razon-alma-y-ciudad": {
+    "n": 2,
+    "t": "Grecia: razón, alma y ciudad"
+   },
+   "renacimiento-y-reforma-el-ser-humano-gana-el-centro": {
+    "n": 4,
+    "t": "Renacimiento y Reforma: el ser humano gana el centro"
+   },
+   "maneras-filosoficas-de-entender-al-ser-humano-a-traves-de": {
+    "n": 1,
+    "t": "Maneras filosóficas de entender al ser humano a través de la historia"
+   },
+   "para-repasar-de-la-criatura-de-dios-al-ser-que-se-hace-a-si": {
+    "n": 15,
+    "t": "Para repasar: de la criatura de Dios al ser que se hace a sí mismo"
+   }
   }
  },
- "fil-t3": {
-  "lab": "Filosofía · Tema 3 · ¿Qué podemos conocer?",
+ "fil-t2-ampliacion": {
+  "lab": "Filosofía · Exploración · Para ampliar: cuerpo y mente, cultura, identidad y sentido",
   "aps": {
-   "1": "¿Qué podemos conocer? El conocimiento humano",
-   "2": "Las fuentes del conocimiento: los sentidos y la razón",
-   "3": "¿Podemos alcanzar la verdad? Dogmatismo, escepticismo y criticismo",
-   "4": "La cuestión de la verdad",
-   "5": "La posverdad y las fake news",
-   "6": "El saber científico",
-   "8": "Ortega y Gasset: el perspectivismo y el triángulo del conocimiento",
-   "9": "Conocer para no dejarse engañar"
-  }
- },
- "fil-t4": {
-  "lab": "Filosofía · Tema 4 · Lógica y argumentación",
-  "aps": {
-   "1": "¿Qué es la lógica?",
-   "3": "Deducción e inducción",
-   "5": "La lógica formal y simbólica",
-   "6": "Las proposiciones categóricas: A, E, I, O",
-   "12": "Las falacias",
-   "19": "Más allá de deducir e inducir: la mejor explicación y la analogía",
-   "22": "Definir y distinguir"
-  }
- },
- "fil-t5": {
-  "lab": "Filosofía · Tema 5 · Las preguntas de la ética",
-  "aps": {
-   "1": "Ética y moral: la pregunta por la vida buena",
-   "2": "La libertad, condición de la moral",
-   "4": "Las grandes éticas materiales",
-   "5": "La ética formal de Kant",
-   "6": "Emotivismo y ética aplicada",
-   "7": "¿Hay verdades morales? Objetivismo, relativismo y subjetivismo",
-   "9": "El utilitarismo a fondo: ¿se puede calcular la felicidad?",
-   "10": "La sospecha de Nietzsche: señores, esclavos y transvaloración",
-   "11": "Ética del cuidado y ética aplicada hoy",
-   "13": "La ética cívica de Adela Cortina"
+   "naturaleza-o-cultura-un-animal-biologico-y-cultural": {
+    "n": 1,
+    "t": "¿Naturaleza o cultura? Un animal biológico y cultural"
+   },
+   "el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas": {
+    "n": 2,
+    "t": "El cuerpo y la mente: ¿somos cuerpo, alma, o las dos cosas?"
+   },
+   "el-ser-humano-un-enigma-para-si-mismo": {
+    "n": 4,
+    "t": "El ser humano, un enigma para sí mismo"
+   },
+   "conciencia-lenguaje-y-persona": {
+    "n": 5,
+    "t": "Conciencia, lenguaje y persona"
+   },
+   "el-problema-de-la-identidad-personal": {
+    "n": 6,
+    "t": "El problema de la identidad personal"
+   },
+   "el-sentido-de-la-existencia": {
+    "n": 7,
+    "t": "El sentido de la existencia"
+   }
   }
  },
  "fil-t6": {
   "lab": "Filosofía · Tema 6 · La vida en sociedad (Filosofía política)",
   "aps": {
-   "1": "El ser humano, un animal social y político",
-   "2": "¿Por qué existe el Estado? Naturaleza frente a pacto",
-   "4": "La justicia: ¿qué es una sociedad justa?",
-   "7": "Ideologías y retos de hoy",
-   "12": "Feminismo y perspectiva de género",
-   "13": "Marx: la crítica de la sociedad capitalista"
+   "feminismo-y-perspectiva-de-genero": {
+    "n": 12,
+    "t": "Feminismo y perspectiva de género"
+   },
+   "el-ser-humano-un-animal-social-y-politico": {
+    "n": 1,
+    "t": "El ser humano, un animal social y político"
+   },
+   "marx-la-critica-de-la-sociedad-capitalista": {
+    "n": 13,
+    "t": "Marx: la crítica de la sociedad capitalista"
+   },
+   "por-que-existe-el-estado-naturaleza-frente-a-pacto": {
+    "n": 2,
+    "t": "¿Por qué existe el Estado? Naturaleza frente a pacto"
+   },
+   "la-justicia-que-es-una-sociedad-justa": {
+    "n": 4,
+    "t": "La justicia: ¿qué es una sociedad justa?"
+   },
+   "ideologias-y-retos-de-hoy": {
+    "n": 7,
+    "t": "Ideologías y retos de hoy"
+   }
+  }
+ },
+ "fil-t3": {
+  "lab": "Filosofía · Tema 3 · ¿Qué podemos conocer?",
+  "aps": {
+   "que-podemos-conocer-el-conocimiento-humano": {
+    "n": 1,
+    "t": "¿Qué podemos conocer? El conocimiento humano"
+   },
+   "las-fuentes-del-conocimiento-los-sentidos-y-la-razon": {
+    "n": 2,
+    "t": "Las fuentes del conocimiento: los sentidos y la razón"
+   },
+   "podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y": {
+    "n": 3,
+    "t": "¿Podemos alcanzar la verdad? Dogmatismo, escepticismo y criticismo"
+   },
+   "la-cuestion-de-la-verdad": {
+    "n": 4,
+    "t": "La cuestión de la verdad"
+   },
+   "la-posverdad-y-las-fake-news": {
+    "n": 5,
+    "t": "La posverdad y las fake news"
+   },
+   "el-saber-cientifico": {
+    "n": 6,
+    "t": "El saber científico"
+   },
+   "ortega-y-gasset-el-perspectivismo-y-el-triangulo-del": {
+    "n": 8,
+    "t": "Ortega y Gasset: el perspectivismo y el triángulo del conocimiento"
+   },
+   "conocer-para-no-dejarse-enganar": {
+    "n": 9,
+    "t": "Conocer para no dejarse engañar"
+   }
+  }
+ },
+ "fil-t4": {
+  "lab": "Filosofía · Tema 4 · Lógica y argumentación",
+  "aps": {
+   "que-es-la-logica": {
+    "n": 1,
+    "t": "¿Qué es la lógica?"
+   },
+   "las-falacias": {
+    "n": 12,
+    "t": "Las falacias"
+   },
+   "mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la": {
+    "n": 19,
+    "t": "Más allá de deducir e inducir: la mejor explicación y la analogía"
+   },
+   "definir-y-distinguir": {
+    "n": 22,
+    "t": "Definir y distinguir"
+   },
+   "deduccion-e-induccion": {
+    "n": 3,
+    "t": "Deducción e inducción"
+   },
+   "la-logica-formal-y-simbolica": {
+    "n": 5,
+    "t": "La lógica formal y simbólica"
+   },
+   "las-proposiciones-categoricas-a-e-i-o": {
+    "n": 6,
+    "t": "Las proposiciones categóricas: A, E, I, O"
+   }
+  }
+ },
+ "fil-t5": {
+  "lab": "Filosofía · Tema 5 · Las preguntas de la ética",
+  "aps": {
+   "etica-y-moral-la-pregunta-por-la-vida-buena": {
+    "n": 1,
+    "t": "Ética y moral: la pregunta por la vida buena"
+   },
+   "la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion": {
+    "n": 10,
+    "t": "La sospecha de Nietzsche: señores, esclavos y transvaloración"
+   },
+   "etica-del-cuidado-y-etica-aplicada-hoy": {
+    "n": 11,
+    "t": "Ética del cuidado y ética aplicada hoy"
+   },
+   "la-etica-civica-de-adela-cortina": {
+    "n": 13,
+    "t": "La ética cívica de Adela Cortina"
+   },
+   "la-libertad-condicion-de-la-moral": {
+    "n": 2,
+    "t": "La libertad, condición de la moral"
+   },
+   "las-grandes-eticas-materiales": {
+    "n": 4,
+    "t": "Las grandes éticas materiales"
+   },
+   "la-etica-formal-de-kant": {
+    "n": 5,
+    "t": "La ética formal de Kant"
+   },
+   "emotivismo-y-etica-aplicada": {
+    "n": 6,
+    "t": "Emotivismo y ética aplicada"
+   },
+   "hay-verdades-morales-objetivismo-relativismo-y-subjetivismo": {
+    "n": 7,
+    "t": "¿Hay verdades morales? Objetivismo, relativismo y subjetivismo"
+   },
+   "el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad": {
+    "n": 9,
+    "t": "El utilitarismo a fondo: ¿se puede calcular la felicidad?"
+   }
   }
  },
  "fil-t7": {
   "lab": "Filosofía · Tema 7 · ¿Qué es el arte? (Estética)",
   "aps": {
-   "2": "Lo bello: ¿está en el objeto o en el sujeto?",
-   "3": "El juicio del gusto: Hume y Kant",
-   "4": "¿Qué es el arte? Las grandes teorías",
-   "6": "Arte, emociones, cultura y moral",
-   "7": "El papel político del arte",
-   "8": "Estética contemporánea: la imagen y la cultura audiovisual"
+   "lo-bello-esta-en-el-objeto-o-en-el-sujeto": {
+    "n": 2,
+    "t": "Lo bello: ¿está en el objeto o en el sujeto?"
+   },
+   "el-juicio-del-gusto-hume-y-kant": {
+    "n": 3,
+    "t": "El juicio del gusto: Hume y Kant"
+   },
+   "que-es-el-arte-las-grandes-teorias": {
+    "n": 4,
+    "t": "¿Qué es el arte? Las grandes teorías"
+   },
+   "arte-emociones-cultura-y-moral": {
+    "n": 6,
+    "t": "Arte, emociones, cultura y moral"
+   },
+   "el-papel-politico-del-arte": {
+    "n": 7,
+    "t": "El papel político del arte"
+   },
+   "estetica-contemporanea-la-imagen-y-la-cultura-audiovisual": {
+    "n": 8,
+    "t": "Estética contemporánea: la imagen y la cultura audiovisual"
+   }
   }
  }
 };
@@ -8441,8 +8652,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-antropologia": {
   "origen": "fil-metafisica",
   "destino": "hf-antropologia",
-  "ap": 4,
-  "apTit": "Sustancia, esencia y existencia",
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "usa": [
    "fil-metafisica/4#1",
    "fil-metafisica/4#4",
@@ -8451,7 +8661,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-metafisica/sustancia-esencia-y-existencia",
     "id": "fil-metafisica|hf-antropologia#p1",
     "q": "Una persona se tiñe el pelo y cambia de estilo de ropa; quienes la conocen dicen que sigue siendo la misma. Según Aristóteles, ¿qué tipo de rasgos han cambiado?",
     "o": [
@@ -8469,7 +8679,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-metafisica/sustancia-esencia-y-existencia",
     "id": "fil-metafisica|hf-antropologia#p2",
     "q": "En el hilemorfismo, ¿cómo se relacionan la forma y la esencia de una sustancia?",
     "o": [
@@ -8491,8 +8701,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-etica-deber": {
   "origen": "fil-metafisica",
   "destino": "hf-etica-deber",
-  "ap": 7,
-  "apTit": "¿Somos libres? Determinismo, indeterminismo, libertarismo y compatibilismo",
+  "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
   "usa": [
    "fil-metafisica/7#1",
    "fil-metafisica/7#2",
@@ -8501,7 +8710,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 7,
+    "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
     "id": "fil-metafisica|hf-etica-deber#p1",
     "q": "Un chico dice que ayer pudo salir antes con sus amigos, pero decidió quedarse a terminar un trabajo; afirma que de verdad podría haber hecho otra cosa. ¿Qué postura de 1.º recoge mejor su afirmación?",
     "o": [
@@ -8519,7 +8728,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 7,
+    "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
     "id": "fil-metafisica|hf-etica-deber#p2",
     "q": "Una jueza dice que no debemos culpar a un agresor en sentido estricto, pero sí apartarlo para proteger a la gente, igual que se aísla a un enfermo contagioso. ¿Qué postura de 1.º recoge esta idea?",
     "o": [
@@ -8541,8 +8750,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-existencialismo": {
   "origen": "fil-metafisica",
   "destino": "hf-existencialismo",
-  "ap": 6,
-  "apTit": "El tiempo y el cambio",
+  "ap": "fil-metafisica/el-tiempo-y-el-cambio",
   "usa": [
    "fil-metafisica/6#1",
    "fil-metafisica/6#3",
@@ -8551,7 +8759,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-metafisica/el-tiempo-y-el-cambio",
     "id": "fil-metafisica|hf-existencialismo#p1",
     "q": "Una persona afirma que para saber quién es necesita narrar su historia y asumir que su vida terminará. ¿Qué idea de 1.º recoge su planteamiento?",
     "o": [
@@ -8569,7 +8777,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-metafisica/el-tiempo-y-el-cambio",
     "id": "fil-metafisica|hf-existencialismo#p2",
     "q": "Una persona sostiene que su futuro aún no existe y que solo existen su pasado y su presente. ¿Qué posición de 1.º representa?",
     "o": [
@@ -8591,8 +8799,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-fe-razon": {
   "origen": "fil-metafisica",
   "destino": "hf-fe-razon",
-  "ap": 4,
-  "apTit": "Sustancia, esencia y existencia",
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "usa": [
    "fil-metafisica/4#2",
    "fil-metafisica/4#3",
@@ -8601,7 +8808,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-metafisica/sustancia-esencia-y-existencia",
     "id": "fil-metafisica|hf-fe-razon#p1",
     "q": "Una chica describe con detalle cómo es un centauro y cómo viviría, pero sabe que no hay centauros. ¿Qué distinción está aplicando?",
     "o": [
@@ -8619,7 +8826,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-metafisica/sustancia-esencia-y-existencia",
     "id": "fil-metafisica|hf-fe-razon#p2",
     "q": "¿Qué filósofos medievales subrayaron que no es lo mismo qué es una cosa que el hecho de que sea?",
     "o": [
@@ -8641,8 +8848,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-helenismo": {
   "origen": "fil-metafisica",
   "destino": "hf-helenismo",
-  "ap": 7,
-  "apTit": "¿Somos libres? Determinismo, indeterminismo, libertarismo y compatibilismo",
+  "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
   "usa": [
    "fil-metafisica/7#1",
    "fil-metafisica/7#2",
@@ -8651,7 +8857,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 7,
+    "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
     "id": "fil-metafisica|hf-helenismo#p1",
     "q": "Un filósofo helenístico compara al ser humano con un cilindro: si lo empujan, rueda, pero rueda por su forma y no se arrastra como un cubo. ¿Qué postura sobre la libertad ilustra mejor esta imagen?",
     "o": [
@@ -8669,7 +8875,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 7,
+    "ap": "fil-metafisica/somos-libres-determinismo-indeterminismo-libertarismo-y",
     "id": "fil-metafisica|hf-helenismo#p2",
     "q": "Una persona vive en un gran reino helenístico y siente que no ha elegido su época, su ciudad ni su lengua, pero aun así decide cada día cómo afrontar su vida. ¿Qué idea sobre la libertad describe mejor su caso?",
     "o": [
@@ -8691,8 +8897,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-historicidad": {
   "origen": "fil-metafisica",
   "destino": "hf-historicidad",
-  "ap": 1,
-  "apTit": "¿Qué es la metafísica? (y por qué la ciencia no la sustituye)",
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "usa": [
    "fil-metafisica/1#4",
    "fil-metafisica/1#5",
@@ -8701,7 +8906,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
     "id": "fil-metafisica|hf-historicidad#p1",
     "q": "Una divulgadora afirma que la ciencia ha hecho innecesaria la metafísica, porque explica de qué están hechas las cosas. Otra persona le responde que, al investigar, la ciencia da por supuesto que lo observado hoy valdrá mañana. Según la teoría de 1.º, ¿qué muestra esa réplica?",
     "o": [
@@ -8719,7 +8924,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
     "id": "fil-metafisica|hf-historicidad#p2",
     "q": "Una persona recuerda con total seguridad haberle contado a una amiga que dejaba un equipo; después descubre que esa conversación la soñó. Según la teoría de 1.º, ¿qué distinción permite entender por qué se confundió?",
     "o": [
@@ -8741,8 +8946,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-kant": {
   "origen": "fil-metafisica",
   "destino": "hf-kant",
-  "ap": 1,
-  "apTit": "¿Qué es la metafísica? (y por qué la ciencia no la sustituye)",
+  "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
   "usa": [
    "fil-metafisica/1#1",
    "fil-metafisica/1#4",
@@ -8751,7 +8955,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
     "id": "fil-metafisica|hf-kant#p1",
     "q": "Una estudiante ve un documental sobre el Big Bang y escucha que la ciencia puede explicar cómo evolucionó el universo, pero no decidir si tuvo un comienzo absoluto. Para entender por qué esa cuestión sigue abierta, ¿qué idea de 1.º le resulta más útil?",
     "o": [
@@ -8769,7 +8973,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-metafisica/que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye",
     "id": "fil-metafisica|hf-kant#p2",
     "q": "Kant conocía la división de Wolff de la metafísica en ontología, psicología racional, cosmología racional y teología racional. Al examinar esas ramas, ¿qué conclusión extrajo?",
     "o": [
@@ -8791,8 +8995,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-medieval": {
   "origen": "fil-metafisica",
   "destino": "hf-medieval",
-  "ap": 4,
-  "apTit": "Sustancia, esencia y existencia",
+  "ap": "fil-metafisica/sustancia-esencia-y-existencia",
   "usa": [
    "fil-metafisica/4#2",
    "fil-metafisica/4#4",
@@ -8801,7 +9004,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-metafisica/sustancia-esencia-y-existencia",
     "id": "fil-metafisica|hf-medieval#p1",
     "q": "En la Edad Media se siguió usando la distinción de Aristóteles entre sustancia y accidente. Tu bicicleta, su color rojo y el hecho de que esté en el garaje: ¿qué es cada cosa?",
     "o": [
@@ -8819,7 +9022,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-metafisica/sustancia-esencia-y-existencia",
     "id": "fil-metafisica|hf-medieval#p2",
     "q": "Un estudiante dice que «caballo» existe de verdad, pero no aparte de los caballos concretos: está en cada caballo y la mente lo abstrae. ¿Qué postura sobre los universales está expresando?",
     "o": [
@@ -8841,8 +9044,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-metafisica": {
   "origen": "fil-metafisica",
   "destino": "hf-metafisica",
-  "ap": 3,
-  "apTit": "¿De qué está hecho todo? Monismo y pluralismo; idealismo y materialismo",
+  "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
   "usa": [
    "fil-metafisica/3#1",
    "fil-metafisica/3#2",
@@ -8851,7 +9053,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 3,
+    "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
     "id": "fil-metafisica|hf-metafisica#p1",
     "q": "Un alumno resume una postura así: «Solo existe la materia, y lo mental depende de ella». ¿Cómo se clasifica según las dos preguntas sobre la realidad?",
     "o": [
@@ -8869,7 +9071,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 3,
+    "ap": "fil-metafisica/de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y",
     "id": "fil-metafisica|hf-metafisica#p2",
     "q": "Un chico sufre un calambre en la pierna durante un examen. Dice que el dolor que siente y el movimiento muscular son realidades de distinto tipo, y que el problema es cómo se relacionan. ¿Qué postura recoge su manera de hablar?",
     "o": [
@@ -8891,8 +9093,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-platon": {
   "origen": "fil-metafisica",
   "destino": "hf-platon",
-  "ap": 2,
-  "apTit": "Apariencia y realidad: ¿es el mundo lo que parece?",
+  "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
   "usa": [
    "fil-metafisica/2#1",
    "fil-metafisica/2#2",
@@ -8901,7 +9102,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
     "id": "fil-metafisica|hf-platon#p1",
     "q": "Un estudiante defiende que, si la razón y los sentidos se contradicen, debe imponerse la razón y, por eso, niega que el cambio sea real. ¿Qué filósofo de la teoría lo inspiró?",
     "o": [
@@ -8919,7 +9120,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
     "id": "fil-metafisica|hf-platon#p2",
     "q": "Una persona cree que las sillas que fabrica son copias imperfectas de una Silla ideal, eterna e inmutable, y que esa Silla ideal es más real que cualquiera de sus sillas. ¿Con qué filósofo de la teoría encaja mejor su postura?",
     "o": [
@@ -8941,8 +9142,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-preso": {
   "origen": "fil-metafisica",
   "destino": "hf-preso",
-  "ap": 2,
-  "apTit": "Apariencia y realidad: ¿es el mundo lo que parece?",
+  "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
   "usa": [
    "fil-metafisica/2#1",
    "fil-metafisica/2#2",
@@ -8951,7 +9151,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
     "id": "fil-metafisica|hf-preso#p1",
     "q": "Según la teoría de 1.º, si Parménides tuviera que elegir entre lo que le dicen los sentidos y lo que le dice la razón, ¿qué haría?",
     "o": [
@@ -8969,7 +9169,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-metafisica/apariencia-y-realidad-es-el-mundo-lo-que-parece",
     "id": "fil-metafisica|hf-preso#p2",
     "q": "¿Qué pregunta comparten Parménides y Platón, según la teoría de 1.º?",
     "o": [
@@ -8991,8 +9191,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-racionalismo": {
   "origen": "fil-metafisica",
   "destino": "hf-racionalismo",
-  "ap": 5,
-  "apTit": "Mente y cuerpo hoy: ¿puede pensar una inteligencia artificial?",
+  "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
   "usa": [
    "fil-metafisica/5#1",
    "fil-metafisica/5#2",
@@ -9001,7 +9200,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 5,
+    "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
     "id": "fil-metafisica|hf-racionalismo#p1",
     "q": "Una persona defiende que su mente no es física y, por eso, no ocupa espacio; sin embargo, reconoce que no sabe explicar cómo esa mente mueve su brazo. ¿Qué postura está ilustrando?",
     "o": [
@@ -9019,7 +9218,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 5,
+    "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
     "id": "fil-metafisica|hf-racionalismo#p2",
     "q": "Un dualista como Descartes y un defensor de la teoría de la identidad discuten qué es un dolor. ¿En qué se diferencian?",
     "o": [
@@ -9041,8 +9240,7 @@ Object.assign(window.PREVIOS, {
  "fil-metafisica|hf-siglo21": {
   "origen": "fil-metafisica",
   "destino": "hf-siglo21",
-  "ap": 5,
-  "apTit": "Mente y cuerpo hoy: ¿puede pensar una inteligencia artificial?",
+  "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
   "usa": [
    "fil-metafisica/5#3",
    "fil-metafisica/5#5",
@@ -9051,7 +9249,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 5,
+    "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
     "id": "fil-metafisica|hf-siglo21#p1",
     "q": "Un robot conversa con una persona mayor y responde con frases adecuadas, pero solo combina símbolos según un manual. ¿Qué concepto llevaría a afirmar que no comprende el significado de lo que dice?",
     "o": [
@@ -9069,7 +9267,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 5,
+    "ap": "fil-metafisica/mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial",
     "id": "fil-metafisica|hf-siglo21#p2",
     "q": "Un programa de selección de personal descarta a una candidata y nadie, ni siquiera quien lo entrenó, puede explicar del todo por qué. ¿Qué característica del aprendizaje automático se manifiesta?",
     "o": [
@@ -9091,8 +9289,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-analitica": {
   "origen": "fil-t1",
   "destino": "hf-analitica",
-  "ap": 6,
-  "apTit": "La filosofía y los otros saberes",
+  "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
   "usa": [
    "fil-t1/6#4",
    "fil-t1/6#5",
@@ -9101,7 +9298,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
     "id": "fil-t1|hf-analitica#p1",
     "q": "Un ayuntamiento encarga una encuesta para contar cuántas «personas felices» viven en la ciudad, pero no aclara antes qué entiende por felicidad. ¿Qué problema plantea esta situación?",
     "o": [
@@ -9119,7 +9316,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
     "id": "fil-t1|hf-analitica#p2",
     "q": "¿Qué distingue una pregunta conceptual de una empírica?",
     "o": [
@@ -9141,8 +9338,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-etica-deber": {
   "origen": "fil-t1",
   "destino": "hf-etica-deber",
-  "ap": 5,
-  "apTit": "Las ramas de la filosofía",
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "usa": [
    "fil-t1/5#2",
    "fil-t1/5#5",
@@ -9151,7 +9347,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 5,
+    "ap": "fil-t1/las-ramas-de-la-filosofia",
     "id": "fil-t1|hf-etica-deber#p1",
     "q": "En una asamblea se discute, por un lado, si una norma es justa para organizar la convivencia y, por otro, si esa misma norma es moralmente buena. ¿Qué par de ramas se ocupa de cada cuestión, respectivamente?",
     "o": [
@@ -9169,7 +9365,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 5,
+    "ap": "fil-t1/las-ramas-de-la-filosofia",
     "id": "fil-t1|hf-etica-deber#p2",
     "q": "Alguien sostiene que una acción es correcta solo si produce buenas consecuencias, y otra persona responde que hay que examinar si la acción es correcta en sí misma. ¿Desde qué rama se plantea esta discusión?",
     "o": [
@@ -9191,8 +9387,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-historicidad": {
   "origen": "fil-t1",
   "destino": "hf-historicidad",
-  "ap": 1,
-  "apTit": "ما الفلسفة؟",
+  "ap": "fil-t1/que-es-la-filosofia",
   "usa": [
    "fil-t1/1#1",
    "fil-t1/1#5",
@@ -9201,7 +9396,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": "fil-t1/que-es-la-filosofia",
     "id": "fil-t1|hf-historicidad#p1",
     "q": "En una conversación alguien plantea: «¿Qué hace que una vida valga la pena?». Una persona dice que se resuelve con datos y otra que es solo una preferencia personal. Según la teoría de 1.º, ¿cómo debe tratarse?",
     "o": [
@@ -9219,7 +9414,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-t1/que-es-la-filosofia",
     "id": "fil-t1|hf-historicidad#p2",
     "q": "En la teoría de 1.º se presenta la filosofía como actitud y como saber. ¿Qué caracteriza a ese saber?",
     "o": [
@@ -9241,8 +9436,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-ilustracion": {
   "origen": "fil-t1",
   "destino": "hf-ilustracion",
-  "ap": 4,
-  "apTit": "Las características del saber filosófico",
+  "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
   "usa": [
    "fil-t1/4#4",
    "fil-t1/4#5",
@@ -9251,7 +9445,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
     "id": "fil-t1|hf-ilustracion#p1",
     "q": "Una persona escucha una afirmación sobre economía dicha por alguien muy influyente y, antes de aceptarla, pide datos y argumentos. ¿Qué rasgo del saber filosófico está mostrando?",
     "o": [
@@ -9269,7 +9463,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
     "id": "fil-t1|hf-ilustracion#p2",
     "q": "Alguien afirma que en filosofía una respuesta puede estar hoy mejor justificada que otra, pero ninguna debe considerarse definitiva para siempre. ¿Qué pareja de rasgos está reconociendo?",
     "o": [
@@ -9291,8 +9485,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-kant": {
   "origen": "fil-t1",
   "destino": "hf-kant",
-  "ap": 5,
-  "apTit": "Las ramas de la filosofía",
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "usa": [
    "fil-t1/5#2",
    "fil-t1/5#3",
@@ -9301,7 +9494,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 5,
+    "ap": "fil-t1/las-ramas-de-la-filosofia",
     "id": "fil-t1|hf-kant#p1",
     "q": "En una conversación se afirma que solo existe lo que puede medirse. Alguien responde que antes hay que aclarar qué significa «ser» y qué existe. ¿Qué rama de la filosofía plantea esa aclaración?",
     "o": [
@@ -9319,7 +9512,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 5,
+    "ap": "fil-t1/las-ramas-de-la-filosofia",
     "id": "fil-t1|hf-kant#p2",
     "q": "Kant resumió la filosofía en cuatro preguntas. ¿En cuál culminaban todas ellas?",
     "o": [
@@ -9341,8 +9534,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-metafisica": {
   "origen": "fil-t1",
   "destino": "hf-metafisica",
-  "ap": 5,
-  "apTit": "Las ramas de la filosofía",
+  "ap": "fil-t1/las-ramas-de-la-filosofia",
   "usa": [
    "fil-t1/5#1",
    "fil-t1/5#2",
@@ -9351,7 +9543,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 5,
+    "ap": "fil-t1/las-ramas-de-la-filosofia",
     "id": "fil-t1|hf-metafisica#p1",
     "q": "Un grupo debate si el universo se reduce a lo que se puede observar o si existe algo más allá de lo observable. ¿Qué rama de la filosofía aborda esa cuestión?",
     "o": [
@@ -9369,7 +9561,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 5,
+    "ap": "fil-t1/las-ramas-de-la-filosofia",
     "id": "fil-t1|hf-metafisica#p2",
     "q": "Un equipo de un instituto debate si una persona puede entenderse solo desde la biología o también desde su cultura y su vida social. ¿Qué rama filosófica aborda directamente esa pregunta?",
     "o": [
@@ -9391,8 +9583,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-metodos": {
   "origen": "fil-t1",
   "destino": "hf-metodos",
-  "ap": 4,
-  "apTit": "Las características del saber filosófico",
+  "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
   "usa": [
    "fil-t1/4#2",
    "fil-t1/4#4",
@@ -9401,7 +9592,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
     "id": "fil-t1|hf-metodos#p1",
     "q": "Un estudiante dice que una teoría filosófica actual no sirve porque no ofrece una solución cerrada y definitiva. ¿Qué rasgo del saber filosófico está ignorando?",
     "o": [
@@ -9419,7 +9610,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-t1/las-caracteristicas-del-saber-filosofico",
     "id": "fil-t1|hf-metodos#p2",
     "q": "Una persona defiende una opinión con mucha seguridad, pero no da razones que la apoyen. ¿Qué rasgo del saber filosófico está descuidando?",
     "o": [
@@ -9441,8 +9632,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-mito": {
   "origen": "fil-t1",
   "destino": "hf-mito",
-  "ap": 2,
-  "apTit": "من الأسطورة إلى اللوغوس",
+  "ap": "fil-t1/del-mito-al-logos",
   "usa": [
    "fil-t1/2#1",
    "fil-t1/2#4",
@@ -9451,7 +9641,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t1/del-mito-al-logos",
     "id": "fil-t1|hf-mito#p1",
     "q": "Un mercader de Mileto trata con egipcios, lidios y escitas y observa que cada uno narra el origen del mundo a su manera. Según la teoría de 1.º, ¿qué pudo provocar esa experiencia?",
     "o": [
@@ -9469,7 +9659,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t1/del-mito-al-logos",
     "id": "fil-t1|hf-mito#p2",
     "q": "En la Atenas democrática, la isegoría era el derecho a tomar la palabra en la asamblea. ¿Qué relación guarda esa costumbre con el nacimiento de la filosofía, según la teoría de 1.º?",
     "o": [
@@ -9491,8 +9681,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-modernidad": {
   "origen": "fil-t1",
   "destino": "hf-modernidad",
-  "ap": 6,
-  "apTit": "La filosofía y los otros saberes",
+  "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
   "usa": [
    "fil-t1/6#4",
    "fil-t1/6#5",
@@ -9501,7 +9690,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
     "id": "fil-t1|hf-modernidad#p1",
     "q": "La gran obra de Newton de 1687 se titula Principios matemáticos de la filosofía natural. ¿Qué indica ese título?",
     "o": [
@@ -9519,7 +9708,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-t1/la-filosofia-y-los-otros-saberes",
     "id": "fil-t1|hf-modernidad#p2",
     "q": "Un experimento reciente de neurociencia muestra actividad cerebral antes de que una persona sea consciente de haber decidido. ¿Qué conclusión es más fiel a lo que dice la teoría de 1.º?",
     "o": [
@@ -9541,8 +9730,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-platon": {
   "origen": "fil-t1",
   "destino": "hf-platon",
-  "ap": 3,
-  "apTit": "Los tipos de saber",
+  "ap": "fil-t1/los-tipos-de-saber",
   "usa": [
    "fil-t1/3#1",
    "fil-t1/3#5",
@@ -9551,7 +9739,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 3,
+    "ap": "fil-t1/los-tipos-de-saber",
     "id": "fil-t1|hf-platon#p1",
     "q": "Una bióloga explica muy bien cómo funcionan los ecosistemas, pero afirma que la biología basta para entender toda la realidad. Según los tipos de saber, ¿qué límite está ignorando?",
     "o": [
@@ -9569,7 +9757,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 3,
+    "ap": "fil-t1/los-tipos-de-saber",
     "id": "fil-t1|hf-platon#p2",
     "q": "Un alumno sostiene que la filosofía no es un saber fiable porque no hace experimentos. Según los tipos de saber, ¿cómo procede el saber filosófico?",
     "o": [
@@ -9591,8 +9779,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-preso": {
   "origen": "fil-t1",
   "destino": "hf-preso",
-  "ap": 2,
-  "apTit": "من الأسطورة إلى اللوغوس",
+  "ap": "fil-t1/del-mito-al-logos",
   "usa": [
    "fil-t1/2#2",
    "fil-t1/2#3",
@@ -9601,7 +9788,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t1/del-mito-al-logos",
     "id": "fil-t1|hf-preso#p1",
     "q": "Según la teoría de 1.º, ¿qué buscaba Tales de Mileto al preguntarse por el arché?",
     "o": [
@@ -9619,7 +9806,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t1/del-mito-al-logos",
     "id": "fil-t1|hf-preso#p2",
     "q": "Una persona observa que la salida del sol, las mareas y las estaciones se repiten con regularidad y no parecen depender de ninguna voluntad divina. ¿Cómo explicaría esa regularidad según la teoría de 1.º?",
     "o": [
@@ -9641,8 +9828,7 @@ Object.assign(window.PREVIOS, {
  "fil-t1|hf-siglo21": {
   "origen": "fil-t1",
   "destino": "hf-siglo21",
-  "ap": 8,
-  "apTit": "Las funciones de la filosofía y su valor hoy",
+  "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
   "usa": [
    "fil-t1/8#1",
    "fil-t1/8#2",
@@ -9651,7 +9837,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 8,
+    "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
     "id": "fil-t1|hf-siglo21#p1",
     "q": "Una persona ve un mensaje viral que promete una cura milagrosa y, antes de compartirlo, se pregunta qué intereses hay detrás y si contiene promesas falsas. ¿Qué función de la filosofía está aplicando?",
     "o": [
@@ -9669,7 +9855,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 8,
+    "ap": "fil-t1/las-funciones-de-la-filosofia-y-su-valor-hoy",
     "id": "fil-t1|hf-siglo21#p2",
     "q": "Un estudiante memoriza las ideas de varios filósofos, pero no sabe argumentar ante un problema ecológico actual. Según Kant, ¿qué le falta?",
     "o": [
@@ -9691,8 +9877,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-analitica": {
   "origen": "fil-t2",
   "destino": "hf-analitica",
-  "ap": 6,
-  "apTit": "Conciencia, lenguaje y persona",
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "usa": [
    "fil-t2/6#3",
    "fil-t2/6#5",
@@ -9701,7 +9886,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
     "id": "fil-t2|hf-analitica#p1",
     "q": "Una persona que habla ruso y español nota que en ruso separa con más rapidez un azul claro de uno oscuro. ¿Qué idea del tema de 1.º explica mejor esa experiencia?",
     "o": [
@@ -9719,7 +9904,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
     "id": "fil-t2|hf-analitica#p2",
     "q": "Un niño combina palabras para contar un plan que no ha oído antes: quiere construir una nave para ir a Marte. Según la teoría de 1.º, ¿qué dos rasgos del lenguaje humano aparecen en su frase?",
     "o": [
@@ -9741,8 +9926,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-antropologia": {
   "origen": "fil-t2",
   "destino": "hf-antropologia",
-  "ap": 1,
-  "apTit": "Maneras filosóficas de entender al ser humano a través de la historia",
+  "ap": "fil-t2/maneras-filosoficas-de-entender-al-ser-humano-a-traves-de",
   "usa": [
    "fil-t2/1#2",
    "fil-t2/1#3",
@@ -9751,7 +9935,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": null,
     "id": "fil-t2|hf-antropologia#p1",
     "q": "Una persona se siente perdida entre tantas opiniones externas y decide «volver a sí misma» para buscar una verdad que no dependa de fuera. ¿Qué idea de 1.º está recuperando?",
     "o": [
@@ -9769,7 +9953,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
     "id": "fil-t2|hf-antropologia#p2",
     "q": "Una persona dice que su cuerpo le distrae con apetitos y miedos, y que su verdadero yo es su alma. ¿Qué concepción de 1.º está usando?",
     "o": [
@@ -9791,8 +9975,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-etica-deber": {
   "origen": "fil-t2",
   "destino": "hf-etica-deber",
-  "ap": 6,
-  "apTit": "Conciencia, lenguaje y persona",
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "usa": [
    "fil-t2/6#1",
    "fil-t2/6#2",
@@ -9801,7 +9984,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
     "id": "fil-t2|hf-etica-deber#p1",
     "q": "Según la teoría de 1.º, ¿qué caracteriza a lo que tiene dignidad frente a lo que tiene precio?",
     "o": [
@@ -9819,7 +10002,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
     "id": "fil-t2|hf-etica-deber#p2",
     "q": "Un chico pide dinero prestado prometiendo devolverlo, aunque sabe que no podrá hacerlo. ¿Qué idea de 1.º explica mejor por qué convierte a la otra persona en una simple herramienta?",
     "o": [
@@ -9841,8 +10024,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-etica": {
   "origen": "fil-t2",
   "destino": "hf-etica",
-  "ap": 8,
-  "apTit": "El sentido de la existencia",
+  "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
   "usa": [
    "fil-t2/8#1",
    "fil-t2/8#3",
@@ -9851,7 +10033,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 8,
+    "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
     "id": "fil-t2|hf-etica#p1",
     "q": "Una chica está cómoda y sin problemas, pero dice que nada de lo que hace le importa de verdad; otra persona ayuda cada día a su madre enferma y, aunque está agotada, no cambiaría lo que hace. Según la distinción entre felicidad y sentido, ¿cuál es la lectura correcta?",
     "o": [
@@ -9869,7 +10051,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 8,
+    "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
     "id": "fil-t2|hf-etica#p2",
     "q": "¿Cuál de estos ejemplos corresponde al sentido como finalidad?",
     "o": [
@@ -9891,8 +10073,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-existencialismo": {
   "origen": "fil-t2",
   "destino": "hf-existencialismo",
-  "ap": 1,
-  "apTit": "Maneras filosóficas de entender al ser humano a través de la historia",
+  "ap": "fil-t2/maneras-filosoficas-de-entender-al-ser-humano-a-traves-de",
   "usa": [
    "fil-t2/1#3",
    "fil-t2/1#5",
@@ -9901,7 +10082,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": "fil-t2/renacimiento-y-reforma-el-ser-humano-gana-el-centro",
     "id": "fil-t2|hf-existencialismo#p1",
     "q": "Una persona afirma que no nacemos con una forma fija, sino que cada cual se da la suya con sus decisiones. Según la teoría de 1.º, ¿qué tradición recoge antes esa idea?",
     "o": [
@@ -9919,7 +10100,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
     "id": "fil-t2|hf-existencialismo#p2",
     "q": "Al leer la frase de Agustín «si me engaño, existo», un alumno la relaciona con la autorreferencia. ¿Qué muestra esa frase?",
     "o": [
@@ -9941,8 +10122,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-helenismo": {
   "origen": "fil-t2",
   "destino": "hf-helenismo",
-  "ap": 8,
-  "apTit": "El sentido de la existencia",
+  "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
   "usa": [
    "fil-t2/8#5",
    "fil-t2/8#6",
@@ -9951,7 +10131,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 8,
+    "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
     "id": "fil-t2|hf-helenismo#p1",
     "q": "Una persona lleva una vida cómoda, sin problemas y satisfecha, pero nada de lo que hace le importa de verdad; otra cuida durante años a su madre enferma, duerme poco y está agotada, pero no cambiaría lo que hace. ¿Qué distinción permite entender la diferencia entre ambas?",
     "o": [
@@ -9969,7 +10149,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 8,
+    "ap": "fil-t2-ampliacion/el-sentido-de-la-existencia",
     "id": "fil-t2|hf-helenismo#p2",
     "q": "Una chica siente los domingos un aburrimiento profundo y una sensación de que nada importa; para llenarlo se lanza a comprar, pero la sensación vuelve. Según Frankl, ¿qué está pasando?",
     "o": [
@@ -9991,8 +10171,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-historicidad": {
   "origen": "fil-t2",
   "destino": "hf-historicidad",
-  "ap": 1,
-  "apTit": "Maneras filosóficas de entender al ser humano a través de la historia",
+  "ap": "fil-t2/maneras-filosoficas-de-entender-al-ser-humano-a-traves-de",
   "usa": [
    "fil-t2/1#4",
    "fil-t2/1#6",
@@ -10001,7 +10180,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": "fil-t2/maneras-filosoficas-de-entender-al-ser-humano-a-traves-de",
     "id": "fil-t2|hf-historicidad#p1",
     "q": "¿Qué idea del recorrido por las maneras de entender al ser humano permite afirmar que esa pregunta no es solo científica?",
     "o": [
@@ -10019,7 +10198,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-t2/para-repasar-de-la-criatura-de-dios-al-ser-que-se-hace-a-si",
     "id": "fil-t2|hf-historicidad#p2",
     "q": "Una alumna sostiene que la biología ya responde qué es el ser humano; su compañero le recuerda que Aristóteles, Agustín, Descartes y Beauvoir dieron respuestas distintas en épocas distintas. ¿Qué idea del recorrido apoya al compañero?",
     "o": [
@@ -10041,8 +10220,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-metafisica": {
   "origen": "fil-t2",
   "destino": "hf-metafisica",
-  "ap": 4,
-  "apTit": "¿Naturaleza o cultura? Un animal biológico y cultural",
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "usa": [
    "fil-t2/4#1",
    "fil-t2/4#2",
@@ -10051,7 +10229,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
     "id": "fil-t2|hf-metafisica#p1",
     "q": "Una estudiante dice que su mente no es su cerebro, porque pensar no ocupa espacio. ¿Qué imagen se parece a su postura?",
     "o": [
@@ -10069,7 +10247,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
     "id": "fil-t2|hf-metafisica#p2",
     "q": "Un estudiante afirma que, como la cooperación tiene una raíz genética, cooperar es lo correcto. ¿Qué error comete?",
     "o": [
@@ -10091,8 +10269,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-platon": {
   "origen": "fil-t2",
   "destino": "hf-platon",
-  "ap": 4,
-  "apTit": "¿Naturaleza o cultura? Un animal biológico y cultural",
+  "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
   "usa": [
    "fil-t2/4#1",
    "fil-t2/4#2",
@@ -10101,7 +10278,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
     "id": "fil-t2|hf-platon#p1",
     "q": "¿Qué idea de la teoría sostiene que el alma decide al margen del cuerpo?",
     "o": [
@@ -10119,7 +10296,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural",
     "id": "fil-t2|hf-platon#p2",
     "q": "Según Steven Pinker, ¿qué afirma la idea de la «tabla rasa» que critica?",
     "o": [
@@ -10141,8 +10318,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-politica": {
   "origen": "fil-t2",
   "destino": "hf-politica",
-  "ap": 2,
-  "apTit": "El cuerpo y la mente: ¿somos cuerpo, alma, o las dos cosas?",
+  "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
   "usa": [
    "fil-t2/2#1",
    "fil-t2/2#3",
@@ -10151,7 +10327,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
     "id": "fil-t2|hf-politica#p1",
     "q": "Según la explicación de Platón, la justicia en una persona se alcanza cuando…",
     "o": [
@@ -10169,7 +10345,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
     "id": "fil-t2|hf-politica#p2",
     "q": "Un forense afirma que un cuerpo sin vida ya no es un cuerpo humano más que de nombre. ¿Qué idea de Aristóteles sobre el alma aplica?",
     "o": [
@@ -10191,8 +10367,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-preso": {
   "origen": "fil-t2",
   "destino": "hf-preso",
-  "ap": 7,
-  "apTit": "El problema de la identidad personal",
+  "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
   "usa": [
    "fil-t2/7#3",
    "fil-t2/7#4",
@@ -10201,7 +10376,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 7,
+    "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
     "id": "fil-t2|hf-preso#p1",
     "q": "Alguien observa que sus células y sus gustos han cambiado desde la infancia, pero afirma que sigue siendo la misma persona. ¿Qué distinción le permite decirlo sin afirmar que conserva las mismas características?",
     "o": [
@@ -10219,7 +10394,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 7,
+    "ap": "fil-t2-ampliacion/el-problema-de-la-identidad-personal",
     "id": "fil-t2|hf-preso#p2",
     "q": "Una persona sostiene que no existe un yo permanente: solo hay percepciones y estados que se suceden. ¿Qué está negando con esa afirmación?",
     "o": [
@@ -10241,8 +10416,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-racionalismo": {
   "origen": "fil-t2",
   "destino": "hf-racionalismo",
-  "ap": 6,
-  "apTit": "Conciencia, lenguaje y persona",
+  "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
   "usa": [
    "fil-t2/6#1",
    "fil-t2/6#2",
@@ -10251,7 +10425,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-t2-ampliacion/conciencia-lenguaje-y-persona",
     "id": "fil-t2|hf-racionalismo#p1",
     "q": "Mientras espera una nota importante, alguien se da cuenta de que está nervioso y se pregunta por qué le afecta tanto. Según la teoría de 1.º, ¿qué capacidad está poniendo en práctica?",
     "o": [
@@ -10269,7 +10443,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-t2/descartes-soy-una-cosa-que-piensa",
     "id": "fil-t2|hf-racionalismo#p2",
     "q": "Alguien duda de todo lo que percibe, pero se da cuenta de que, si está dudando, está pensando, y por eso existe. ¿Qué idea de la teoría de 1.º está aplicando?",
     "o": [
@@ -10291,8 +10465,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-siglo21": {
   "origen": "fil-t2",
   "destino": "hf-siglo21",
-  "ap": 3,
-  "apTit": "El ser humano, un enigma para sí mismo",
+  "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
   "usa": [
    "fil-t2/3#2",
    "fil-t2/3#4",
@@ -10301,7 +10474,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 3,
+    "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
     "id": "fil-t2|hf-siglo21#p1",
     "q": "Una chica comenta que en su cultura el luto se expresa vistiendo de negro, pero en otras se usa el blanco, y concluye que esa norma no viene de la biología. ¿Qué idea de 1.º respalda mejor su conclusión?",
     "o": [
@@ -10319,7 +10492,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 3,
+    "ap": "fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo",
     "id": "fil-t2|hf-siglo21#p2",
     "q": "Un chico ve un documental que presenta las diferencias entre hombres y mujeres como resultado exclusivo de la evolución y concluye que así ha sido siempre. Su compañera sospecha que ese relato no es neutral. ¿Qué idea de 1.º apoya la sospecha?",
     "o": [
@@ -10341,8 +10514,7 @@ Object.assign(window.PREVIOS, {
  "fil-t2|hf-sofistas": {
   "origen": "fil-t2",
   "destino": "hf-sofistas",
-  "ap": 2,
-  "apTit": "El cuerpo y la mente: ¿somos cuerpo, alma, o las dos cosas?",
+  "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
   "usa": [
    "fil-t2/2#1",
    "fil-t2/2#6",
@@ -10351,7 +10523,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
     "id": "fil-t2|hf-sofistas#p1",
     "q": "¿Qué significa en 1.º la expresión «segunda naturaleza»?",
     "o": [
@@ -10369,7 +10541,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas",
     "id": "fil-t2|hf-sofistas#p2",
     "q": "Una chica aprende en su lengua una palabra para una emoción que no existe en otros idiomas. ¿Qué planteamiento de 1.º explica mejor esa diferencia?",
     "o": [
@@ -10391,8 +10563,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-analitica": {
   "origen": "fil-t3",
   "destino": "hf-analitica",
-  "ap": 4,
-  "apTit": "La cuestión de la verdad",
+  "ap": "fil-t3/la-cuestion-de-la-verdad",
   "usa": [
    "fil-t3/4#2",
    "fil-t3/4#5",
@@ -10401,7 +10572,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-t3/la-cuestion-de-la-verdad",
     "id": "fil-t3|hf-analitica#p1",
     "q": "Una persona mira por la ventana y dice: «Está lloviendo». Si en la calle está lloviendo de verdad, ¿cómo hay que calificar su enunciado según la noción de verdad de la teoría de 1.º?",
     "o": [
@@ -10419,7 +10590,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-t3/la-cuestion-de-la-verdad",
     "id": "fil-t3|hf-analitica#p2",
     "q": "En una feria, una botella de txakoli es una imitación y no procede de Getaria. ¿Qué afirmación es verdadera en sentido gnoseológico?",
     "o": [
@@ -10441,8 +10612,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-existencialismo": {
   "origen": "fil-t3",
   "destino": "hf-existencialismo",
-  "ap": 8,
-  "apTit": "Ortega y Gasset: el perspectivismo y el triángulo del conocimiento",
+  "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
   "usa": [
    "fil-t3/8#1",
    "fil-t3/8#3",
@@ -10451,7 +10621,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 8,
+    "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
     "id": "fil-t3|hf-existencialismo#p1",
     "q": "Un grupo debate sobre un problema del barrio y cada persona aporta un dato real que las demás no habían visto. Según Ortega, ¿qué debería hacerse con esas perspectivas?",
     "o": [
@@ -10469,7 +10639,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 8,
+    "ap": "fil-t3/ortega-y-gasset-el-perspectivismo-y-el-triangulo-del",
     "id": "fil-t3|hf-existencialismo#p2",
     "q": "¿Qué propone el raciovitalismo de Ortega frente a la razón abstracta y al puro vitalismo?",
     "o": [
@@ -10491,8 +10661,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-helenismo": {
   "origen": "fil-t3",
   "destino": "hf-helenismo",
-  "ap": 3,
-  "apTit": "¿Podemos alcanzar la verdad? Dogmatismo, escepticismo y criticismo",
+  "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
   "usa": [
    "fil-t3/3#1",
    "fil-t3/3#2",
@@ -10501,7 +10670,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 3,
+    "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
     "id": "fil-t3|hf-helenismo#p1",
     "q": "Una estudiante ve que en una discusión hay razones igual de fuertes a favor y en contra de una dieta y no logra decidir cuál es mejor. Si siguiera la actitud de Pirrón, ¿qué haría?",
     "o": [
@@ -10519,7 +10688,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 3,
+    "ap": "fil-t3/podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y",
     "id": "fil-t3|hf-helenismo#p2",
     "q": "¿Cómo presenta Sexto Empírico al escéptico frente a quienes creen haber hallado la verdad?",
     "o": [
@@ -10541,8 +10710,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-ilustracion": {
   "origen": "fil-t3",
   "destino": "hf-ilustracion",
-  "ap": 9,
-  "apTit": "Conocer para no dejarse engañar",
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "usa": [
    "fil-t3/9#1",
    "fil-t3/9#6",
@@ -10551,7 +10719,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 9,
+    "ap": "fil-t3/conocer-para-no-dejarse-enganar",
     "id": "fil-t3|hf-ilustracion#p1",
     "q": "Un chico presume en redes de que no se fía de «los medios oficiales» y comparte un vídeo que afirma que una vacuna es peligrosa. Cuando le piden pruebas, responde que «quien no lo ve está dormido». Según la teoría de 1.º, ¿cómo se llama esa actitud?",
     "o": [
@@ -10569,7 +10737,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 9,
+    "ap": "fil-t3/conocer-para-no-dejarse-enganar",
     "id": "fil-t3|hf-ilustracion#p2",
     "q": "Una chica recibe una noticia sorprendente sobre un recorte de becas. Antes de compartirla, consulta la web del ministerio, dos periódicos y un verificador, y si encuentra datos que la contradicen, cambia de opinión. ¿Qué actitud está practicando?",
     "o": [
@@ -10591,8 +10759,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-kant": {
   "origen": "fil-t3",
   "destino": "hf-kant",
-  "ap": 1,
-  "apTit": "¿Qué podemos conocer? El conocimiento humano",
+  "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
   "usa": [
    "fil-t3/1#1",
    "fil-t3/1#2",
@@ -10601,7 +10768,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
     "id": "fil-t3|hf-kant#p1",
     "q": "Al debatir sobre la mesa que tienen delante, una alumna dice: «La mesa existe aunque nadie la mire, pero yo nunca conozco la mesa en sí; solo conozco el fenómeno que se me aparece». ¿Qué postura recoge esta idea?",
     "o": [
@@ -10619,7 +10786,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
     "id": "fil-t3|hf-kant#p2",
     "q": "Dos personas miran la misma foto de un vestido y una lo ve azul y negro mientras la otra lo ve blanco y dorado. ¿Qué idea sobre la percepción permite explicar ese desacuerdo?",
     "o": [
@@ -10641,8 +10808,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-mito": {
   "origen": "fil-t3",
   "destino": "hf-mito",
-  "ap": 9,
-  "apTit": "Conocer para no dejarse engañar",
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "usa": [
    "fil-t3/9#1",
    "fil-t3/9#2",
@@ -10651,7 +10817,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 9,
+    "ap": "fil-t3/conocer-para-no-dejarse-enganar",
     "id": "fil-t3|hf-mito#p1",
     "q": "Una persona sostiene que la naturaleza es un caos imprevisible y que no merece la pena buscar un principio común. Según la teoría de 1.º, ¿qué idea de los presocráticos contradice esa postura?",
     "o": [
@@ -10669,7 +10835,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 9,
+    "ap": "fil-t3/conocer-para-no-dejarse-enganar",
     "id": "fil-t3|hf-mito#p2",
     "q": "En una jornada cultural hay una mesa redonda con una física y una filósofa. ¿Qué afirmación de 1.º permite presentarlas como saberes distintos pero con un origen común?",
     "o": [
@@ -10691,8 +10857,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-modernidad": {
   "origen": "fil-t3",
   "destino": "hf-modernidad",
-  "ap": 6,
-  "apTit": "El saber científico",
+  "ap": "fil-t3/el-saber-cientifico",
   "usa": [
    "fil-t3/6#4",
    "fil-t3/6#6",
@@ -10701,7 +10866,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-t3/el-saber-cientifico",
     "id": "fil-t3|hf-modernidad#p1",
     "q": "Las matemáticas demuestran sus enunciados sin experimentos; la biología necesita contrastar sus afirmaciones con la experiencia. ¿Qué distinción del saber científico explica esa diferencia?",
     "o": [
@@ -10719,7 +10884,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-t3/el-saber-cientifico",
     "id": "fil-t3|hf-modernidad#p2",
     "q": "Una aplicación meteorológica predice tormentas aplicando la regularidad que relaciona presión, temperatura y humedad; un modelo físico explica por qué se da esa regularidad. ¿Qué distinción del saber científico se aplica a esa diferencia?",
     "o": [
@@ -10741,8 +10906,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-platon": {
   "origen": "fil-t3",
   "destino": "hf-platon",
-  "ap": 2,
-  "apTit": "Las fuentes del conocimiento: los sentidos y la razón",
+  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
   "usa": [
    "fil-t3/2#2",
    "fil-t3/2#4",
@@ -10751,7 +10915,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
     "id": "fil-t3|hf-platon#p1",
     "q": "Al calentar un trozo de cera, un estudiante ve que cambian su olor, su forma y su dureza, pero no duda de que sigue siendo la misma cera. ¿Qué conclusión saca Descartes de este ejemplo?",
     "o": [
@@ -10769,7 +10933,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
     "id": "fil-t3|hf-platon#p2",
     "q": "Una alumna mide con el transportador veinte triángulos y en todos obtiene unos 180°, con pequeños errores. Según Leibniz, ¿por qué no basta con eso para afirmar que en todo triángulo suman exactamente 180°?",
     "o": [
@@ -10791,8 +10955,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-posmodernidad": {
   "origen": "fil-t3",
   "destino": "hf-posmodernidad",
-  "ap": 4,
-  "apTit": "La cuestión de la verdad",
+  "ap": "fil-t3/la-cuestion-de-la-verdad",
   "usa": [
    "fil-t3/4#2",
    "fil-t3/4#5",
@@ -10801,7 +10964,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-t3/la-cuestion-de-la-verdad",
     "id": "fil-t3|hf-posmodernidad#p1",
     "q": "Un usuario de redes desacredita una vacuna porque el laboratorio que la desarrolló obtiene beneficios. Según la teoría de 1.º, ¿qué error comete al juzgar así la afirmación «la vacuna es eficaz»?",
     "o": [
@@ -10819,7 +10982,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-t3/la-cuestion-de-la-verdad",
     "id": "fil-t3|hf-posmodernidad#p2",
     "q": "En una conversación se equipara el valor del dinero con la extinción de los dinosaurios: ambos serían igual de reales. Según la distinción de Searle que recoge la teoría de 1.º, ¿qué habría que aclarar?",
     "o": [
@@ -10841,8 +11004,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-racionalismo": {
   "origen": "fil-t3",
   "destino": "hf-racionalismo",
-  "ap": 2,
-  "apTit": "Las fuentes del conocimiento: los sentidos y la razón",
+  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
   "usa": [
    "fil-t3/2#2",
    "fil-t3/2#4",
@@ -10851,7 +11013,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
     "id": "fil-t3|hf-racionalismo#p1",
     "q": "Una estudiante calienta un trozo de cera: cambian su olor, su color y su forma, pero ella no duda de que sigue siendo la misma cera. ¿Qué filósofo diría que lo que permanece no lo captan los sentidos, sino la razón?",
     "o": [
@@ -10869,7 +11031,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
     "id": "fil-t3|hf-racionalismo#p2",
     "q": "Un pescador ha observado durante años que el cielo rojo al atardecer suele anticipar buen tiempo; por eso hace su pronóstico, aunque no puede demostrar que mañana ocurrirá necesariamente. ¿Qué filósofo explicaría que su conocimiento se apoya en la costumbre?",
     "o": [
@@ -10891,8 +11053,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-siglo21": {
   "origen": "fil-t3",
   "destino": "hf-siglo21",
-  "ap": 5,
-  "apTit": "La posverdad y las fake news",
+  "ap": "fil-t3/la-posverdad-y-las-fake-news",
   "usa": [
    "fil-t3/5#1",
    "fil-t3/5#2",
@@ -10901,7 +11062,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 5,
+    "ap": "fil-t3/la-posverdad-y-las-fake-news",
     "id": "fil-t3|hf-siglo21#p1",
     "q": "Una persona solo sigue en redes cuentas que opinan como ella y, sin saberlo, la aplicación le recomienda cada vez más contenidos parecidos. Está convencida de que «todo el mundo» piensa igual. ¿Qué dos mecanismos se combinan en su caso?",
     "o": [
@@ -10919,7 +11080,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 5,
+    "ap": "fil-t3/la-posverdad-y-las-fake-news",
     "id": "fil-t3|hf-siglo21#p2",
     "q": "Una persona defiende un bulo sobre un partido rival porque su grupo lo comparte y siente que dudar sería traicionar a los suyos. ¿Qué mecanismo describe mejor su actitud?",
     "o": [
@@ -10941,8 +11102,7 @@ Object.assign(window.PREVIOS, {
  "fil-t3|hf-sospecha": {
   "origen": "fil-t3",
   "destino": "hf-sospecha",
-  "ap": 9,
-  "apTit": "Conocer para no dejarse engañar",
+  "ap": "fil-t3/conocer-para-no-dejarse-enganar",
   "usa": [
    "fil-t3/9#1",
    "fil-t3/9#3",
@@ -10951,7 +11111,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 9,
+    "ap": "fil-t3/conocer-para-no-dejarse-enganar",
     "id": "fil-t3|hf-sospecha#p1",
     "q": "Un chico presume de pensar por su cuenta y no necesita contrastar sus ideas; además, pide pruebas imposibles a lo que no le gusta, pero acepta sin pruebas lo que le agrada. Según las máximas de Kant que recoge la teoría de 1.º, ¿qué le falta?",
     "o": [
@@ -10969,7 +11129,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 9,
+    "ap": "fil-t3/conocer-para-no-dejarse-enganar",
     "id": "fil-t3|hf-sospecha#p2",
     "q": "Alguien sospecha de todo y, cuando no encuentra pruebas de lo que cree, dice que eso demuestra que «lo están tapando». ¿Es eso pensar críticamente?",
     "o": [
@@ -10991,8 +11151,7 @@ Object.assign(window.PREVIOS, {
  "fil-t4|hf-analitica": {
   "origen": "fil-t4",
   "destino": "hf-analitica",
-  "ap": 5,
-  "apTit": "La lógica formal y simbólica",
+  "ap": "fil-t4/la-logica-formal-y-simbolica",
   "usa": [
    "fil-t4/5#1",
    "fil-t4/5#2",
@@ -11001,7 +11160,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 5,
+    "ap": "fil-t4/la-logica-formal-y-simbolica",
     "id": "fil-t4|hf-analitica#p1",
     "q": "Un alumno escribe una frase en lenguaje natural y otro la interpreta de dos maneras distintas. ¿Qué solución da la teoría de 1.º para evitar ese problema?",
     "o": [
@@ -11019,7 +11178,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 5,
+    "ap": "fil-t4/la-logica-formal-y-simbolica",
     "id": "fil-t4|hf-analitica#p2",
     "q": "Un programador afirma que los lenguajes de programación actuales descienden de la lógica de Frege y Russell. ¿Qué información de la teoría de 1.º apoya esa afirmación?",
     "o": [
@@ -11041,8 +11200,7 @@ Object.assign(window.PREVIOS, {
  "fil-t4|hf-fe-razon": {
   "origen": "fil-t4",
   "destino": "hf-fe-razon",
-  "ap": 19,
-  "apTit": "Más allá de deducir e inducir: la mejor explicación y la analogía",
+  "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
   "usa": [
    "fil-t4/19#2",
    "fil-t4/19#5",
@@ -11051,7 +11209,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 19,
+    "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
     "id": "fil-t4|hf-fe-razon#p1",
     "q": "¿Qué pide exactamente la navaja de Ockham?",
     "o": [
@@ -11069,7 +11227,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 19,
+    "ap": "fil-t4/mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la",
     "id": "fil-t4|hf-fe-razon#p2",
     "q": "En un debate, alguien afirma: «El universo está ordenado como un reloj; por tanto, debe tener un diseñador». Según la teoría de 1.º, ¿qué crítica basada en la analogía sería más adecuada?",
     "o": [
@@ -11091,8 +11249,7 @@ Object.assign(window.PREVIOS, {
  "fil-t4|hf-medieval": {
   "origen": "fil-t4",
   "destino": "hf-medieval",
-  "ap": 6,
-  "apTit": "Las proposiciones categóricas: A, E, I, O",
+  "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
   "usa": [
    "fil-t4/6#4",
    "fil-t4/6#5",
@@ -11101,7 +11258,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
     "id": "fil-t4|hf-medieval#p1",
     "q": "¿Qué dos formas categóricas hablan de todos los S, es decir, son universales?",
     "o": [
@@ -11119,7 +11276,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-t4/las-proposiciones-categoricas-a-e-i-o",
     "id": "fil-t4|hf-medieval#p2",
     "q": "Un comentario en redes dice: «Todo famoso que difunde bulos carece de credibilidad». Según la lógica de 1.º, esta frase, por ser de tipo A, ¿qué afirma?",
     "o": [
@@ -11141,8 +11298,7 @@ Object.assign(window.PREVIOS, {
  "fil-t4|hf-metodos": {
   "origen": "fil-t4",
   "destino": "hf-metodos",
-  "ap": 1,
-  "apTit": "¿Qué es la lógica?",
+  "ap": "fil-t4/que-es-la-logica",
   "usa": [
    "fil-t4/1#1",
    "fil-t4/1#2",
@@ -11151,7 +11307,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": "fil-t4/que-es-la-logica",
     "id": "fil-t4|hf-metodos#p1",
     "q": "Alguien descalifica un razonamiento porque trata de un asunto que le parece aburrido. Según la lógica, ¿qué está pasando por alto?",
     "o": [
@@ -11169,7 +11325,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-t4/que-es-la-logica",
     "id": "fil-t4|hf-metodos#p2",
     "q": "¿Qué formuló Aristóteles al constituir la lógica como saber autónomo?",
     "o": [
@@ -11191,8 +11347,7 @@ Object.assign(window.PREVIOS, {
  "fil-t4|hf-politica": {
   "origen": "fil-t4",
   "destino": "hf-politica",
-  "ap": 22,
-  "apTit": "Definir y distinguir",
+  "ap": "fil-t4/definir-y-distinguir",
   "usa": [
    "fil-t4/22#3",
    "fil-t4/22#4",
@@ -11201,7 +11356,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 22,
+    "ap": "fil-t4/definir-y-distinguir",
     "id": "fil-t4|hf-politica#p1",
     "q": "Alguien define «ser humano» como «animal que vive en grupo». Aplicando la definición clásica, ¿qué defecto principal presenta esa definición?",
     "o": [
@@ -11219,7 +11374,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 22,
+    "ap": "fil-t4/definir-y-distinguir",
     "id": "fil-t4|hf-politica#p2",
     "q": "En la expresión «animal político», analizada con la definición clásica, ¿qué papel cumplen «animal» y «político»?",
     "o": [
@@ -11241,8 +11396,7 @@ Object.assign(window.PREVIOS, {
  "fil-t4|hf-racionalismo": {
   "origen": "fil-t4",
   "destino": "hf-racionalismo",
-  "ap": 3,
-  "apTit": "Deducción e inducción",
+  "ap": "fil-t4/deduccion-e-induccion",
   "usa": [
    "fil-t4/3#1",
    "fil-t4/3#4",
@@ -11251,7 +11405,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 3,
+    "ap": "fil-t4/deduccion-e-induccion",
     "id": "fil-t4|hf-racionalismo#p1",
     "q": "Una aplicación revisa miles de fotos de playas y, como en todas aparece arena, concluye que todas las playas tienen arena. ¿Qué tipo de razonamiento utiliza y qué ocurre con su conclusión?",
     "o": [
@@ -11269,7 +11423,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 3,
+    "ap": "fil-t4/deduccion-e-induccion",
     "id": "fil-t4|hf-racionalismo#p2",
     "q": "Para demostrar un teorema, se parte de axiomas y se llega a una conclusión que no puede ser falsa si los axiomas son verdaderos. ¿Qué modo de razonar se emplea?",
     "o": [
@@ -11291,8 +11445,7 @@ Object.assign(window.PREVIOS, {
  "fil-t4|hf-sofistas": {
   "origen": "fil-t4",
   "destino": "hf-sofistas",
-  "ap": 12,
-  "apTit": "Las falacias",
+  "ap": "fil-t4/las-falacias",
   "usa": [
    "fil-t4/12#2",
    "fil-t4/12#3",
@@ -11301,7 +11454,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 12,
+    "ap": "fil-t4/las-falacias",
     "id": "fil-t4|hf-sofistas#p1",
     "q": "Un político dice que su propuesta debe aprobarse porque «la mayoría ya la apoya». ¿Qué falacia comete?",
     "o": [
@@ -11319,7 +11472,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 12,
+    "ap": "fil-t4/las-falacias",
     "id": "fil-t4|hf-sofistas#p2",
     "q": "Un tertuliano sabe que su razonamiento es defectuoso, pero lo usa a propósito para engañar a la audiencia. ¿Cómo se denomina esa falacia?",
     "o": [
@@ -11341,8 +11494,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-analitica": {
   "origen": "fil-t5",
   "destino": "hf-analitica",
-  "ap": 6,
-  "apTit": "Emotivismo y ética aplicada",
+  "ap": "fil-t5/emotivismo-y-etica-aplicada",
   "usa": [
    "fil-t5/6#4",
    "fil-t5/6#5",
@@ -11351,7 +11503,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-t5/emotivismo-y-etica-aplicada",
     "id": "fil-t5|hf-analitica#p1",
     "q": "Según la teoría de 1.º, ¿qué sostiene A. J. Ayer sobre decir «robar está mal»?",
     "o": [
@@ -11369,7 +11521,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-t5/emotivismo-y-etica-aplicada",
     "id": "fil-t5|hf-analitica#p2",
     "q": "Una alumna oye a alguien decir: «Yo desapruebo copiar en un examen; desapruébalo tú también». ¿Qué aspecto del emotivismo reconoce esta intervención?",
     "o": [
@@ -11391,8 +11543,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-beauvoir": {
   "origen": "fil-t5",
   "destino": "hf-beauvoir",
-  "ap": 11,
-  "apTit": "Ética del cuidado y ética aplicada hoy",
+  "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
   "usa": [
    "fil-t5/11#1",
    "fil-t5/11#8",
@@ -11401,7 +11552,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 11,
+    "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
     "id": "fil-t5|hf-beauvoir#p1",
     "q": "Según la teoría de 1.º, ¿qué riesgos señala quien defiende la primacía de la justicia frente a la ética del cuidado?",
     "o": [
@@ -11419,7 +11570,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 11,
+    "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
     "id": "fil-t5|hf-beauvoir#p2",
     "q": "Una empresa contrata a una mujer para cuidar a personas mayores a domicilio, pero no le paga las horas de desplazamiento ni le da formación. ¿Qué concepto de Tronto permite criticar esa situación?",
     "o": [
@@ -11441,8 +11592,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-capitalismo": {
   "origen": "fil-t5",
   "destino": "hf-capitalismo",
-  "ap": 13,
-  "apTit": "La ética cívica de Adela Cortina",
+  "ap": "fil-t5/la-etica-civica-de-adela-cortina",
   "usa": [
    "fil-t5/13#1",
    "fil-t5/13#3",
@@ -11451,7 +11601,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 13,
+    "ap": "fil-t5/la-etica-civica-de-adela-cortina",
     "id": "fil-t5|hf-capitalismo#p1",
     "q": "¿Qué diferencia establece Cortina entre la ética de mínimos y las éticas de máximos?",
     "o": [
@@ -11469,7 +11619,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 13,
+    "ap": "fil-t5/la-etica-civica-de-adela-cortina",
     "id": "fil-t5|hf-capitalismo#p2",
     "q": "Un instituto aprueba prohibir los móviles en el recreo sin consultar al alumnado ni a las familias, aunque la dirección está convencida de que es lo mejor. ¿Qué diría la ética del discurso?",
     "o": [
@@ -11491,8 +11641,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-etica-deber": {
   "origen": "fil-t5",
   "destino": "hf-etica-deber",
-  "ap": 2,
-  "apTit": "La libertad, condición de la moral",
+  "ap": "fil-t5/la-libertad-condicion-de-la-moral",
   "usa": [
    "fil-t5/2#1",
    "fil-t5/2#2",
@@ -11501,7 +11650,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t5/la-libertad-condicion-de-la-moral",
     "id": "fil-t5|hf-etica-deber#p1",
     "q": "Una estudiante decide no copiar en un examen porque teme que la expulsen si la descubren. Según Kant, su conducta es un caso de…",
     "o": [
@@ -11519,7 +11668,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t5/la-libertad-condicion-de-la-moral",
     "id": "fil-t5|hf-etica-deber#p2",
     "q": "Un chico que ha crecido en un ambiente violento agrede a un compañero. Según la idea de que condicionar no es determinar, lo justo al juzgarlo es…",
     "o": [
@@ -11541,8 +11690,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-etica": {
   "origen": "fil-t5",
   "destino": "hf-etica",
-  "ap": 1,
-  "apTit": "Ética y moral: la pregunta por la vida buena",
+  "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
   "usa": [
    "fil-t5/1#2",
    "fil-t5/1#3",
@@ -11551,7 +11699,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
     "id": "fil-t5|hf-etica#p1",
     "q": "Un chico dice que estudiar filosofía no sirve para nada porque no da dinero. Según la distinción entre lo útil y lo valioso en sí, ¿cómo habría que responderle?",
     "o": [
@@ -11569,7 +11717,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
     "id": "fil-t5|hf-etica#p2",
     "q": "Un conductor respeta los límites de velocidad solo cuando hay radares. Según la distinción entre normas morales y jurídicas, ¿cómo se valora su conducta?",
     "o": [
@@ -11591,8 +11739,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-existencialismo": {
   "origen": "fil-t5",
   "destino": "hf-existencialismo",
-  "ap": 2,
-  "apTit": "La libertad, condición de la moral",
+  "ap": "fil-t5/la-libertad-condicion-de-la-moral",
   "usa": [
    "fil-t5/2#1",
    "fil-t5/2#4",
@@ -11601,7 +11748,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t5/la-libertad-condicion-de-la-moral",
     "id": "fil-t5|hf-existencialismo#p1",
     "q": "Según Harry Frankfurt, ¿qué hace responsable a alguien de lo que decide?",
     "o": [
@@ -11619,7 +11766,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t5/la-libertad-condicion-de-la-moral",
     "id": "fil-t5|hf-existencialismo#p2",
     "q": "Una persona vive en un país sin libertades políticas y debe decidir si denuncia a un compañero. Al juzgar moralmente su decisión, ¿de qué libertad se habla?",
     "o": [
@@ -11641,8 +11788,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-helenismo": {
   "origen": "fil-t5",
   "destino": "hf-helenismo",
-  "ap": 4,
-  "apTit": "Las grandes éticas materiales",
+  "ap": "fil-t5/las-grandes-eticas-materiales",
   "usa": [
    "fil-t5/4#1",
    "fil-t5/4#3",
@@ -11651,7 +11797,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-t5/las-grandes-eticas-materiales",
     "id": "fil-t5|hf-helenismo#p1",
     "q": "Alguien se obsesiona con ganar fama y poder sin límite, y descuida el descanso y la comida. Según Epicuro, ¿cómo clasificaría esos deseos de fama y poder?",
     "o": [
@@ -11669,7 +11815,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-t5/las-grandes-eticas-materiales",
     "id": "fil-t5|hf-helenismo#p2",
     "q": "¿Qué entiende el estoicismo por apátheia?",
     "o": [
@@ -11691,8 +11837,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-historicidad": {
   "origen": "fil-t5",
   "destino": "hf-historicidad",
-  "ap": 1,
-  "apTit": "Ética y moral: la pregunta por la vida buena",
+  "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
   "usa": [
    "fil-t5/1#2",
    "fil-t5/1#3",
@@ -11701,7 +11846,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
     "id": "fil-t5|hf-historicidad#p1",
     "q": "Una estudiante observa que distintas culturas tienen normas morales diferentes y concluye que ningún juicio moral es más válido que otro. ¿Qué paso está dando, según la distinción de 1.º?",
     "o": [
@@ -11719,7 +11864,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-t5/etica-y-moral-la-pregunta-por-la-vida-buena",
     "id": "fil-t5|hf-historicidad#p2",
     "q": "Una alumna se pregunta no cómo ganar dinero, sino qué tipo de vida merece de verdad la pena. ¿Qué tipo de pregunta está planteando, según la pregunta socrática que recoge la teoría de 1.º?",
     "o": [
@@ -11741,8 +11886,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-ilustracion": {
   "origen": "fil-t5",
   "destino": "hf-ilustracion",
-  "ap": 5,
-  "apTit": "La ética formal de Kant",
+  "ap": "fil-t5/la-etica-formal-de-kant",
   "usa": [
    "fil-t5/5#2",
    "fil-t5/5#3",
@@ -11751,7 +11895,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 5,
+    "ap": "fil-t5/la-etica-formal-de-kant",
     "id": "fil-t5|hf-ilustracion#p1",
     "q": "Un chico ayuda a un vecino mayor solo para que en el barrio hablen bien de él; si nadie fuera a enterarse, no lo haría. Según Kant, ¿cómo actúa?",
     "o": [
@@ -11769,7 +11913,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 5,
+    "ap": "fil-t5/la-etica-formal-de-kant",
     "id": "fil-t5|hf-ilustracion#p2",
     "q": "Para Kant, una ley moral es autónoma cuando…",
     "o": [
@@ -11791,8 +11935,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-platon": {
   "origen": "fil-t5",
   "destino": "hf-platon",
-  "ap": 7,
-  "apTit": "¿Hay verdades morales? Objetivismo, relativismo y subjetivismo",
+  "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
   "usa": [
    "fil-t5/7#1",
    "fil-t5/7#2",
@@ -11801,7 +11944,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 7,
+    "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
     "id": "fil-t5|hf-platon#p1",
     "q": "Según la teoría de 1.º, Platón piensa que la razón descubre el Bien y no lo inventa. ¿Qué implicación tiene eso para el objetivismo moral?",
     "o": [
@@ -11819,7 +11962,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 7,
+    "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
     "id": "fil-t5|hf-platon#p2",
     "q": "Un chico afirma: «Aquí todos vemos normal copiar en un examen, así que copiar está bien en nuestro instituto; en otro lugar no lo sé». ¿Qué postura de 1.º conviene diferenciar del objetivismo que Platón fundamentará después?",
     "o": [
@@ -11841,8 +11984,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-posmodernidad": {
   "origen": "fil-t5",
   "destino": "hf-posmodernidad",
-  "ap": 10,
-  "apTit": "La sospecha de Nietzsche: señores, esclavos y transvaloración",
+  "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
   "usa": [
    "fil-t5/10#1",
    "fil-t5/10#4",
@@ -11851,7 +11993,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 10,
+    "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
     "id": "fil-t5|hf-posmodernidad#p1",
     "q": "Una persona pierde la fe que daba sentido a su vida y concluye que ya nada merece la pena. ¿Cómo llama Nietzsche a esa crisis?",
     "o": [
@@ -11869,7 +12011,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 10,
+    "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
     "id": "fil-t5|hf-posmodernidad#p2",
     "q": "¿Qué pregunta Nietzsche en lugar de preguntar qué es lo bueno?",
     "o": [
@@ -11891,8 +12033,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-racionalismo": {
   "origen": "fil-t5",
   "destino": "hf-racionalismo",
-  "ap": 6,
-  "apTit": "Emotivismo y ética aplicada",
+  "ap": "fil-t5/emotivismo-y-etica-aplicada",
   "usa": [
    "fil-t5/6#4",
    "fil-t5/6#5",
@@ -11901,7 +12042,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-t5/emotivismo-y-etica-aplicada",
     "id": "fil-t5|hf-racionalismo#p1",
     "q": "Según Hume, cuando una persona juzga que una acción es buena, ¿qué está haciendo realmente?",
     "o": [
@@ -11919,7 +12060,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-t5/emotivismo-y-etica-aplicada",
     "id": "fil-t5|hf-racionalismo#p2",
     "q": "Un chico dice en clase: «Mentir para evitar un castigo está mal»; otra persona responde que esa frase no es verdadera ni falsa, solo expresa rechazo y busca que los demás también lo rechacen. ¿Qué autores sostienen esa doble idea?",
     "o": [
@@ -11941,8 +12082,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-siglo21": {
   "origen": "fil-t5",
   "destino": "hf-siglo21",
-  "ap": 11,
-  "apTit": "Ética del cuidado y ética aplicada hoy",
+  "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
   "usa": [
    "fil-t5/11#1",
    "fil-t5/11#4",
@@ -11951,7 +12091,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 11,
+    "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
     "id": "fil-t5|hf-siglo21#p1",
     "q": "Varias familias de un edificio se organizan para turnarse cuidando a una vecina mayor tras una operación, de modo que su hija no cargue sola con todo. ¿Qué idea de Tronto refleja mejor esta situación?",
     "o": [
@@ -11969,7 +12109,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 11,
+    "ap": "fil-t5/etica-del-cuidado-y-etica-aplicada-hoy",
     "id": "fil-t5|hf-siglo21#p2",
     "q": "Un chico no tiene ganas de acompañar a su abuela a una revisión médica, pero recuerda que ella lo cuidaba cuando era pequeño y piensa que ahora le toca a él. Según Noddings, ¿qué está activando ese recuerdo?",
     "o": [
@@ -11991,8 +12131,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-sofistas": {
   "origen": "fil-t5",
   "destino": "hf-sofistas",
-  "ap": 7,
-  "apTit": "¿Hay verdades morales? Objetivismo, relativismo y subjetivismo",
+  "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
   "usa": [
    "fil-t5/7#1",
    "fil-t5/7#2",
@@ -12001,7 +12140,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 7,
+    "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
     "id": "fil-t5|hf-sofistas#p1",
     "q": "Una chica sostiene que no podemos llamar injusta la prohibición de estudiar impuesta a las mujeres en otra sociedad, porque allí es una tradición aprobada. ¿Qué postura de 1.º está aplicando?",
     "o": [
@@ -12019,7 +12158,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 7,
+    "ap": "fil-t5/hay-verdades-morales-objetivismo-relativismo-y-subjetivismo",
     "id": "fil-t5|hf-sofistas#p2",
     "q": "Según la teoría de 1.º, ¿qué implica para la justicia la afirmación de Protágoras de que «de todas las cosas la medida es el hombre»?",
     "o": [
@@ -12041,8 +12180,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-sospecha": {
   "origen": "fil-t5",
   "destino": "hf-sospecha",
-  "ap": 10,
-  "apTit": "La sospecha de Nietzsche: señores, esclavos y transvaloración",
+  "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
   "usa": [
    "fil-t5/10#1",
    "fil-t5/10#2",
@@ -12051,7 +12189,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 10,
+    "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
     "id": "fil-t5|hf-sospecha#p1",
     "q": "Nietzsche no empieza preguntando qué es lo bueno. ¿Qué pregunta en su lugar?",
     "o": [
@@ -12069,7 +12207,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 10,
+    "ap": "fil-t5/la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion",
     "id": "fil-t5|hf-sospecha#p2",
     "q": "Tras perder la fe que sostenía su moral, una persona no se queda en el «nada vale» y crea valores que afirman la vida. ¿Qué nombre da Nietzsche a esa salida?",
     "o": [
@@ -12091,8 +12229,7 @@ Object.assign(window.PREVIOS, {
  "fil-t5|hf-utilitarismo": {
   "origen": "fil-t5",
   "destino": "hf-utilitarismo",
-  "ap": 9,
-  "apTit": "El utilitarismo a fondo: ¿se puede calcular la felicidad?",
+  "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
   "usa": [
    "fil-t5/9#1",
    "fil-t5/9#4",
@@ -12101,7 +12238,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 9,
+    "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
     "id": "fil-t5|hf-utilitarismo#p1",
     "q": "Un grupo de vecinos pide que se multe a una persona por pasar horas jugando con el teléfono en un banco del parque, aunque no molesta a nadie. Según la postura reformadora de Bentham, ¿qué habría que hacer?",
     "o": [
@@ -12119,7 +12256,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 9,
+    "ap": "fil-t5/el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad",
     "id": "fil-t5|hf-utilitarismo#p2",
     "q": "Un cálculo utilitarista acepta que una persona sufra mucho para que muchas otras ganen un poco. Según la teoría de 1.º, ¿qué crítica de Rawls recoge ese problema?",
     "o": [
@@ -12141,8 +12278,7 @@ Object.assign(window.PREVIOS, {
  "fil-t6|hf-beauvoir": {
   "origen": "fil-t6",
   "destino": "hf-beauvoir",
-  "ap": 12,
-  "apTit": "Feminismo y perspectiva de género",
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "usa": [
    "fil-t6/12#4",
    "fil-t6/12#5",
@@ -12151,7 +12287,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 12,
+    "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
     "id": "fil-t6|hf-beauvoir#p1",
     "q": "Una chica ha crecido escuchando que debe ser dulce, cuidar su aspecto y no destacar demasiado. Ya adulta, dice que siempre fue así, que es su naturaleza. ¿Qué idea de Simone de Beauvoir permite discutir esa conclusión?",
     "o": [
@@ -12169,7 +12305,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 12,
+    "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
     "id": "fil-t6|hf-beauvoir#p2",
     "q": "En un centro escolar se obliga a las chicas a llevar falda y a los chicos pantalón. Si aplicas la distinción entre sexo y género, ¿qué se está regulando con esa norma?",
     "o": [
@@ -12191,8 +12327,7 @@ Object.assign(window.PREVIOS, {
  "fil-t6|hf-capitalismo": {
   "origen": "fil-t6",
   "destino": "hf-capitalismo",
-  "ap": 4,
-  "apTit": "La justicia: ¿qué es una sociedad justa?",
+  "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
   "usa": [
    "fil-t6/4#2",
    "fil-t6/4#3",
@@ -12201,7 +12336,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
     "id": "fil-t6|hf-capitalismo#p1",
     "q": "Un ayuntamiento reparte fondos para dos bibliotecas y da más a la del barrio con menos recursos, aunque eso supone no dar la misma cantidad a todos. ¿Qué criterio de justicia está aplicando?",
     "o": [
@@ -12219,7 +12354,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
     "id": "fil-t6|hf-capitalismo#p2",
     "q": "¿Qué lleva a Rawls a pensar que tras el velo de ignorancia elegiríamos reglas justas para todos?",
     "o": [
@@ -12241,8 +12376,7 @@ Object.assign(window.PREVIOS, {
  "fil-t6|hf-contrato": {
   "origen": "fil-t6",
   "destino": "hf-contrato",
-  "ap": 2,
-  "apTit": "¿Por qué existe el Estado? Naturaleza frente a pacto",
+  "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
   "usa": [
    "fil-t6/2#1",
    "fil-t6/2#2",
@@ -12251,7 +12385,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
     "id": "fil-t6|hf-contrato#p1",
     "q": "En una charla entre estudiantes, se afirma que el Estado moderno no es una comunidad natural, sino un artificio creado por un acuerdo. ¿Qué nombre recibe ese acuerdo?",
     "o": [
@@ -12269,7 +12403,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t6/por-que-existe-el-estado-naturaleza-frente-a-pacto",
     "id": "fil-t6|hf-contrato#p2",
     "q": "En una red social, una publicación asegura que el estado de naturaleza fue una etapa histórica real por la que pasaron las primeras sociedades. Según la teoría de 1.º, ¿cómo debe entenderse ese estado de naturaleza?",
     "o": [
@@ -12291,8 +12425,7 @@ Object.assign(window.PREVIOS, {
  "fil-t6|hf-ilustracion": {
   "origen": "fil-t6",
   "destino": "hf-ilustracion",
-  "ap": 12,
-  "apTit": "Feminismo y perspectiva de género",
+  "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
   "usa": [
    "fil-t6/12#1",
    "fil-t6/12#2",
@@ -12301,7 +12434,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 12,
+    "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
     "id": "fil-t6|hf-ilustracion#p1",
     "q": "¿Qué táctica comparten Olympe de Gouges y Mary Wollstonecraft frente a la Ilustración?",
     "o": [
@@ -12319,7 +12452,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 12,
+    "ap": "fil-t6/feminismo-y-perspectiva-de-genero",
     "id": "fil-t6|hf-ilustracion#p2",
     "q": "Una alumna pregunta si educar igual a chicas y chicos serviría para que ellas acaben dominando a los varones. Según Mary Wollstonecraft, habría que responderle que lo que se busca es que...",
     "o": [
@@ -12341,8 +12474,7 @@ Object.assign(window.PREVIOS, {
  "fil-t6|hf-platon": {
   "origen": "fil-t6",
   "destino": "hf-platon",
-  "ap": 4,
-  "apTit": "La justicia: ¿qué es una sociedad justa?",
+  "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
   "usa": [
    "fil-t6/4#2",
    "fil-t6/4#3",
@@ -12351,7 +12483,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
     "id": "fil-t6|hf-platon#p1",
     "q": "En una residencia de estudiantes, quienes cocinan no limpian, quienes limpian no organizan actividades y quienes organizan no cocinan; nadie invade la tarea de los demás. ¿Qué idea de Platón recuerda esta organización?",
     "o": [
@@ -12369,7 +12501,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-t6/la-justicia-que-es-una-sociedad-justa",
     "id": "fil-t6|hf-platon#p2",
     "q": "Según la visión platónica recogida en el tema, ¿cuándo deja de ser justa una ciudad?",
     "o": [
@@ -12391,8 +12523,7 @@ Object.assign(window.PREVIOS, {
  "fil-t6|hf-politica": {
   "origen": "fil-t6",
   "destino": "hf-politica",
-  "ap": 1,
-  "apTit": "El ser humano, un animal social y político",
+  "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
   "usa": [
    "fil-t6/1#1",
    "fil-t6/1#4",
@@ -12401,7 +12532,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 1,
+    "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
     "id": "fil-t6|hf-politica#p1",
     "q": "Un municipio debe decidir si aprueba un plan de prevención de inundaciones. Un grupo pide que vote toda la población; otro, que decida un equipo con formación en ingeniería hidráulica. ¿Qué postura se acerca más a Platón?",
     "o": [
@@ -12419,7 +12550,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 1,
+    "ap": "fil-t6/el-ser-humano-un-animal-social-y-politico",
     "id": "fil-t6|hf-politica#p2",
     "q": "Para clasificar los regímenes políticos, Aristóteles combina dos criterios: cuántos gobiernan y...",
     "o": [
@@ -12441,8 +12572,7 @@ Object.assign(window.PREVIOS, {
  "fil-t6|hf-siglo21": {
   "origen": "fil-t6",
   "destino": "hf-siglo21",
-  "ap": 7,
-  "apTit": "Ideologías y retos de hoy",
+  "ap": "fil-t6/ideologias-y-retos-de-hoy",
   "usa": [
    "fil-t6/7#3",
    "fil-t6/7#6",
@@ -12451,7 +12581,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 7,
+    "ap": "fil-t6/ideologias-y-retos-de-hoy",
     "id": "fil-t6|hf-siglo21#p1",
     "q": "Tras una grave inundación, una empresa presiona para que se aprueben recortes sociales que en situación normal serían rechazados, y compra terrenos a bajo precio. ¿Qué concepto de 1.º se aplica a esta situación?",
     "o": [
@@ -12469,7 +12599,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 7,
+    "ap": "fil-t6/ideologias-y-retos-de-hoy",
     "id": "fil-t6|hf-siglo21#p2",
     "q": "Según la teoría de 1.º, ¿qué describe Bauman con la expresión «modernidad líquida»?",
     "o": [
@@ -12491,8 +12621,7 @@ Object.assign(window.PREVIOS, {
  "fil-t6|hf-sospecha": {
   "origen": "fil-t6",
   "destino": "hf-sospecha",
-  "ap": 13,
-  "apTit": "Marx: la crítica de la sociedad capitalista",
+  "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
   "usa": [
    "fil-t6/13#1",
    "fil-t6/13#3",
@@ -12501,7 +12630,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 13,
+    "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
     "id": "fil-t6|hf-sospecha#p1",
     "q": "Una trabajadora textil produce en su jornada mercancías por valor de 150 euros y recibe un salario de 60 euros. Según Marx, la diferencia que se queda el dueño del taller es...",
     "o": [
@@ -12519,7 +12648,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 13,
+    "ap": "fil-t6/marx-la-critica-de-la-sociedad-capitalista",
     "id": "fil-t6|hf-sospecha#p2",
     "q": "Un ayuntamiento retira los bancos públicos donde dormían personas sin hogar y aumenta la vigilancia policial en un centro comercial cercano. Desde la crítica de Marx, esa actuación muestra que el Estado...",
     "o": [
@@ -12541,8 +12670,7 @@ Object.assign(window.PREVIOS, {
  "fil-t6|hf-utilitarismo": {
   "origen": "fil-t6",
   "destino": "hf-utilitarismo",
-  "ap": 7,
-  "apTit": "Ideologías y retos de hoy",
+  "ap": "fil-t6/ideologias-y-retos-de-hoy",
   "usa": [
    "fil-t6/7#1",
    "fil-t6/7#2",
@@ -12551,7 +12679,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 7,
+    "ap": "fil-t6/ideologias-y-retos-de-hoy",
     "id": "fil-t6|hf-utilitarismo#p1",
     "q": "Una persona bebe alcohol en su casa y solo daña su propia salud; otra conduce ebria. Según el principio del daño de Mill, ¿qué conducta puede limitar el Estado?",
     "o": [
@@ -12569,7 +12697,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 7,
+    "ap": "fil-t6/ideologias-y-retos-de-hoy",
     "id": "fil-t6|hf-utilitarismo#p2",
     "q": "En un taller actual, diez personas se reparten las tareas para montar dispositivos y producen mucho más que si cada una hiciera el producto completo. ¿Qué concepto de Adam Smith lo explica?",
     "o": [
@@ -12591,8 +12719,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-analitica": {
   "origen": "fil-t7",
   "destino": "hf-analitica",
-  "ap": 4,
-  "apTit": "¿Qué es el arte? Las grandes teorías",
+  "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
   "usa": [
    "fil-t7/4#2",
    "fil-t7/4#3",
@@ -12601,7 +12728,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 4,
+    "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
     "id": "fil-t7|hf-analitica#p1",
     "q": "Alguien comenta que una catedral, una sinfonía y un urinario firmado por Duchamp le parecen arte, pero no encuentra una característica común a todas esas obras. ¿Qué dificultad está señalando?",
     "o": [
@@ -12619,7 +12746,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 4,
+    "ap": "fil-t7/que-es-el-arte-las-grandes-teorias",
     "id": "fil-t7|hf-analitica#p2",
     "q": "¿Por qué se afirma que la definición de Clive Bell de forma significante resulta circular?",
     "o": [
@@ -12641,8 +12768,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-capitalismo": {
   "origen": "fil-t7",
   "destino": "hf-capitalismo",
-  "ap": 7,
-  "apTit": "El papel político del arte",
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "usa": [
    "fil-t7/7#1",
    "fil-t7/7#3",
@@ -12651,7 +12777,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 7,
+    "ap": "fil-t7/el-papel-politico-del-arte",
     "id": "fil-t7|hf-capitalismo#p1",
     "q": "Una plataforma de vídeo elimina la cuenta de un artista que critica a una gran empresa anunciante. Según la teoría de 1.º, ¿por qué la diferencia con la censura de un Gobierno puede estrecharse?",
     "o": [
@@ -12669,7 +12795,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 7,
+    "ap": "fil-t7/el-papel-politico-del-arte",
     "id": "fil-t7|hf-capitalismo#p2",
     "q": "Un gran banco financia una exposición de fotografía que denuncia la pobreza. Según la teoría de 1.º, ¿qué conviene distinguir al valorar esa obra?",
     "o": [
@@ -12691,8 +12817,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-etica": {
   "origen": "fil-t7",
   "destino": "hf-etica",
-  "ap": 6,
-  "apTit": "Arte, emociones, cultura y moral",
+  "ap": "fil-t7/arte-emociones-cultura-y-moral",
   "usa": [
    "fil-t7/6#1",
    "fil-t7/6#2",
@@ -12701,7 +12826,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 6,
+    "ap": "fil-t7/arte-emociones-cultura-y-moral",
     "id": "fil-t7|hf-etica#p1",
     "q": "Según Aristóteles en la Poética, ¿qué relación guarda el arte con el aprendizaje?",
     "o": [
@@ -12719,7 +12844,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 6,
+    "ap": "fil-t7/arte-emociones-cultura-y-moral",
     "id": "fil-t7|hf-etica#p2",
     "q": "Una chica lee una novela sobre una refugiada y, sin haber vivido nada parecido, comprende mejor su miedo y su esperanza. ¿Qué valor del arte se está poniendo de manifiesto?",
     "o": [
@@ -12741,8 +12866,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-kant": {
   "origen": "fil-t7",
   "destino": "hf-kant",
-  "ap": 3,
-  "apTit": "El juicio del gusto: Hume y Kant",
+  "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
   "usa": [
    "fil-t7/3#1",
    "fil-t7/3#2",
@@ -12751,7 +12875,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 3,
+    "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
     "id": "fil-t7|hf-kant#p1",
     "q": "Alguien comenta que una canción le resulta agradable y otra persona le responde que debería decir «es agradable para mí». ¿Qué separación de Kant se refleja en esa corrección?",
     "o": [
@@ -12769,7 +12893,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 3,
+    "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
     "id": "fil-t7|hf-kant#p2",
     "q": "Según Kant, cuando alguien llama bella a una obra, ¿qué actitud adopta?",
     "o": [
@@ -12791,8 +12915,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-platon": {
   "origen": "fil-t7",
   "destino": "hf-platon",
-  "ap": 2,
-  "apTit": "Lo bello: ¿está en el objeto o en el sujeto?",
+  "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
   "usa": [
    "fil-t7/2#1",
    "fil-t7/2#2",
@@ -12801,7 +12924,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
     "id": "fil-t7|hf-platon#p1",
     "q": "Diotima explica en el Banquete un ascenso hacia la belleza. ¿Cuál es su punto final?",
     "o": [
@@ -12819,7 +12942,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
     "id": "fil-t7|hf-platon#p2",
     "q": "Un estudiante comenta que un edificio moderno le parece feo porque sus ventanas están colocadas sin orden ni proporción, y añade que esa fealdad no es algo positivo, sino solo una falta de medida. ¿Qué idea clásica está aplicando?",
     "o": [
@@ -12841,8 +12964,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-politica": {
   "origen": "fil-t7",
   "destino": "hf-politica",
-  "ap": 7,
-  "apTit": "El papel político del arte",
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "usa": [
    "fil-t7/7#1",
    "fil-t7/7#2",
@@ -12851,7 +12973,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 7,
+    "ap": "fil-t7/el-papel-politico-del-arte",
     "id": "fil-t7|hf-politica#p1",
     "q": "En una polis griega se encarga un relieve para un templo con escenas de ciudadanos defendiendo la ciudad. Según la teoría de 1.º, ¿qué hace políticamente esa obra?",
     "o": [
@@ -12869,7 +12991,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 7,
+    "ap": "fil-t7/el-papel-politico-del-arte",
     "id": "fil-t7|hf-politica#p2",
     "q": "Un gobernante de una polis prohíbe representar tragedias que muestran a los dioses mintiendo. Según la teoría de 1.º, ¿por qué puede temerlas?",
     "o": [
@@ -12891,8 +13013,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-posmodernidad": {
   "origen": "fil-t7",
   "destino": "hf-posmodernidad",
-  "ap": 8,
-  "apTit": "Estética contemporánea: la imagen y la cultura audiovisual",
+  "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
   "usa": [
    "fil-t7/8#2",
    "fil-t7/8#4",
@@ -12901,7 +13022,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 8,
+    "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
     "id": "fil-t7|hf-posmodernidad#p1",
     "q": "Alguien entra en un museo y ve un urinario de loza firmado y expuesto como escultura. ¿Qué mostró Duchamp con ese gesto, según la teoría de 1.º?",
     "o": [
@@ -12919,7 +13040,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 8,
+    "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
     "id": "fil-t7|hf-posmodernidad#p2",
     "q": "Una persona compra una lámina idéntica de un cuadro famoso, pero aun así viaja al museo para ver el original y lo graba con el móvil. Según la teoría de 1.º, ¿qué muestra este caso sobre el aura de la que hablaba Benjamin?",
     "o": [
@@ -12941,8 +13062,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-preso": {
   "origen": "fil-t7",
   "destino": "hf-preso",
-  "ap": 2,
-  "apTit": "Lo bello: ¿está en el objeto o en el sujeto?",
+  "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
   "usa": [
    "fil-t7/2#3",
    "fil-t7/2#4",
@@ -12951,7 +13071,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 2,
+    "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
     "id": "fil-t7|hf-preso#p1",
     "q": "Alguien comprueba que dos notas suenan bien juntas cuando sus frecuencias guardan una proporción simple. ¿Qué idea de 1.º explica esa experiencia?",
     "o": [
@@ -12969,7 +13089,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 2,
+    "ap": "fil-t7/lo-bello-esta-en-el-objeto-o-en-el-sujeto",
     "id": "fil-t7|hf-preso#p2",
     "q": "Un escultor actual usa una tabla de proporciones del cuerpo para decidir si su figura es bella. ¿Qué precedente clásico aparece en 1.º?",
     "o": [
@@ -12991,8 +13111,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-racionalismo": {
   "origen": "fil-t7",
   "destino": "hf-racionalismo",
-  "ap": 3,
-  "apTit": "El juicio del gusto: Hume y Kant",
+  "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
   "usa": [
    "fil-t7/3#3",
    "fil-t7/3#4",
@@ -13001,7 +13120,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 3,
+    "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
     "id": "fil-t7|hf-racionalismo#p1",
     "q": "En una conversación, una persona dice: «A mí me gusta mucho esta canción; por tanto, es buena». Según la distinción de Hume, ¿qué está pasando?",
     "o": [
@@ -13019,7 +13138,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 3,
+    "ap": "fil-t7/el-juicio-del-gusto-hume-y-kant",
     "id": "fil-t7|hf-racionalismo#p2",
     "q": "Una persona escucha una sinfonía y percibe una pequeña línea de oboe que a otras personas se les escapa; además, explica cómo esa línea encaja en el conjunto de la obra. ¿Qué dos cualidades del crítico de Hume se ven aquí?",
     "o": [
@@ -13041,8 +13160,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-siglo21": {
   "origen": "fil-t7",
   "destino": "hf-siglo21",
-  "ap": 8,
-  "apTit": "Estética contemporánea: la imagen y la cultura audiovisual",
+  "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
   "usa": [
    "fil-t7/8#1",
    "fil-t7/8#4",
@@ -13051,7 +13169,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 8,
+    "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
     "id": "fil-t7|hf-siglo21#p1",
     "q": "Una persona visita un museo y comprueba que, aunque la obra está reproducida en millones de pantallas, la sala sigue llena y casi todos la miran a través del móvil. ¿Qué conclusión se desprende de la teoría de 1.º?",
     "o": [
@@ -13069,7 +13187,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 8,
+    "ap": "fil-t7/estetica-contemporanea-la-imagen-y-la-cultura-audiovisual",
     "id": "fil-t7|hf-siglo21#p2",
     "q": "Una inteligencia artificial produce una imagen después de cientos de pruebas y recibe un premio. Según la teoría de 1.º, ¿qué preguntas reabre sobre todo este tipo de casos?",
     "o": [
@@ -13091,8 +13209,7 @@ Object.assign(window.PREVIOS, {
  "fil-t7|hf-sospecha": {
   "origen": "fil-t7",
   "destino": "hf-sospecha",
-  "ap": 7,
-  "apTit": "El papel político del arte",
+  "ap": "fil-t7/el-papel-politico-del-arte",
   "usa": [
    "fil-t7/7#1",
    "fil-t7/7#2",
@@ -13101,7 +13218,7 @@ Object.assign(window.PREVIOS, {
   ],
   "propias": [
    {
-    "ap": 7,
+    "ap": "fil-t7/el-papel-politico-del-arte",
     "id": "fil-t7|hf-sospecha#p1",
     "q": "Según la teoría de 1.º, ¿qué relación tiene una obra de arte con los valores de su época?",
     "o": [
@@ -13119,7 +13236,7 @@ Object.assign(window.PREVIOS, {
     "من": "nueva"
    },
    {
-    "ap": 7,
+    "ap": "fil-t7/el-papel-politico-del-arte",
     "id": "fil-t7|hf-sospecha#p2",
     "q": "Un festival de cine retira un documental porque su patrocinador principal amenaza con retirar el dinero. Según la teoría de 1.º, ¿cómo conviene interpretar esa decisión?",
     "o": [

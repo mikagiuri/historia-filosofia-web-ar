@@ -31,7 +31,8 @@
   function update(){
     btn.hidden = (window.scrollY || document.documentElement.scrollTop || 0) < 500;
     var a = activeToc(); if (!a) return;
-    var hs = a.view.querySelectorAll(".theory h2[id]");
+    /* (29-12-2026) solo los títulos a la vista: leyendo apartado a apartado, los demás están ocultos, miden 0 y ganaba el último */
+    var hs = [].filter.call(a.view.querySelectorAll(".theory h2[id]"), function(h){ return h.getClientRects().length; });
     if (!hs.length) return;
     var cur = hs[0];
     for (var i = 0; i < hs.length; i++){ if (hs[i].getBoundingClientRect().top <= 90) cur = hs[i]; }
@@ -45,8 +46,9 @@
   function onScroll(){ if (ticking) return; ticking = true; requestAnimationFrame(function(){ update(); ticking = false; }); }
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("resize", onScroll, { passive: true });
-  window.addEventListener("hashchange", update);
+  window.addEventListener("hashchange", function(){ update(); setTimeout(update, 50); });   // la vista puede pintar el apartado después
   document.addEventListener("DOMContentLoaded", update);
+  window.addEventListener("load", function(){ setTimeout(update, 300); });   // al entrar por la dirección de un tema, sin haber desplazado aún
   /* re-evalúa al cambiar de vista o de tema (la barra y los índices se pulsan) */
   document.addEventListener("click", function(){ setTimeout(update, 0); }, true);
 })();

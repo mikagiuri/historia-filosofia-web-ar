@@ -6,99 +6,310 @@ window.PREVIOS_TR["eu"] = {
   "fil-metafisica": {
    "lab": "Filosofia · M · Errealitatea: zer dago eta nolakoa da? (Metafisika)",
    "aps": {
-    "1": "Zer da metafisika? (eta zergatik ez du zientziak ordezten)",
-    "2": "Itxura eta errealitatea: dirudiena al da mundua?",
-    "3": "Zerez dago egina dena? Monismoa eta pluralismoa; idealismoa eta materialismoa",
-    "4": "Substantzia, esentzia eta existentzia",
-    "5": "Gogoa eta gorputza gaur: pentsa dezake adimen artifizial batek?",
-    "6": "Denbora eta aldaketa",
-    "7": "Askeak al gara? Determinismoa, indeterminismoa, libertarismoa eta konpatibilismoa"
+    "que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye": {
+     "n": 1,
+     "t": "Zer da metafisika? (eta zergatik ez du zientziak ordezten)"
+    },
+    "apariencia-y-realidad-es-el-mundo-lo-que-parece": {
+     "n": 2,
+     "t": "Itxura eta errealitatea: dirudiena al da mundua?"
+    },
+    "de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y": {
+     "n": 3,
+     "t": "Zerez dago egina dena? Monismoa eta pluralismoa; idealismoa eta materialismoa"
+    },
+    "sustancia-esencia-y-existencia": {
+     "n": 4,
+     "t": "Substantzia, esentzia eta existentzia"
+    },
+    "mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial": {
+     "n": 5,
+     "t": "Gogoa eta gorputza gaur: pentsa dezake adimen artifizial batek?"
+    },
+    "el-tiempo-y-el-cambio": {
+     "n": 6,
+     "t": "Denbora eta aldaketa"
+    },
+    "somos-libres-determinismo-indeterminismo-libertarismo-y": {
+     "n": 7,
+     "t": "Askeak al gara? Determinismoa, indeterminismoa, libertarismoa eta konpatibilismoa"
+    }
    }
   },
   "fil-t1": {
    "lab": "Filosofia · 1. gaia · Zer da filosofia?",
    "aps": {
-    "1": "Zer da filosofia?",
-    "2": "Mitotik logosera",
-    "3": "Jakintza motak",
-    "4": "Jakintza filosofikoaren ezaugarriak",
-    "5": "Filosofiaren adarrak",
-    "6": "Filosofia eta beste jakintzak",
-    "8": "Filosofiaren funtzioak eta gaur egungo balioa"
+    "que-es-la-filosofia": {
+     "n": 1,
+     "t": "Zer da filosofia?"
+    },
+    "del-mito-al-logos": {
+     "n": 2,
+     "t": "Mitotik logosera"
+    },
+    "los-tipos-de-saber": {
+     "n": 3,
+     "t": "Jakintza motak"
+    },
+    "las-caracteristicas-del-saber-filosofico": {
+     "n": 4,
+     "t": "Jakintza filosofikoaren ezaugarriak"
+    },
+    "las-ramas-de-la-filosofia": {
+     "n": 5,
+     "t": "Filosofiaren adarrak"
+    },
+    "la-filosofia-y-los-otros-saberes": {
+     "n": 6,
+     "t": "Filosofia eta beste jakintzak"
+    },
+    "las-funciones-de-la-filosofia-y-su-valor-hoy": {
+     "n": 8,
+     "t": "Filosofiaren funtzioak eta gaur egungo balioa"
+    }
    }
   },
   "fil-t2": {
-   "lab": "Filosofia · 2. gaia",
+   "lab": "Filosofia · 2. gaia · Gizakia: begirada filosofikoa",
    "aps": {
-    "1": "Gizakia historian zehar ulertzeko modu filosofikoak",
-    "2": "Gorputza eta gogoa: gorputza gara, arima, ala biak?",
-    "3": "Gizakia, enigma bat bere buruarentzat",
-    "4": "Natura ala kultura? Animalia biologikoa eta kulturala",
-    "6": "Kontzientzia, hizkuntza eta pertsona",
-    "7": "Identitate pertsonalaren arazoa",
-    "8": "Existentziaren zentzua"
+    "el-cristianismo-criatura-e-imagen-de-dios": {
+     "n": 3,
+     "t": "Kristautasuna: kreatura eta Jainkoaren irudia"
+    },
+    "descartes-soy-una-cosa-que-piensa": {
+     "n": 5,
+     "t": "Descartes: pentsatzen duen gauza bat naiz"
+    },
+    "para-ampliar-sartre-y-beauvoir-la-libertad-sin-dios": {
+     "n": 16,
+     "t": "Zabaltzeko: Sartre eta Beauvoir, askatasuna Jainkorik gabe"
+    },
+    "marx-el-ser-que-se-hace-trabajando": {
+     "n": 12,
+     "t": "Marx: lan eginez bere burua egiten duen izakia"
+    },
+    "nietzsche-crear-valores-tras-la-muerte-de-dios": {
+     "n": 13,
+     "t": "Nietzsche: balioak sortzea Jainkoaren heriotzaren ondoren"
+    },
+    "grecia-razon-alma-y-ciudad": {
+     "n": 2,
+     "t": "Grezia: arrazoia, arima eta hiria"
+    },
+    "renacimiento-y-reforma-el-ser-humano-gana-el-centro": {
+     "n": 4,
+     "t": "Errenazimentua eta Erreforma: gizakiak erdigunea irabazten du"
+    },
+    "maneras-filosoficas-de-entender-al-ser-humano-a-traves-de": {
+     "n": 1,
+     "t": "Gizakia historian zehar ulertzeko modu filosofikoak"
+    },
+    "para-repasar-de-la-criatura-de-dios-al-ser-que-se-hace-a-si": {
+     "n": 15,
+     "t": "Errepasatzeko: Jainkoaren kreaturatik bere burua egiten duen izakira"
+    }
    }
   },
-  "fil-t3": {
-   "lab": "Filosofia · 3. gaia · Zer ezagut dezakegu?",
+  "fil-t2-ampliacion": {
+   "lab": "Filosofia · Esplorazioa · Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua",
    "aps": {
-    "1": "Zer ezagut dezakegu? Giza ezagutza",
-    "2": "Ezagutzaren iturriak: zentzumenak eta arrazoia",
-    "3": "Irits al gaitezke egiara? Dogmatismoa, eszeptizismoa eta kritizismoa",
-    "4": "Egiaren auzia",
-    "5": "Egia-ostea eta fake newsak",
-    "6": "Jakintza zientifikoa",
-    "8": "Ortega y Gasset: perspektibismoa eta ezagutzaren triangelua",
-    "9": "Ezagutu engainatzen ez uzteko"
-   }
-  },
-  "fil-t4": {
-   "lab": "Filosofia · 4. gaia · Logika eta argudiaketa",
-   "aps": {
-    "1": "Zer da logika?",
-    "3": "Dedukzioa eta indukzioa",
-    "5": "Logika formala eta sinbolikoa",
-    "6": "Proposizio kategorikoak: A, E, I, O",
-    "12": "Falaziak",
-    "19": "Dedukziotik eta indukziotik harago: azalpenik onena eta analogia",
-    "22": "Definitu eta bereizi"
-   }
-  },
-  "fil-t5": {
-   "lab": "Filosofia · 5. gaia · Etikaren galderak",
-   "aps": {
-    "1": "Etika eta morala: bizitza onari buruzko galdera",
-    "2": "Askatasuna, moralaren baldintza",
-    "4": "Etika material handiak",
-    "5": "Kanten etika formala",
-    "6": "Emotibismoa eta etika aplikatua",
-    "7": "Ba al dago egia moralik? Objektibismoa, erlatibismoa eta subjektibismoa",
-    "9": "Utilitarismoa sakonago: kalkula al daiteke zoriontasuna?",
-    "10": "Nietzscheren susmoa: jaunak, esklaboak eta balioen transmutazioa",
-    "11": "Zaintzaren etika eta etika aplikatua gaur",
-    "13": "Adela Cortinaren etika zibikoa"
+    "naturaleza-o-cultura-un-animal-biologico-y-cultural": {
+     "n": 1,
+     "t": "Natura ala kultura? Animalia biologikoa eta kulturala"
+    },
+    "el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas": {
+     "n": 2,
+     "t": "Gorputza eta gogoa: gorputza gara, arima, ala biak?"
+    },
+    "el-ser-humano-un-enigma-para-si-mismo": {
+     "n": 4,
+     "t": "Gizakia, enigma bat bere buruarentzat"
+    },
+    "conciencia-lenguaje-y-persona": {
+     "n": 5,
+     "t": "Kontzientzia, hizkuntza eta pertsona"
+    },
+    "el-problema-de-la-identidad-personal": {
+     "n": 6,
+     "t": "Identitate pertsonalaren arazoa"
+    },
+    "el-sentido-de-la-existencia": {
+     "n": 7,
+     "t": "Existentziaren zentzua"
+    }
    }
   },
   "fil-t6": {
    "lab": "Filosofia · 6. gaia · Bizitza gizartean (Filosofia politikoa)",
    "aps": {
-    "1": "Gizakia, animalia sozial eta politikoa",
-    "2": "Zergatik existitzen da Estatua? Natura ala ituna",
-    "4": "Justizia: zer da gizarte justu bat?",
-    "7": "Ideologiak eta gaur egungo erronkak",
-    "12": "Feminismoa eta genero-ikuspegia",
-    "13": "Marx: gizarte kapitalistaren kritika"
+    "feminismo-y-perspectiva-de-genero": {
+     "n": 12,
+     "t": "Feminismoa eta genero-ikuspegia"
+    },
+    "el-ser-humano-un-animal-social-y-politico": {
+     "n": 1,
+     "t": "Gizakia, animalia sozial eta politikoa"
+    },
+    "marx-la-critica-de-la-sociedad-capitalista": {
+     "n": 13,
+     "t": "Marx: gizarte kapitalistaren kritika"
+    },
+    "por-que-existe-el-estado-naturaleza-frente-a-pacto": {
+     "n": 2,
+     "t": "Zergatik existitzen da Estatua? Natura ala ituna"
+    },
+    "la-justicia-que-es-una-sociedad-justa": {
+     "n": 4,
+     "t": "Justizia: zer da gizarte justu bat?"
+    },
+    "ideologias-y-retos-de-hoy": {
+     "n": 7,
+     "t": "Ideologiak eta gaur egungo erronkak"
+    }
+   }
+  },
+  "fil-t3": {
+   "lab": "Filosofia · 3. gaia · Zer ezagut dezakegu?",
+   "aps": {
+    "que-podemos-conocer-el-conocimiento-humano": {
+     "n": 1,
+     "t": "Zer ezagut dezakegu? Giza ezagutza"
+    },
+    "las-fuentes-del-conocimiento-los-sentidos-y-la-razon": {
+     "n": 2,
+     "t": "Ezagutzaren iturriak: zentzumenak eta arrazoia"
+    },
+    "podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y": {
+     "n": 3,
+     "t": "Irits al gaitezke egiara? Dogmatismoa, eszeptizismoa eta kritizismoa"
+    },
+    "la-cuestion-de-la-verdad": {
+     "n": 4,
+     "t": "Egiaren auzia"
+    },
+    "la-posverdad-y-las-fake-news": {
+     "n": 5,
+     "t": "Egia-ostea eta fake newsak"
+    },
+    "el-saber-cientifico": {
+     "n": 6,
+     "t": "Jakintza zientifikoa"
+    },
+    "ortega-y-gasset-el-perspectivismo-y-el-triangulo-del": {
+     "n": 8,
+     "t": "Ortega y Gasset: perspektibismoa eta ezagutzaren triangelua"
+    },
+    "conocer-para-no-dejarse-enganar": {
+     "n": 9,
+     "t": "Ezagutu engainatzen ez uzteko"
+    }
+   }
+  },
+  "fil-t4": {
+   "lab": "Filosofia · 4. gaia · Logika eta argudiaketa",
+   "aps": {
+    "que-es-la-logica": {
+     "n": 1,
+     "t": "Zer da logika?"
+    },
+    "las-falacias": {
+     "n": 12,
+     "t": "Falaziak"
+    },
+    "mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la": {
+     "n": 19,
+     "t": "Dedukziotik eta indukziotik harago: azalpenik onena eta analogia"
+    },
+    "definir-y-distinguir": {
+     "n": 22,
+     "t": "Definitu eta bereizi"
+    },
+    "deduccion-e-induccion": {
+     "n": 3,
+     "t": "Dedukzioa eta indukzioa"
+    },
+    "la-logica-formal-y-simbolica": {
+     "n": 5,
+     "t": "Logika formala eta sinbolikoa"
+    },
+    "las-proposiciones-categoricas-a-e-i-o": {
+     "n": 6,
+     "t": "Proposizio kategorikoak: A, E, I, O"
+    }
+   }
+  },
+  "fil-t5": {
+   "lab": "Filosofia · 5. gaia · Etikaren galderak",
+   "aps": {
+    "etica-y-moral-la-pregunta-por-la-vida-buena": {
+     "n": 1,
+     "t": "Etika eta morala: bizitza onari buruzko galdera"
+    },
+    "la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion": {
+     "n": 10,
+     "t": "Nietzscheren susmoa: jaunak, esklaboak eta balioen transmutazioa"
+    },
+    "etica-del-cuidado-y-etica-aplicada-hoy": {
+     "n": 11,
+     "t": "Zaintzaren etika eta etika aplikatua gaur"
+    },
+    "la-etica-civica-de-adela-cortina": {
+     "n": 13,
+     "t": "Adela Cortinaren etika zibikoa"
+    },
+    "la-libertad-condicion-de-la-moral": {
+     "n": 2,
+     "t": "Askatasuna, moralaren baldintza"
+    },
+    "las-grandes-eticas-materiales": {
+     "n": 4,
+     "t": "Etika material handiak"
+    },
+    "la-etica-formal-de-kant": {
+     "n": 5,
+     "t": "Kanten etika formala"
+    },
+    "emotivismo-y-etica-aplicada": {
+     "n": 6,
+     "t": "Emotibismoa eta etika aplikatua"
+    },
+    "hay-verdades-morales-objetivismo-relativismo-y-subjetivismo": {
+     "n": 7,
+     "t": "Ba al dago egia moralik? Objektibismoa, erlatibismoa eta subjektibismoa"
+    },
+    "el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad": {
+     "n": 9,
+     "t": "Utilitarismoa sakonago: kalkula al daiteke zoriontasuna?"
+    }
    }
   },
   "fil-t7": {
    "lab": "Filosofia · 7. gaia · Zer da artea? (Estetika)",
    "aps": {
-    "2": "Ederra: objektuan ala subjektuan dago?",
-    "3": "Gustuaren judizioa: Hume eta Kant",
-    "4": "Zer da artea? Teoria handiak",
-    "6": "Artea, emozioak, kultura eta morala",
-    "7": "Artearen zeregin politikoa",
-    "8": "Estetika garaikidea: irudia eta kultura ikus-entzunezkoa"
+    "lo-bello-esta-en-el-objeto-o-en-el-sujeto": {
+     "n": 2,
+     "t": "Ederra: objektuan ala subjektuan dago?"
+    },
+    "el-juicio-del-gusto-hume-y-kant": {
+     "n": 3,
+     "t": "Gustuaren judizioa: Hume eta Kant"
+    },
+    "que-es-el-arte-las-grandes-teorias": {
+     "n": 4,
+     "t": "Zer da artea? Teoria handiak"
+    },
+    "arte-emociones-cultura-y-moral": {
+     "n": 6,
+     "t": "Artea, emozioak, kultura eta morala"
+    },
+    "el-papel-politico-del-arte": {
+     "n": 7,
+     "t": "Artearen zeregin politikoa"
+    },
+    "estetica-contemporanea-la-imagen-y-la-cultura-audiovisual": {
+     "n": 8,
+     "t": "Estetika garaikidea: irudia eta kultura ikus-entzunezkoa"
+    }
    }
   }
  },

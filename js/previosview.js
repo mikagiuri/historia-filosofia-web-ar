@@ -31,30 +31,33 @@
   const CURSO = k => /^fil4-/.test(k) ? TX.c4 : /^fil-/.test(k) ? TX.c1 : TX.c2;
   const WEB_REPO = { fil: "aula-de-filosofia-web", hf: "historia-filosofia-web" };
 
-  /* enlace al apartado del curso anterior: dentro de esta web si el tema está; si no, a la web publicada del otro curso */
-  function apHref(k, ap){
-    if (T()[k]) return "#teoria/" + k + "/" + ap;
+  /* (29-12-2026) ap = dirección del apartado donde se explica, con su nombre fijo («fil-t2/descartes-…», tools/apartados.js), o
+     null si no se explica en ninguno. El número y el título son los de hoy: de la teoría de esta web o, si el tema no está
+     (la de 2.º no lleva la teoría de 1.º), de los de previos_puentes*.js. */
+  const temaDe = ap => String(ap).split("/")[0];
+  function apHref(ap){
+    const k = temaDe(ap); if (T()[k]) return "#teoria/" + ap;
     const lang = (document.documentElement.lang || "es").slice(0, 2), subj = /^hf-/.test(k) ? "hf" : "fil";
-    return "https://mikagiuri.github.io/" + WEB_REPO[subj] + (lang === "es" ? "" : "-" + lang) + "/#teoria/" + k + "/" + ap;
+    return "https://mikagiuri.github.io/" + WEB_REPO[subj] + (lang === "es" ? "" : "-" + lang) + "/#teoria/" + ap;
   }
-  /* (01-11) si el tema de origen no está en esta web (la de 2.º no lleva la teoría de 1.º), títulos de previos_puentes*.js */
   function titulos(k){ const L = (document.documentElement.lang || "es").slice(0, 2), tr = ((window.PREVIOS_TR || {})[L] || {})["@temas"] || {}, es = (window.PREVIOS_TEMAS || {})[k] || {};
     const t = tr[k] || {}; return { lab: t.lab || es.lab, aps: Object.assign({}, es.aps, t.aps) }; }
-  function apTitulo(k, ap, defecto){
-    const o = T()[k]; if (!o || !o.html) return titulos(k).aps[ap] || defecto || "";
-    /* (27-12-2026) ap = número que tenía el apartado al escribir las preguntas: «movidos» (se mudó a otra entrada) y «secn»
-       (cambió el orden) dicen cuál es hoy (tools/apartados.js) */
-    const mv = o.movidos && o.movidos[ap]; if (mv){ const d = mv.split("/"), n = T()[d[0]]; return n && n.slug ? apTitulo(d[0], n.slug.indexOf(d[1]) + 1, defecto) : defecto || ""; }
-    if (o.secn && o.secn[ap]) ap = o.slug.indexOf(o.secn[ap]) + 1;
-    const hs = (o.html.match(/<h2[^>]*>[\s\S]*?<\/h2>/g) || []).map(h => h.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim()).filter(t => t && !/^diccionario/i.test(t));
-    return (hs[ap - 1] || defecto || "").replace(/^\d+\.\s*/, "");
+  const liso = h => String(h || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  function apInfo(ap){
+    if (!ap) return null;
+    const p = String(ap).split("/"), o = T()[p[0]], i = o && o.slug && o.html ? o.slug.indexOf(p[1]) : -1;
+    if (i >= 0) return { n: i + 1, t: liso((o.html.match(/<h2[^>]*>[\s\S]*?<\/h2>/g) || [])[i]).replace(/^\d+\.\s*/, "") };
+    return titulos(p[0]).aps[p[1]] || null;
   }
+  const apTitulo = ap => (apInfo(ap) || {}).t || "";
+  const apRotulo = ap => { const x = apInfo(ap); return donde(temaDe(ap)) + (x ? " · §" + x.n + " " + x.t : ""); };
   /* «1.º: Filosofía · Tema 1 · …»; sin repetir el curso si el título del tema ya lo dice («Filosofía 4.º ESO · Tema 1.1 · …») */
   function donde(k){ const t = temaLab(k); return t.indexOf(CURSO(k)) >= 0 ? t : CURSO(k) + ": " + t; }
-  function temaLab(k){ const o = T()[k]; return o && o.movidos ? String(o.tema).replace(/<[^>]+>/g, "") : o ? (o.tema ? String(o.tema).replace(/<[^>]+>/g, "") + " · " : "") + String(o.title).replace(/<[^>]+>/g, "") : (titulos(k).lab || k); }
-  function apLink(q, it){
-    const href = apHref(q.origen, it.ap), ext = /^https?:/.test(href);
-    return '<a class="prev-ap" href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + '>' + esc(TX.lovi + " " + donde(q.origen) + " · §" + it.ap + " " + apTitulo(q.origen, it.ap, it.ap === q.ap ? q.apTit : "")) + (ext ? " ↗" : "") + '</a>';
+  function temaLab(k){ const o = T()[k]; return o ? (o.tema ? String(o.tema).replace(/<[^>]+>/g, "") + " · " : "") + String(o.title).replace(/<[^>]+>/g, "") : (titulos(k).lab || k); }
+  function apLink(it){
+    if (!it.ap) return "";
+    const href = apHref(it.ap), ext = /^https?:/.test(href);
+    return '<a class="prev-ap" href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + '>' + esc(TX.lovi + " " + apRotulo(it.ap)) + (ext ? " ↗" : "") + '</a>';
   }
   /* (01-11) en la web en euskera, los textos de q.eu.items (misma posición; a, ap y de salen del castellano) */
   function itemsDe(k){
@@ -116,13 +119,13 @@
     ids = ids.filter(k => P[k]); if (!ids.length) return;
     if (ids.length === 1) return modo(ids);
     pinta('<h2 id="prev-h">' + esc(temaLab(P[ids[0]].destino)) + '</h2><p class="prev-lede">' + esc(TX.elige) + '</p><div class="prev-lista">' +
-      ids.map(k => { const q = P[k]; return '<button class="opt" type="button" data-pv="elige" data-pvarg="' + esc(k) + '"><span class="k">' + itemsDe(k).length + '</span><span>' + esc(donde(q.origen) + " · §" + q.ap + " " + apTitulo(q.origen, q.ap, q.apTit)) + '</span></button>'; }).join("") +
+      ids.map(k => { const q = P[k]; return '<button class="opt" type="button" data-pv="elige" data-pvarg="' + esc(k) + '"><span class="k">' + itemsDe(k).length + '</span><span>' + esc(apRotulo(q.ap)) + '</span></button>'; }).join("") +
       '<button class="opt" type="button" data-pv="elige" data-pvarg="' + esc(ids.join(",")) + '"><span class="k">∑</span><span><b>' + esc(TX.todos) + '</b></span></button></div>');
   }
   /* 2) elegir modo */
   function modo(ids){
     st = { ids: ids };
-    const q = P[ids[0]], tit = ids.length > 1 ? TX.todos + " · " + temaLab(q.destino) : CURSO(q.origen) + " → " + CURSO(q.destino) + " · " + apTitulo(q.origen, q.ap, q.apTit);
+    const q = P[ids[0]], tit = ids.length > 1 ? TX.todos + " · " + temaLab(q.destino) : CURSO(q.origen) + " → " + CURSO(q.destino) + " · " + apTitulo(q.ap);
     pinta('<h2 id="prev-h">' + esc(tit) + '</h2><p class="prev-lede">' + esc(TX.modo) + '</p><div class="prev-modos">' +
       '<button class="prev-modo" type="button" data-pv="modo" data-pvarg="grupo"><b>👥 ' + esc(TX.grupo) + '</b><span>' + esc(TX.grupoD) + '</span></button>' +
       '<button class="prev-modo" type="button" data-pv="modo" data-pvarg="solo"><b>💡 ' + esc(TX.solo) + '</b><span>' + esc(TX.soloD) + '</span></button></div>');
@@ -138,7 +141,7 @@
   function pregunta(){
     const x = st.items[st.i], it = x.it;
     st.ord = shuffle(it.o.map((_, j) => j)); st.np = 0; st.int = 0; st.hecho = false;
-    pinta('<div class="q-top"><span>' + esc(fmt(TX.preg, { n: st.i + 1, t: st.items.length })) + '</span><span class="score">' + esc(CURSO(x.q.origen)) + ' · §' + it.ap + '</span></div>' +
+    pinta('<div class="q-top"><span>' + esc(fmt(TX.preg, { n: st.i + 1, t: st.items.length })) + '</span><span class="score">' + esc(CURSO(x.q.origen) + (apInfo(it.ap) ? " · §" + apInfo(it.ap).n : "")) + '</span></div>' +
       '<div class="q-text" id="prev-h">' + esc(it.q) + '</div><div class="opts">' +
       st.ord.map((j, n) => '<button class="opt" type="button" data-pv="opt" data-pvarg="' + j + '"><span class="k">' + "ABCDEF"[n] + '</span><span>' + esc(it.o[j]) + '</span></button>').join("") + '</div>' +
       '<div class="prev-pistas" aria-live="polite"></div><div class="prev-msg" aria-live="polite"></div>' +
@@ -148,8 +151,8 @@
   function pista(){
     const x = st.items[st.i], it = x.it, box = dlg.querySelector(".prev-pistas"), b = dlg.querySelector('[data-pv="pista"]');
     if (st.np < it.pistas.length){ box.insertAdjacentHTML("beforeend", '<p class="prev-pista"><b>' + esc(fmt(TX.pistaN, { n: st.np + 1 })) + '.</b> ' + esc(it.pistas[st.np]) + '</p>'); st.np++; }
-    else if (st.np === it.pistas.length){ box.insertAdjacentHTML("beforeend", '<p class="prev-pista prev-donde">' + apLink(x.q, it) + '</p>'); st.np++; }
-    if (b){ if (st.np >= it.pistas.length + 1) b.remove(); else b.textContent = st.np === it.pistas.length ? TX.donde : TX.otra; }
+    else if (it.ap && st.np === it.pistas.length){ box.insertAdjacentHTML("beforeend", '<p class="prev-pista prev-donde">' + apLink(it) + '</p>'); st.np++; }
+    if (b){ if (st.np >= it.pistas.length + (it.ap ? 1 : 0)) b.remove(); else b.textContent = st.np === it.pistas.length ? TX.donde : TX.otra; }
   }
   function responder(j){
     if (st.hecho) return;
@@ -167,7 +170,7 @@
     dlg.querySelectorAll('[data-pv="opt"]').forEach(b => { b.disabled = true; const j = +b.dataset.pvarg; if (j === it.a) b.classList.add("correct"); else if (!b.classList.contains("wrong")) b.classList.add("dim"); });
     dlg.querySelector(".prev-msg").textContent = "";
     const ult = st.i === st.items.length - 1;
-    dlg.querySelector(".prev-acc").innerHTML = '<div class="fb show">' + esc(it.fb) + '<br>' + apLink(x.q, it) + '</div>' +
+    dlg.querySelector(".prev-acc").innerHTML = '<div class="fb show">' + esc(it.fb) + (it.ap ? '<br>' + apLink(it) : "") + '</div>' +
       '<button class="btn" type="button" data-pv="sig">' + esc(ult ? TX.fin : TX.sig) + '</button>';
     dlg.querySelector('[data-pv="sig"]').focus();
   }
@@ -178,10 +181,10 @@
       res = fmt(TX.resSolo, { p: st.pts, m: m });
       if (st.ids.length === 1){ const k = st.ids[0], prev = lsGet(k); if (!prev || st.pts > prev.p) lsSet(k, { p: st.pts, m: m, f: new Date().toISOString().slice(0, 10) }); }
     } else res = fmt(TX.resGrupo, { p: st.prim, t: n });
-    const vistos = {}, rep = st.mal.filter(x => { const k = x.q.origen + "/" + x.it.ap; if (vistos[k]) return false; vistos[k] = 1; return true; });
+    const vistos = {}, rep = st.mal.filter(x => { const k = x.it.ap; if (!k || vistos[k]) return false; vistos[k] = 1; return true; });
     const mejor = st.modo === "solo" && st.ids.length === 1 && lsGet(st.ids[0]);
     pinta('<h2 id="prev-h">' + esc(res) + '</h2>' + (st.modo === "solo" ? '<p class="prev-lede">' + esc(TX.puntos) + '</p>' : "") +
-      (rep.length ? '<p>' + esc(TX.repasa) + '</p><ul class="prev-rep">' + rep.map(x => '<li>' + apLink(x.q, x.it) + '</li>').join("") + '</ul>' : '<p>' + esc(TX.todoBien) + '</p>') +
+      (rep.length ? '<p>' + esc(TX.repasa) + '</p><ul class="prev-rep">' + rep.map(x => '<li>' + apLink(x.it) + '</li>').join("") + '</ul>' : st.mal.length ? "" : '<p>' + esc(TX.todoBien) + '</p>') +
       (mejor ? '<p class="prev-lede">' + esc(fmt(TX.mejor, { p: mejor.p, m: mejor.m })) + '</p>' : "") +
       '<div class="prev-acc"><button class="btn" type="button" data-pv="repetir">' + esc(TX.repetir) + '</button> <button class="btn ghost" type="button" data-pv="otromodo">' + esc(TX.otroModo) + '</button> <button class="btn ghost" type="button" data-pv="cerrar">' + esc(TX.cerrar) + '</button></div>',
       st.modo === "grupo");

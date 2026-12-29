@@ -347,6 +347,14 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:24px 0 60px;colo
 .theory tbody td:first-child{font-weight:600;color:var(--muted)}
 
 .theory .tablewrap{overflow-x:auto;margin:6px 0 20px}
+/* (29-12-2026) en el móvil, una tabla que no cabe se desliza: la sombra del borde avisa de que hay más, y desaparece al llegar al final */
+@media (max-width:760px){
+  .theory table:not(.etapas):not(.sinoptica),.theory .tablewrap{
+    background:linear-gradient(to right,var(--bg) 40%,transparent) left/44px 100% no-repeat local,
+      linear-gradient(to left,var(--bg) 40%,transparent) right/44px 100% no-repeat local,
+      linear-gradient(to right,color-mix(in srgb,var(--ink) 28%,transparent),transparent) left/16px 100% no-repeat scroll,
+      linear-gradient(to left,color-mix(in srgb,var(--ink) 28%,transparent),transparent) right/16px 100% no-repeat scroll}
+}
 .theory table.etapas{display:table;width:100%;min-width:620px;margin:0}
 .theory table.etapas td,.theory table.etapas th{font-size:.9rem;vertical-align:top}
 .theory table.etapas tbody td:first-child{color:var(--ink);font-weight:400}
@@ -394,6 +402,7 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:24px 0 60px;colo
    js/itinerario.js (itinerario del tema e itinerario PAU, migas) y las pantallas de inicio de los juegos.
    Mismas variables del tema; --c es el color de la materia. */
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:-8px 0 14px;font-size:.82rem;color:var(--muted)}
+@media (min-width:761px){.crumbs{margin-top:12px}}   /* (29-12-2026) con el margen negativo, la barra de arriba tapaba media línea */
 .crumbs a{color:var(--c,var(--accent));font-weight:600}
 .crumbs a:hover{text-decoration:underline}
 .crumbs [aria-current="page"]{color:var(--ink);font-weight:600}
@@ -824,7 +833,10 @@ ol.itin-temas li.temas-exp li.temas-extra button{margin-inline-start:0;width:100
   .toc-toggle .ctl-l i, .ctl-toggle .ctl-l i { font-style: normal; font-weight: 500; color: var(--muted); font-size: .8125rem; }
   .ctl-caret { flex: none; color: var(--muted); transition: transform .15s ease; }
   .ctl-open > .ctl-toggle .ctl-caret, .toc-open > .toc-toggle .ctl-caret { transform: rotate(180deg); }
-  .view:not(.ctl-open) > .filterbar, .view:not(.ctl-open) > .chips, .view:not(.ctl-open) > .crono-filter, .view:not(.ctl-open) > .crono-chips { display: none; }
+  .view:not(.ctl-open):not(.ctl-fijo) > .filterbar, .view:not(.ctl-open):not(.ctl-fijo) > .chips, .view:not(.ctl-open):not(.ctl-fijo) > .crono-filter, .view:not(.ctl-open):not(.ctl-fijo) > .crono-chips { display: none; }
+  /* (29-12-2026) el buscador del Diccionario queda siempre a la vista; plegados, solo los demás filtros */
+  #diccionario:not(.ctl-open):not(.ctl-fijo) > .filterbar { display: flex; }
+  #diccionario:not(.ctl-open):not(.ctl-fijo) > .filterbar > :not(.dictools) { display: none; }
   .view.ctl-open > .filterbar { margin-top: 10px; }
   .view.ctl-open > .chips { margin: 12px 0 6px; }
   .theory-layout:not(.toc-open) > .toc { display: none; }
@@ -952,7 +964,10 @@ ol.itin-temas li.temas-exp li.temas-extra button{margin-inline-start:0;width:100
   .toc-toggle .ctl-l i, .ctl-toggle .ctl-l i { font-style: normal; font-weight: 500; color: var(--muted); font-size: .8125rem; }
   .ctl-caret { flex: none; color: var(--muted); transition: transform .15s ease; }
   .ctl-open > .ctl-toggle .ctl-caret, .toc-open > .toc-toggle .ctl-caret { transform: rotate(180deg); }
-  .view:not(.ctl-open) > .filterbar, .view:not(.ctl-open) > .chips, .view:not(.ctl-open) > .crono-filter, .view:not(.ctl-open) > .crono-chips { display: none; }
+  .view:not(.ctl-open):not(.ctl-fijo) > .filterbar, .view:not(.ctl-open):not(.ctl-fijo) > .chips, .view:not(.ctl-open):not(.ctl-fijo) > .crono-filter, .view:not(.ctl-open):not(.ctl-fijo) > .crono-chips { display: none; }
+  /* (29-12-2026) el buscador del Diccionario queda siempre a la vista; plegados, solo los demás filtros */
+  #diccionario:not(.ctl-open):not(.ctl-fijo) > .filterbar { display: flex; }
+  #diccionario:not(.ctl-open):not(.ctl-fijo) > .filterbar > :not(.dictools) { display: none; }
   .view.ctl-open > .filterbar { margin-top: 10px; }
   .view.ctl-open > .chips { margin: 12px 0 6px; }
   .theory-layout:not(.toc-open) > .toc { display: none; }
@@ -4048,6 +4063,8 @@ figure.mq .mq-ir{font-size:.85rem;font-weight:600;color:var(--accent);white-spac
 :is(#biografias, .lg-fuera) .lg-toque{fill:transparent}
 :is(#biografias, .lg-fuera) .lg-c{fill:var(--ink);stroke:var(--surface);stroke-width:1.2}
 :is(#biografias, .lg-fuera) .lg-num{font:600 11.5px var(--sans);fill:var(--surface);pointer-events:none;font-variant-numeric:tabular-nums}
+:is(#biografias, .lg-fuera) .lg-nudo{pointer-events:none}   /* (29-12) en el mapa general, los números de las paradas que se ven en un recuadro */
+:is(#biografias, .lg-fuera) .lg-num-nudo{font-size:9.5px} :is(#biografias, .lg-fuera) .lg-num-nudo.on{fill:#ffd24a}
 :is(#biografias, .lg-fuera) .lg-m:hover .lg-c{fill:var(--e)}
 :is(#biografias, .lg-fuera) .lg-m:hover .lg-num{fill:var(--on-e)}
 :is(#biografias, .lg-fuera) .lg-m.on .lg-toque{fill:var(--e);opacity:.28}

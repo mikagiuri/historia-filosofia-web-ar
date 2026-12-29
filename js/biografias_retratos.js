@@ -345,7 +345,7 @@ const BIOGRAFIAS_RETRATOS = {
  },
  "pizan": {
   "f": "media/retratos/biografias/pizan.jpg",
-  "pie": "Christine de Pisan - cathedra (Harley MS 4431) · Iluminador anónimo (British Library, Harley MS 4431, f. 259v), c. 1410-1414 · Dominio público (manuscrito del s. XV; confirmado con la API de Commons el 18-10-2026)",
+  "pie": "Christine de Pisan - cathedra (Harley MS 4431) · Iluminador anónimo (British Library, Harley MS 4431, f. 259v), c. 1410-1414 · Dominio público (manuscrito del s. XV)",
   "page": "https://commons.wikimedia.org/wiki/File:Christine_de_Pisan_-_cathedra.jpg"
  },
  "nicolas_cusa": {
@@ -902,7 +902,7 @@ const BIOGRAFIAS_RETRATOS = {
  },
  "salome": {
   "f": "media/retratos/biografias/salome.jpg",
-  "pie": "Lou Andreas-Salomé · Hofatelier Elvira (Múnich), c. 1897 · Dominio público (PD-old-70; publicada antes de 1931; confirmado con la API de Commons el 18-10-2026)",
+  "pie": "Lou Andreas-Salomé · Hofatelier Elvira (Múnich), c. 1897 · Dominio público (publicada antes de 1931)",
   "page": "https://commons.wikimedia.org/wiki/File:Lou_Andreas-Salom%C3%A9_-_Foto_Atelier_Elvira.jpg"
  },
  "unamuno": {

@@ -6,99 +6,310 @@ window.PREVIOS_TR["fr"] = {
   "fil-metafisica": {
    "lab": "Philosophie · M · La réalité : qu'y a-t-il et comment est-ce ? (Métaphysique)",
    "aps": {
-    "1": "Qu'est-ce que la métaphysique ? (et pourquoi la science ne la remplace pas)",
-    "2": "Apparence et réalité : le monde est-il ce qu'il paraît ?",
-    "3": "De quoi tout est-il fait ? Monisme et pluralisme ; idéalisme et matérialisme",
-    "4": "Substance, essence et existence",
-    "5": "Esprit et corps aujourd'hui : une intelligence artificielle peut-elle penser ?",
-    "6": "Le temps et le changement",
-    "7": "Sommes-nous libres ? Déterminisme, indéterminisme, libertarisme et compatibilisme"
+    "que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye": {
+     "n": 1,
+     "t": "Qu'est-ce que la métaphysique ? (et pourquoi la science ne la remplace pas)"
+    },
+    "apariencia-y-realidad-es-el-mundo-lo-que-parece": {
+     "n": 2,
+     "t": "Apparence et réalité : le monde est-il ce qu'il paraît ?"
+    },
+    "de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y": {
+     "n": 3,
+     "t": "De quoi tout est-il fait ? Monisme et pluralisme ; idéalisme et matérialisme"
+    },
+    "sustancia-esencia-y-existencia": {
+     "n": 4,
+     "t": "Substance, essence et existence"
+    },
+    "mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial": {
+     "n": 5,
+     "t": "Esprit et corps aujourd'hui : une intelligence artificielle peut-elle penser ?"
+    },
+    "el-tiempo-y-el-cambio": {
+     "n": 6,
+     "t": "Le temps et le changement"
+    },
+    "somos-libres-determinismo-indeterminismo-libertarismo-y": {
+     "n": 7,
+     "t": "Sommes-nous libres ? Déterminisme, indéterminisme, libertarisme et compatibilisme"
+    }
    }
   },
   "fil-t1": {
    "lab": "Philosophie · Thème 1 · Qu'est-ce que la philosophie ?",
    "aps": {
-    "1": "Qu'est-ce que la philosophie ?",
-    "2": "Du mythe au logos",
-    "3": "Les types de savoir",
-    "4": "Les caractéristiques du savoir philosophique",
-    "5": "Les branches de la philosophie",
-    "6": "La philosophie et les autres savoirs",
-    "8": "Les fonctions de la philosophie et sa valeur aujourd'hui"
+    "que-es-la-filosofia": {
+     "n": 1,
+     "t": "Qu'est-ce que la philosophie ?"
+    },
+    "del-mito-al-logos": {
+     "n": 2,
+     "t": "Du mythe au logos"
+    },
+    "los-tipos-de-saber": {
+     "n": 3,
+     "t": "Les types de savoir"
+    },
+    "las-caracteristicas-del-saber-filosofico": {
+     "n": 4,
+     "t": "Les caractéristiques du savoir philosophique"
+    },
+    "las-ramas-de-la-filosofia": {
+     "n": 5,
+     "t": "Les branches de la philosophie"
+    },
+    "la-filosofia-y-los-otros-saberes": {
+     "n": 6,
+     "t": "La philosophie et les autres savoirs"
+    },
+    "las-funciones-de-la-filosofia-y-su-valor-hoy": {
+     "n": 8,
+     "t": "Les fonctions de la philosophie et sa valeur aujourd'hui"
+    }
    }
   },
   "fil-t2": {
-   "lab": "Philosophie · Thème 2",
+   "lab": "Philosophie · Thème 2 · L'être humain : le regard philosophique",
    "aps": {
-    "1": "Manières philosophiques de comprendre l'être humain à travers l'histoire",
-    "2": "Le corps et l'esprit : sommes-nous corps, âme, ou les deux ?",
-    "3": "L'être humain, une énigme pour lui-même",
-    "4": "Nature ou culture ? Un animal biologique et culturel",
-    "6": "Conscience, langage et personne",
-    "7": "Le problème de l'identité personnelle",
-    "8": "Le sens de l'existence"
+    "el-cristianismo-criatura-e-imagen-de-dios": {
+     "n": 3,
+     "t": "Le christianisme : créature et image de Dieu"
+    },
+    "descartes-soy-una-cosa-que-piensa": {
+     "n": 5,
+     "t": "Descartes : je suis une chose qui pense"
+    },
+    "para-ampliar-sartre-y-beauvoir-la-libertad-sin-dios": {
+     "n": 16,
+     "t": "Pour aller plus loin : Sartre et Beauvoir, la liberté sans Dieu"
+    },
+    "marx-el-ser-que-se-hace-trabajando": {
+     "n": 12,
+     "t": "Marx : l'être qui se fait en travaillant"
+    },
+    "nietzsche-crear-valores-tras-la-muerte-de-dios": {
+     "n": 13,
+     "t": "Nietzsche : créer des valeurs après la mort de Dieu"
+    },
+    "grecia-razon-alma-y-ciudad": {
+     "n": 2,
+     "t": "La Grèce : raison, âme et cité"
+    },
+    "renacimiento-y-reforma-el-ser-humano-gana-el-centro": {
+     "n": 4,
+     "t": "Renaissance et Réforme : l'être humain passe au centre"
+    },
+    "maneras-filosoficas-de-entender-al-ser-humano-a-traves-de": {
+     "n": 1,
+     "t": "Manières philosophiques de comprendre l'être humain à travers l'histoire"
+    },
+    "para-repasar-de-la-criatura-de-dios-al-ser-que-se-hace-a-si": {
+     "n": 15,
+     "t": "Pour réviser : de la créature de Dieu à l'être qui se fait lui-même"
+    }
    }
   },
-  "fil-t3": {
-   "lab": "Philosophie · Thème 3 · Que pouvons-nous connaître ?",
+  "fil-t2-ampliacion": {
+   "lab": "Philosophie · Exploration · Pour aller plus loin : corps et esprit, culture, identité et sens",
    "aps": {
-    "1": "Que pouvons-nous connaître ? La connaissance humaine",
-    "2": "Les sources de la connaissance : les sens et la raison",
-    "3": "Pouvons-nous atteindre la vérité ? Dogmatisme, scepticisme et criticisme",
-    "4": "La question de la vérité",
-    "5": "La post-vérité et les fake news",
-    "6": "Le savoir scientifique",
-    "8": "Ortega y Gasset : le perspectivisme et le triangle de la connaissance",
-    "9": "Connaître pour ne pas se laisser tromper"
-   }
-  },
-  "fil-t4": {
-   "lab": "Philosophie · Thème 4 · Logique et argumentation",
-   "aps": {
-    "1": "Qu'est-ce que la logique ?",
-    "3": "Déduction et induction",
-    "5": "La logique formelle et symbolique",
-    "6": "Les propositions catégoriques : A, E, I, O",
-    "12": "Les sophismes",
-    "19": "Au-delà de déduire et d'induire : la meilleure explication et l'analogie",
-    "22": "Définir et distinguer"
-   }
-  },
-  "fil-t5": {
-   "lab": "Philosophie · Thème 5 · Les questions de l'éthique",
-   "aps": {
-    "1": "Éthique et morale : la question de la vie bonne",
-    "2": "La liberté, condition de la morale",
-    "4": "Les grandes éthiques matérielles",
-    "5": "L'éthique formelle de Kant",
-    "6": "Émotivisme et éthique appliquée",
-    "7": "Y a-t-il des vérités morales ? Objectivisme, relativisme et subjectivisme",
-    "9": "L'utilitarisme en profondeur : peut-on calculer le bonheur ?",
-    "10": "Le soupçon de Nietzsche : maîtres, esclaves et transvaluation",
-    "11": "Éthique du care et éthique appliquée aujourd'hui",
-    "13": "L'éthique civique d'Adela Cortina"
+    "naturaleza-o-cultura-un-animal-biologico-y-cultural": {
+     "n": 1,
+     "t": "Nature ou culture ? Un animal biologique et culturel"
+    },
+    "el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas": {
+     "n": 2,
+     "t": "Le corps et l'esprit : sommes-nous corps, âme, ou les deux ?"
+    },
+    "el-ser-humano-un-enigma-para-si-mismo": {
+     "n": 4,
+     "t": "L'être humain, une énigme pour lui-même"
+    },
+    "conciencia-lenguaje-y-persona": {
+     "n": 5,
+     "t": "Conscience, langage et personne"
+    },
+    "el-problema-de-la-identidad-personal": {
+     "n": 6,
+     "t": "Le problème de l'identité personnelle"
+    },
+    "el-sentido-de-la-existencia": {
+     "n": 7,
+     "t": "Le sens de l'existence"
+    }
    }
   },
   "fil-t6": {
    "lab": "Philosophie · Thème 6 · La vie en société (Philosophie politique)",
    "aps": {
-    "1": "L'être humain, un animal social et politique",
-    "2": "Pourquoi l'État existe-t-il ? Nature contre pacte",
-    "4": "La justice : qu'est-ce qu'une société juste ?",
-    "7": "Idéologies et défis actuels",
-    "12": "Féminisme et perspective de genre",
-    "13": "Marx : la critique de la société capitaliste"
+    "feminismo-y-perspectiva-de-genero": {
+     "n": 12,
+     "t": "Féminisme et perspective de genre"
+    },
+    "el-ser-humano-un-animal-social-y-politico": {
+     "n": 1,
+     "t": "L'être humain, un animal social et politique"
+    },
+    "marx-la-critica-de-la-sociedad-capitalista": {
+     "n": 13,
+     "t": "Marx : la critique de la société capitaliste"
+    },
+    "por-que-existe-el-estado-naturaleza-frente-a-pacto": {
+     "n": 2,
+     "t": "Pourquoi l'État existe-t-il ? Nature contre pacte"
+    },
+    "la-justicia-que-es-una-sociedad-justa": {
+     "n": 4,
+     "t": "La justice : qu'est-ce qu'une société juste ?"
+    },
+    "ideologias-y-retos-de-hoy": {
+     "n": 7,
+     "t": "Idéologies et défis actuels"
+    }
+   }
+  },
+  "fil-t3": {
+   "lab": "Philosophie · Thème 3 · Que pouvons-nous connaître ?",
+   "aps": {
+    "que-podemos-conocer-el-conocimiento-humano": {
+     "n": 1,
+     "t": "Que pouvons-nous connaître ? La connaissance humaine"
+    },
+    "las-fuentes-del-conocimiento-los-sentidos-y-la-razon": {
+     "n": 2,
+     "t": "Les sources de la connaissance : les sens et la raison"
+    },
+    "podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y": {
+     "n": 3,
+     "t": "Pouvons-nous atteindre la vérité ? Dogmatisme, scepticisme et criticisme"
+    },
+    "la-cuestion-de-la-verdad": {
+     "n": 4,
+     "t": "La question de la vérité"
+    },
+    "la-posverdad-y-las-fake-news": {
+     "n": 5,
+     "t": "La post-vérité et les fake news"
+    },
+    "el-saber-cientifico": {
+     "n": 6,
+     "t": "Le savoir scientifique"
+    },
+    "ortega-y-gasset-el-perspectivismo-y-el-triangulo-del": {
+     "n": 8,
+     "t": "Ortega y Gasset : le perspectivisme et le triangle de la connaissance"
+    },
+    "conocer-para-no-dejarse-enganar": {
+     "n": 9,
+     "t": "Connaître pour ne pas se laisser tromper"
+    }
+   }
+  },
+  "fil-t4": {
+   "lab": "Philosophie · Thème 4 · Logique et argumentation",
+   "aps": {
+    "que-es-la-logica": {
+     "n": 1,
+     "t": "Qu'est-ce que la logique ?"
+    },
+    "las-falacias": {
+     "n": 12,
+     "t": "Les sophismes"
+    },
+    "mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la": {
+     "n": 19,
+     "t": "Au-delà de déduire et d'induire : la meilleure explication et l'analogie"
+    },
+    "definir-y-distinguir": {
+     "n": 22,
+     "t": "Définir et distinguer"
+    },
+    "deduccion-e-induccion": {
+     "n": 3,
+     "t": "Déduction et induction"
+    },
+    "la-logica-formal-y-simbolica": {
+     "n": 5,
+     "t": "La logique formelle et symbolique"
+    },
+    "las-proposiciones-categoricas-a-e-i-o": {
+     "n": 6,
+     "t": "Les propositions catégoriques : A, E, I, O"
+    }
+   }
+  },
+  "fil-t5": {
+   "lab": "Philosophie · Thème 5 · Les questions de l'éthique",
+   "aps": {
+    "etica-y-moral-la-pregunta-por-la-vida-buena": {
+     "n": 1,
+     "t": "Éthique et morale : la question de la vie bonne"
+    },
+    "la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion": {
+     "n": 10,
+     "t": "Le soupçon de Nietzsche : maîtres, esclaves et transvaluation"
+    },
+    "etica-del-cuidado-y-etica-aplicada-hoy": {
+     "n": 11,
+     "t": "Éthique du care et éthique appliquée aujourd'hui"
+    },
+    "la-etica-civica-de-adela-cortina": {
+     "n": 13,
+     "t": "L'éthique civique d'Adela Cortina"
+    },
+    "la-libertad-condicion-de-la-moral": {
+     "n": 2,
+     "t": "La liberté, condition de la morale"
+    },
+    "las-grandes-eticas-materiales": {
+     "n": 4,
+     "t": "Les grandes éthiques matérielles"
+    },
+    "la-etica-formal-de-kant": {
+     "n": 5,
+     "t": "L'éthique formelle de Kant"
+    },
+    "emotivismo-y-etica-aplicada": {
+     "n": 6,
+     "t": "Émotivisme et éthique appliquée"
+    },
+    "hay-verdades-morales-objetivismo-relativismo-y-subjetivismo": {
+     "n": 7,
+     "t": "Y a-t-il des vérités morales ? Objectivisme, relativisme et subjectivisme"
+    },
+    "el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad": {
+     "n": 9,
+     "t": "L'utilitarisme en profondeur : peut-on calculer le bonheur ?"
+    }
    }
   },
   "fil-t7": {
    "lab": "Philosophie · Thème 7 · Qu'est-ce que l'art ? (Esthétique)",
    "aps": {
-    "2": "Le beau : est-il dans l'objet ou dans le sujet ?",
-    "3": "Le jugement de goût : Hume et Kant",
-    "4": "Qu'est-ce que l'art ? Les grandes théories",
-    "6": "Art, émotions, culture et morale",
-    "7": "Le rôle politique de l'art",
-    "8": "Esthétique contemporaine : l'image et la culture audiovisuelle"
+    "lo-bello-esta-en-el-objeto-o-en-el-sujeto": {
+     "n": 2,
+     "t": "Le beau : est-il dans l'objet ou dans le sujet ?"
+    },
+    "el-juicio-del-gusto-hume-y-kant": {
+     "n": 3,
+     "t": "Le jugement de goût : Hume et Kant"
+    },
+    "que-es-el-arte-las-grandes-teorias": {
+     "n": 4,
+     "t": "Qu'est-ce que l'art ? Les grandes théories"
+    },
+    "arte-emociones-cultura-y-moral": {
+     "n": 6,
+     "t": "Art, émotions, culture et morale"
+    },
+    "el-papel-politico-del-arte": {
+     "n": 7,
+     "t": "Le rôle politique de l'art"
+    },
+    "estetica-contemporanea-la-imagen-y-la-cultura-audiovisual": {
+     "n": 8,
+     "t": "Esthétique contemporaine : l'image et la culture audiovisuelle"
+    }
    }
   }
  },
@@ -4578,7 +4789,7 @@ window.PREVIOS_TR["fr"] = {
   ],
   "fb": "L'idéalisme transcendantal admet qu'il existe des choses en soi, mais soutient que nous ne connaissons que des phénomènes ; c'est pourquoi il correspond à affirmer que la table existe et, en même temps, que nous ne la connaissons pas telle qu'elle est en soi.",
   "pistas": [
-   "La phrase ne défend pas que la connaissance soit simplement partielle ni que nous percevions les choses telles qu'elles sont.",
+   "La phrase ne soutient pas que la connaissance soit simplement partielle ni que nous percevions les choses telles qu'elles sont.",
    "Elle distingue entre ce que la chose est en soi et ce qui apparaît au sujet."
   ]
  },
@@ -8680,7 +8891,7 @@ window.PREVIOS_TR["fr"] = {
   ],
   "fb": "L'autonomisme affirme que l'art a ses propres règles, indépendantes de la morale.",
   "pistas": [
-   "Il ne défend pas que l'art doive servir la morale ni la politique.",
+   "Il ne soutient pas que l'art doive servir la morale ni la politique.",
    "Il soutient que la création artistique est régie par des critères propres."
   ]
  },

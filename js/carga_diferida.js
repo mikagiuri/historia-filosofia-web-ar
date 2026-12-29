@@ -58,6 +58,7 @@
     if (!d || window.textosListos(n, k)) return Promise.resolve();
     if (!porClave(n)) return pedir(n, d);
     if (k == null){ var T = global(n); return Promise.all(Object.keys(T || {}).map(function(x){ return window.cargarTextos(n, x); })); }
+    var G = global(n); if (G && !G[k]) return Promise.resolve();   // (29-12-2026) tema de la otra web: aquí no hay fichero que pedir (daba 404)
     return pedir(idDe(n, k), d.dir + fichero(k) + ".js");
   };
   document.addEventListener("DOMContentLoaded", function(){

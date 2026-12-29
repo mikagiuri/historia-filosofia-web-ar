@@ -6,99 +6,310 @@ window.PREVIOS_TR["nl"] = {
   "fil-metafisica": {
    "lab": "Filosofie · M · De werkelijkheid: wat is er en hoe is die? (Metafysica)",
    "aps": {
-    "1": "Wat is metafysica? (en waarom de wetenschap haar niet vervangt)",
-    "2": "Schijn en werkelijkheid: is de wereld wat ze lijkt?",
-    "3": "Waar is alles van gemaakt? Monisme en pluralisme; idealisme en materialisme",
-    "4": "Substantie, essentie en existentie",
-    "5": "Geest en lichaam vandaag: kan een kunstmatige intelligentie denken?",
-    "6": "Tijd en verandering",
-    "7": "Zijn we vrij? Determinisme, indeterminisme, libertarisme en compatibilisme"
+    "que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye": {
+     "n": 1,
+     "t": "Wat is metafysica? (en waarom de wetenschap haar niet vervangt)"
+    },
+    "apariencia-y-realidad-es-el-mundo-lo-que-parece": {
+     "n": 2,
+     "t": "Schijn en werkelijkheid: is de wereld wat ze lijkt?"
+    },
+    "de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y": {
+     "n": 3,
+     "t": "Waar is alles van gemaakt? Monisme en pluralisme; idealisme en materialisme"
+    },
+    "sustancia-esencia-y-existencia": {
+     "n": 4,
+     "t": "Substantie, essentie en existentie"
+    },
+    "mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial": {
+     "n": 5,
+     "t": "Geest en lichaam vandaag: kan een kunstmatige intelligentie denken?"
+    },
+    "el-tiempo-y-el-cambio": {
+     "n": 6,
+     "t": "Tijd en verandering"
+    },
+    "somos-libres-determinismo-indeterminismo-libertarismo-y": {
+     "n": 7,
+     "t": "Zijn we vrij? Determinisme, indeterminisme, libertarisme en compatibilisme"
+    }
    }
   },
   "fil-t1": {
    "lab": "Filosofie · Thema 1 · Wat is filosofie?",
    "aps": {
-    "1": "Wat is filosofie?",
-    "2": "Van de mythe naar de logos",
-    "3": "De soorten kennis",
-    "4": "De kenmerken van filosofische kennis",
-    "5": "De takken van de filosofie",
-    "6": "De filosofie en de andere kennisgebieden",
-    "8": "De functies van de filosofie en haar waarde vandaag"
+    "que-es-la-filosofia": {
+     "n": 1,
+     "t": "Wat is filosofie?"
+    },
+    "del-mito-al-logos": {
+     "n": 2,
+     "t": "Van de mythe naar de logos"
+    },
+    "los-tipos-de-saber": {
+     "n": 3,
+     "t": "De soorten kennis"
+    },
+    "las-caracteristicas-del-saber-filosofico": {
+     "n": 4,
+     "t": "De kenmerken van filosofische kennis"
+    },
+    "las-ramas-de-la-filosofia": {
+     "n": 5,
+     "t": "De takken van de filosofie"
+    },
+    "la-filosofia-y-los-otros-saberes": {
+     "n": 6,
+     "t": "De filosofie en de andere kennisgebieden"
+    },
+    "las-funciones-de-la-filosofia-y-su-valor-hoy": {
+     "n": 8,
+     "t": "De functies van de filosofie en haar waarde vandaag"
+    }
    }
   },
   "fil-t2": {
-   "lab": "Filosofie · Thema 2",
+   "lab": "Filosofie · Thema 2 · De mens: de filosofische blik",
    "aps": {
-    "1": "Filosofische manieren om de mens door de geschiedenis heen te begrijpen",
-    "2": "Het lichaam en de geest: zijn we lichaam, ziel, of allebei?",
-    "3": "De mens, een raadsel voor zichzelf",
-    "4": "Natuur of cultuur? Een biologisch en cultureel dier",
-    "6": "Bewustzijn, taal en persoon",
-    "7": "Het probleem van de persoonlijke identiteit",
-    "8": "De zin van het bestaan"
+    "el-cristianismo-criatura-e-imagen-de-dios": {
+     "n": 3,
+     "t": "Het christendom: schepsel en beeld van God"
+    },
+    "descartes-soy-una-cosa-que-piensa": {
+     "n": 5,
+     "t": "Descartes: ik ben een ding dat denkt"
+    },
+    "para-ampliar-sartre-y-beauvoir-la-libertad-sin-dios": {
+     "n": 16,
+     "t": "Om verder te gaan: Sartre en Beauvoir, vrijheid zonder God"
+    },
+    "marx-el-ser-que-se-hace-trabajando": {
+     "n": 12,
+     "t": "Marx: het wezen dat zichzelf maakt door te werken"
+    },
+    "nietzsche-crear-valores-tras-la-muerte-de-dios": {
+     "n": 13,
+     "t": "Nietzsche: waarden scheppen na de dood van God"
+    },
+    "grecia-razon-alma-y-ciudad": {
+     "n": 2,
+     "t": "Griekenland: rede, ziel en stad"
+    },
+    "renacimiento-y-reforma-el-ser-humano-gana-el-centro": {
+     "n": 4,
+     "t": "Renaissance en Reformatie: de mens komt in het middelpunt"
+    },
+    "maneras-filosoficas-de-entender-al-ser-humano-a-traves-de": {
+     "n": 1,
+     "t": "Filosofische manieren om de mens door de geschiedenis heen te begrijpen"
+    },
+    "para-repasar-de-la-criatura-de-dios-al-ser-que-se-hace-a-si": {
+     "n": 15,
+     "t": "Om te herhalen: van schepsel van God tot wezen dat zichzelf maakt"
+    }
    }
   },
-  "fil-t3": {
-   "lab": "Filosofie · Thema 3 · Wat kunnen we kennen?",
+  "fil-t2-ampliacion": {
+   "lab": "Filosofie · Verkenning · Ter verdieping: lichaam en geest, cultuur, identiteit en zin",
    "aps": {
-    "1": "Wat kunnen we kennen? De menselijke kennis",
-    "2": "De bronnen van kennis: de zintuigen en de rede",
-    "3": "Kunnen we de waarheid bereiken? Dogmatisme, scepticisme en criticisme",
-    "4": "La cuestión de la verdad",
-    "5": "Post-truth en fake news",
-    "6": "Wetenschappelijk weten",
-    "8": "Ortega y Gasset: het perspectivisme en de driehoek van de kennis",
-    "9": "Kennen om je niet te laten bedriegen"
-   }
-  },
-  "fil-t4": {
-   "lab": "Filosofie · Thema 4 · Logica en argumentatie",
-   "aps": {
-    "1": "Wat is logica?",
-    "3": "Deductie en inductie",
-    "5": "Formele en symbolische logica",
-    "6": "De categorische proposities: A, E, I, O",
-    "12": "Drogredenen",
-    "19": "Verder dan deductie en inductie: de beste verklaring en de analogie",
-    "22": "Definiëren en onderscheiden"
-   }
-  },
-  "fil-t5": {
-   "lab": "Filosofie · Thema 5 · De vragen van de ethiek",
-   "aps": {
-    "1": "Ethiek en moraal: de vraag naar het goede leven",
-    "2": "De vrijheid, voorwaarde voor de moraal",
-    "4": "De grote materiële ethieken",
-    "5": "De formele ethiek van Kant",
-    "6": "Emotivisme en toegepaste ethiek",
-    "7": "Bestaan er morele waarheden? Objectivisme, relativisme en subjectivisme",
-    "9": "Het utilitarisme grondig: kun je geluk berekenen?",
-    "10": "De argwaan van Nietzsche: heren, slaven en omwaardering",
-    "11": "Zorgethiek en toegepaste ethiek vandaag",
-    "13": "De burgerethiek van Adela Cortina"
+    "naturaleza-o-cultura-un-animal-biologico-y-cultural": {
+     "n": 1,
+     "t": "Natuur of cultuur? Een biologisch en cultureel dier"
+    },
+    "el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas": {
+     "n": 2,
+     "t": "Het lichaam en de geest: zijn we lichaam, ziel, of allebei?"
+    },
+    "el-ser-humano-un-enigma-para-si-mismo": {
+     "n": 4,
+     "t": "De mens, een raadsel voor zichzelf"
+    },
+    "conciencia-lenguaje-y-persona": {
+     "n": 5,
+     "t": "Bewustzijn, taal en persoon"
+    },
+    "el-problema-de-la-identidad-personal": {
+     "n": 6,
+     "t": "Het probleem van de persoonlijke identiteit"
+    },
+    "el-sentido-de-la-existencia": {
+     "n": 7,
+     "t": "De zin van het bestaan"
+    }
    }
   },
   "fil-t6": {
    "lab": "Filosofie · Thema 6 · Het leven in de samenleving (politieke filosofie)",
    "aps": {
-    "1": "De mens, een sociaal en politiek dier",
-    "2": "Waarom bestaat de staat? Natuur tegenover verdrag",
-    "4": "Rechtvaardigheid: wat is een rechtvaardige samenleving?",
-    "7": "Ideologieën en uitdagingen van vandaag",
-    "12": "Feminisme en genderperspectief",
-    "13": "Marx: de kritiek op de kapitalistische samenleving"
+    "feminismo-y-perspectiva-de-genero": {
+     "n": 12,
+     "t": "Feminisme en genderperspectief"
+    },
+    "el-ser-humano-un-animal-social-y-politico": {
+     "n": 1,
+     "t": "De mens, een sociaal en politiek dier"
+    },
+    "marx-la-critica-de-la-sociedad-capitalista": {
+     "n": 13,
+     "t": "Marx: de kritiek op de kapitalistische samenleving"
+    },
+    "por-que-existe-el-estado-naturaleza-frente-a-pacto": {
+     "n": 2,
+     "t": "Waarom bestaat de staat? Natuur tegenover verdrag"
+    },
+    "la-justicia-que-es-una-sociedad-justa": {
+     "n": 4,
+     "t": "Rechtvaardigheid: wat is een rechtvaardige samenleving?"
+    },
+    "ideologias-y-retos-de-hoy": {
+     "n": 7,
+     "t": "Ideologieën en uitdagingen van vandaag"
+    }
+   }
+  },
+  "fil-t3": {
+   "lab": "Filosofie · Thema 3 · Wat kunnen we kennen?",
+   "aps": {
+    "que-podemos-conocer-el-conocimiento-humano": {
+     "n": 1,
+     "t": "Wat kunnen we kennen? De menselijke kennis"
+    },
+    "las-fuentes-del-conocimiento-los-sentidos-y-la-razon": {
+     "n": 2,
+     "t": "De bronnen van kennis: de zintuigen en de rede"
+    },
+    "podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y": {
+     "n": 3,
+     "t": "Kunnen we de waarheid bereiken? Dogmatisme, scepticisme en criticisme"
+    },
+    "la-cuestion-de-la-verdad": {
+     "n": 4,
+     "t": "De kwestie van de waarheid"
+    },
+    "la-posverdad-y-las-fake-news": {
+     "n": 5,
+     "t": "Post-truth en fake news"
+    },
+    "el-saber-cientifico": {
+     "n": 6,
+     "t": "Wetenschappelijk weten"
+    },
+    "ortega-y-gasset-el-perspectivismo-y-el-triangulo-del": {
+     "n": 8,
+     "t": "Ortega y Gasset: het perspectivisme en de driehoek van de kennis"
+    },
+    "conocer-para-no-dejarse-enganar": {
+     "n": 9,
+     "t": "Kennen om je niet te laten bedriegen"
+    }
+   }
+  },
+  "fil-t4": {
+   "lab": "Filosofie · Thema 4 · Logica en argumentatie",
+   "aps": {
+    "que-es-la-logica": {
+     "n": 1,
+     "t": "Wat is logica?"
+    },
+    "las-falacias": {
+     "n": 12,
+     "t": "Drogredenen"
+    },
+    "mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la": {
+     "n": 19,
+     "t": "Verder dan deductie en inductie: de beste verklaring en de analogie"
+    },
+    "definir-y-distinguir": {
+     "n": 22,
+     "t": "Definiëren en onderscheiden"
+    },
+    "deduccion-e-induccion": {
+     "n": 3,
+     "t": "Deductie en inductie"
+    },
+    "la-logica-formal-y-simbolica": {
+     "n": 5,
+     "t": "Formele en symbolische logica"
+    },
+    "las-proposiciones-categoricas-a-e-i-o": {
+     "n": 6,
+     "t": "De categorische proposities: A, E, I, O"
+    }
+   }
+  },
+  "fil-t5": {
+   "lab": "Filosofie · Thema 5 · De vragen van de ethiek",
+   "aps": {
+    "etica-y-moral-la-pregunta-por-la-vida-buena": {
+     "n": 1,
+     "t": "Ethiek en moraal: de vraag naar het goede leven"
+    },
+    "la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion": {
+     "n": 10,
+     "t": "De argwaan van Nietzsche: heren, slaven en omwaardering"
+    },
+    "etica-del-cuidado-y-etica-aplicada-hoy": {
+     "n": 11,
+     "t": "Zorgethiek en toegepaste ethiek vandaag"
+    },
+    "la-etica-civica-de-adela-cortina": {
+     "n": 13,
+     "t": "De burgerethiek van Adela Cortina"
+    },
+    "la-libertad-condicion-de-la-moral": {
+     "n": 2,
+     "t": "De vrijheid, voorwaarde voor de moraal"
+    },
+    "las-grandes-eticas-materiales": {
+     "n": 4,
+     "t": "De grote materiële ethieken"
+    },
+    "la-etica-formal-de-kant": {
+     "n": 5,
+     "t": "De formele ethiek van Kant"
+    },
+    "emotivismo-y-etica-aplicada": {
+     "n": 6,
+     "t": "Emotivisme en toegepaste ethiek"
+    },
+    "hay-verdades-morales-objetivismo-relativismo-y-subjetivismo": {
+     "n": 7,
+     "t": "Bestaan er morele waarheden? Objectivisme, relativisme en subjectivisme"
+    },
+    "el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad": {
+     "n": 9,
+     "t": "Het utilitarisme grondig: kun je geluk berekenen?"
+    }
    }
   },
   "fil-t7": {
    "lab": "Filosofie · Thema 7 · Wat is kunst? (Esthetica)",
    "aps": {
-    "2": "Het schone: zit het in het object of in het subject?",
-    "3": "Het smaakoordeel: Hume en Kant",
-    "4": "Wat is kunst? De grote theorieën",
-    "6": "Kunst, emoties, cultuur en moraal",
-    "7": "De politieke rol van kunst",
-    "8": "Hedendaagse esthetica: het beeld en de audiovisuele cultuur"
+    "lo-bello-esta-en-el-objeto-o-en-el-sujeto": {
+     "n": 2,
+     "t": "Het schone: zit het in het object of in het subject?"
+    },
+    "el-juicio-del-gusto-hume-y-kant": {
+     "n": 3,
+     "t": "Het smaakoordeel: Hume en Kant"
+    },
+    "que-es-el-arte-las-grandes-teorias": {
+     "n": 4,
+     "t": "Wat is kunst? De grote theorieën"
+    },
+    "arte-emociones-cultura-y-moral": {
+     "n": 6,
+     "t": "Kunst, emoties, cultuur en moraal"
+    },
+    "el-papel-politico-del-arte": {
+     "n": 7,
+     "t": "De politieke rol van kunst"
+    },
+    "estetica-contemporanea-la-imagen-y-la-cultura-audiovisual": {
+     "n": 8,
+     "t": "Hedendaagse esthetica: het beeld en de audiovisuele cultuur"
+    }
    }
   }
  },
@@ -2947,7 +3158,7 @@ window.PREVIOS_TR["nl"] = {
  "fil-t2/7#1": {
   "q": "Wat verdedigt het transhumanisme?",
   "o": [
-   "Dat het ik slechts een verzameling waarnemingen is die elkaar opvolgen zonder vaste ziel",
+   "Dat het ik slechts een verzameling percepties is die elkaar opvolgen zonder vaste ziel",
    "Dat cultuur een tweede matrix is waarin we uiteindelijk gevormd worden",
    "Dat de mens zijn eigen waarden moet creëren na de dood van God",
    "De techniek gebruiken om lichamelijke grenzen te overstijgen en de soort te verbeteren"
@@ -2978,7 +3189,7 @@ window.PREVIOS_TR["nl"] = {
    "Het criterium van het geheugen (Locke)",
    "Het criterium van lichamelijke continuïteit",
    "Het criterium van het zelfverhaal",
-   "Het criterium van het ik als bundel van waarnemingen"
+   "Het criterium van het ik als bundel van percepties"
   ],
   "fb": "Hij gebruikt het criterium van het geheugen: de continuïteit van het bewustzijn en de herinneringen geeft eenheid aan het ik, zoals Locke benadrukte.",
   "pistas": [
@@ -3015,14 +3226,14 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t2/7#6": {
-  "q": "“Het ik is niets meer dan een verzameling van elkaar opvolgende waarnemingen en toestanden.” Welke auteur verdedigde dit idee?",
+  "q": "“Het ik is niets meer dan een verzameling van elkaar opvolgende percepties en toestanden.” Welke auteur verdedigde dit idee?",
   "o": [
    "John Locke",
    "René Descartes",
    "David Hume",
    "Plato"
   ],
-  "fb": "Hume ontkent dat er een stabiele ziel of substantie bestaat en herleidt het ik tot een verzameling van opeenvolgende waarnemingen.",
+  "fb": "Hume ontkent dat er een stabiele ziel of substantie bestaat en herleidt het ik tot een verzameling van opeenvolgende percepties.",
   "pistas": [
    "Deze auteur ontkende dat er achter de continuïteit een stabiele ziel of substantie schuilgaat.",
    "Hij is een Schotse empirist, geen rationalist."
@@ -4768,7 +4979,7 @@ window.PREVIOS_TR["nl"] = {
   "q": "Een jongen schept erover op dat hij zelfstandig denkt en zijn ideeën niet hoeft te toetsen; bovendien eist hij onmogelijke bewijzen voor wat hem niet bevalt, maar accepteert hij zonder bewijs wat hem wel bevalt. Wat ontbreekt hem volgens de stelregels van Kant uit de theorie van het 1e jaar?",
   "o": [
    "Zich laten meeslepen door de meerderheid om niet geïsoleerd te raken.",
-   "Zonder uitzondering alle instellingen wantrouwen.",
+   "Zonder uitzondering alle instituties wantrouwen.",
    "Zijn ideeën met anderen toetsen en zichzelf niet tegenspreken.",
    "Accepteren dat er geen manier is om mening van kennis te onderscheiden."
   ],
@@ -4783,7 +4994,7 @@ window.PREVIOS_TR["nl"] = {
   "o": [
    "Ja, want hoe meer je alle bronnen wantrouwt, hoe kritischer je bent.",
    "Nee: een kritische houding controleert en is bereid zich te corrigeren; die achterdocht beschouwt het ontbreken van bewijs als bewijs en laat zich door niets corrigeren.",
-   "Ja, mits de achterdocht gericht is tegen de media en de officiële instellingen.",
+   "Ja, mits de achterdocht gericht is tegen de media en de officiële instituties.",
    "Nee, want kritisch denken bestaat eruit altijd te vertrouwen op degene die het meeste gezag over het onderwerp heeft."
   ],
   "fb": "De theorie van het 1e jaar zegt dat autonomie niet betekent niemand te vertrouwen: je moet toetsen en openstaan om je eigen oordeel te corrigeren. Het complotdenken dat zichzelf afsluit, doet het tegenovergestelde.",
@@ -6197,7 +6408,7 @@ window.PREVIOS_TR["nl"] = {
   "o": [
    "Omdat morele normen alleen bindend zijn voor wie ze schriftelijk aanvaardt",
    "Omdat er zonder vrijheid geen verschillende gewoonten tussen volkeren zouden zijn",
-   "Omdat vrijheid erin bestaat altijd je eigen passies te volgen",
+   "Omdat vrijheid erin bestaat altijd je eigen hartstochten te volgen",
    "Omdat als alles bepaald zou zijn, er geen lof of verwijt mogelijk zou zijn"
   ],
   "fb": "De ethiek veronderstelt dat de mens kan kiezen en verantwoordelijk is voor zijn daden; zonder vrijheid zouden lof en verwijt geen zin hebben.",
@@ -6756,7 +6967,7 @@ window.PREVIOS_TR["nl"] = {
   "q": "Volgens Bentham, welke twee meesters regeren de menselijke natuur?",
   "o": [
    "Pijn en genot",
-   "De rede en de passie",
+   "De rede en de hartstocht",
    "De plicht en het geluk",
    "Het eigenbelang en het mededogen"
   ],
@@ -7495,14 +7706,14 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t6/12#6": {
-  "q": "Een bedrijf neemt witte vrouwen aan op kantoor en zwarte mannen in de fabriek; er zijn geen zwarte vrouwen. De rechtbank concludeert dat er geen discriminatie op grond van geslacht of ras is. Welk concept van Kimberlé Crenshaw laat zien wat de rechtbank niet ziet?",
+  "q": "Een bedrijf neemt witte vrouwen aan op kantoor en zwarte mannen in de fabriek; er zijn geen zwarte vrouwen. De rechtbank concludeert dat er geen discriminatie op grond van sekse of ras is. Welk concept van Kimberlé Crenshaw laat zien wat de rechtbank niet ziet?",
   "o": [
    "Intersectionaliteit",
    "Genderperspectief",
    "Patriarchaat",
    "Performativiteit"
   ],
-  "fb": "Crenshaw legt met het beeld van een kruispunt uit dat discriminaties elkaar kruisen: geslacht en ras afzonderlijk bekijken laat degene die beide tegelijk ondergaat verdwijnen.",
+  "fb": "Crenshaw legt met het beeld van een kruispunt uit dat discriminaties elkaar kruisen: sekse en ras afzonderlijk bekijken laat degene die beide tegelijk ondergaat verdwijnen.",
   "pistas": [
    "Het beeld is een kruispunt: de schade kan uit de ene richting komen, uit de andere, of uit de botsing.",
    "Elke discriminatie afzonderlijk bekijken kan bepaalde mensen van de kaart vegen."
@@ -7523,7 +7734,7 @@ window.PREVIOS_TR["nl"] = {
   ]
  },
  "fil-t6/12#8": {
-  "q": "Martha Nussbaum bekritiseerde Judith Butler om een verbaal radicalisme dat de instellingen onaangetast laat. Wat verdedigde Nussbaum tegenover die strategie?",
+  "q": "Martha Nussbaum bekritiseerde Judith Butler om een verbaal radicalisme dat de instituties onaangetast laat. Wat verdedigde Nussbaum tegenover die strategie?",
   "o": [
    "Een feminisme van concrete hervormingen en capaciteiten",
    "De symbolische afschaffing van gender",
@@ -7754,7 +7965,7 @@ window.PREVIOS_TR["nl"] = {
    "De algemene wil van Rousseau",
    "Het goddelijk recht van koningen"
   ],
-  "fb": "Weber definieert de moderne staat als de instelling die erin slaagt het monopolie op legitiem fysiek geweld voor zichzelf te reserveren; een gewapende patrouille buiten de wet daagt dat monopolie uit.",
+  "fb": "Weber definieert de moderne staat als de institutie die erin slaagt het monopolie op legitiem fysiek geweld voor zichzelf te reserveren; een gewapende patrouille buiten de wet daagt dat monopolie uit.",
   "pistas": [
    "Denk aan wat alleen de staat kan doen en niemand anders, volgens de klassieke definitie.",
    "Het gaat niet om hoe de macht wordt verdeeld of wie de wetten maakt, maar om wie wettig geweld mag gebruiken."
@@ -7794,12 +8005,12 @@ window.PREVIOS_TR["nl"] = {
    "De strikte gehoorzaamheid aan elke wet die de regering van dat moment uitvaardigt",
    "De evenredige straf die iemand krijgt die een misdrijf begaat",
    "De absolute gelijkheid van goederen tussen alle burgers",
-   "De deugd van instellingen: lasten en baten billijk verdelen"
+   "De deugd van instituties: lasten en baten billijk verdelen"
   ],
-  "fb": "Rechtvaardigheid wordt gedefinieerd als de deugd van instellingen, die lasten en baten op billijke wijze verdeelt.",
+  "fb": "Rechtvaardigheid wordt gedefinieerd als de deugd van instituties, die lasten en baten op billijke wijze verdeelt.",
   "pistas": [
    "Het beperkt zich niet tot het gehoorzamen van wetten of het bestraffen van misdrijven.",
-   "Het gaat om een deugd van instellingen, niet om een absolute gelijkheid."
+   "Het gaat om een deugd van instituties, niet om een absolute gelijkheid."
   ]
  },
  "fil-t6/4#4": {
@@ -8342,7 +8553,7 @@ window.PREVIOS_TR["nl"] = {
    "Het sublieme en het tragische",
    "De proportie en het nut"
   ],
-  "fb": "Nietzsche verklaart de Griekse kunst door de spanning tussen het apollinische (vorm, maat, helderheid) en het dionysische (roes, passie, chaos).",
+  "fb": "Nietzsche verklaart de Griekse kunst door de spanning tussen het apollinische (vorm, maat, helderheid) en het dionysische (roes, hartstocht, chaos).",
   "pistas": [
    "Het zijn geen twee klassieke esthetische categorieën zoals het schone en het sublieme.",
    "Denk aan de twee Griekse goden die hun naam geven aan die krachten."

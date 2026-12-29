@@ -43,6 +43,9 @@
     if (n) l = g.getAttribute("aria-label") || "";
     setHtml(btn, '<span class="ctl-l">' + esc(l) + (n ? ' <i>' + n + '</i>' : '') + '</span><span class="ctl-caret" aria-hidden="true">▾</span>');
     setHidden(btn, !l);
+    /* (29-12-2026) si no hay nada con que rotular el botón, los controles no se pliegan: en el Diccionario de Filosofía y de
+       Pensamiento crítico (solo buscador y área) quedaban escondidos sin botón que los abriera */
+    if (sec.classList.contains("ctl-fijo") !== !l) sec.classList.toggle("ctl-fijo", !l);
   }
   function ensureToc(toc){
     var lay = toc.parentNode; if (!lay || !lay.classList.contains("theory-layout")) return;

@@ -40,6 +40,7 @@ function loadDisert(k){
   const d = DISERTACIONES[k], body = document.getElementById("disertbody");
   if (!d || !body) return;
   body.innerHTML = '<div class="theory-head"><span class="kick" style="color:var(--' + (d.subject || "accent") + ')">' + d.kick + '</span><h1>' + d.title + '</h1></div>' + d.html;
+  if (window.Itinerario && window.Itinerario.marcarOtraWeb) window.Itinerario.marcarOtraWeb(body);   // (29-12-2026) «… (en la web de 1.º)», como en la Teoría
   const hs = [...body.querySelectorAll("h2")];
   hs.forEach((h, i) => { h.id = "dh-" + i; });
   const toc = document.getElementById("diserttoc");

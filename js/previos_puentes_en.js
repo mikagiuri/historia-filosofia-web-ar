@@ -6,99 +6,310 @@ window.PREVIOS_TR["en"] = {
   "fil-metafisica": {
    "lab": "Philosophy · M · Reality: what is there and what is it like? (Metaphysics)",
    "aps": {
-    "1": "What is metaphysics? (and why science does not replace it)",
-    "2": "Appearance and reality: is the world what it seems?",
-    "3": "What is everything made of? Monism and pluralism; idealism and materialism",
-    "4": "Substance, essence and existence",
-    "5": "Mind and body today: can an artificial intelligence think?",
-    "6": "Time and change",
-    "7": "Are we free? Determinism, indeterminism, libertarianism and compatibilism"
+    "que-es-la-metafisica-y-por-que-la-ciencia-no-la-sustituye": {
+     "n": 1,
+     "t": "What is metaphysics? (and why science does not replace it)"
+    },
+    "apariencia-y-realidad-es-el-mundo-lo-que-parece": {
+     "n": 2,
+     "t": "Appearance and reality: is the world what it seems?"
+    },
+    "de-que-esta-hecho-todo-monismo-y-pluralismo-idealismo-y": {
+     "n": 3,
+     "t": "What is everything made of? Monism and pluralism; idealism and materialism"
+    },
+    "sustancia-esencia-y-existencia": {
+     "n": 4,
+     "t": "Substance, essence and existence"
+    },
+    "mente-y-cuerpo-hoy-puede-pensar-una-inteligencia-artificial": {
+     "n": 5,
+     "t": "Mind and body today: can an artificial intelligence think?"
+    },
+    "el-tiempo-y-el-cambio": {
+     "n": 6,
+     "t": "Time and change"
+    },
+    "somos-libres-determinismo-indeterminismo-libertarismo-y": {
+     "n": 7,
+     "t": "Are we free? Determinism, indeterminism, libertarianism and compatibilism"
+    }
    }
   },
   "fil-t1": {
    "lab": "Philosophy · Topic 1 · What is philosophy?",
    "aps": {
-    "1": "What is philosophy?",
-    "2": "From myth to logos",
-    "3": "Types of knowledge",
-    "4": "The characteristics of philosophical knowledge",
-    "5": "The branches of philosophy",
-    "6": "Philosophy and the other kinds of knowledge",
-    "8": "The functions of philosophy and its value today"
+    "que-es-la-filosofia": {
+     "n": 1,
+     "t": "What is philosophy?"
+    },
+    "del-mito-al-logos": {
+     "n": 2,
+     "t": "From myth to logos"
+    },
+    "los-tipos-de-saber": {
+     "n": 3,
+     "t": "Types of knowledge"
+    },
+    "las-caracteristicas-del-saber-filosofico": {
+     "n": 4,
+     "t": "The characteristics of philosophical knowledge"
+    },
+    "las-ramas-de-la-filosofia": {
+     "n": 5,
+     "t": "The branches of philosophy"
+    },
+    "la-filosofia-y-los-otros-saberes": {
+     "n": 6,
+     "t": "Philosophy and the other kinds of knowledge"
+    },
+    "las-funciones-de-la-filosofia-y-su-valor-hoy": {
+     "n": 8,
+     "t": "The functions of philosophy and its value today"
+    }
    }
   },
   "fil-t2": {
-   "lab": "Philosophy · Topic 2",
+   "lab": "Philosophy · Topic 2 · The human being: the philosophical view",
    "aps": {
-    "1": "Philosophical ways of understanding the human being throughout history",
-    "2": "Body and mind: are we body, soul, or both?",
-    "3": "The human being, an enigma to itself",
-    "4": "Nature or culture? A biological and cultural animal",
-    "6": "Consciousness, language and person",
-    "7": "The problem of personal identity",
-    "8": "The meaning of existence"
+    "el-cristianismo-criatura-e-imagen-de-dios": {
+     "n": 3,
+     "t": "Christianity: creature and image of God"
+    },
+    "descartes-soy-una-cosa-que-piensa": {
+     "n": 5,
+     "t": "Descartes: I am a thing that thinks"
+    },
+    "para-ampliar-sartre-y-beauvoir-la-libertad-sin-dios": {
+     "n": 16,
+     "t": "Going further: Sartre and Beauvoir, freedom without God"
+    },
+    "marx-el-ser-que-se-hace-trabajando": {
+     "n": 12,
+     "t": "Marx: the being that makes itself by working"
+    },
+    "nietzsche-crear-valores-tras-la-muerte-de-dios": {
+     "n": 13,
+     "t": "Nietzsche: creating values after the death of God"
+    },
+    "grecia-razon-alma-y-ciudad": {
+     "n": 2,
+     "t": "Greece: reason, soul and city"
+    },
+    "renacimiento-y-reforma-el-ser-humano-gana-el-centro": {
+     "n": 4,
+     "t": "Renaissance and Reformation: the human being takes the centre"
+    },
+    "maneras-filosoficas-de-entender-al-ser-humano-a-traves-de": {
+     "n": 1,
+     "t": "Philosophical ways of understanding the human being throughout history"
+    },
+    "para-repasar-de-la-criatura-de-dios-al-ser-que-se-hace-a-si": {
+     "n": 15,
+     "t": "For revision: from God’s creature to the being that makes itself"
+    }
    }
   },
-  "fil-t3": {
-   "lab": "Philosophy · Topic 3 · What can we know?",
+  "fil-t2-ampliacion": {
+   "lab": "Philosophy · Exploration · Going further: body and mind, culture, identity and meaning",
    "aps": {
-    "1": "What can we know? Human knowledge",
-    "2": "The sources of knowledge: the senses and reason",
-    "3": "Can we reach the truth? Dogmatism, scepticism and criticism",
-    "4": "The question of truth",
-    "5": "Post-truth and fake news",
-    "6": "Scientific knowledge",
-    "8": "Ortega y Gasset: perspectivism and the triangle of knowledge",
-    "9": "Knowing so as not to be deceived"
-   }
-  },
-  "fil-t4": {
-   "lab": "Philosophy · Topic 4 · Logic and argumentation",
-   "aps": {
-    "1": "What is logic?",
-    "3": "Deduction and induction",
-    "5": "Formal and symbolic logic",
-    "6": "Categorical propositions: A, E, I, O",
-    "12": "Fallacies",
-    "19": "Beyond deduction and induction: the best explanation and analogy",
-    "22": "Defining and distinguishing"
-   }
-  },
-  "fil-t5": {
-   "lab": "Philosophy · Topic 5 · The questions of ethics",
-   "aps": {
-    "1": "Ethics and morality: the question of the good life",
-    "2": "Freedom, a condition of morality",
-    "4": "The great material ethics",
-    "5": "Kant’s formal ethics",
-    "6": "Emotivism and applied ethics",
-    "7": "Are there moral truths? Objectivism, relativism and subjectivism",
-    "9": "Utilitarianism in depth: can happiness be calculated?",
-    "10": "Nietzsche’s suspicion: masters, slaves and the revaluation of values",
-    "11": "Ethics of care and applied ethics today",
-    "13": "Adela Cortina’s civic ethics"
+    "naturaleza-o-cultura-un-animal-biologico-y-cultural": {
+     "n": 1,
+     "t": "Nature or culture? A biological and cultural animal"
+    },
+    "el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas": {
+     "n": 2,
+     "t": "Body and mind: are we body, soul, or both?"
+    },
+    "el-ser-humano-un-enigma-para-si-mismo": {
+     "n": 4,
+     "t": "The human being, an enigma to itself"
+    },
+    "conciencia-lenguaje-y-persona": {
+     "n": 5,
+     "t": "Consciousness, language and person"
+    },
+    "el-problema-de-la-identidad-personal": {
+     "n": 6,
+     "t": "The problem of personal identity"
+    },
+    "el-sentido-de-la-existencia": {
+     "n": 7,
+     "t": "The meaning of existence"
+    }
    }
   },
   "fil-t6": {
    "lab": "Philosophy · Topic 6 · Life in society (Political philosophy)",
    "aps": {
-    "1": "The human being, a social and political animal",
-    "2": "Why does the State exist? Nature versus pact",
-    "4": "Justice: what is a just society?",
-    "7": "Ideologies and today’s challenges",
-    "12": "Feminism and the gender perspective",
-    "13": "Marx: the critique of capitalist society"
+    "feminismo-y-perspectiva-de-genero": {
+     "n": 12,
+     "t": "Feminism and the gender perspective"
+    },
+    "el-ser-humano-un-animal-social-y-politico": {
+     "n": 1,
+     "t": "The human being, a social and political animal"
+    },
+    "marx-la-critica-de-la-sociedad-capitalista": {
+     "n": 13,
+     "t": "Marx: the critique of capitalist society"
+    },
+    "por-que-existe-el-estado-naturaleza-frente-a-pacto": {
+     "n": 2,
+     "t": "Why does the State exist? Nature versus pact"
+    },
+    "la-justicia-que-es-una-sociedad-justa": {
+     "n": 4,
+     "t": "Justice: what is a just society?"
+    },
+    "ideologias-y-retos-de-hoy": {
+     "n": 7,
+     "t": "Ideologies and today’s challenges"
+    }
+   }
+  },
+  "fil-t3": {
+   "lab": "Philosophy · Topic 3 · What can we know?",
+   "aps": {
+    "que-podemos-conocer-el-conocimiento-humano": {
+     "n": 1,
+     "t": "What can we know? Human knowledge"
+    },
+    "las-fuentes-del-conocimiento-los-sentidos-y-la-razon": {
+     "n": 2,
+     "t": "The sources of knowledge: the senses and reason"
+    },
+    "podemos-alcanzar-la-verdad-dogmatismo-escepticismo-y": {
+     "n": 3,
+     "t": "Can we reach the truth? Dogmatism, scepticism and criticism"
+    },
+    "la-cuestion-de-la-verdad": {
+     "n": 4,
+     "t": "The question of truth"
+    },
+    "la-posverdad-y-las-fake-news": {
+     "n": 5,
+     "t": "Post-truth and fake news"
+    },
+    "el-saber-cientifico": {
+     "n": 6,
+     "t": "Scientific knowledge"
+    },
+    "ortega-y-gasset-el-perspectivismo-y-el-triangulo-del": {
+     "n": 8,
+     "t": "Ortega y Gasset: perspectivism and the triangle of knowledge"
+    },
+    "conocer-para-no-dejarse-enganar": {
+     "n": 9,
+     "t": "Knowing so as not to be deceived"
+    }
+   }
+  },
+  "fil-t4": {
+   "lab": "Philosophy · Topic 4 · Logic and argumentation",
+   "aps": {
+    "que-es-la-logica": {
+     "n": 1,
+     "t": "What is logic?"
+    },
+    "las-falacias": {
+     "n": 12,
+     "t": "Fallacies"
+    },
+    "mas-alla-de-deducir-e-inducir-la-mejor-explicacion-y-la": {
+     "n": 19,
+     "t": "Beyond deduction and induction: the best explanation and analogy"
+    },
+    "definir-y-distinguir": {
+     "n": 22,
+     "t": "Defining and distinguishing"
+    },
+    "deduccion-e-induccion": {
+     "n": 3,
+     "t": "Deduction and induction"
+    },
+    "la-logica-formal-y-simbolica": {
+     "n": 5,
+     "t": "Formal and symbolic logic"
+    },
+    "las-proposiciones-categoricas-a-e-i-o": {
+     "n": 6,
+     "t": "Categorical propositions: A, E, I, O"
+    }
+   }
+  },
+  "fil-t5": {
+   "lab": "Philosophy · Topic 5 · The questions of ethics",
+   "aps": {
+    "etica-y-moral-la-pregunta-por-la-vida-buena": {
+     "n": 1,
+     "t": "Ethics and morality: the question of the good life"
+    },
+    "la-sospecha-de-nietzsche-senores-esclavos-y-transvaloracion": {
+     "n": 10,
+     "t": "Nietzsche’s suspicion: masters, slaves and the revaluation of values"
+    },
+    "etica-del-cuidado-y-etica-aplicada-hoy": {
+     "n": 11,
+     "t": "Ethics of care and applied ethics today"
+    },
+    "la-etica-civica-de-adela-cortina": {
+     "n": 13,
+     "t": "Adela Cortina’s civic ethics"
+    },
+    "la-libertad-condicion-de-la-moral": {
+     "n": 2,
+     "t": "Freedom, a condition of morality"
+    },
+    "las-grandes-eticas-materiales": {
+     "n": 4,
+     "t": "The great material ethics"
+    },
+    "la-etica-formal-de-kant": {
+     "n": 5,
+     "t": "Kant’s formal ethics"
+    },
+    "emotivismo-y-etica-aplicada": {
+     "n": 6,
+     "t": "Emotivism and applied ethics"
+    },
+    "hay-verdades-morales-objetivismo-relativismo-y-subjetivismo": {
+     "n": 7,
+     "t": "Are there moral truths? Objectivism, relativism and subjectivism"
+    },
+    "el-utilitarismo-a-fondo-se-puede-calcular-la-felicidad": {
+     "n": 9,
+     "t": "Utilitarianism in depth: can happiness be calculated?"
+    }
    }
   },
   "fil-t7": {
    "lab": "Philosophy · Topic 7 · What is art? (Aesthetics)",
    "aps": {
-    "2": "The beautiful: is it in the object or in the subject?",
-    "3": "The judgement of taste: Hume and Kant",
-    "4": "What is art? The great theories",
-    "6": "Art, emotions, culture and morality",
-    "7": "The political role of art",
-    "8": "Contemporary aesthetics: the image and audiovisual culture"
+    "lo-bello-esta-en-el-objeto-o-en-el-sujeto": {
+     "n": 2,
+     "t": "The beautiful: is it in the object or in the subject?"
+    },
+    "el-juicio-del-gusto-hume-y-kant": {
+     "n": 3,
+     "t": "The judgement of taste: Hume and Kant"
+    },
+    "que-es-el-arte-las-grandes-teorias": {
+     "n": 4,
+     "t": "What is art? The great theories"
+    },
+    "arte-emociones-cultura-y-moral": {
+     "n": 6,
+     "t": "Art, emotions, culture and morality"
+    },
+    "el-papel-politico-del-arte": {
+     "n": 7,
+     "t": "The political role of art"
+    },
+    "estetica-contemporanea-la-imagen-y-la-cultura-audiovisual": {
+     "n": 8,
+     "t": "Contemporary aesthetics: the image and audiovisual culture"
+    }
    }
   }
  },

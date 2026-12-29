@@ -54,6 +54,8 @@ function bioRamas(p){
 
 function bioFold(s){ return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
 function bioEsc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+/* (29-12-2026) «*Título de una obra*» en los campos de texto llano (idea, fuente): en cursiva */
+function bioCursiva(s){ return bioEsc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
 /* (29-09) orden: por época (ILU_EPOCAS) y, dentro de cada una, por nacimiento; así cada época sale una
    sola vez aunque la época del eje del dpto. no coincida con las fechas (Hipatia, Hume, Bentham, Mill…) */
 function bioList(){
@@ -404,7 +406,7 @@ function loadBiografia(id){
           '<p class="bio-life">' + bioEsc(p.dates) + (p.place ? ' · ' + bioEsc(p.place) : '') + '</p>' +
           (!bioEsFil() && typeof impBadge === "function" && impNivel("autor", p.id) ? '<div class="imp-ficha">' + impBadge("autor", p.id, "completa") + impMotivo("autor", p.id) + '</div>' : '') +
           bioCasosPer(p.id).map(c => '<p class="bio-pers-tag"><button type="button" class="bio-rel-a" data-cas-v="perseguidos" data-cas="' + bioEsc(c.id) + '">' + "مضطهَدون بسبب أفكارهم" + ' ›</button></p>').join("") +
-          (p.idea ? '<p class="bio-idea">' + bioEsc(p.idea) + '</p>' : '') +
+          (p.idea ? '<p class="bio-idea">' + bioCursiva(p.idea) + '</p>' : '') +
         '</div>' +
       '</header>' +
       '<div class="bio-bio">' + (p.bio || "") + '</div>' +
@@ -412,7 +414,7 @@ function loadBiografia(id){
       (typeof lugaresDe === "function" ? lugaresDe(p) : "") +   // «Los lugares de…»: su itinerario en un mapa (lugaresview.js), si lo tiene
       bioCitas(p) +
       (p.anecdota ? '<div class="bio-sec bio-anec"><h3><span>طُرفة</span>' + (p.tradicion ? ' <span class="bio-trad">حسب التقليد</span>' : '') + '</h3>' +
-        p.anecdota + (p.fuente ? '<p class="bio-fuente"><span>المصدر</span>: ' + bioEsc(p.fuente) + '</p>' : '') + '</div>' : '') +
+        p.anecdota + (p.fuente ? '<p class="bio-fuente"><span>المصدر</span>: ' + bioCursiva(p.fuente) + '</p>' : '') + '</div>' : '') +
       ((p.obras || []).length ? '<div class="bio-sec"><h3>الأعمال الرئيسية</h3><ul class="bio-obras">' + p.obras.map(o => '<li>' + bioEsc(o) + '</li>').join("") + '</ul></div>' : '') +
       bioVideosEu(p) +
       bioTemaChips(p) +
