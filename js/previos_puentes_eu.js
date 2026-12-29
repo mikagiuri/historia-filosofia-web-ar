@@ -2399,7 +2399,7 @@ window.PREVIOS_TR["eu"] = {
   ]
  },
  "fil-t2/1#2": {
-  "q": "Zein arazo konpondu nahi du Descartesek «pentsatzen dut, beraz banaiz» bere filosofiaren oinarri gisa jartzean?",
+  "q": "Zein arazo konpondu nahi du Descartesek «pentsatzen dut; beraz, banaiz» bere filosofiaren oinarri gisa jartzean?",
   "o": [
    "Erakustea gizakia, batez ere, besteen beharra duen animalia soziala dela",
    "Frogatzea arima gorputz biziaren forma dela eta ez dela existitzen hura gabe",
@@ -2605,7 +2605,7 @@ window.PREVIOS_TR["eu"] = {
   "fb": "William Jamesek defendatu zuen ez dugula dardar egiten beldurra dugulako, baizik eta beldurra dugula gorputz-aldaketak nabaritzen ditugulako, bihotzaren azkartzea adibidez.",
   "pistas": [
    "Teoria horretan, gorputz-aldaketaren pertzepzioa emozio kontzientearen aurretik doa.",
-   "Ez da judizioetan edo jaiotzetiko emozioetan zentratzen, gorputz-emozio sekuentzian baizik."
+   "Ez da judizioetan edo jaiotzatiko emozioetan zentratzen, gorputz-emozio sekuentzian baizik."
   ]
  },
  "fil-t2/3#1": {
@@ -3493,7 +3493,7 @@ window.PREVIOS_TR["eu"] = {
  "fil-t2|hf-racionalismo#p2": {
   "q": "Norbaitek hautematen duen guztiaz zalantza egiten du, baina konturatzen da, zalantzan ari bada, pentsatzen ari dela, eta horregatik existitzen dela. Zer ideia ari da aplikatzen 1. Batxilergoko teoriatik?",
   "o": [
-   "Descartesen «pentsatzen dut, beraz banaiz»",
+   "Descartesen «pentsatzen dut; beraz, banaiz»",
    "Chomskyren gramatika unibertsala",
    "Husserlen intentzionalitatea",
    "Boezioren pertsonaren definizioa"
@@ -3542,7 +3542,7 @@ window.PREVIOS_TR["eu"] = {
   ],
   "fb": "Ohiturari dagokio: ohiturarekin, ikasitakoa naturala balitz bezala iristen da eta berez ateratzen da.",
   "pistas": [
-   "Ez da jaiotzetiko zerbaiti buruzkoa, baizik eta automatizatu arte errepikatzen den zerbaiti buruzkoa.",
+   "Ez da jaiotzatiko zerbaiti buruzkoa, baizik eta automatizatu arte errepikatzen den zerbaiti buruzkoa.",
    "Aristotelesek ohiturarekin eta eginez ikastearekin lotzen du, zitara jotzea bezala."
   ]
  },
@@ -3550,7 +3550,7 @@ window.PREVIOS_TR["eu"] = {
   "q": "Neska batek bere hizkuntzan beste hizkuntzetan existitzen ez den emozio baterako hitz bat ikasten du. Zein 1. Batxilergoko planteamenduk azaltzen du hobekien desberdintasun hori?",
   "o": [
    "Garunak kulturan ikasitako kontzeptuekin eraikitzen ditu emozioak",
-   "Oinarrizko emozioak jaiotzetikoak dira eta kultura guztietan ezagutzen dira",
+   "Oinarrizko emozioak jaiotzatikoak dira eta kultura guztietan ezagutzen dira",
    "Emozioa gorputzaren aldaketen pertzepzioa da",
    "Arrazoiak beti gobernatu behar ditu pasioak"
   ],
@@ -3563,7 +3563,7 @@ window.PREVIOS_TR["eu"] = {
  "fil-t3/1#1": {
   "q": "Bere formarik oinarrizkoenean, ezagutzea honako hauen arteko harremana da:",
   "o": [
-   "jaiotzetiko ideia bat eta geroko esperientzia",
+   "jaiotzatiko ideia bat eta geroko esperientzia",
    "ezagutzen duen subjektu bat eta objektu ezagutu bat",
    "pertsonaren zentzumenak eta emozioak",
    "iritzi pertsonal bat eta haren gizarte-onarpena"
@@ -3675,7 +3675,7 @@ window.PREVIOS_TR["eu"] = {
  "fil-t3/2#1": {
   "q": "Kanten arabera, zer ematen du iturri bakoitzak ezagutzari?",
   "o": [
-   "Arrazoimenak edukia; zentzumenek ordenatzen dituzten jaiotzetiko ideiak",
+   "Arrazoimenak edukia; zentzumenek ordenatzen dituzten jaiotzatiko ideiak",
    "Adimenak edukia; esperientziak hura berresten du soilik",
    "Zentzumenek dena ematen dute; arrazoimenak memorian gordetzen du soilik",
    "Zentzumenek edukia; adimenak formak eta kategoriak"
@@ -3691,10 +3691,10 @@ window.PREVIOS_TR["eu"] = {
   "o": [
    "Zentzumenak beti fidagarriak direla",
    "Esperientzia jakintza ororen jatorria dela",
-   "Gogoak jaiotzetiko ideiak dituela",
+   "Gogoak jaiotzatiko ideiak dituela",
    "Ezin zuela ukatu pentsatzen ari zela"
   ],
-  "fb": "Zalantza metodikoan, bakarrik eusten dio pentsatzen duela ziurtasunak; hortik «pentsatzen dut, beraz banaiz».",
+  "fb": "Zalantza metodikoan, bakarrik eusten dio pentsatzen duela ziurtasunak; hortik «pentsatzen dut; beraz, banaiz».",
   "pistas": [
    "Ez da zentzumenei buruzko baieztapen bat, ezta aldez aurretiko ideiei buruzkoa ere.",
    "Zalantzan jartzean atzematen den ziurtasuna da."
@@ -3717,12 +3717,12 @@ window.PREVIOS_TR["eu"] = {
  "fil-t3/2#4": {
   "q": "Zertan datoz bat Locke eta Hume Descartesekiko?",
   "o": [
-   "Jaiotzetiko ideiak ukatzean eta dena esperientzian oinarritzean",
+   "Jaiotzatiko ideiak ukatzean eta dena esperientzian oinarritzean",
    "Egia pertsona edo kultura bakoitzaren menpe dagoela baieztatzean",
    "Esperientzia eta adimena elkartzean fenomenoak ezagutzeko",
    "Arrazoian konfiantza izatean egiaren iturri seguru bakar gisa"
   ],
-  "fb": "Biak enpiristak dira: jaiotzetiko ideiak baztertzen dituzte eta eduki mental oro esperientziatik datorrela diote.",
+  "fb": "Biak enpiristak dira: jaiotzatiko ideiak baztertzen dituzte eta eduki mental oro esperientziatik datorrela diote.",
   "pistas": [
    "Ez ditu arrazionalismoak elkartzen, ezta Kanten sintesiak ere.",
    "Bilatu bi egile britainiarren jarrera komuna."
@@ -3774,11 +3774,11 @@ window.PREVIOS_TR["eu"] = {
   "q": "Enpirismoaren arabera, jaiotzean gogoa…",
   "o": [
    "«tabula rasa» bat, esperientziak betetzen duena.",
-   "jaiotzetiko ideien biltegi bat.",
+   "jaiotzatiko ideien biltegi bat.",
    "ezer ezagutzeko gai ez dena.",
    "animalienaren berdina."
   ],
-  "fb": "Lockek gogoa paper zuri batekin alderatzen du: jaiotzetiko ideiarik gabe, esperientziak dakarrenarekin betetzen da.",
+  "fb": "Lockek gogoa paper zuri batekin alderatzen du: jaiotzatiko ideiarik gabe, esperientziak dakarrenarekin betetzen da.",
   "pistas": [
    "Ez du aldez aurretiko edukirik, korronte horren arabera.",
    "Latinezko esamoldeak «orri zuria» esan nahi du."
@@ -3844,7 +3844,7 @@ window.PREVIOS_TR["eu"] = {
   "q": "Eztabaida batean, norbaitek edozein eztabaida itxi egiten du: «Bakoitzak bere egia du eta guztiek balio bera dute». Zer arazo du jarrera horrek?",
   "o": [
    "Zentzumenak iturri fidagarri bakarra direla ahazten duela",
-   "Arrazoiaren jaiotzetiko ideietan gehiegi fidatzen dela",
+   "Arrazoiaren jaiotzatiko ideietan gehiegi fidatzen dela",
    "Ezagutzeko gaitasuna segurutzat ematen duela aztertu gabe",
    "Horrela ezingo lukeela gezurrik edo injustiziarik kritikatu"
   ],
@@ -4349,7 +4349,7 @@ window.PREVIOS_TR["eu"] = {
   "o": [
    "Sapere aude, ausart zaitez jakitera",
    "Gizakia da gauza guztien neurria",
-   "Pentsatzen dut, beraz existitzen naiz",
+   "Pentsatzen dut; beraz, existitzen naiz",
    "Bakarrik dakit ez dakidala ezer"
   ],
   "fb": "Kanten gonbidapena da norberaren adimena erabiltzeko, besteek gure ordez pentsatu gabe.",
@@ -7457,7 +7457,7 @@ window.PREVIOS_TR["eu"] = {
   "o": [
    "Bere sexuaren gabezia natural bat",
    "Jasotako hezkuntza",
-   "Jaiotzetiko bertutearen falta",
+   "Jaiotzatiko bertutearen falta",
    "Autonomiaren gehiegikeria"
   ],
   "fb": "Wollstonecraftek dio bertuteak ez duela sexurik eta gaitasun arrazionala zimeldu egiten dela erabiltzen ez bada; irudi azaleko horren errua hezkuntzarena da, ez naturarena.",
@@ -7614,10 +7614,10 @@ window.PREVIOS_TR["eu"] = {
    "Ideia moralen bilakaera baketsua",
    "Aurrerapen teknikoa, gatazka sozialik gabea"
   ],
-  "fb": "Marxek dio gaur arteko gizarte guztien historia klase-borrokaren historia dela: jabeak eta esklaboak, jaunak eta jopuak, burgesia eta proletargoa.",
+  "fb": "Marxek dio gaur arteko gizarte guztien historia klase-borrokaren historia dela: jabeak eta esklaboak, jaunak eta jopuak, burgesia eta proletariotza.",
   "pistas": [
    "Ez da akordioen historia ezta ideia hutsen historia ere; aurrez aurreko taldeak daude.",
-   "Adibideak jabe eta esklaboetatik burgesia eta proletargora doaz."
+   "Adibideak jabe eta esklaboetatik burgesia eta proletariotzara doaz."
   ]
  },
  "fil-t6/13#7": {

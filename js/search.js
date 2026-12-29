@@ -379,12 +379,14 @@
        pantalla (1171 px en web_hf_eu, una de cada tres veces). Ahora el primer intento espera a que pase el hashchange y,
        tras el salto, se comprueba un momento después que la frase sigue en pantalla; si no, se vuelve a llevar a ella */
     if (find){
-      /* el texto de alrededor puede seguir llegando y empujar la frase hacia abajo: se vigila un momento (1,5 s) y se
-         deja de vigilar en cuanto quien lee toca, pulsa una tecla o mueve la rueda, para no pelear con su desplazamiento */
+      /* el texto de alrededor puede seguir llegando y empujar la frase hacia abajo: se vigila un rato y se deja de
+         vigilar en cuanto quien lee toca, pulsa una tecla o mueve la rueda, para no pelear con su desplazamiento.
+         (28-12) El rato pasa de 1,5 s a 5,5 s: en un aparato lento, el texto de una web traducida llegaba después y la
+         frase quedaba resaltada pero fuera de la pantalla (2975 px en web_fil_nl, dos veces en el corredor de GitHub) */
       var suelta = false, mano = function(){ suelta = true; };
       ["wheel", "touchstart", "keydown", "mousedown"].forEach(function(t){ window.addEventListener(t, mano, { once: true, passive: true }); });
       var intenta = function(n){
-        if (scrollToText(e.go, find)){ [300, 800, 1500].forEach(function(ms){ setTimeout(sigueAhi, ms); }); return; }
+        if (scrollToText(e.go, find)){ [300, 800, 1500, 2500, 4000, 5500].forEach(function(ms){ setTimeout(sigueAhi, ms); }); return; }
         if (n < 15) setTimeout(function(){ intenta(n + 1); }, 200);
       };
       var sigueAhi = function(){
