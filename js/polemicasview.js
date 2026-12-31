@@ -145,7 +145,7 @@ function polDetalle(p){
       (st.fin ? '<div class="pol-sec pol-desen"><p class="pol-k">' + polT("desenlace") + '</p><p>' + polEsc(p.desenlace) + '</p></div>' : '') +
       (p.trucos ? '<div class="pol-sec pol-trucos"><p class="pol-k">' + polT("trucos") + '</p><p>' + polEsc(p.trucos) + '</p>' +
         '<p><a class="pol-duelo" href="#duelo/' + polMateria() + (p.duelo ? '/' + polEsc(p.duelo) : '') + '">' + polT("duelo") + '</a></p></div>' : '') +
-      (temas.length ? '<div class="pol-temas"><span class="pol-k">' + polT("temas") + '</span> ' + temas.map(k => '<button type="button" class="pol-tema" data-th="' + k + '" title="' + polEsc(THEORY[k].title) + '">' + polEsc(THEORY[k].title) + '</button>').join("") + '</div>' : '') +
+      (temas.length ? '<div class="pol-temas"><span class="pol-k">' + polT("temas") + '</span> ' + temas.map(k => '<button type="button" class="pol-tema" data-th="' + k + '" title="' + polEsc(theoryTitulo(k)) + '">' + polEsc(theoryTitulo(k)) + '</button>').join("") + '</div>' : '') +
       ((p.fuentes || []).length ? '<div class="pol-fuentes"><span class="pol-k">' + polT("fuentes") + '</span><ul>' + p.fuentes.map(f => '<li><a href="' + polEsc(f.url) + '" target="_blank" rel="noopener">' + polEsc(f.t) + '</a></li>').join("") + '</ul></div>' : '') +
     '</article>';
 }

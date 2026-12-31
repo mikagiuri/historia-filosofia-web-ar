@@ -62,6 +62,14 @@ function renderLecturaChips(){
 
 function loadLectura(k){
   lecturaKey = k;
+  /* (31-12) el filtro sigue a la lectura abierta (por su dirección o desde otra sección): su época o, en 1.º, su ámbito. «Todos» no se toca */
+  if (lecturaBlock !== "all" && LECTURAS[k]){
+    const fil = lecEsFil(), b = fil ? lecRama(LECTURAS[k]) : window.Epocas && window.Epocas.epocaDe("lecturas", k, LECTURAS[k]);
+    if (fil || window.Epocas){   // en HF, epocas.js carga después de esta vista
+      const nuevo = (fil ? LECTURA_RAMAS : LECTURA_EPOCAS)[b] ? b : "all";
+      if (nuevo !== lecturaBlock){ lecturaBlock = nuevo; renderLecturaFilter(); }
+    }
+  }
   renderLecturaChips();
   const t = LECTURAS[k], body = document.getElementById("lecturabody");
   if (!t || !body) return;

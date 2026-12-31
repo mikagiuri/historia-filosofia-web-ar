@@ -529,6 +529,8 @@ ol.itin-temas button{display:flex;gap:14px;align-items:baseline;width:100%;text-
 ol.itin-temas button:hover{background:var(--surface-2);border-color:var(--c,var(--accent))}
 ol.itin-temas .temas-n{flex:0 0 5.2em;font:600 .78rem var(--mono);letter-spacing:.02em;color:var(--c,var(--accent))}
 ol.itin-temas .temas-t{font-family:var(--serif);font-size:1.02rem;line-height:1.3}
+ol.itin-temas li.temas-parte{font:600 .8rem var(--sans);color:var(--muted);padding:6px 2px 2px}   /* (31-12-2026) rótulo de cada parte de un bloque */
+ol.itin-temas li.temas-parte:not(:first-child){margin-top:8px}
 ol.itin-temas li.temas-extra button{border-inline-start-color:var(--line);margin-inline-start:18px;width:calc(100% - 18px)}
 ol.itin-temas li.temas-extra .temas-t{font-size:.95rem;color:var(--muted)}
 /* (25-10) Filosofía 1.º por bloques: la Introducción (Tema 1) en gris, como en HF */
@@ -610,6 +612,7 @@ ol.itin-temas li.temas-exp li.temas-extra button{margin-inline-start:0;width:100
 #fuentes details{border:1px solid var(--line);border-radius:10px;background:var(--surface-2);margin:.5rem 0;padding:.1rem .9rem}
 #fuentes details>summary{cursor:pointer;padding:.55rem 0;font-family:var(--sans)}
 #fuentes details[open]>summary{border-bottom:1px solid var(--line-soft);margin-bottom:.3rem}
+#fuentes p.notas-parte{font:600 .8rem var(--sans);color:var(--muted);margin:1rem 0 .2rem}   /* (31-12-2026) rótulo de cada parte de un tema */
 #fuentes h3.notas-apartado{font-size:1rem;margin:.9rem 0 .3rem}
 #fuentes details li{overflow-wrap:anywhere;font-size:.95rem}
 /* (18-10) Fuentes › Terminología: tabla de una consulta de euskera; en móvil cada fila se apila como ficha */
@@ -1174,12 +1177,6 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 #cronogramas .eje-svg .tick{ stroke:var(--ink); stroke-width:1; }
 #cronogramas .eje-svg .tick.big{ stroke-width:2; }
 #cronogramas .eje-svg .yr{ fill:var(--ink); font-size:.8125rem; }
-#cronogramas .eje-svg .lead{ stroke:var(--muted); stroke-width:1; stroke-dasharray:3 3; }
-#cronogramas .eje-svg .dia{ fill:#6CCB3A; stroke:var(--ink); stroke-width:1.2; }
-#cronogramas .eje-svg .pill{ fill:#C6F68D; }
-#cronogramas .eje-svg .pill-n{ fill:#1E1E1E; font-weight:700; font-size:.8125rem; }
-#cronogramas .eje-svg .pill-d{ fill:#333; font-size:.75rem; }
-#cronogramas .eje-svg .leg{ fill:var(--muted); font-size:.8125rem; }
 #cronogramas .eje-hint{ display:none; font-size:.8rem; color:var(--muted); text-align:end; margin:-.55rem 0 .7rem; }
 @media (max-width:1100px){ #cronogramas .eje-hint{ display:block; } }
 /* (31-12) por debajo de 900 px, todos los cronogramas (y el eje) caben enteros en el ancho, sin deslizar: nombre y fechas arriba
@@ -1214,10 +1211,7 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 #cronogramas .eje-per{ font-family:var(--serif); font-size:1.17em; color:var(--pink); margin-bottom:.1rem; }
 #cronogramas .eje-k{ font-size:.73em; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); margin-top:.5rem; }
 #cronogramas .eje-siglos{ color:var(--pink); }
-#cronogramas .eje-pill{ background:#C6F68D; color:#1E1E1E; font-weight:700; padding:.05rem .35rem; border-radius:4px;
-  -webkit-box-decoration-break:clone; box-decoration-break:clone; }
 #cronogramas .eje-dt{ color:var(--muted); font-size:.82em; white-space:nowrap; }
-#cronogramas .eje-evt .eje-dt{ display:block; margin-top:.15rem; }
 #cronogramas .eje-list .eje-dt, #cronogramas .eje-top .eje-dt{ white-space:normal; }
 #cronogramas .eje-nom{ color:var(--pink); }
 #cronogramas .eje-nt{ color:var(--ink); }

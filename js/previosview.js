@@ -46,14 +46,14 @@
   function apInfo(ap){
     if (!ap) return null;
     const p = String(ap).split("/"), o = T()[p[0]], i = o && o.slug && o.html ? o.slug.indexOf(p[1]) : -1;
-    if (i >= 0) return { n: i + 1, t: liso((o.html.match(/<h2[^>]*>[\s\S]*?<\/h2>/g) || [])[i]).replace(/^\d+\.\s*/, "") };
+    if (i >= 0) return { n: i + 1 + theoryAntes(p[0]), t: liso((o.html.match(/<h2[^>]*>[\s\S]*?<\/h2>/g) || [])[i]).replace(/^\d+\.\s*/, "") };
     return titulos(p[0]).aps[p[1]] || null;
   }
   const apTitulo = ap => (apInfo(ap) || {}).t || "";
   const apRotulo = ap => { const x = apInfo(ap); return donde(temaDe(ap)) + (x ? " · §" + x.n + " " + x.t : ""); };
   /* «1.º: Filosofía · Tema 1 · …»; sin repetir el curso si el título del tema ya lo dice («Filosofía 4.º ESO · Tema 1.1 · …») */
   function donde(k){ const t = temaLab(k); return t.indexOf(CURSO(k)) >= 0 ? t : CURSO(k) + ": " + t; }
-  function temaLab(k){ const o = T()[k]; return o ? (o.tema ? String(o.tema).replace(/<[^>]+>/g, "") + " · " : "") + String(o.title).replace(/<[^>]+>/g, "") : (titulos(k).lab || k); }
+  function temaLab(k){ const o = T()[k]; return o ? (o.tema ? String(o.tema).replace(/<[^>]+>/g, "") + " · " : "") + String(theoryTitulo(k)).replace(/<[^>]+>/g, "") : (titulos(k).lab || k); }
   function apLink(it){
     if (!it.ap) return "";
     const href = apHref(it.ap), ext = /^https?:/.test(href);

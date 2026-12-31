@@ -92,7 +92,7 @@ function mapaEpocas(){
 }
 function mapaTemas(){
   const It = window.Itinerario, T = mapaG("THEORY"); if (!It || !It.temasDe || !T) return "";
-  const lab = k => { const o = T[k], n = It.temaOf("teoria", k, o); return (o.sigla ? "" : typeof n === "number" ? MAPA_TXT.tema.replace("{n}", n) + " · " : "") + mapaStrip(o.title); };
+  const lab = k => { const o = T[k], n = It.temaOf("teoria", k, o); return (o.sigla ? "" : typeof n === "number" ? MAPA_TXT.tema.replace("{n}", n) + " · " : "") + mapaStrip(theoryTitulo(k)); };
   const lnk = k => '<button type="button" class="mapa-a" data-igo="teoria" data-iarg="' + mapaEsc(k) + '">' + mapaEsc(lab(k)) + '</button>';
   const exp = k => mapaStrip(T[k].title).replace(/^(Exploración|Esplorazioa|Exploration|Anexo|Eranskina|Annexe|Annex|Appendix|استكشاف)\s*[-–:]\s*/, "");
   return ["fil", "hf", "ipc"].map(s => {

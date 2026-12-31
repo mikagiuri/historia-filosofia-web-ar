@@ -100,7 +100,7 @@ function casDetalle(v, x){
       casSec(v === "perseguidos" ? "despues" : "fin", v === "perseguidos" ? x.despues : x.fin) +
       (x.trampa ? '<div class="cas-sec cas-trampa"><p class="cas-k">' + casT("trampa") + '</p><p>' + casEsc(x.trampa) + '</p></div>' : '') +
       (x.pregunta ? '<p class="aporia cas-pensar"><strong>' + casT("pensar") + ':</strong> ' + casEsc(x.pregunta) + '</p>' : '') +
-      (temas.length ? '<div class="cas-temas"><span class="cas-k">' + casT("temas") + '</span> ' + temas.map(k => '<button type="button" class="cas-tema" data-th="' + k + '" title="' + casEsc(THEORY[k].title) + '">' + casEsc(THEORY[k].title) + '</button>').join("") + '</div>' : '') +
+      (temas.length ? '<div class="cas-temas"><span class="cas-k">' + casT("temas") + '</span> ' + temas.map(k => '<button type="button" class="cas-tema" data-th="' + k + '" title="' + casEsc(theoryTitulo(k)) + '">' + casEsc(theoryTitulo(k)) + '</button>').join("") + '</div>' : '') +
       ((x.fuentes || []).length ? '<div class="cas-fuentes"><span class="cas-k">' + casT("fuentes") + '</span><ul>' + x.fuentes.map(f => '<li><a href="' + casEsc(f.url) + '" target="_blank" rel="noopener">' + casEsc(f.t) + '</a></li>').join("") + '</ul></div>' : '') +
     '</article>';
 }

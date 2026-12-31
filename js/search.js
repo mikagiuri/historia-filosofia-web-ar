@@ -151,7 +151,10 @@
       });
     }
     var T = typeof THEORY !== "undefined" ? THEORY : null;
-    addAll(T, "teoria", function(i){ return i.title; }, function(i){ return temaVisible(i.tema); }, "الدروس");
+    /* (31-12-2026) el tema que en los datos son varias entradas (theoryClaves, store.js) sale una vez, con su título; los de sus partes también se encuentran */
+    var TU = T && {};
+    if (T) Object.keys(T).forEach(function(k){ var ks = theoryClaves(k); if (ks[0] === k) TU[k] = ks.length > 1 ? { title: theoryTitulo(k), tema: T[k].tema, partes: ks.map(function(x){ return T[x].title; }).join(" · ") } : T[k]; });
+    addAll(TU, "teoria", function(i){ return i.title; }, function(i){ return temaVisible(i.tema); }, "الدروس", function(i){ return i.partes || ""; });
     var LE = typeof LECTURAS !== "undefined" ? LECTURAS : null;
     addAll(LE, "lecturas", function(i){ return i.title; }, function(i){ return temaVisible(i.tema); }, "قراءة");
     var matsSinCuentos = null, cuentos = null;
@@ -183,14 +186,14 @@
     if (T) Object.keys(T).forEach(function(k){
       var t = T[k]; if (!t || !t.html) return;
       var d = document.createElement("div"); d.innerHTML = t.html;
-      var sec = 0, title = "", buf = [];
+      var sec = 0, title = "", buf = [], varias = theoryClaves(k).length > 1, tit = varias ? theoryTitulo(k) : t.title, antes = varias ? theoryAntes(k) : 0;
       function flush(){
         var text = strip(buf.join(" ")); buf = [];
         if (!text) return;
-        add(out, { type: "الفقرة", label: (title || t.title), meta: t.title + " · " + temaVisible(t.tema), go: "teoria", arg: sec ? k + "/" + ((t.slug || [])[sec - 1] || sec) : k, text: text });
+        add(out, { type: "الفقرة", label: (title || tit), meta: tit + " · " + temaVisible(t.tema), go: "teoria", arg: sec ? k + "/" + ((t.slug || [])[sec - 1] || sec) : k, text: text });
       }
       [].forEach.call(d.children, function(n){
-        if (n.tagName === "H2"){ flush(); sec++; title = strip(n.textContent); }
+        if (n.tagName === "H2"){ flush(); sec++; title = strip(antes ? theoryRenumera(n.textContent, antes) : n.textContent); }
         else buf.push(textOf(n));
       });
       flush();

@@ -53,7 +53,7 @@
     if (!body) return;
     const old = body.querySelector(".cine-strip"); if (old) old.remove();
     const k = (typeof theoryKey !== "undefined") ? theoryKey : null;
-    const list = CINE.filter(x => x.tema === k);
+    const list = CINE.filter(x => k && theoryClaves(k).includes(x.tema));
     if (!list.length) return;
     injectCss();
     const strip = document.createElement("aside");

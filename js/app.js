@@ -88,6 +88,7 @@ const ROUTE_KEY_OK = {
   dilemas: k => typeof DILEMAS === "undefined" || DILEMAS.some(d => d.id === k),
   diccionario: k => typeof DICCIONARIO === "undefined" || DICCIONARIO.some(g => g.id === k),
   etimos: k => typeof ETIMOS === "undefined" || ETIMOS.some(e => e.id === k),   // (20-10) #diccionario/<id>   // (20-10) #dilemas/<id>
+  cronogramas: k => typeof CRONOGRAMAS === "undefined" || k === "eje" || CRONOGRAMAS.some(c => c.id === k),   // (31-12) uno retirado avisa, en vez de abrir el eje sin decir nada
   pilares: k => typeof PILARES === "undefined" || PILARES.pilares.some(p => k === p.id || k.indexOf(p.id + "-") === 0),   // (22-10) #pilares/causa, #pilares/causa-4   // (20-10) #diccionario/<id>   // (20-10) #dilemas/<id>
   biografias: k => typeof bioList !== "function" || bioList().some(x => x.id === k) || (/^epoca-/.test(k) && typeof EPOCAS_FICHAS !== "undefined" && !!EPOCAS_FICHAS[k.slice(6)])
 };
@@ -283,7 +284,7 @@ function subjectResourceMap(subjId){
   const defs = [
     // «Clases» va la primera: la última def se sustituye por «Cuentos» en las webs sin Materiales.
     ["clases", "Clases", typeof CLASES_IDX !== "undefined" ? CLASES_IDX : null],
-    ["teoria", "مواضيع الدروس", typeof THEORY !== "undefined" ? THEORY : null],
+    ["teoria", "مواضيع الدروس", typeof THEORY !== "undefined" ? THEORY : null, (d, k) => theoryPrincipal(k) === k],   // (31-12-2026) el ser humano cuenta como un tema
     ["lecturas", "قراءات", typeof LECTURAS !== "undefined" ? LECTURAS : null],
     ["cuestionarios", "اختبارات", typeof QUIZZES !== "undefined" ? QUIZZES : null],
     ["tarjetas", "مجموعات المفاهيم", typeof DECKS !== "undefined" ? DECKS : null, d => d.tipo !== "frases", "conceptos"],
@@ -300,7 +301,7 @@ function subjectResourceMap(subjId){
   const INNER = { cuestionarios: [x => (x.items || []).length, HUB_PREGUNTAS], tarjetas: [x => (x.cards || []).length, HUB_TARJETAS] };
   return defs.map(([go, label, coll, filt, tipo]) => {
     if (!coll || !document.getElementById(go)) return null;
-    const ks = Object.keys(coll).filter(k => coll[k] && coll[k].subject === subjId && (!filt || filt(coll[k]))), n = ks.length;
+    const ks = Object.keys(coll).filter(k => coll[k] && coll[k].subject === subjId && (!filt || filt(coll[k], k))), n = ks.length;
     const inn = INNER[go], m = inn ? ks.reduce((a, k) => a + inn[0](coll[k]), 0) : 0;
     const sub = m ? (tipo === "frases" ? HUB_FRASES : inn[1]).replace("{n}", hubNum(m)) : "";
     return n ? { go, label, n, sub, tipo } : null;

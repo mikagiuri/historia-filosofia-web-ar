@@ -155,6 +155,11 @@
     return "";
   }
 
+  /* (31-12-2026) un tema de varias entradas que se ve como uno (THEORY_UNIDOS, store.js: el ser humano) */
+  function clavesTema(k){ return theoryClaves(k); }
+  function esPrincipal(k){ return clavesTema(k)[0] === k; }
+  function tituloTema(k){ return strip(theoryTitulo(k)); }
+
   /* ---------- itinerario de un tema ---------- */
   function sid(n){ return "S" + String(n).padStart(2, "0"); }
   function unidadesDe(tema){
@@ -202,7 +207,8 @@
     var repaso = [].concat(pre(items("infografias", subject, tema), "infografia"), pre(items("mapas", subject, tema), "mapa"), pre(items("esquemas", subject, tema), "esquema"),
       pre(items("lecturas", subject, tema), "lectura"), pre(items("comentario", subject, tema), "comentario"), pre(dilemasDe(teoria.map(function(x){ return x.arg; })), "dilema"));
     var pasos = [];
-    if (teoria.length) pasos.push({ id: "teoria", label: t("p1"), short: t("s1"), items: teoria.concat(clases) });
+    var temas = teoria.filter(function(x){ return esPrincipal(x.arg); }).map(function(x){ return { go: x.go, arg: x.arg, label: clavesTema(x.arg).length > 1 ? tituloTema(x.arg) : x.label, size: x.size }; });
+    if (teoria.length) pasos.push({ id: "teoria", label: t("p1"), short: t("s1"), items: temas.concat(clases) });
     else if (clases.length) pasos.push({ id: "clases", label: t("p1clases"), short: t("s1clases"), items: clases });
     var tarj = items("tarjetas", subject, tema), cues = items("cuestionarios", subject, tema);
     if (tarj.length) pasos.push({ id: "tarjetas", label: t("p2"), short: t("s2"), items: tarj });
@@ -259,7 +265,7 @@
     var T = coll("THEORY"); if (!T || !view("teoria")) return [];
     /* (07-10) los anexos no forman parte de la secuencia «Tema anterior / siguiente»: se abren desde su tema
        y desde la lista de temas de la ficha (conAnexos) */
-    var ks = Object.keys(T).filter(function(k){ return T[k].subject === subject && (conAnexos || !esAnexo(T[k])); });
+    var ks = Object.keys(T).filter(function(k){ return T[k].subject === subject && (conAnexos || !esAnexo(T[k])) && esPrincipal(k); });
     var orden = function(k){ return T[k].sigla ? SIGLA_ORDEN[T[k].sigla] || 0 : temaOf("teoria", k, T[k]) || 0; };
     if (subject !== "ipc") ks.sort(function(a, b){ return (orden(a) - orden(b)) || ((extraDe(a, T[a]) ? 1 : 0) - (extraDe(b, T[b]) ? 1 : 0)); });
     return ks;
@@ -292,9 +298,9 @@
      disertación, comparativas (temas con lectura PAU), Rincón de lógica (1.º T4) y, en «Ampliar», polémicas, comunidades,
      perseguidos, debates del Duelo y juegos. Decisiones del profesor del 18-10 (docs/36): el modelo «máquina» va en el T2
      de 1.º y Rayuela en todos los temas de 1.º. Los rótulos son los del menú y los de los datos: no hay texto nuevo que traducir. */
-  /* cronogramas sin unidad del libro en el código: a mano; los demás (A9, B2, B7, C5…) por su unidad, como cronoFichasHtml */
-  var CRONO_TEMA = { "A1-OS": [1], "A2-OS": [2], "A-GRECIA-KRO-01": [4], "A-GRECIA-KRO-02": [5, 6], "A-GRECIA-KRO-03": [10],
-    "B-MED": [11, 12], "B-REN": [13], "B-MOD": [14, 15], "B-ILU": [18], "C-XIX": [21], "B2": [12], "C5": [22] };
+  /* cronogramas sin unidad del libro en el código: a mano; los demás (C7, C9…) por su unidad, como cronoFichasHtml */
+  var CRONO_TEMA = { "A1-OS": [1], "A2-OS": [2], "A-GRECIA-KRO-01": [4], "A-GRECIA-KRO-02": [5, 6, 9], "A-GRECIA-KRO-03": [10],
+    "B-MED": [11, 12], "B-REN": [13], "B-MOD": [14, 15], "B-ILU": [17, 18], "C-XIX": [21], "C5": [22] };
   function cronosDe(subject, tema){
     var C = G("CRONOGRAMAS"); if (subject !== "hf" || !Array.isArray(C) || !view("cronogramas")) return [];
     return C.filter(function(c){
@@ -722,7 +728,7 @@
     var epocaArr = epocasDeTeoria(key, subject, tema).map(function(k){ return { go: "biografias", arg: "epoca-" + k, label: nombreEpoca(k) }; });   // (11-10) con / con2 y Filosofía 1.º
     /* (18-10) vídeos en euskera de Ikusgela del tema (videos_eu.js): enlaces externos; en euskera, con su título original */
     var V = G("VIDEOS_EU"), euWeb = (document.documentElement.lang || "").slice(0, 2) === "eu";
-    var videosArr = Array.isArray(V) ? V.filter(function(v){ return (v.temas || []).indexOf(key) >= 0; }) : [];
+    var videosArr = Array.isArray(V) ? V.filter(function(v){ return clavesTema(key).some(function(k){ return (v.temas || []).indexOf(k) >= 0; }); }) : [];
     var videosHtml = videosArr.length ? '<div class="fin-row"><span class="fin-l">' + esc(t("videosEu")) + '</span><div class="fin-links">' +
       videosArr.map(function(v){ return '<a class="itin-lnk" href="https://www.youtube.com/watch?v=' + esc(v.id) + '" target="_blank" rel="noopener" hreflang="eu" title="' + esc(t("videoEu") + " · «" + v.eu_titulo + "»") + '">' +
         esc(euWeb ? v.eu_titulo : v.es) + ' <i>' + esc(v.dur) + '</i></a>' +
@@ -753,7 +759,7 @@
     var amp = function(titulo, arr){ var inner = arr.filter(Boolean).join(""); return inner ? '<details class="fin-bloque fin-amp"><summary>' + esc(titulo) + '</summary>' + inner + '</details>' : ""; };
     var ampComun = [P.anexos].concat(subject === "hf" ? [P.dilemas, P.pistas, P.logica] : [])   /* (22-10) en HF, la lógica va en «Ampliar» */.concat([P.polemicas, P.comunidades, P.perseguidos, P.duelo, P.juegos, P.videos]);
     /* (05-12) puentes de Psicología (js/puentes_psicologia.js, solo web local): «En Psicología» / «En Filosofía» */
-    var rowsHtml = (window.PuentesPsi ? window.PuentesPsi.html(key) : "") + puentesHtml(subject, key) + blk(t("blEstudiar"), [P.masFondo, P.tarjetas, P.cuestionarios, P.infografias, P.mapas, P.esquemas, P.conceptos, P.epoca, P.cronogramas]) +
+    var rowsHtml = (window.PuentesPsi ? window.PuentesPsi.html(clavesTema(key)) : "") + puentesHtml(subject, key) + blk(t("blEstudiar"), [P.masFondo, P.tarjetas, P.cuestionarios, P.infografias, P.mapas, P.esquemas, P.conceptos, P.epoca, P.cronogramas]) +
       (subject === "hf" ? blk(t("blPau"), [P.lecturas, P.comentario, P.disertaciones, P.comparativas]) : blk(t("blPensar"), [P.lecturas, P.disertaciones, P.dilemas, P.pistas, P.logica])) +
       amp(t("blAmpliar"), ampComun);
     /* tema anterior / siguiente, en el orden de la materia; desde un anexo, solo «Volver al tema» */
@@ -761,7 +767,7 @@
     if (i < 0 && esAnexo(T[key])) prev = ks.filter(function(k){ return !T[k].sigla && temaOf("teoria", k, T[k]) === tema; })[0] || null;
     var card = function(k, kick, cls){
       if (!k) return '<span class="fin-pn-empty"></span>';
-      var tn = temaOf("teoria", k, T[k]), lab = (T[k].sigla ? "" : typeof tn === "number" && typeof T[k].orden !== "number" ? t("tema", { n: tn }) + " · " : "") + strip(T[k].title);   // (05-12) Psicología: sin número
+      var tn = temaOf("teoria", k, T[k]), lab = (T[k].sigla ? "" : typeof tn === "number" && typeof T[k].orden !== "number" ? t("tema", { n: tn }) + " · " : "") + tituloTema(k);   // (05-12) Psicología: sin número
       return '<button class="fin-pn-card' + cls + '" type="button" data-igo="teoria" data-iarg="' + esc(k) + '"><span class="kick">' + esc(kick) + '</span><b>' + esc(lab) + '</b></button>';
     };
     if (!rowsHtml && !prev && !next) return "";
@@ -792,6 +798,7 @@
     var rel = body.querySelector(".related-row"); if (rel) rel.remove();   // la tira antigua de la cabecera: todo va al final
     body.querySelectorAll(":scope > .itin-fin, :scope > .th-part > .itin-fin, :scope > .itin-antes").forEach(function(o){ o.remove(); });
     if (tm.tema == null) return;
+    k = clavesTema(k)[0];   // un tema de varias entradas lleva una sola caja, al final de todo
     var ant = document.createElement("div"); ant.innerHTML = antesHtml(tm.subject, tm.tema, k);
     if (ant.firstElementChild){ var head = body.querySelector(":scope > .theory-head"); body.insertBefore(ant.firstElementChild, head ? head.nextSibling : body.firstChild); }
     var tmp = document.createElement("div"); tmp.innerHTML = finHtml(tm.subject, tm.tema, k);
@@ -836,12 +843,12 @@
     var item = function(go_, name, key){ var c = typeof name === "string" ? coll(name) : name; if (!view(go_) || !c || !c[key]) return null; return { go: go_, arg: key, label: strip(c[key].title || c[key].name || key) }; };
     var sec = function(id){ return view(id) ? { go: id, arg: "", label: navLabel(id) || id } : null; };
     var steps = [
-      { id: "pau", label: t("pau1"), short: t("spau1"), items: [item("prepara_PAU", pauDatos(), "estructura"), item("prepara_PAU", pauDatos(), "modelos")] },
+      { id: "pau", label: t("pau1"), short: t("spau1"), items: [item("prepara_PAU", pauDatos(), "estructura"), item("prepara_PAU", pauDatos(), "modelos"), item("prepara_PAU", pauDatos(), "guia-examenes")] },
       { id: "comentario", label: t("pau2"), short: t("spau2"), items: [item("comentario", "COMENTARIO", "metodo"), item("comentario", "COMENTARIO", "consejos"), item("prepara_PAU", pauDatos(), "ejercicio1"), sec("lecturas")] },
       { id: "disertaciones", label: t("pau3"), short: t("spau3"), items: [item("disertaciones", "DISERTACIONES", "metodologia"), item("disertaciones", "DISERTACIONES", "temas"), item("disertaciones", "DISERTACIONES", "comparativas")] },
       { id: "pau-ej3", label: t("pau4"), short: t("spau4"), items: [item("prepara_PAU", pauDatos(), "ejercicio3"), item("prepara_PAU", pauDatos(), "comparativas-temas")] },
       { id: "rubricas", label: t("pau5"), short: t("spau5"), items: [sec("rubricas")] },
-      { id: "unidad", label: t("pau6"), short: t("spau6"), items: [sec("cuestionarios"), sec("unidad"), sec("resumenes"), sec("cronogramas")] }
+      { id: "unidad", label: t("pau6"), short: t("spau6"), items: [sec("cuestionarios"), sec("unidad"), sec("resumenes"), sec("cronogramas"), item("prepara_PAU", pauDatos(), "simulacros-intro")] }
     ];
     return steps.map(function(s){ s.items = s.items.filter(Boolean); return s; }).filter(function(s){ return s.items.length; });
   }
@@ -877,8 +884,8 @@
   var FIL_BLOQUES = [
     /* (25-10, profesor) el apartado 10 de fil-t1 (modelo de examen) y los presocráticos, como exploraciones; «clave/n» = un apartado */
     ["fil-t1", "int", [], ["fil-t1/10", "fil-presocraticos", "fil-utilidad", "fil-t1-lipman", "fil-grandes-preguntas", "fil-montaigne-ensayos", "fil-spinoza-sistema", "fil-comunidades-perseguidos", "fil-t1-resumir-aristoteles", "fil-t1-exponer-mito-logos"]],
-    ["fil-t2", "ant", [], ["fil-estoicos-libertad", "fil-t2-explicar-beauvoir", "fil-t2-comparar-platon-aristoteles"]],   // (30-12-2026) cada actividad, en el bloque de su «Tema N» (antes salían sueltas al final, bajo el Bloque 8)
-    ["fil-t2-ciencias", "ant", [], ["fil-t2-ampliacion"]],   // (27-12-2026) el Tema 2, en dos: la mirada filosófica y las ciencias; lo que había antes, como exploración
+    /* (31-12-2026, el profesor: «un solo bloque, no dos») el ser humano: una lista de entradas en vez de una = las partes de UN bloque */
+    [["fil-t2", "fil-t2-ciencias"], "ant", [], ["fil-estoicos-libertad", "fil-t2-explicar-beauvoir", "fil-t2-comparar-platon-aristoteles", "fil-t2-ampliacion"]],   // (30-12-2026) cada actividad, en el bloque de su «Tema N» (antes salían sueltas al final, bajo el Bloque 8)
     ["fil-t3", "con", ["fil-t3-semmelweis"], ["fil-conciencia-espejo", "fil-t3-resumir-descartes", "fil-t3-explicar-kant", "fil-t3-exponer-platon", "fil-t3-comparar-descartes-hume"]],
     ["fil-metafisica", "con", [], []],
     ["fil-t4", "log", [], []],
@@ -891,26 +898,27 @@
     function boton(k, sec, num, label, ga){
       return '<li' + (ga || "") + '><button type="button" data-igo="teoria" data-iarg="' + esc(sec ? k + "/" + sec : k) + '"><span class="temas-n">' + esc(num) + '</span><span class="temas-t">' + esc(label) + '</span></button></li>';
     }
-    /* (28-12, petición del profesor) las dos partes del ser humano son un solo bloque: «Bloque 2.1» y «Bloque 2.2»; los demás conservan su número */
-    var SEGUNDA = { "fil-t2-ciencias": "fil-t2" }, seq = 0;
-    var html = FIL_BLOQUES.filter(function(b){ return T[b[0]]; }).map(function(b, i){
-      var n, ga;
-      if (SEGUNDA[b[0]] && T[SEGUNDA[b[0]]]) n = seq + ".2";
-      else { seq++; n = Object.keys(SEGUNDA).some(function(k){ return SEGUNDA[k] === b[0] && T[k]; }) ? seq + ".1" : seq; }
-      ga = ' data-rama="' + b[1] + '"'; var out = "", j = 0, a = 0, aps = {}, re = /<h2\b[^>]*>([\s\S]*?)<\/h2>/g, m;
-      usadas[b[0]] = 1;
-      while ((m = re.exec(T[b[0]].html || ""))) {
-        var tit = strip(m[1]).replace(/^\s*\d+\.\s*/, ""); a++;
-        if (b[3].indexOf(b[0] + "/" + a) >= 0) { aps[b[0] + "/" + a] = tit; continue; }   // apartado que va a «Exploraciones»
-        j++; out += boton(b[0], (T[b[0]].slug || [])[a - 1] || a, n + "." + j, tit, ga);
-      }
+    var html = FIL_BLOQUES.map(function(b){ return [[].concat(b[0]).filter(function(k){ return T[k]; }), b[1], b[2], b[3]]; })
+      .filter(function(b){ return b[0].length; }).map(function(b, i){
+      var n = i + 1, ga = ' data-rama="' + b[1] + '"', out = "", j = 0, aps = {};
+      /* un bloque de varias partes: cada una con su rótulo, la numeración seguida y una sola lista de exploraciones al final */
+      b[0].forEach(function(k){
+        var a = 0, re = /<h2\b[^>]*>([\s\S]*?)<\/h2>/g, m;
+        usadas[k] = 1;
+        if (b[0].length > 1) out += '<li class="temas-parte"' + ga + '>' + esc(strip(T[k].title)) + '</li>';
+        while ((m = re.exec(T[k].html || ""))) {
+          var tit = strip(m[1]).replace(/^\s*\d+\.\s*/, ""); a++;
+          if (b[3].indexOf(k + "/" + a) >= 0) { aps[k + "/" + a] = tit; continue; }   // apartado que va a «Exploraciones»
+          j++; out += boton(k, (T[k].slug || [])[a - 1] || a, n + "." + j, tit, ga);
+        }
+      });
       b[2].forEach(function(k){ if (!T[k]) return; usadas[k] = 1; j++; out += boton(k, 0, n + "." + j, strip(T[k].title), ga); });
       var exp = b[3].filter(function(k){ if (aps[k]) return true; if (T[k]) { usadas[k] = 1; return true; } return false; }).map(function(k){
         return '<li class="temas-extra"' + ga + '><button type="button" data-igo="teoria" data-iarg="' + esc(k) + '"><span class="temas-t">' + esc(aps[k] || strip(T[k].title)) + '</span></button></li>';
       });
       if (exp.length) out += '<li class="temas-exp"' + ga + '><details><summary>' + esc(t("exploraciones")) + ' (' + exp.length + ')</summary><ol class="itin-temas">' + exp.join("") + '</ol></details></li>';
       /* (25-10, petición del profesor) cada bloque se pliega y despliega con su cabecera; al entrar, todos plegados */
-      return '<details class="filb"' + ga + '><summary><h3 class="temas-b"' + ga + '>' + esc("المحور") + ' ' + n + ' · ' + esc(strip(T[b[0]].title)) + ' <span class="filb-n">(' + j + ')</span></h3></summary><ol class="itin-temas"' + ga + '>' + out + '</ol></details>';
+      return '<details class="filb"' + ga + '><summary><h3 class="temas-b"' + ga + '>' + esc("المحور") + ' ' + n + ' · ' + esc(tituloTema(b[0][0])) + ' <span class="filb-n">(' + j + ')</span></h3></summary><ol class="itin-temas"' + ga + '>' + out + '</ol></details>';
     }).join("");
     var resto = ks.filter(function(k){ return !usadas[k]; });
     if (resto.length) html += '<ol class="itin-temas">' + resto.map(function(k){ return boton(k, 0, "·", strip(T[k].title)); }).join("") + '</ol>';
@@ -1030,7 +1038,7 @@
       var m = /^#teoria\/([\w-]+)/.exec(location.hash || "");   /* enlace profundo: el tema exacto, no el primero */
       var k = m ? m[1] : G("theoryKey");
       var T = G("THEORY");
-      if (k != null && T && T[k]) return T[k].title;
+      if (k != null && T && T[k]) return tituloTema(k);
     }
     return null;
   }

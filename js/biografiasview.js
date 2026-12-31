@@ -222,10 +222,10 @@ function renderBioList(){
 
 function bioTemaChips(p){
   if (typeof THEORY === "undefined") return "";
-  const ks = (p.temas || []).filter(k => THEORY[k]);
+  const ks = theorySinRepetir((p.temas || []).filter(k => THEORY[k]));   // (31-12-2026) el ser humano, un solo tema aunque sean dos entradas
   if (!ks.length) return "";
   return '<div class="bio-sec bio-sec-temas"><h3>يرد في الدرس</h3><div class="bio-temas">' +
-    ks.map(k => '<button class="bio-tema" data-th="' + bioEsc(k) + '"><span>' + bioEsc(THEORY[k].tema) + '</span>' + bioEsc(THEORY[k].title) + '</button>').join("") +
+    ks.map(k => '<button class="bio-tema" data-th="' + bioEsc(k) + '"><span>' + bioEsc(THEORY[k].tema) + '</span>' + bioEsc(theoryTitulo(k)) + '</button>').join("") +
     '</div></div>';
 }
 
@@ -459,13 +459,14 @@ function bioInjectTheory(){
   if (!body) return;
   const old = body.querySelector(".bio-strip"); if (old) old.remove();
   const k = typeof theoryKey !== "undefined" ? theoryKey : null;   // unidad abierta (theoryview.js)
-  const ps = k ? bioList().filter(p => (p.temas || []).includes(k)) : [];
+  const claves = k ? theoryClaves(k) : [];
+  const ps = k ? bioList().filter(p => (p.temas || []).some(x => claves.includes(x))) : [];
   if (!ps.length) return;
   const strip = document.createElement("aside");
   strip.className = "bio-strip";
   const lista = l => '<div class="bio-strip-list">' +
     l.map(p => '<button data-bio="' + bioEsc(p.id) + '" data-b="' + p.block + '">' + bioEsc(p.name) + '<span>' + bioEsc(p.dates) + '</span></button>').join("") + '</div>';
-  const pr = ps.filter(p => (p.primeros || []).includes(k)), resto = pr.length ? ps.filter(p => !pr.includes(p)) : [];
+  const pr = ps.filter(p => (p.primeros || []).some(x => claves.includes(x))), resto = pr.length ? ps.filter(p => !pr.includes(p)) : [];
   const todas = ILU_TIRA.todas.replace("{n}", ps.length);
   strip.innerHTML = '<h3>سِيَر هذا الموضوع</h3>' + lista(resto.length ? pr : ps) + (resto.length
     ? '<button type="button" class="btn ghost bio-strip-mas" aria-expanded="false" aria-controls="bio-strip-resto">' + todas + '</button>' +

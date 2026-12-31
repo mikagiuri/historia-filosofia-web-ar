@@ -46,9 +46,9 @@ function renderTheoryChips(){
   });
   /* (12-10, rediseño) las exploraciones (anexos: con `temaN`) van aparte y ocultas por defecto;
      el alumno las muestra con el botón «Exploraciones (n)» */
-  const temas = entries.filter(([k, t]) => typeof t.temaN !== "number");
+  const temas = entries.filter(([k, t]) => typeof t.temaN !== "number" && theoryPrincipal(k) === k);
   const anexos = entries.filter(([k, t]) => typeof t.temaN === "number");
-  const chip = ([k, t]) => '<button class="chip" data-th="' + k + '" aria-pressed="' + (k === theoryKey) + '">' + t.title + '</button>';
+  const chip = ([k, t]) => '<button class="chip" data-th="' + k + '" aria-pressed="' + (k === theoryPrincipal(theoryKey)) + '">' + theoryTitulo(k) + '</button>';
   const anexoHtml = anexos.length
     ? '<div class="theory-anexos"><button type="button" class="fbtn" data-ttexp aria-expanded="' + (theoryShowAnexos ? "true" : "false") + '">' + "استكشافات" + ' (' + anexos.length + ')' + '</button>' +
       '<div class="theory-anexos-list"' + (theoryShowAnexos ? '' : ' hidden') + '>' + anexos.map(chip).join("") + '</div></div>'
@@ -179,7 +179,7 @@ function theoryPorApartados(t){ return THEORY_POR_APARTADOS.includes(t.subject) 
 let theoryPart = 0, theoryWhole = false;
 /* al imprimir sale siempre el tema entero, sin la barra de apartados */
 document.head.insertAdjacentHTML("beforeend",
-  '<style>.th-sec{margin-left:.4em;font-size:.6em;font-weight:400;color:var(--muted);text-decoration:none;vertical-align:middle}.th-sec:hover,.th-sec:focus{text-decoration:underline}.th-partnav{flex-wrap:nowrap;gap:.5rem}.theory thead td.th-esquina{background:var(--surface-2)}.th-partnav .btn:disabled{visibility:hidden}.th-partnav .th-partpos{text-align:center;flex:1}' +
+  '<style>.th-parte,.toc .toc-parte{font:600 .74rem var(--sans);color:var(--muted);line-height:1.4}.th-parte{margin:0 0 .9rem}.toc .toc-parte{padding:4px 12px}.toc .toc-parte:not(:first-child){margin-top:10px}@media(min-width:880px){.toc.toc-larga{max-height:calc(100vh - 100px);overflow-y:auto}}.th-sec{margin-left:.4em;font-size:.6em;font-weight:400;color:var(--muted);text-decoration:none;vertical-align:middle}.th-sec:hover,.th-sec:focus{text-decoration:underline}.th-partnav{flex-wrap:nowrap;gap:.5rem}.theory thead td.th-esquina{background:var(--surface-2)}.th-partnav .btn:disabled{visibility:hidden}.th-partnav .th-partpos{text-align:center;flex:1}' +
   '@media print{.th-part[hidden]{display:block!important}.th-partnav,[data-thwhole]{display:none!important}}</style>');
 
 function theoryShowPart(body, i, scroll){
@@ -193,6 +193,9 @@ function theoryShowPart(body, i, scroll){
   body.querySelectorAll(".th-partpos").forEach(s => { s.textContent = "الفقرة " + (theoryPart + 1) + " من " + parts.length; });
   body.querySelectorAll("[data-thwhole]").forEach(b => { b.textContent = theoryWhole ? "عرض حسب الفقرات" : "عرض الموضوع كاملًا"; b.setAttribute("aria-pressed", theoryWhole); });
   document.querySelectorAll("#toc [data-thpart]").forEach(a => a.classList.toggle("on", !theoryWhole && +a.dataset.thpart === theoryPart));
+  const tl = document.querySelector("#toc.toc-larga"), on = tl && tl.querySelector('[data-thpart="' + theoryPart + '"]');   // índice con desplazamiento propio: el apartado abierto, a la vista
+  if (on && tl.scrollHeight > tl.clientHeight) tl.scrollTop += on.getBoundingClientRect().top - tl.getBoundingClientRect().top - tl.clientHeight / 3;
+  const hk = parts[theoryPart].querySelector("h2[data-k]"); if (hk) theoryKey = hk.dataset.k;   // tema de varias partes: la entrada del apartado a la vista
   if (scroll) body.scrollIntoView({ block: "start" });
 }
 /* (13-11, 3b-0074 T1) «← Anterior», «Siguiente →» y el índice cambian de apartado sin recargar: ahora cada apartado deja
@@ -204,7 +207,7 @@ function theoryApuntaApartado(body){
   if (theoryWhole || typeof activeViewId === "function" && activeViewId() !== "teoria") return;
   const part = body.querySelectorAll(".th-part")[theoryPart], h = part && part.querySelector("h2[data-ap], h2[data-sec]");
   if (!h) return;
-  const dir = "#teoria/" + theoryKey + "/" + (h.dataset.ap || h.dataset.sec);   // (22-12-2026) con la barra tal cual, no «%2F»: la misma dirección del «§n» y del índice
+  const dir = "#teoria/" + (h.dataset.k || theoryKey) + "/" + (h.dataset.ap || h.dataset.sec);   // (22-12-2026) con la barra tal cual, no «%2F»: la misma dirección del «§n» y del índice
   if (location.hash === dir) return;
   try { history.pushState(null, "", dir); } catch (e){}
 }
@@ -214,7 +217,7 @@ function theorySplitParts(body, html, trocear){
   tmp.innerHTML = html;
   const groups = [[]];
   [...tmp.childNodes].forEach(n => {
-    if (n.nodeType === 1 && n.tagName === "H2" && groups[groups.length - 1].some(x => x.nodeType === 1 && x.tagName === "H2")) groups.push([]);
+    if (n.nodeType === 1 && (n.tagName === "H2" || n.classList.contains("th-parte")) && groups[groups.length - 1].some(x => x.nodeType === 1 && x.tagName === "H2")) groups.push([]);
     groups[groups.length - 1].push(n);
   });
   if (trocear){   /* un bloque muy largo se reparte en varias páginas, cortando solo delante de un <h3> */
@@ -352,14 +355,15 @@ function theorySecArg(k){
   return { k: m[1], sec: null, ap: m[2] };
 }
 function theorySecH(body, sa){
-  if (!sa.ap) return sa.sec ? body.querySelector('h2[data-sec="' + sa.sec + '"]') : null;
+  const q = theoryUnido(sa.k) ? 'h2[data-k="' + sa.k + '"]' : "h2";
+  if (!sa.ap) return sa.sec ? body.querySelector(q + '[data-sec="' + sa.sec + '"]') : null;
   /* «-pN» es la página N de un apartado largo; si el reparto en páginas cambió, vale el principio del apartado */
-  return body.querySelector('h2[data-ap="' + sa.ap + '"]') || body.querySelector('h2[data-ap="' + sa.ap.replace(/-p\d+$/, "") + '"]');
+  return body.querySelector(q + '[data-ap="' + sa.ap + '"]') || body.querySelector(q + '[data-ap="' + sa.ap.replace(/-p\d+$/, "") + '"]');
 }
 /* (22-12-2026) el índice del tema lleva a la dirección estable del apartado (#teoria/<tema>/<n>, la misma del «§n» y de
    docs/41) y no a un ancla interna (#th-3), que no decía nada y, copiada, no volvía al mismo sitio. El salto no recarga
    el tema: desplaza y deja la dirección en la barra, con su paso en el historial. */
-function theoryDirApartado(k, h, i){ return h && (h.dataset.ap || h.dataset.sec) ? "#teoria/" + k + "/" + (h.dataset.ap || h.dataset.sec) : "#th-" + i; }
+function theoryDirApartado(k, h, i){ return h && (h.dataset.ap || h.dataset.sec) ? "#teoria/" + (h.dataset.k || k) + "/" + (h.dataset.ap || h.dataset.sec) : "#th-" + i; }
 function theoryIrApartado(k, h, i){
   if (!h) return;
   h.scrollIntoView({ block: "start", behavior: typeof A11y !== "undefined" && A11y.motion ? A11y.motion() : "auto" });
@@ -371,13 +375,24 @@ function theoryMarcaSecs(html, slug){ const d = document.createElement("div"); d
      ponen (se enlazaría un apartado con el nombre de otro) y ese tema sigue con los números */
   const hs = d.querySelectorAll("h2"); if (Array.isArray(slug) && slug.length === hs.length) hs.forEach((h, i) => { h.dataset.ap = slug[i]; });
   return d.innerHTML; }
+/* una parte de un tema unido: su rótulo, y sus apartados numerados a continuación de los de las partes anteriores (data-n) */
+function theoryMarcaParte(p){
+  const d = document.createElement("div"), antes = theoryAntes(p); d.innerHTML = theoryMarcaSecs(THEORY[p].html, THEORY[p].slug);
+  d.querySelectorAll("h2").forEach((h, i) => {
+    h.dataset.k = p; h.dataset.n = antes + i + 1;
+    if (antes && h.firstChild && h.firstChild.nodeType === 3) h.firstChild.nodeValue = theoryRenumera(h.firstChild.nodeValue, antes);
+  });
+  return '<div class="th-parte">' + THEORY[p].title + '</div>' + d.innerHTML;
+}
 let theoryPendiente = null, theoryHecha = false;   // (02-11, P-040) tema pedido mientras llega el texto; ya hay un tema pintado
 /* (30-12-2026) temas cuyas tablas de cuatro columnas o más se leen en el móvil como fichas (cada fila, una tarjeta; cada celda, con su
    cabecera encima), igual que las de «Clases» y las de Terminología. El aspecto está en styles.css (.tabla-ficha); en pantalla ancha no cambia nada. */
 const TABLAS_FICHA = { "fil-t2-ciencias": 1 };
 function theoryTablasFicha(k, body){
-  if (!TABLAS_FICHA[k]) return;
+  if (!theoryClaves(k).some(p => TABLAS_FICHA[p])) return;
   body.querySelectorAll("table").forEach(t => {
+    const parte = t.closest(".th-part"), hk = parte && parte.querySelector("h2[data-k]");
+    if (!TABLAS_FICHA[hk ? hk.dataset.k : k]) return;
     const hs = [...t.querySelectorAll("thead th")].map(h => h.textContent.trim());
     if (hs.length < 4 || t.querySelector("[rowspan],[colspan]")) return;
     t.classList.add("tabla-ficha");
@@ -388,7 +403,8 @@ function theoryTablasFicha(k, body){
 function loadTheory(k){
   const _arg = k;
   const _sa = theorySecArg(k); k = _sa.k; const _sec = _sa.sec || _sa.ap;
-  if (k !== theoryKey) theoryPart = 0;
+  const claves = theoryClaves(k), unido = claves.length > 1, antes = unido ? theoryAntes(k) : 0;
+  if (k !== theoryKey) theoryPart = antes;
   theoryKey = k;
   /* los filtros siguen al tema abierto (enlace profundo, buscador…): antes, con el tema 19 abierto,
      seguía marcado «Bloque A» (el que preselecciona navctx.js) */
@@ -407,25 +423,25 @@ function loadTheory(k){
   const t = THEORY[k], body = document.getElementById("theorybody");
   const relHtml = (typeof relatedStripHtml === "function") ? relatedStripHtml(k, "teoria") : "";
   const porApartados = theoryPorApartados(t), trocear = !THEORY_POR_APARTADOS.includes(t.subject);
-  const head = '<div class="theory-head"><span class="kick" style="color:var(--' + t.subject + ')">' + temaVisible(t.tema) + '</span><h1>' + t.title + '</h1>' + '</div>' + relHtml;
+  const head = '<div class="theory-head"><span class="kick" style="color:var(--' + t.subject + ')">' + temaVisible(t.tema) + '</span><h1>' + theoryTitulo(k) + '</h1>' + '</div>' + relHtml;
   /* (02-11, P-040) en las webs del alumnado el html de los temas llega bajo demanda (js/carga_diferida.js): mientras
      tanto se pintan ya los filtros y el título del tema, en su sitio, y al llegar el texto se abre el último tema pedido */
-  if (typeof textosListos === "function" && !textosListos("theory", k)){
+  if (typeof textosListos === "function" && !claves.every(p => textosListos("theory", p))){
     body.innerHTML = head;
     theoryPendiente = _arg;
-    cargarTextos("theory", k).then(() => {
+    Promise.all(claves.map(p => cargarTextos("theory", p))).then(() => {
       const p = theoryPendiente; if (p == null) return;
       /* (13-11, 3b-0072) si lo que llega es el texto de otro tema (p. ej. el tema por defecto, pedido al abrir «Teoría»
          desde la portada justo antes que el apartado tocado), el pendiente se deja para la carga de su propio tema: antes se
          borraba aquí y, al llegar después el texto del tema pedido, ya no había nada que abrir (solo salía la cabecera) */
-      if (!textosListos("theory", theorySecArg(p).k)) return;   // sin red se queda el título (no se reintenta en bucle)
+      if (!theoryClaves(theorySecArg(p).k).every(x => textosListos("theory", x))) return;   // sin red se queda el título (no se reintenta en bucle)
       theoryPendiente = null;
       loadTheory(p);
     });
     return;
   }
   theoryHecha = true;
-  const htmlSecs = theoryMarcaSecs(t.html, t.slug);
+  const htmlSecs = unido ? claves.map(theoryMarcaParte).join("") : theoryMarcaSecs(t.html, t.slug);
   if (porApartados){ body.innerHTML = head; theorySplitParts(body, htmlSecs, trocear); }
   else body.innerHTML = head + htmlSecs;
   if (typeof wireRelated === "function") wireRelated(body);
@@ -441,11 +457,12 @@ function loadTheory(k){
     d.open = true; d.scrollIntoView({ block: "center", behavior: A11y.motion() });
     d.classList.add("ficha-flash"); setTimeout(() => d.classList.remove("ficha-flash"), 1400);
   }));
-  const toc = document.getElementById("toc");
+  const toc = document.getElementById("toc"); toc.classList.toggle("toc-larga", unido);
   if (porApartados){
     /* índice = selector de apartado (en «tema entero», salta al ancla como antes) */
     toc.innerHTML = '<div class="toc-title">فقرات الموضوع</div><ol>' +
-      hs.map((h, i) => '<li><a href="' + theoryDirApartado(k, h, i) + '" data-th="th-' + i + '" data-thpart="' + i + '">' + (h.dataset.indice || h.textContent) + '</a></li>').join("") + '</ol>';
+      hs.map((h, i) => (unido && (!i || hs[i - 1].dataset.k !== h.dataset.k) ? '<li class="toc-parte">' + THEORY[h.dataset.k].title + '</li>' : '') +
+        '<li><a href="' + theoryDirApartado(k, h, i) + '" data-th="th-' + i + '" data-thpart="' + i + '">' + (h.dataset.indice || h.textContent) + '</a></li>').join("") + '</ol>';
     toc.querySelectorAll("[data-thpart]").forEach(a => a.addEventListener("click", ev => {
       ev.preventDefault();
       if (theoryWhole){ theoryIrApartado(k, hs[+a.dataset.thpart], +a.dataset.thpart); return; }
@@ -455,14 +472,15 @@ function loadTheory(k){
     theoryShowPart(body, theoryPart, false);
     if (_sec){ const h = theorySecH(body, _sa), parts = [...body.querySelectorAll(".th-part")], pi = h ? parts.indexOf(h.closest(".th-part")) : -1;
       if (pi >= 0){ theoryShowPart(body, pi, false); h.scrollIntoView({ block: "start" }); } }
+    else if (antes && theoryWhole && hs[theoryPart]) hs[theoryPart].scrollIntoView({ block: "start" });   // tema entero abierto por su segunda parte
   } else {
     toc.innerHTML = '<div class="toc-title">في هذا الموضوع</div><ol>' +
       hs.map((h, i) => '<li><a href="' + theoryDirApartado(k, h, i) + '" data-th="th-' + i + '">' + h.textContent + '</a></li>').join("") + '</ol>';
     toc.querySelectorAll("a[data-th]").forEach((a, i) => a.addEventListener("click", ev => { ev.preventDefault(); theoryIrApartado(k, hs[i], i); }));
     if (_sec){ const h = theorySecH(body, _sa); if (h) h.scrollIntoView({ block: "start" }); }
   }
-  if (window.Previos) window.Previos.enToc(toc, k);   // (01-11, sesión 110) «Antes de empezar: ¿qué recuerdas…?», primera línea del índice
-  body.querySelectorAll("h2[data-sec]").forEach(h => h.insertAdjacentHTML("beforeend", ' <a class="th-sec" href="#teoria/' + k + '/' + (h.dataset.ap || h.dataset.sec) + '" title="رابط إلى هذه الفقرة" aria-label="§' + h.dataset.sec + ' · ' + "رابط إلى هذه الفقرة" + '">§' + h.dataset.sec + '</a>'));   // (02-11, la 116) sin opacity:.55 (2,2:1) y con el nombre accesible empezando por el «N» visible   // tras el índice: el «§» no entra en sus títulos
+  if (window.Previos) window.Previos.enToc(toc, claves[0]);   // (01-11, sesión 110) «Antes de empezar: ¿qué recuerdas…?», primera línea del índice
+  body.querySelectorAll("h2[data-sec]").forEach(h => h.insertAdjacentHTML("beforeend", ' <a class="th-sec" href="' + theoryDirApartado(k, h, 0) + '" title="رابط إلى هذه الفقرة" aria-label="§' + (h.dataset.n || h.dataset.sec) + ' · ' + "رابط إلى هذه الفقرة" + '">§' + (h.dataset.n || h.dataset.sec) + '</a>'));   // (02-11, la 116) sin opacity:.55 (2,2:1) y con el nombre accesible empezando por el «N» visible   // tras el índice: el «§» no entra en sus títulos
   // (02-11, la 116) la esquina vacía de las tablas de doble entrada es una celda, no un encabezado sin texto (axe empty-table-header)
   body.querySelectorAll("table").forEach(t => { t.tabIndex = 0; });   // (02-11, la 116) en el móvil las tablas anchas se desplazan: con foco, también con el teclado
   body.querySelectorAll("thead th:empty").forEach(th => { const td = document.createElement("td"); td.className = "th-esquina"; th.replaceWith(td); });

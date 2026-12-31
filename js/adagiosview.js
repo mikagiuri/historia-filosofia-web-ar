@@ -125,7 +125,7 @@ function adgTemas(a){
   const ts = (a.t || []).filter(k => THEORY[k]);
   if (!ts.length) return "";
   return '<p class="adg-temas"><span class="adg-k">' + adgT("temas") + '</span> ' +
-    ts.map(k => '<button class="adg-tema" data-th="' + adgEsc(k) + '" title="' + adgEsc(THEORY[k].title) + '">' + adgEsc(THEORY[k].title) + '</button>').join("") + '</p>';
+    ts.map(k => '<button class="adg-tema" data-th="' + adgEsc(k) + '" title="' + adgEsc(theoryTitulo(k)) + '">' + adgEsc(theoryTitulo(k)) + '</button>').join("") + '</p>';
 }
 
 function adgFicha(a){

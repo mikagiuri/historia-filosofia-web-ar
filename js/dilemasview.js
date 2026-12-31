@@ -148,7 +148,7 @@ function renderDil(){
         (d.debate.epoca ? '<p class="dil-epoca">' + dilEsc(d.debate.epoca) + '</p>' : '') +
         '<blockquote>' + dilEsc(d.debate.texto) + '</blockquote>' +
         (d.debate.fuente ? '<p class="dil-fuente">' + dilEsc(d.debate.fuente) + '</p>' : '') +
-        (u && TH[u] ? '<p class="dil-teo"><a href="#teoria/' + u + '">' + DIL_TXT.verTeoria + ': ' + dilEsc(TH[u].title) + ' →</a></p>' : '') + '</div>';
+        (u && TH[u] ? '<p class="dil-teo"><a href="#teoria/' + u + '">' + DIL_TXT.verTeoria + ': ' + dilEsc(theoryTitulo(u)) + ' →</a></p>' : '') + '</div>';
     }
     if (d.ysi){
       html += '<div class="dil-ysi"><h3>وماذا لو…؟</h3><p>' + dilEsc(d.ysi.replace(/^¿Y si…\?\s*/, "")) + '</p>' +

@@ -287,7 +287,7 @@ function rayTerminar(){
 function rayLinks(autores, temas){
   const I = typeof BIOGRAFIAS !== "undefined" ? BIOGRAFIAS : {}, TH = typeof THEORY !== "undefined" ? THEORY : {};
   const a = (autores || []).filter(x => I[x.id]).map(x => '<a href="#biografias/' + x.id + '">' + rayEsc(I[x.id].name) + '</a>');
-  const t = (temas || []).filter(k => TH[k]).map(k => '<a href="#teoria/' + k + '">' + rayEsc(TH[k].title) + '</a>');
+  const t = (temas || []).filter(k => TH[k]).map(k => '<a href="#teoria/' + k + '">' + rayEsc(theoryTitulo(k)) + '</a>');
   return (a.length ? '<p class="ray-links"><b>' + RAY_TXT.coinciden + ':</b> ' + a.join(" · ") + '</p>' : "") +
          (t.length ? '<p class="ray-links"><b>' + RAY_TXT.estudia + ':</b> ' + t.join(" · ") + '</p>' : "");
 }
