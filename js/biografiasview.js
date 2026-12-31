@@ -451,7 +451,9 @@ function bioVideosEu(p){
 }
 
 /* En la teoría: al final de cada unidad, una tira con las biografías de los pensadores que aparecen en ella (enlaza a su
-   ficha). Envuelve loadTheory() igual que retratosview.js, sin tocar theory.js ni theoryview.js. */
+   ficha). (31-12) Si son más de 18, de entrada se ven las de los autores que más nombra el tema (campo «primeros», que calcula
+   tools/build_biografias.js) y un botón despliega debajo las demás, por épocas. Envuelve loadTheory() igual que retratosview.js, sin tocar theory.js ni theoryview.js. */
+const ILU_TIRA = { todas: "عرض الكل ({n})", menos: "عرض أقل" };
 function bioInjectTheory(){
   const body = document.getElementById("theorybody");
   if (!body) return;
@@ -461,9 +463,23 @@ function bioInjectTheory(){
   if (!ps.length) return;
   const strip = document.createElement("aside");
   strip.className = "bio-strip";
-  strip.innerHTML = '<h3>سِيَر هذا الموضوع</h3><div class="bio-strip-list">' +
-    ps.map(p => '<button data-bio="' + bioEsc(p.id) + '" data-b="' + p.block + '">' + bioEsc(p.name) + '<span>' + bioEsc(p.dates) + '</span></button>').join("") + '</div>';
+  const lista = l => '<div class="bio-strip-list">' +
+    l.map(p => '<button data-bio="' + bioEsc(p.id) + '" data-b="' + p.block + '">' + bioEsc(p.name) + '<span>' + bioEsc(p.dates) + '</span></button>').join("") + '</div>';
+  const pr = ps.filter(p => (p.primeros || []).includes(k)), resto = pr.length ? ps.filter(p => !pr.includes(p)) : [];
+  const todas = ILU_TIRA.todas.replace("{n}", ps.length);
+  strip.innerHTML = '<h3>سِيَر هذا الموضوع</h3>' + lista(resto.length ? pr : ps) + (resto.length
+    ? '<button type="button" class="btn ghost bio-strip-mas" aria-expanded="false" aria-controls="bio-strip-resto">' + todas + '</button>' +
+      '<div class="bio-strip-resto" id="bio-strip-resto" hidden>' + [...new Set(resto.map(p => p.block))].map(b =>
+        '<h4 data-b="' + b + '">' + bioEsc(bioEpocaName(b)) + '</h4>' + lista(resto.filter(p => p.block === b))).join("") + '</div>'
+    : '');
   body.appendChild(strip);
+  const mas = strip.querySelector(".bio-strip-mas");
+  if (mas) mas.addEventListener("click", () => {
+    const caja = strip.querySelector(".bio-strip-resto"), abre = caja.hidden;
+    caja.hidden = !abre;
+    mas.setAttribute("aria-expanded", String(abre));
+    mas.textContent = abre ? ILU_TIRA.menos : todas;
+  });
   strip.querySelectorAll("[data-bio]").forEach(b => b.addEventListener("click", () => {
     (window.show || show)("biografias");
     loadBiografia(b.dataset.bio);

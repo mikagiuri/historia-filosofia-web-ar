@@ -204,10 +204,17 @@ function cronoSvg(c){
     }
   });
   if (defs) svg = svg.replace(/^(<svg[^>]*>)/, "$1<defs>" + defs + "</defs>");
-  svg += '</svg>';
+  svg = cronoDesliza(c) + svg + '</svg></div>';
   if (hasFl && axes.some(a => a.fl)) svg += '<p class="crono-leg-note">' + CRONO_FL_NOTE + '</p>';
   if (c.nota) svg += '<p class="crono-leg-note">' + escapeCrono(c.nota) + '</p>';   // (07-10) nota propia del cronograma (p. ej. qué significan los colores)
   return legend + svg;
+}
+/* (31-12) en el móvil el cronograma no se encoge: guarda una letra legible y se desliza dentro de su tarjeta, como el eje
+   (cronogramas.css); el aviso es el mismo del eje y va encima, porque hay cronogramas de varias pantallas de alto */
+function cronoDesliza(c){
+  const t = hasEje() && EJE_CRONOLOGICO.txt.desliza;
+  return (t ? '<p class="eje-hint crono-hint" aria-hidden="true">' + escapeCrono(cronoRtl() ? t.replace(/→/g, "←") : t) + '</p>' : '') +
+    '<div class="crono-scroll" tabindex="0" role="region" aria-label="' + cronoTitle(c).replace(/"/g, "") + '">';
 }
 /* botones de escuela (color + nombre) y de periodo: pulsado = visible; «Todas/Todos» y «Ninguna/Ninguno» para empezar de cero */
 const CRONO_ESCUELAS = "المدارس", CRONO_EPOCAS = "العصور", CRONO_TODAS = "الكل", CRONO_NINGUNA = "لا شيء",
@@ -413,7 +420,7 @@ function cronoSelect(ep){
 function loadCrono(k){
   if (typeof CRONOGRAMAS === "undefined") return;
   if (k === EJE_ID && hasEje()) cronoBlock = EJE_ID, cronoId = null, cronoEjeEpoch = null;
-  else { const c = CRONOGRAMAS.find(x => x.id === k); if (!c) return; cronoBlock = cronoEpochOf(c); cronoId = k; cronoEjeEpoch = null; }
+  else { const c = CRONOGRAMAS.find(x => x.id === k); if (!c) return; const e = cronoEpochOf(c); cronoBlock = e === "int" ? "all" : e; cronoId = k; cronoEjeEpoch = null; }   // (31-12) «int» (todas las épocas) no es un filtro: sin esto, salía el eje
   renderCronoFilter(); renderCronoChips(); drawCrono();
 }
 

@@ -23,6 +23,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-mito",
    "hf-kant-poetas"
+  ],
+  "primeros": [
+   "hf-kant-poetas"
   ]
  },
  "hesiodo": {
@@ -69,9 +72,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
-   "hf-mito",
    "hf-sofistas"
-  ]
+  ],
+  "primeros": []
  },
  "tales": {
   "name": "طاليس الملطي",
@@ -92,8 +95,10 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-mito",
-   "hf-preso"
-  ]
+   "hf-preso",
+   "hf-kant"
+  ],
+  "primeros": []
  },
  "anaximandro": {
   "name": "أنكسيمندر",
@@ -115,6 +120,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-mito",
    "hf-preso",
+   "hf-kant-juicios"
+  ],
+  "primeros": [
    "hf-kant-juicios"
   ]
  },
@@ -155,6 +163,10 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-preso",
+   "hf-renacimiento-magia",
+   "hf-kant"
+  ],
+  "primeros": [
    "hf-renacimiento-magia"
   ]
  },
@@ -180,8 +192,10 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-mito",
-   "hf-preso"
-  ]
+   "hf-preso",
+   "hf-fe-razon"
+  ],
+  "primeros": []
  },
  "lao_zi": {
   "name": "لاو تسي",
@@ -202,7 +216,9 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-confucio"
+  ]
  },
  "confucio": {
   "name": "كونفوشيوس",
@@ -223,7 +239,9 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-confucio"
+  ]
  },
  "heraclito": {
   "name": "هيراقليطس الإفسوسي",
@@ -249,6 +267,10 @@ const BIOGRAFIAS = {
    "hf-preso",
    "hf-ap",
    "hf-platon",
+   "hf-kant-juicios",
+   "hf-sospecha"
+  ],
+  "primeros": [
    "hf-kant-juicios"
   ]
  },
@@ -275,7 +297,13 @@ const BIOGRAFIAS = {
    "hf-mito",
    "hf-preso",
    "hf-ap",
+   "hf-aa",
    "hf-platon",
+   "hf-biblioteca-alejandria",
+   "hf-montaigne-ensayos",
+   "hf-kant-juicios"
+  ],
+  "primeros": [
    "hf-montaigne-ensayos",
    "hf-kant-juicios"
   ]
@@ -366,7 +394,11 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-beefs",
    "hf-sofistas",
-   "hf-etica",
+   "hf-fe-razon",
+   "hf-kant-juicios",
+   "hf-posmodernidad"
+  ],
+  "primeros": [
    "hf-kant-juicios"
   ]
  },
@@ -392,10 +424,8 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
-   "hf-beefs",
    "hf-sofistas",
-   "hf-platon-superficie",
-   "hf-etica"
+   "hf-helenismo"
   ]
  },
  "meliso": {
@@ -436,6 +466,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-preso",
    "hf-kant-juicios"
+  ],
+  "primeros": [
+   "hf-kant-juicios"
   ]
  },
  "buda": {
@@ -457,7 +490,9 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-confucio"
+  ]
  },
  "filolao": {
   "name": "فيلولاوس القروطوني",
@@ -490,7 +525,13 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
-   "hf-beefs"
+   "hf-canon",
+   "hf-beefs",
+   "hf-sofistas",
+   "hf-ap"
+  ],
+  "primeros": [
+   "hf-canon"
   ]
  },
  "socrates": {
@@ -513,6 +554,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-comunidades-perseguidos",
    "hf-metodos",
+   "hf-confucio",
+   "hf-canon",
    "hf-beefs",
    "hf-sofistas",
    "hf-ap",
@@ -522,13 +565,23 @@ const BIOGRAFIAS = {
    "hf-antropologia",
    "hf-etica",
    "hf-politica",
-   "hf-aristoteles-arabe",
+   "hf-fe-razon",
+   "hf-modernidad",
    "hf-montaigne-ensayos",
+   "hf-spinoza-huir",
    "hf-kant-poetas",
-   "hf-kant-juicios",
    "hf-etica-deber",
    "hf-sospecha",
-   "hf-filosofas-dialogo"
+   "hf-filosofas-dialogo",
+   "hf-certeza-sensible"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-beefs",
+   "hf-modernidad",
+   "hf-montaigne-ensayos",
+   "hf-kant-poetas",
+   "hf-sospecha"
   ]
  },
  "aspasia": {
@@ -572,8 +625,12 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-preso",
-   "hf-sofistas",
+   "hf-politica",
    "hf-helenismo",
+   "hf-kant-juicios",
+   "hf-sospecha"
+  ],
+  "primeros": [
    "hf-kant-juicios"
   ]
  },
@@ -717,6 +774,7 @@ const BIOGRAFIAS = {
    "hf-medieval",
    "hf-platon-agustin",
    "hf-fe-razon",
+   "hf-biblioteca-alejandria",
    "hf-aristoteles-arabe",
    "hf-verdad-no-contradice",
    "hf-islam-ideas",
@@ -727,10 +785,28 @@ const BIOGRAFIAS = {
    "hf-renacimiento-magia",
    "hf-utopias-autoras",
    "hf-racionalismo",
+   "hf-ilustracion",
    "hf-kant-poetas",
    "hf-kant-juicios",
    "hf-sospecha",
    "hf-filosofas-dialogo",
+   "hf-certeza-sensible",
+   "hf-posmodernidad",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-beefs",
+   "hf-medieval",
+   "hf-fe-razon",
+   "hf-cinco-vias",
+   "hf-modernidad",
+   "hf-montaigne-ensayos",
+   "hf-renacimiento-magia",
+   "hf-racionalismo",
+   "hf-ilustracion",
+   "hf-kant-poetas",
+   "hf-kant-juicios",
+   "hf-sospecha",
    "hf-descartes-makro"
   ]
  },
@@ -753,7 +829,6 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-beefs",
-   "hf-preso",
    "hf-helenismo"
   ]
  },
@@ -819,7 +894,8 @@ const BIOGRAFIAS = {
    "hf-comunidades-perseguidos",
    "hf-filosofia-espanola",
    "hf-metodos",
-   "hf-beefs",
+   "hf-confucio",
+   "hf-canon",
    "hf-mito",
    "hf-preso",
    "hf-sofistas",
@@ -831,6 +907,7 @@ const BIOGRAFIAS = {
    "hf-helenismo",
    "hf-medieval",
    "hf-fe-razon",
+   "hf-biblioteca-alejandria",
    "hf-aristoteles-arabe",
    "hf-verdad-no-contradice",
    "hf-islam-ideas",
@@ -840,8 +917,24 @@ const BIOGRAFIAS = {
    "hf-modernidad",
    "hf-montaigne-ensayos",
    "hf-renacimiento-magia",
+   "hf-racionalismo",
+   "hf-metafisica",
+   "hf-spinoza-tranvia",
    "hf-contrato",
    "hf-utilitarismo",
+   "hf-kant-juicios",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola",
+   "hf-canon",
+   "hf-medieval",
+   "hf-fe-razon",
+   "hf-cinco-vias",
+   "hf-modernidad",
+   "hf-montaigne-ensayos",
+   "hf-renacimiento-magia",
+   "hf-racionalismo",
    "hf-kant-juicios",
    "hf-descartes-makro"
   ]
@@ -866,6 +959,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-confucio",
    "hf-beefs"
   ]
  },
@@ -890,6 +984,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-preso",
    "hf-aristoteles-arabe",
+   "hf-kant-juicios"
+  ],
+  "primeros": [
    "hf-kant-juicios"
   ]
  },
@@ -932,6 +1029,10 @@ const BIOGRAFIAS = {
    "hf-helenismo",
    "hf-montaigne-ensayos",
    "hf-bayle-diccionario",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-montaigne-ensayos",
    "hf-descartes-makro"
   ]
  },
@@ -983,8 +1084,15 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-comunidades-perseguidos",
+   "hf-canon",
    "hf-helenismo",
-   "hf-montaigne-ensayos"
+   "hf-montaigne-ensayos",
+   "hf-sospecha"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-montaigne-ensayos",
+   "hf-sospecha"
   ]
  },
  "straton": {
@@ -1040,7 +1148,9 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-estoicos-libertad"
+  ]
  },
  "timon": {
   "name": "تيمون الفليوسي",
@@ -1092,6 +1202,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-kant-juicios"
+  ],
+  "primeros": [
+   "hf-kant-juicios"
   ]
  },
  "carneades": {
@@ -1135,8 +1248,15 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-aa",
    "hf-politica",
-   "hf-cinco-vias"
+   "hf-fe-razon",
+   "hf-cinco-vias",
+   "hf-modernidad"
+  ],
+  "primeros": [
+   "hf-cinco-vias",
+   "hf-modernidad"
   ]
  },
  "seneca": {
@@ -1164,7 +1284,16 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-filosofia-espanola",
    "hf-helenismo",
-   "hf-montaigne-ensayos"
+   "hf-estoicismo-hoy",
+   "hf-estoicos-libertad",
+   "hf-montaigne-ensayos",
+   "hf-spinoza-huir",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola",
+   "hf-montaigne-ensayos",
+   "hf-descartes-makro"
   ]
  },
  "quintiliano": {
@@ -1187,6 +1316,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-filosofia-espanola"
+  ],
+  "primeros": [
    "hf-filosofia-espanola"
   ]
  },
@@ -1211,8 +1343,11 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
-   "hf-helenismo"
-  ]
+   "hf-helenismo",
+   "hf-estoicismo-hoy",
+   "hf-estoicos-libertad"
+  ],
+  "primeros": []
  },
  "marco_aurelio": {
   "name": "ماركوس أوريليوس",
@@ -1234,7 +1369,13 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
-   "hf-helenismo"
+   "hf-helenismo",
+   "hf-estoicismo-hoy",
+   "hf-estoicos-libertad",
+   "hf-medieval"
+  ],
+  "primeros": [
+   "hf-medieval"
   ]
  },
  "tertuliano": {
@@ -1256,6 +1397,11 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-medieval",
+   "hf-fe-razon"
+  ],
+  "primeros": [
+   "hf-medieval",
    "hf-fe-razon"
   ]
  },
@@ -1279,8 +1425,14 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-platon",
    "hf-fe-razon",
+   "hf-biblioteca-alejandria",
    "hf-aristoteles-arabe",
+   "hf-renacimiento-magia"
+  ],
+  "primeros": [
+   "hf-fe-razon",
    "hf-renacimiento-magia"
   ]
  },
@@ -1332,9 +1484,11 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-platon",
    "hf-medieval",
    "hf-platon-agustin",
    "hf-fe-razon",
+   "hf-biblioteca-alejandria",
    "hf-verdad-no-contradice",
    "hf-islam-ideas",
    "hf-toledo-traductores",
@@ -1342,6 +1496,17 @@ const BIOGRAFIAS = {
    "hf-montaigne-ensayos",
    "hf-renacimiento-magia",
    "hf-racionalismo",
+   "hf-ilustracion",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-medieval",
+   "hf-fe-razon",
+   "hf-cinco-vias",
+   "hf-montaigne-ensayos",
+   "hf-renacimiento-magia",
+   "hf-racionalismo",
+   "hf-ilustracion",
    "hf-descartes-makro"
   ]
  },
@@ -1364,7 +1529,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-comunidades-perseguidos",
-   "hf-helenismo"
+   "hf-helenismo",
+   "hf-biblioteca-alejandria"
   ]
  },
  "boecio": {
@@ -1390,8 +1556,16 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-comunidades-perseguidos",
+   "hf-medieval",
+   "hf-fe-razon",
    "hf-aristoteles-arabe",
    "hf-toledo-traductores",
+   "hf-cinco-vias",
+   "hf-kant-juicios"
+  ],
+  "primeros": [
+   "hf-medieval",
+   "hf-fe-razon",
    "hf-cinco-vias",
    "hf-kant-juicios"
   ]
@@ -1419,7 +1593,12 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
-   "hf-filosofia-espanola"
+   "hf-filosofia-espanola",
+   "hf-medieval"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola",
+   "hf-medieval"
   ]
  },
  "al_kindi": {
@@ -1444,8 +1623,12 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-biblioteca-alejandria",
    "hf-aristoteles-arabe",
    "hf-verdad-no-contradice",
+   "hf-cinco-vias"
+  ],
+  "primeros": [
    "hf-cinco-vias"
   ]
  },
@@ -1468,7 +1651,12 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-medieval"
+  ],
+  "primeros": [
+   "hf-medieval"
+  ]
  },
  "avicena": {
   "name": "ابن سينا",
@@ -1501,6 +1689,12 @@ const BIOGRAFIAS = {
    "hf-cinco-vias",
    "hf-renacimiento-magia",
    "hf-kant-juicios"
+  ],
+  "primeros": [
+   "hf-medieval",
+   "hf-fe-razon",
+   "hf-cinco-vias",
+   "hf-renacimiento-magia"
   ]
  },
  "anselmo": {
@@ -1529,6 +1723,10 @@ const BIOGRAFIAS = {
    "hf-fe-razon",
    "hf-cinco-vias",
    "hf-racionalismo"
+  ],
+  "primeros": [
+   "hf-medieval",
+   "hf-cinco-vias"
   ]
  },
  "al_ghazali": {
@@ -1561,6 +1759,9 @@ const BIOGRAFIAS = {
    "hf-toledo-traductores",
    "hf-cinco-vias",
    "hf-kant-juicios"
+  ],
+  "primeros": [
+   "hf-beefs"
   ]
  },
  "abelardo": {
@@ -1587,7 +1788,11 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-medieval",
+   "hf-fe-razon",
    "hf-kant-juicios"
+  ],
+  "primeros": [
+   "hf-medieval"
   ]
  },
  "avempace": {
@@ -1652,6 +1857,11 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
+   "hf-medieval"
+  ],
+  "primeros": [
+   "hf-canon",
    "hf-medieval"
   ]
  },
@@ -1712,6 +1922,14 @@ const BIOGRAFIAS = {
    "hf-toledo-traductores",
    "hf-cinco-vias",
    "hf-montaigne-ensayos"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola",
+   "hf-beefs",
+   "hf-medieval",
+   "hf-fe-razon",
+   "hf-cinco-vias",
+   "hf-montaigne-ensayos"
   ]
  },
  "maimonides": {
@@ -1734,10 +1952,19 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-filosofia-espanola",
    "hf-aa",
+   "hf-medieval",
+   "hf-fe-razon",
    "hf-aristoteles-arabe",
    "hf-verdad-no-contradice",
    "hf-islam-ideas",
    "hf-judios-andalus",
+   "hf-cinco-vias",
+   "hf-renacimiento-magia"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola",
+   "hf-medieval",
+   "hf-fe-razon",
    "hf-cinco-vias",
    "hf-renacimiento-magia"
   ]
@@ -1763,7 +1990,12 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-medieval"
+  ],
+  "primeros": [
+   "hf-medieval"
+  ]
  },
  "buenaventura": {
   "name": "بونافنتورا",
@@ -1788,6 +2020,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-medieval",
    "hf-cinco-vias"
   ]
  },
@@ -1856,6 +2089,12 @@ const BIOGRAFIAS = {
    "hf-toledo-traductores",
    "hf-judios-andalus",
    "hf-cinco-vias",
+   "hf-montaigne-ensayos",
+   "hf-sospecha"
+  ],
+  "primeros": [
+   "hf-medieval",
+   "hf-fe-razon",
    "hf-montaigne-ensayos"
   ]
  },
@@ -1878,6 +2117,10 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-filosofia-espanola",
+   "hf-renacimiento-magia"
+  ],
+  "primeros": [
    "hf-filosofia-espanola",
    "hf-renacimiento-magia"
   ]
@@ -1945,7 +2188,12 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-medieval",
+   "hf-fe-razon",
    "hf-cinco-vias"
+  ],
+  "primeros": [
+   "hf-fe-razon"
   ]
  },
  "ockham": {
@@ -1981,6 +2229,14 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-beefs",
+   "hf-medieval",
+   "hf-fe-razon",
+   "hf-cinco-vias",
+   "hf-modernidad",
+   "hf-metafisica"
+  ],
+  "primeros": [
    "hf-beefs",
    "hf-medieval",
    "hf-fe-razon",
@@ -2034,6 +2290,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-renacimiento-magia"
+  ],
+  "primeros": [
+   "hf-renacimiento-magia"
   ]
  },
  "leonardo": {
@@ -2080,6 +2339,10 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-modernidad",
    "hf-renacimiento-magia"
+  ],
+  "primeros": [
+   "hf-modernidad",
+   "hf-renacimiento-magia"
   ]
  },
  "erasmo": {
@@ -2106,7 +2369,13 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-filosofia-espanola",
+   "hf-canon",
    "hf-beefs",
+   "hf-modernidad"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola",
+   "hf-canon",
    "hf-modernidad"
   ]
  },
@@ -2133,8 +2402,12 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-fe-razon",
    "hf-modernidad",
    "hf-contrato"
+  ],
+  "primeros": [
+   "hf-modernidad"
   ]
  },
  "copernico": {
@@ -2162,6 +2435,11 @@ const BIOGRAFIAS = {
    "hf-sospecha",
    "hf-analitica",
    "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-modernidad",
+   "hf-renacimiento-magia",
+   "hf-descartes-makro"
   ]
  },
  "tomas_moro": {
@@ -2187,6 +2465,9 @@ const BIOGRAFIAS = {
    "hf-filosofia-espanola",
    "hf-modernidad",
    "hf-utopias-autoras"
+  ],
+  "primeros": [
+   "hf-modernidad"
   ]
  },
  "lutero": {
@@ -2212,6 +2493,11 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-beefs",
+   "hf-modernidad",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
    "hf-beefs",
    "hf-modernidad",
    "hf-descartes-makro"
@@ -2267,6 +2553,10 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-filosofia-espanola",
    "hf-beefs"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola",
+   "hf-beefs"
   ]
  },
  "sepulveda": {
@@ -2319,6 +2609,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-filosofia-espanola"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola"
   ]
  },
  "calvino": {
@@ -2343,6 +2636,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-comunidades-perseguidos",
    "hf-filosofia-espanola",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
    "hf-descartes-makro"
   ]
  },
@@ -2369,6 +2665,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-comunidades-perseguidos",
    "hf-filosofia-espanola"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola"
   ]
  },
  "montaigne": {
@@ -2393,10 +2692,15 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-filosofia-espanola",
+   "hf-modernidad",
    "hf-montaigne-ensayos",
    "hf-utopias-autoras",
    "hf-bayle-diccionario",
    "hf-kant-poetas"
+  ],
+  "primeros": [
+   "hf-modernidad",
+   "hf-montaigne-ensayos"
   ]
  },
  "giordano_bruno": {
@@ -2419,6 +2723,11 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-comunidades-perseguidos",
+   "hf-modernidad",
+   "hf-renacimiento-magia"
+  ],
+  "primeros": [
+   "hf-modernidad",
    "hf-renacimiento-magia"
   ]
  },
@@ -2445,6 +2754,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-filosofia-espanola"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola"
   ]
  },
  "francis_bacon": {
@@ -2469,9 +2781,15 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-fe-razon",
+   "hf-modernidad",
    "hf-renacimiento-magia",
    "hf-utopias-autoras",
    "hf-racionalismo"
+  ],
+  "primeros": [
+   "hf-modernidad",
+   "hf-renacimiento-magia"
   ]
  },
  "galileo": {
@@ -2499,8 +2817,15 @@ const BIOGRAFIAS = {
    "hf-comunidades-perseguidos",
    "hf-aa",
    "hf-modernidad",
+   "hf-racionalismo",
    "hf-metafisica",
+   "hf-contrato",
+   "hf-kant",
    "hf-analitica",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-modernidad",
    "hf-descartes-makro"
   ]
  },
@@ -2527,6 +2852,10 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-renacimiento-magia",
    "hf-utopias-autoras",
+   "hf-marx-biblioteca"
+  ],
+  "primeros": [
+   "hf-renacimiento-magia",
    "hf-marx-biblioteca"
   ]
  },
@@ -2555,6 +2884,10 @@ const BIOGRAFIAS = {
    "hf-modernidad",
    "hf-renacimiento-magia",
    "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-renacimiento-magia",
+   "hf-descartes-makro"
   ]
  },
  "harvey": {
@@ -2577,7 +2910,10 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
-   "hf-marxismos",
+   "hf-modernidad",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
    "hf-descartes-makro"
   ]
  },
@@ -2604,11 +2940,20 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-schmitt",
+   "hf-politica",
    "hf-medieval",
+   "hf-fe-razon",
+   "hf-modernidad",
    "hf-racionalismo",
    "hf-metafisica",
+   "hf-spinoza-universal",
    "hf-contrato",
    "hf-utilitarismo"
+  ],
+  "primeros": [
+   "hf-racionalismo",
+   "hf-spinoza-universal"
   ]
  },
  "descartes": {
@@ -2683,6 +3028,8 @@ const BIOGRAFIAS = {
    "hf-euskal-herria",
    "hf-filosofia-espanola",
    "hf-metodos",
+   "hf-canon",
+   "hf-aa",
    "hf-medieval",
    "hf-platon-agustin",
    "hf-fe-razon",
@@ -2696,9 +3043,20 @@ const BIOGRAFIAS = {
    "hf-spinoza-sistema",
    "hf-bayle-diccionario",
    "hf-kant",
+   "hf-etica-deber",
+   "hf-sospecha",
    "hf-filosofas-dialogo",
    "hf-capitalismo",
    "hf-existencialismo",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-fe-razon",
+   "hf-modernidad",
+   "hf-montaigne-ensayos",
+   "hf-renacimiento-magia",
+   "hf-racionalismo",
    "hf-descartes-makro"
   ]
  },
@@ -2725,6 +3083,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-filosofia-espanola"
+  ],
+  "primeros": [
    "hf-filosofia-espanola"
   ]
  },
@@ -2774,7 +3135,12 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-fe-razon",
    "hf-judios-andalus",
+   "hf-montaigne-ensayos"
+  ],
+  "primeros": [
+   "hf-fe-razon",
    "hf-montaigne-ensayos"
   ]
  },
@@ -2806,15 +3172,31 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-historicidad",
    "hf-comunidades-perseguidos",
+   "hf-canon",
    "hf-medieval",
+   "hf-fe-razon",
    "hf-judios-andalus",
    "hf-montaigne-ensayos",
    "hf-racionalismo",
    "hf-metafisica",
    "hf-spinoza-sistema",
    "hf-spinoza-universal",
+   "hf-spinoza-huir",
+   "hf-spinoza-tranvia",
+   "hf-ilustracion",
    "hf-bayle-diccionario",
+   "hf-kant-poetas",
+   "hf-kant-juicios",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-montaigne-ensayos",
+   "hf-racionalismo",
+   "hf-spinoza-universal",
+   "hf-ilustracion",
    "hf-kant-poetas",
    "hf-kant-juicios",
    "hf-descartes-makro"
@@ -2842,8 +3224,11 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-schmitt",
+   "hf-canon",
    "hf-aa",
    "hf-medieval",
+   "hf-fe-razon",
    "hf-utopias-autoras",
    "hf-racionalismo",
    "hf-metafisica",
@@ -2852,6 +3237,12 @@ const BIOGRAFIAS = {
    "hf-utilitarismo",
    "hf-ilustracion",
    "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-medieval",
+   "hf-racionalismo",
+   "hf-ilustracion"
   ]
  },
  "malebranche": {
@@ -2876,6 +3267,10 @@ const BIOGRAFIAS = {
    "hf-islam-ideas",
    "hf-racionalismo",
    "hf-metafisica",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-racionalismo",
    "hf-descartes-makro"
   ]
  },
@@ -2904,11 +3299,21 @@ const BIOGRAFIAS = {
    "hf-aa",
    "hf-modernidad",
    "hf-renacimiento-magia",
+   "hf-racionalismo",
    "hf-metafisica",
    "hf-ilustracion",
    "hf-kant",
+   "hf-sospecha",
    "hf-marxismos",
    "hf-analitica",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-beefs",
+   "hf-modernidad",
+   "hf-renacimiento-magia",
+   "hf-racionalismo",
+   "hf-ilustracion",
    "hf-descartes-makro"
   ]
  },
@@ -2936,13 +3341,27 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-filosofia-espanola",
+   "hf-canon",
    "hf-beefs",
    "hf-cinco-vias",
    "hf-racionalismo",
    "hf-metafisica",
    "hf-spinoza-universal",
+   "hf-spinoza-huir",
+   "hf-ilustracion",
    "hf-bayle-diccionario",
    "hf-kant",
+   "hf-kant-juicios",
+   "hf-sospecha",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-beefs",
+   "hf-cinco-vias",
+   "hf-racionalismo",
+   "hf-spinoza-universal",
+   "hf-ilustracion",
    "hf-kant-juicios",
    "hf-descartes-makro"
   ]
@@ -2972,6 +3391,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-spinoza-universal",
    "hf-bayle-diccionario"
+  ],
+  "primeros": [
+   "hf-spinoza-universal"
   ]
  },
  "feijoo": {
@@ -2997,6 +3419,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-filosofia-espanola"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola"
   ]
  },
  "berkeley": {
@@ -3021,9 +3446,14 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
    "hf-racionalismo",
    "hf-metafisica",
    "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-racionalismo"
   ]
  },
  "montesquieu": {
@@ -3044,9 +3474,14 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
    "hf-contrato",
    "hf-ilustracion",
    "hf-sospecha"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-ilustracion"
   ]
  },
  "voltaire": {
@@ -3072,11 +3507,18 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
    "hf-beefs",
    "hf-spinoza-universal",
    "hf-ilustracion",
    "hf-bayle-diccionario",
-   "hf-kant-juicios"
+   "hf-kant-juicios",
+   "hf-sospecha"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-beefs",
+   "hf-ilustracion"
   ]
  },
  "du_chatelet": {
@@ -3122,6 +3564,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-kant-juicios"
+  ],
+  "primeros": [
+   "hf-kant-juicios"
   ]
  },
  "lamettrie": {
@@ -3145,7 +3590,8 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
-   "hf-metafisica"
+   "hf-metafisica",
+   "hf-sospecha"
   ]
  },
  "mably": {
@@ -3203,6 +3649,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
    "hf-beefs",
    "hf-medieval",
    "hf-fe-razon",
@@ -3213,8 +3660,20 @@ const BIOGRAFIAS = {
    "hf-racionalismo",
    "hf-metafisica",
    "hf-spinoza-universal",
+   "hf-contrato",
    "hf-bayle-diccionario",
    "hf-kant",
+   "hf-kant-juicios",
+   "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-beefs",
+   "hf-fe-razon",
+   "hf-cinco-vias",
+   "hf-modernidad",
+   "hf-montaigne-ensayos",
+   "hf-racionalismo",
    "hf-kant-juicios",
    "hf-descartes-makro"
   ]
@@ -3241,12 +3700,18 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-schmitt",
    "hf-beefs",
    "hf-medieval",
    "hf-montaigne-ensayos",
    "hf-contrato",
    "hf-ilustracion",
    "hf-kant"
+  ],
+  "primeros": [
+   "hf-beefs",
+   "hf-montaigne-ensayos",
+   "hf-ilustracion"
   ]
  },
  "diderot": {
@@ -3275,6 +3740,9 @@ const BIOGRAFIAS = {
    "hf-ilustracion",
    "hf-bayle-diccionario",
    "hf-marx-biblioteca"
+  ],
+  "primeros": [
+   "hf-ilustracion"
   ]
  },
  "helvetius": {
@@ -3295,6 +3763,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-marx-biblioteca"
+  ],
+  "primeros": [
    "hf-marx-biblioteca"
   ]
  },
@@ -3321,6 +3792,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-ilustracion",
    "hf-bayle-diccionario"
+  ],
+  "primeros": [
+   "hf-ilustracion"
   ]
  },
  "morelly": {
@@ -3345,6 +3819,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-marx-biblioteca"
+  ],
+  "primeros": [
+   "hf-marx-biblioteca"
   ]
  },
  "holbach": {
@@ -3366,6 +3843,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-metafisica",
+   "hf-marx-biblioteca"
+  ],
+  "primeros": [
    "hf-marx-biblioteca"
   ]
  },
@@ -3390,8 +3870,10 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
-   "hf-utilitarismo"
-  ]
+   "hf-utilitarismo",
+   "hf-sospecha"
+  ],
+  "primeros": []
  },
  "kant": {
   "name": "إيمانويل كانط",
@@ -3419,13 +3901,20 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-filosofia-espanola",
    "hf-metodos",
+   "hf-confucio",
+   "hf-canon",
    "hf-beefs",
+   "hf-platon",
+   "hf-fe-razon",
    "hf-cinco-vias",
+   "hf-modernidad",
    "hf-montaigne-ensayos",
    "hf-racionalismo",
    "hf-metafisica",
    "hf-spinoza-sistema",
    "hf-spinoza-universal",
+   "hf-spinoza-huir",
+   "hf-spinoza-tranvia",
    "hf-ilustracion",
    "hf-kant",
    "hf-kant-poetas",
@@ -3433,7 +3922,19 @@ const BIOGRAFIAS = {
    "hf-etica-deber",
    "hf-sospecha",
    "hf-filosofas-dialogo",
+   "hf-existencialismo",
    "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-cinco-vias",
+   "hf-montaigne-ensayos",
+   "hf-racionalismo",
+   "hf-spinoza-universal",
+   "hf-ilustracion",
+   "hf-kant-poetas",
+   "hf-kant-juicios",
+   "hf-sospecha"
   ]
  },
  "lessing": {
@@ -3459,6 +3960,12 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
+   "hf-spinoza-universal",
+   "hf-kant-poetas"
+  ],
+  "primeros": [
+   "hf-canon",
    "hf-spinoza-universal",
    "hf-kant-poetas"
   ]
@@ -3488,6 +3995,10 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-spinoza-universal",
    "hf-kant-poetas"
+  ],
+  "primeros": [
+   "hf-spinoza-universal",
+   "hf-kant-poetas"
   ]
  },
  "hamann": {
@@ -3515,6 +4026,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-kant-poetas",
    "hf-sospecha"
+  ],
+  "primeros": [
+   "hf-kant-poetas"
   ]
  },
  "jefferson": {
@@ -3566,6 +4080,12 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
+   "hf-spinoza-universal",
+   "hf-kant-poetas"
+  ],
+  "primeros": [
+   "hf-canon",
    "hf-spinoza-universal",
    "hf-kant-poetas"
   ]
@@ -3592,6 +4112,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-cinco-vias"
+  ],
+  "primeros": [
    "hf-cinco-vias"
   ]
  },
@@ -3621,6 +4144,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-comunidades-perseguidos",
    "hf-ilustracion"
+  ],
+  "primeros": [
+   "hf-ilustracion"
   ]
  },
  "herder": {
@@ -3646,9 +4172,15 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
    "hf-spinoza-universal",
    "hf-kant-poetas",
    "hf-sospecha"
+  ],
+  "primeros": [
+   "hf-canon",
+   "hf-spinoza-universal",
+   "hf-kant-poetas"
   ]
  },
  "jovellanos": {
@@ -3675,6 +4207,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-filosofia-espanola"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola"
   ]
  },
  "bentham": {
@@ -3699,11 +4234,16 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-racionalismo",
    "hf-utilitarismo",
    "hf-etica-deber",
    "hf-marx-biblioteca",
    "hf-corazon-piedra",
    "hf-posmodernidad"
+  ],
+  "primeros": [
+   "hf-racionalismo",
+   "hf-marx-biblioteca"
   ]
  },
  "gouges": {
@@ -3729,6 +4269,9 @@ const BIOGRAFIAS = {
    "hf-utopias-autoras",
    "hf-ilustracion",
    "hf-filosofas-dialogo"
+  ],
+  "primeros": [
+   "hf-ilustracion"
   ]
  },
  "goethe": {
@@ -3754,11 +4297,17 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
    "hf-renacimiento-magia",
    "hf-spinoza-sistema",
    "hf-spinoza-universal",
    "hf-kant-poetas",
    "hf-corazon-piedra"
+  ],
+  "primeros": [
+   "hf-renacimiento-magia",
+   "hf-spinoza-universal",
+   "hf-kant-poetas"
   ]
  },
  "roux": {
@@ -3782,6 +4331,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-marx-biblioteca"
+  ],
+  "primeros": [
    "hf-marx-biblioteca"
   ]
  },
@@ -3850,6 +4402,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-marx-biblioteca"
+  ],
+  "primeros": [
+   "hf-marx-biblioteca"
   ]
  },
  "wollstonecraft": {
@@ -3874,12 +4429,16 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
    "hf-beefs",
    "hf-utopias-autoras",
    "hf-ilustracion",
    "hf-marx-biblioteca",
    "hf-filosofas-dialogo",
    "hf-corazon-piedra"
+  ],
+  "primeros": [
+   "hf-ilustracion"
   ]
  },
  "schiller": {
@@ -3907,6 +4466,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-kant-poetas",
    "hf-corazon-piedra"
+  ],
+  "primeros": [
+   "hf-kant-poetas"
   ]
  },
  "babeuf": {
@@ -3929,6 +4491,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-marx-biblioteca"
+  ],
+  "primeros": [
    "hf-marx-biblioteca"
   ]
  },
@@ -3956,6 +4521,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-marx-biblioteca"
+  ],
+  "primeros": [
+   "hf-marx-biblioteca"
   ]
  },
  "buonarroti": {
@@ -3978,6 +4546,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-marx-biblioteca"
+  ],
+  "primeros": [
    "hf-marx-biblioteca"
   ]
  },
@@ -4004,6 +4575,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-kant-poetas"
+  ],
+  "primeros": [
    "hf-kant-poetas"
   ]
  },
@@ -4079,19 +4653,33 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-historicidad",
    "hf-metodos",
+   "hf-canon",
    "hf-beefs",
    "hf-mito",
+   "hf-platon-prejuicio",
+   "hf-modernidad",
    "hf-montaigne-ensayos",
    "hf-renacimiento-magia",
    "hf-spinoza-sistema",
    "hf-spinoza-universal",
+   "hf-kant",
    "hf-kant-poetas",
    "hf-kant-juicios",
+   "hf-etica-deber",
    "hf-sospecha",
    "hf-corazon-piedra",
+   "hf-certeza-sensible",
    "hf-capitalismo",
    "hf-posmodernidad",
+   "hf-existencialismo",
    "hf-beauvoir"
+  ],
+  "primeros": [
+   "hf-beefs",
+   "hf-montaigne-ensayos",
+   "hf-spinoza-universal",
+   "hf-kant-poetas",
+   "hf-sospecha"
   ]
  },
  "holderlin": {
@@ -4118,6 +4706,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-spinoza-universal",
    "hf-kant-poetas"
+  ],
+  "primeros": [
+   "hf-kant-poetas"
   ]
  },
  "leclerc": {
@@ -4140,6 +4731,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-marx-biblioteca"
+  ],
+  "primeros": [
    "hf-marx-biblioteca"
   ]
  },
@@ -4166,6 +4760,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-marx-biblioteca"
+  ],
+  "primeros": [
    "hf-marx-biblioteca"
   ]
  },
@@ -4194,6 +4791,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-utopias-autoras",
    "hf-marx-biblioteca"
+  ],
+  "primeros": [
+   "hf-marx-biblioteca"
   ]
  },
  "novalis": {
@@ -4220,7 +4820,12 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-spinoza-universal",
-   "hf-kant-poetas"
+   "hf-kant-poetas",
+   "hf-sospecha"
+  ],
+  "primeros": [
+   "hf-kant-poetas",
+   "hf-sospecha"
   ]
  },
  "schlegel": {
@@ -4247,6 +4852,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-kant-poetas"
+  ],
+  "primeros": [
+   "hf-kant-poetas"
   ]
  },
  "laborde": {
@@ -4272,6 +4880,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-marx-biblioteca"
+  ],
+  "primeros": [
+   "hf-marx-biblioteca"
   ]
  },
  "thompson": {
@@ -4296,8 +4907,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
-   "hf-marx-biblioteca",
-   "hf-marxismos"
+   "hf-marx-biblioteca"
   ]
  },
  "schelling": {
@@ -4323,6 +4933,10 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-renacimiento-magia",
+   "hf-spinoza-universal",
+   "hf-kant-poetas"
+  ],
+  "primeros": [
    "hf-spinoza-universal",
    "hf-kant-poetas"
   ]
@@ -4374,6 +4988,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-marx-biblioteca"
+  ],
+  "primeros": [
+   "hf-marx-biblioteca"
   ]
  },
  "schopenhauer": {
@@ -4402,6 +5019,10 @@ const BIOGRAFIAS = {
    "hf-filosofia-espanola",
    "hf-beefs",
    "hf-sospecha"
+  ],
+  "primeros": [
+   "hf-beefs",
+   "hf-sospecha"
   ]
  },
  "heine": {
@@ -4428,7 +5049,12 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-spinoza-universal",
+   "hf-sospecha",
    "hf-corazon-piedra"
+  ],
+  "primeros": [
+   "hf-spinoza-universal",
+   "hf-sospecha"
   ]
  },
  "comte": {
@@ -4455,6 +5081,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-modernidad",
    "hf-etica-deber",
+   "hf-sospecha"
+  ],
+  "primeros": [
    "hf-sospecha"
   ]
  },
@@ -4507,9 +5136,15 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-fe-razon",
    "hf-sospecha",
    "hf-marx-biblioteca",
+   "hf-marxismos",
    "hf-capitalismo"
+  ],
+  "primeros": [
+   "hf-fe-razon",
+   "hf-sospecha"
   ]
  },
  "mill": {
@@ -4536,8 +5171,13 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-comunidades-perseguidos",
+   "hf-racionalismo",
    "hf-utilitarismo",
    "hf-etica-deber",
+   "hf-sospecha",
+   "hf-corazon-piedra"
+  ],
+  "primeros": [
    "hf-sospecha"
   ]
  },
@@ -4613,6 +5253,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-marx-biblioteca"
+  ],
+  "primeros": [
+   "hf-marx-biblioteca"
   ]
  },
  "darwin": {
@@ -4637,6 +5280,11 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-fe-razon",
+   "hf-cinco-vias",
+   "hf-sospecha"
+  ],
+  "primeros": [
    "hf-cinco-vias",
    "hf-sospecha"
   ]
@@ -4665,6 +5313,10 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-beefs",
+   "hf-sospecha",
+   "hf-marx-biblioteca"
+  ],
+  "primeros": [
    "hf-marx-biblioteca"
   ]
  },
@@ -4691,6 +5343,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-filosofia-espanola"
+  ],
+  "primeros": [
    "hf-filosofia-espanola"
   ]
  },
@@ -4771,7 +5426,11 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-fe-razon",
    "hf-existencialismo"
+  ],
+  "primeros": [
+   "hf-fe-razon"
   ]
  },
  "boole": {
@@ -4795,6 +5454,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-kant-juicios"
+  ],
+  "primeros": [
    "hf-kant-juicios"
   ]
  },
@@ -4834,7 +5496,15 @@ const BIOGRAFIAS = {
    "hf-marx-biblioteca",
    "hf-marxismos",
    "hf-corazon-piedra",
-   "hf-capitalismo"
+   "hf-capitalismo",
+   "hf-existencialismo"
+  ],
+  "primeros": [
+   "hf-beefs",
+   "hf-spinoza-universal",
+   "hf-ilustracion",
+   "hf-sospecha",
+   "hf-marx-biblioteca"
   ]
  },
  "mendel": {
@@ -4883,7 +5553,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-utilitarismo"
-  ]
+  ],
+  "primeros": []
  },
  "nietzsche": {
   "name": "فريدريش نيتشه",
@@ -4910,19 +5581,29 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-euskal-herria",
    "hf-metodos",
+   "hf-canon",
    "hf-beefs",
+   "hf-ap",
    "hf-platon-superficie",
    "hf-platon-agustin",
+   "hf-fe-razon",
    "hf-montaigne-ensayos",
+   "hf-racionalismo",
    "hf-spinoza-sistema",
    "hf-spinoza-universal",
    "hf-ilustracion",
    "hf-kant-poetas",
    "hf-etica-deber",
    "hf-sospecha",
+   "hf-silicon-valley",
    "hf-filosofas-dialogo",
    "hf-posmodernidad",
    "hf-existencialismo"
+  ],
+  "primeros": [
+   "hf-spinoza-universal",
+   "hf-ilustracion",
+   "hf-sospecha"
   ]
  },
  "frege": {
@@ -4948,6 +5629,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-kant-juicios"
+  ],
+  "primeros": [
    "hf-kant-juicios"
   ]
  },
@@ -4979,6 +5663,10 @@ const BIOGRAFIAS = {
    "hf-filosofas-dialogo",
    "hf-capitalismo",
    "hf-posmodernidad"
+  ],
+  "primeros": [
+   "hf-ilustracion",
+   "hf-sospecha"
   ]
  },
  "zetkin": {
@@ -5030,6 +5718,9 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-spinoza-universal"
+  ],
+  "primeros": [
    "hf-spinoza-universal"
   ]
  },
@@ -5161,7 +5852,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-etica-deber",
    "hf-marxismos"
-  ]
+  ],
+  "primeros": []
  },
  "luxemburgo": {
   "name": "روزا لوكسمبورغ",
@@ -5186,8 +5878,12 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-sospecha",
    "hf-marxismos",
    "hf-capitalismo"
+  ],
+  "primeros": [
+   "hf-sospecha"
   ]
  },
  "russell": {
@@ -5214,7 +5910,14 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-mito",
    "hf-cinco-vias",
+   "hf-racionalismo",
+   "hf-sospecha",
    "hf-analitica"
+  ],
+  "primeros": [
+   "hf-cinco-vias",
+   "hf-racionalismo",
+   "hf-sospecha"
   ]
  },
  "kollontai": {
@@ -5267,7 +5970,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-racionalismo",
    "hf-analitica"
-  ]
+  ],
+  "primeros": []
  },
  "einstein": {
   "name": "ألبرت أينشتاين",
@@ -5294,6 +5998,9 @@ const BIOGRAFIAS = {
    "hf-spinoza-sistema",
    "hf-spinoza-universal",
    "hf-kant-poetas"
+  ],
+  "primeros": [
+   "hf-spinoza-universal"
   ]
  },
  "maeztu": {
@@ -5364,8 +6071,14 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-euskal-herria",
    "hf-filosofia-espanola",
+   "hf-racionalismo",
+   "hf-kant",
    "hf-existencialismo",
    "hf-beauvoir"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola",
+   "hf-racionalismo"
   ]
  },
  "jaspers": {
@@ -5390,7 +6103,9 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-confucio"
+  ]
  },
  "sapir": {
   "name": "إدوارد سابير",
@@ -5413,7 +6128,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-analitica"
-  ]
+  ],
+  "primeros": []
  },
  "wittgenstein": {
   "name": "لودفيغ فيتغنشتاين",
@@ -5439,8 +6155,10 @@ const BIOGRAFIAS = {
    "hf-historicidad",
    "hf-beefs",
    "hf-montaigne-ensayos",
+   "hf-kant-juicios",
    "hf-analitica"
-  ]
+  ],
+  "primeros": []
  },
  "heidegger": {
   "name": "مارتن هايدغر",
@@ -5468,8 +6186,13 @@ const BIOGRAFIAS = {
    "hf-euskal-herria",
    "hf-filosofia-espanola",
    "hf-beefs",
+   "hf-racionalismo",
    "hf-posmodernidad",
    "hf-existencialismo"
+  ],
+  "primeros": [
+   "hf-beefs",
+   "hf-racionalismo"
   ]
  },
  "carnap": {
@@ -5495,7 +6218,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-analitica"
-  ]
+  ],
+  "primeros": []
  },
  "gramsci": {
   "name": "أنطونيو غرامشي",
@@ -5520,6 +6244,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-filosofia-espanola",
+   "hf-sospecha",
    "hf-marxismos",
    "hf-capitalismo"
   ]
@@ -5549,7 +6274,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-marxismos",
    "hf-capitalismo"
-  ]
+  ],
+  "primeros": []
  },
  "horkheimer": {
   "name": "ماكس هوركهايمر",
@@ -5672,6 +6398,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-filosofia-espanola"
+  ],
+  "primeros": [
+   "hf-filosofia-espanola"
   ]
  },
  "popper": {
@@ -5703,7 +6432,8 @@ const BIOGRAFIAS = {
    "hf-sospecha",
    "hf-capitalismo",
    "hf-analitica"
-  ]
+  ],
+  "primeros": []
  },
  "adorno": {
   "name": "تيودور و. أدورنو",
@@ -5732,7 +6462,8 @@ const BIOGRAFIAS = {
    "hf-utopias-autoras",
    "hf-marxismos",
    "hf-capitalismo"
-  ]
+  ],
+  "primeros": []
  },
  "zambrano": {
   "name": "ماريا زامبرانو",
@@ -5786,9 +6517,15 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-beefs",
+   "hf-fe-razon",
+   "hf-sospecha",
    "hf-marxismos",
    "hf-existencialismo",
    "hf-beauvoir"
+  ],
+  "primeros": [
+   "hf-beefs",
+   "hf-fe-razon"
   ]
  },
  "arendt": {
@@ -5814,6 +6551,8 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
+   "hf-racionalismo",
    "hf-ilustracion",
    "hf-capitalismo"
   ]
@@ -5840,6 +6579,10 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-fe-razon",
+   "hf-cinco-vias"
+  ],
+  "primeros": [
    "hf-cinco-vias"
   ]
  },
@@ -5866,10 +6609,14 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-canon",
    "hf-ilustracion",
+   "hf-sospecha",
    "hf-filosofas-dialogo",
+   "hf-existencialismo",
    "hf-beauvoir"
-  ]
+  ],
+  "primeros": []
  },
  "weil": {
   "name": "سيمون فايل",
@@ -5918,6 +6665,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-metafisica",
    "hf-descartes-makro"
+  ],
+  "primeros": [
+   "hf-descartes-makro"
   ]
  },
  "camus": {
@@ -5945,6 +6695,9 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-beefs",
    "hf-existencialismo"
+  ],
+  "primeros": [
+   "hf-beefs"
   ]
  },
  "ricoeur": {
@@ -5970,6 +6723,10 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-sospecha",
+   "hf-posmodernidad"
+  ],
+  "primeros": [
    "hf-sospecha"
   ]
  },
@@ -5999,7 +6756,8 @@ const BIOGRAFIAS = {
    "hf-historicidad",
    "hf-capitalismo",
    "hf-beauvoir"
-  ]
+  ],
+  "primeros": []
  },
  "kuhn": {
   "name": "توماس كون",
@@ -6023,8 +6781,10 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-modernidad",
    "hf-analitica"
-  ]
+  ],
+  "primeros": []
  },
  "lyotard": {
   "name": "جان-فرانسوا ليوتار",
@@ -6125,10 +6885,16 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-racionalismo",
    "hf-spinoza-sistema",
    "hf-spinoza-universal",
    "hf-kant-poetas",
+   "hf-sospecha",
    "hf-posmodernidad"
+  ],
+  "primeros": [
+   "hf-racionalismo",
+   "hf-spinoza-universal"
   ]
  },
  "foucault": {
@@ -6183,10 +6949,13 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "hf-beefs",
+   "hf-fe-razon",
+   "hf-etica-deber",
    "hf-marxismos",
    "hf-capitalismo",
    "hf-posmodernidad"
-  ]
+  ],
+  "primeros": []
  },
  "wilson": {
   "name": "إدوارد أو. ويلسون",
@@ -6311,6 +7080,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-sospecha",
    "hf-posmodernidad"
   ]
  },
@@ -6435,7 +7205,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-beauvoir",
    "hf-siglo21"
-  ]
+  ],
+  "primeros": []
  },
  "butler": {
   "name": "جوديث بتلر",
@@ -6462,7 +7233,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-beauvoir",
    "hf-siglo21"
-  ]
+  ],
+  "primeros": []
  },
  "han": {
   "name": "بيونغ-شول هان",
@@ -6536,7 +7308,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-descartes-simulacion",
    "hf-descartes-makro"
-  ]
+  ],
+  "primeros": []
  },
  "klein": {
   "name": "ناعومي كلاين",

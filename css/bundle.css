@@ -1179,6 +1179,14 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 #cronogramas .eje-svg .leg{ fill:var(--muted); font-size:.8125rem; }
 #cronogramas .eje-hint{ display:none; font-size:.8rem; color:var(--muted); text-align:end; margin:-.55rem 0 .7rem; }
 @media (max-width:1100px){ #cronogramas .eje-hint{ display:block; } }
+/* (31-12) los demás cronogramas: por debajo de 900 px, el dibujo guarda 1100 px de ancho (la letra menor, a 12 px) y se desliza;
+   el eje, que se quedaba en 1000 (la menor, a 10,9 px), también pasa a 1100 */
+#cronogramas .crono-hint{ display:none; margin:0 0 .4rem; }
+@media (max-width:900px){
+  #cronogramas .crono-hint{ display:block; }
+  #cronogramas .crono-scroll{ overflow-x:auto; overflow-y:hidden; -webkit-overflow-scrolling:touch; }
+  #cronogramas .crono-svg, #cronogramas .eje-svg{ min-width:1100px; }
+}
 
 #cronogramas .eje-grid{ display:grid; grid-template-columns:1fr; gap:.7rem; }
 @media (min-width:640px){ #cronogramas .eje-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
@@ -1212,7 +1220,8 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
   #cronogramas .eje-card .eje-c{ --pink:var(--pl) !important; }
   #cronogramas .eje-scroll{ overflow:visible; margin:0 0 3mm; }
   #cronogramas .eje-hint{ display:none !important; }
-  #cronogramas .eje-svg{ min-width:0; }
+  #cronogramas .eje-svg, #cronogramas .crono-svg{ min-width:0; }
+  #cronogramas .crono-scroll{ overflow:visible; }
   #cronogramas .eje-grid{ grid-template-columns:repeat(5,minmax(0,1fr)); gap:2mm; }
   #cronogramas .eje-col:last-child:nth-child(odd){ grid-column:auto; }
   #cronogramas .eje-col{ font-size:8.2pt; line-height:1.3; padding:1.4mm 2mm 1.8mm; break-inside:avoid; }
@@ -3322,6 +3331,23 @@ html[dir="rtl"] #logicabox .lg-ley-f{ text-align:right; }   /* la fórmula va en
 .mp-isa-cap{ display:block; margin-block:.5rem .2rem }
 .mp-isa-cap-t{ display:block; font-size:.9em; color:var(--muted); margin-block-end:.25rem }
 .mp-isa-cap img{ display:block; max-width:100%; height:auto; border:1px solid var(--line, #ddd); border-radius:6px; background:#fff }
+/* (24-10) Mesa «El espacio lógico» (Tractatus, aforismos 1-2.063): mundos como combinaciones de hechos atómicos */
+.mp-tr .mp-paso{ margin-block:1.1rem }
+.mp-tr .mp-cita{ margin-block:.35rem }
+.mp-tr-af{ font-style:normal; font-size:.85em; color:var(--lb); margin-inline-end:.3rem }
+.mp-tr-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(10rem, 1fr)); gap:.4rem; margin-block:.6rem }
+.mp-tr-w{ display:flex; align-items:center; gap:.4rem; justify-content:center; padding:.45rem .5rem; border:1px solid var(--line); border-radius:.55rem; background:var(--surface); color:var(--ink); font:500 .92rem var(--mono); cursor:pointer; text-align:center; white-space:nowrap }
+.mp-tr-w.compat{ background:var(--lb-suave) }
+.mp-tr-w.vecino{ border-style:dotted; border-width:2px; border-color:var(--lb) }
+.mp-tr-w.on{ background:var(--lb); border-color:var(--lb); color:var(--surface) }
+.mp-tr-w.marcado{ border-color:var(--lb); background:var(--lb-suave) }
+.mp-tr-w:focus-visible{ outline:2px solid var(--lb); outline-offset:2px }
+.mp-tr-saber{ flex-wrap:wrap; gap:.3rem; margin-block:.25rem }
+.mp-tr-saber .lb-et{ min-width:11rem }
+.mp-tr-isa{ margin-block:.6rem 0 }
+.mp-tr-isa p{ margin-block:.3rem }
+.mp-tr-isa .lb-mono{ overflow-wrap:anywhere }
+@media (max-width:560px){ .mp-tr-grid{ grid-template-columns:repeat(auto-fill, minmax(7.4rem, 1fr)); gap:.3rem } .mp-tr-w{ font-size:.8rem; padding:.4rem .3rem; gap:.25rem } .mp-tr-saber .lb-et{ min-width:0; flex-basis:100% } }
 
 
 /* ==== css/maqueta.css ==== */
@@ -3947,6 +3973,8 @@ figure.mq .mq-ir{font-size:.85rem;font-weight:600;color:var(--accent);white-spac
 .bio-strip-list button{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:6px 12px;border:1px solid var(--line);border-inline-start:3px solid var(--e);border-radius:10px;background:var(--surface);font:inherit;font-size:.9rem;font-weight:600;color:var(--ink);line-height:1.3}
 .bio-strip-list button span{font-size:.75rem;font-weight:400;color:var(--muted)}
 .bio-strip-list button:hover{border-color:var(--e)}
+.bio-strip-mas{margin-top:12px}   /* (31-12) temas con más de 18 biografías: el resto, desplegable y por épocas */
+.bio-strip-resto h4{font-size:.85rem;margin:16px 0 8px;padding-inline-start:8px;border-inline-start:3px solid var(--e)}
 
 @media (max-width:600px){
   #biografias .bio-grid{grid-template-columns:minmax(0,1fr)}
