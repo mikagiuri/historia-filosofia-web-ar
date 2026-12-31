@@ -178,6 +178,7 @@ function cronoSvg(c){
     if (a.colors && a.colors.length) return a.colors[0];
     return grps && a.grp != null ? cronoGrpColor(a.grp, grps[a.grp]) : colors[i % colors.length];
   };
+  const esClaro = a => (a.colors || []).some(k => /^#f[0-9a-f]f[0-9a-f]f[0-9a-f]$|^#fff$/i.test(k));   // (07-10) barra con blanco (o casi)
   axes.forEach((a, i) => {
     const y = padTop + i * rowH;
     svg += '<rect class="lane-bg" x="0" y="' + (y + (rowH - barH) / 2 - 2) + '" width="' + W + '" height="' + (barH + 4) + '" rx="4" opacity="' + (i % 2 ? ".5" : ".22") + '"/>';
@@ -192,8 +193,7 @@ function cronoSvg(c){
     };
     if (a.start != null && a.end != null && a.end >= a.start){
       const bx = xOf(a.start), bw = Math.max(4, xOf(a.end) - xOf(a.start));
-      // (07-10) barra con blanco (o casi): borde fino para que se vea sobre el fondo claro
-      const claro = (a.colors || []).some(k => /^#f[0-9a-f]f[0-9a-f]f[0-9a-f]$|^#fff$/i.test(k));
+      const claro = esClaro(a);   // borde fino para que se vea sobre el fondo claro
       svg += '<rect class="cbar' + (claro ? ' cbar-claro' : '') + '" x="' + mr(bx, bw).toFixed(1) + '" y="' + (y + (rowH - barH) / 2) + '" width="' + bw.toFixed(1) + '" height="' + barH + '" rx="6" fill="' + colOf(a, i) + '">' +
         (a.note ? '<title>' + escapeCrono(a.note) + '</title>' : '') + '</rect>';
       svg += anios(cronoYear(a.start) + '–' + (a.vive ? '' : cronoYear(a.end)), bx, bx + bw, 6);   // (01-10) «vive»: rótulo abierto
@@ -204,17 +204,46 @@ function cronoSvg(c){
     }
   });
   if (defs) svg = svg.replace(/^(<svg[^>]*>)/, "$1<defs>" + defs + "</defs>");
-  svg = cronoDesliza(c) + svg + '</svg></div>';
+  svg += '</svg>' + cronoMovil(axes.map((a, i) => {
+    const barra = a.start != null && a.end != null && a.end >= a.start;
+    return { nombre: a.name, ini: a.start, fin: barra ? a.end : null, claro: esClaro(a), nota: a.note,
+      fechas: a.start == null ? "" : barra ? cronoYear(a.start) + "–" + (a.vive ? "" : cronoYear(a.end)) : (a.fl ? CRONO_FL : "") + cronoYear(a.start),
+      color: a.colors && a.colors.length > 1 ? "linear-gradient(to " + (rtl ? "left" : "right") + "," + a.colors.join(",") + ")" : colOf(a, i) };
+  }), start, end);
   if (hasFl && axes.some(a => a.fl)) svg += '<p class="crono-leg-note">' + CRONO_FL_NOTE + '</p>';
   if (c.nota) svg += '<p class="crono-leg-note">' + escapeCrono(c.nota) + '</p>';   // (07-10) nota propia del cronograma (p. ej. qué significan los colores)
   return legend + svg;
 }
-/* (31-12) en el móvil el cronograma no se encoge: guarda una letra legible y se desliza dentro de su tarjeta, como el eje
-   (cronogramas.css); el aviso es el mismo del eje y va encima, porque hay cronogramas de varias pantallas de alto */
-function cronoDesliza(c){
-  const t = hasEje() && EJE_CRONOLOGICO.txt.desliza;
-  return (t ? '<p class="eje-hint crono-hint" aria-hidden="true">' + escapeCrono(cronoRtl() ? t.replace(/→/g, "←") : t) + '</p>' : '') +
-    '<div class="crono-scroll" tabindex="0" role="region" aria-label="' + cronoTitle(c).replace(/"/g, "") + '">';
+/* (31-12) por debajo de 900 px no se ve el dibujo ancho, sino esta versión, que cabe entera sin deslizar: cada fila lleva arriba
+   el nombre y sus fechas y, debajo, su barra sobre el eje completo. Así se ven a la vez todas las barras y quién coincide con
+   quién. Todo va en porcentajes del ancho (cronogramas.css); en árabe, de derecha a izquierda por sí solo.
+   filas: { nombre, fechas, ini, fin (sin él, un punto), color, claro, nota } */
+const CRONO_MOVIL_ANCHO = 220, CRONO_MOVIL_LETRA = 14;   // lo más estrecho que puede quedar el eje (móvil de 320 px) y la letra mayor de sus años
+/* marcas del eje: el paso más corto con el que los años no se montan ni en el móvil más estrecho; los de los bordes, hacia dentro */
+function cronoMovilMarcas(start, end, anio){
+  const mono = getComputedStyle(document.documentElement).getPropertyValue("--mono"), pasos = [10, 20, 25, 50, 100, 200, 250, 500, 1000];
+  let ms = [], antes = [];
+  for (const paso of pasos){
+    antes = ms; ms = [];
+    for (let y = Math.ceil(start / paso) * paso; y <= end; y += paso){
+      const f = (y - start) / (end - start), t = anio(y), w = ejeTextW(t, CRONO_MOVIL_LETRA, false, mono), x = f * CRONO_MOVIL_ANCHO;
+      const lado = x < w / 2 ? 0 : x > CRONO_MOVIL_ANCHO - w / 2 ? 1 : .5;
+      ms.push({ t, f, lado, a: x - lado * w, b: x + (1 - lado) * w });
+    }
+    if (ms.every((m, i) => !i || m.a - ms[i - 1].b >= 8)) break;
+  }
+  return ms.length < 2 && antes.length > 1 ? [antes[0], antes[antes.length - 1]] : ms;   // si solo cabría un año, el primero y el último del paso anterior
+}
+function cronoMovil(filas, start, end, anio = cronoYear){
+  const pc = v => (v * 100).toFixed(2) + "%", fr = y => (y - start) / (end - start), ms = cronoMovilMarcas(start, end, anio), sg = cronoRtl() ? 1 : -1;
+  const eje = '<div class="cm-eje" aria-hidden="true">' + ms.map(m => '<span style="inset-inline-start:' + pc(m.f) + ';transform:translateX(' + sg * m.lado * 100 + '%)">' + escapeCrono(m.t) + '</span>').join("") + '</div>';
+  return '<div class="crono-movil">' + eje + '<div class="cm-filas">' +
+    ms.map(m => '<i class="cm-guia" style="inset-inline-start:' + pc(m.f) + '"></i>').join("") +
+    (start < 0 && end > 0 ? '<i class="cm-guia cm-cero" style="inset-inline-start:' + pc(fr(0)) + '"></i>' : '') +
+    filas.map(r => '<div class="cm-fila"><p class="cm-txt"><span class="cm-nom">' + escapeCrono(r.nombre) + '</span> <span class="cm-an">' + escapeCrono(r.fechas) + '</span></p><div class="cm-pista">' +
+      (r.ini == null ? '' : '<i class="cm-barra' + (r.fin == null ? ' cm-punto' : '') + (r.claro ? ' cm-claro' : '') + '" style="--x:' + pc(fr(r.ini)) + ';--w:' + pc(r.fin == null ? 0 : fr(r.fin) - fr(r.ini)) + ';background:' + r.color + '"' +
+        (r.nota ? ' title="' + escapeCrono(r.nota).replace(/"/g, "&quot;") + '"' : '') + '></i>') + '</div></div>').join("") +
+    '</div>' + (filas.length > 12 ? eje : '') + '</div>';   // con muchas filas, los años se repiten al pie
 }
 /* botones de escuela (color + nombre) y de periodo: pulsado = visible; «Todas/Todos» y «Ninguna/Ninguno» para empezar de cero */
 const CRONO_ESCUELAS = "المدارس", CRONO_EPOCAS = "العصور", CRONO_TODAS = "الكل", CRONO_NINGUNA = "لا شيء",
@@ -402,6 +431,8 @@ function ejeCard(E, range){
   const html = '<div class="crono-card eje-card"><div class="crono-h"><h2 class="crono-title">' + escapeCrono(F.title) + '</h2>' +
     '<span class="crono-span eje-sub">' + escapeCrono(F.sub) + '</span></div>' +
     '<div class="eje-scroll" tabindex="0" role="region" aria-label="' + escapeCrono(F.title) + '">' + ejeSvg(F) + '</div>' +   // (02-11, la 116) con foco, para desplazarla con el teclado
+    cronoMovil(F.periods.map(p => ({ nombre: p.name, fechas: p.siglos, ini: p.start, fin: p.end, color: p.bar })), EJE.AX0, EJE.AX1,
+      y => y ? cronoYear(y) : ((E.ticks || []).find(t => t.year === 0) || { label: "0" }).label) +   // el eje rotula «1», no «0»
     (F.txt.desliza ? '<p class="eje-hint" aria-hidden="true">' + escapeCrono(cronoRtl() ? F.txt.desliza.replace(/→/g, "←") : F.txt.desliza) +   /* en espejo se desliza hacia la izquierda */
        '</p>' : '') + ejeGrid(F) + '</div>';
   EJE.AX0 = a0; EJE.AX1 = a1;

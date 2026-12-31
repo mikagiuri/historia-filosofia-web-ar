@@ -232,6 +232,13 @@ function theorySplitParts(body, html, trocear){
       const tit = h2.textContent;
       h2.textContent = tit + " (1/" + trozos.length + ")";
       trozos.forEach((tz, ti) => { if (ti){ const h = document.createElement("h2"); h.textContent = tit + " (" + (ti + 1) + "/" + trozos.length + ")"; if (h2.dataset.ap) h.dataset.ap = h2.dataset.ap + "-p" + (ti + 1); tz.unshift(h); } /* (22-12-2026) la página 2 de un apartado largo: su nombre + «-p2» */ });
+      /* (31-12-2026) en el índice, cada página dice de qué trata: «Descartes · Las ideas y el innatismo», con su primer <h3>
+         (sin el paréntesis final) en la lengua de la web. Sin <h3> propio se queda «(1/2)». El título de la página no cambia. */
+      trozos.forEach(tz => {
+        const h = tz.find(n => n.nodeType === 1 && n.tagName === "H2"), h3 = tz.find(n => n.nodeType === 1 && n.tagName === "H3");
+        const sub = h3 ? h3.textContent.replace(/\s*[(（][^()（）]*[)）]\s*$/, "").trim() : "";
+        if (h && sub) h.dataset.indice = tit.trim() + " · " + sub;
+      });
       groups.splice(gi, 1, ...trozos);
     }
   }
@@ -438,7 +445,7 @@ function loadTheory(k){
   if (porApartados){
     /* índice = selector de apartado (en «tema entero», salta al ancla como antes) */
     toc.innerHTML = '<div class="toc-title">فقرات الموضوع</div><ol>' +
-      hs.map((h, i) => '<li><a href="' + theoryDirApartado(k, h, i) + '" data-th="th-' + i + '" data-thpart="' + i + '">' + h.textContent + '</a></li>').join("") + '</ol>';
+      hs.map((h, i) => '<li><a href="' + theoryDirApartado(k, h, i) + '" data-th="th-' + i + '" data-thpart="' + i + '">' + (h.dataset.indice || h.textContent) + '</a></li>').join("") + '</ol>';
     toc.querySelectorAll("[data-thpart]").forEach(a => a.addEventListener("click", ev => {
       ev.preventDefault();
       if (theoryWhole){ theoryIrApartado(k, hs[+a.dataset.thpart], +a.dataset.thpart); return; }

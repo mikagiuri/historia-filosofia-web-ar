@@ -57,6 +57,9 @@ a{color:var(--accent);text-decoration:none}
 button{font-family:inherit;color:inherit;cursor:pointer}
 .card,.face,.front-t,.back-t{color:var(--ink)}
 :focus-visible{outline:2.5px solid var(--accent-2);outline-offset:2px;border-radius:4px}
+/* (31-12-2026) el título de la vista recibe el foco por código (show, app.js) para que el lector de pantalla anuncie el
+   cambio, pero no es un control: al entrar por una dirección directa el navegador le pintaba el recuadro de foco */
+h1[tabindex="-1"]:focus-visible{outline:none}
 
 .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
 
@@ -1179,13 +1182,27 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 #cronogramas .eje-svg .leg{ fill:var(--muted); font-size:.8125rem; }
 #cronogramas .eje-hint{ display:none; font-size:.8rem; color:var(--muted); text-align:end; margin:-.55rem 0 .7rem; }
 @media (max-width:1100px){ #cronogramas .eje-hint{ display:block; } }
-/* (31-12) los demás cronogramas: por debajo de 900 px, el dibujo guarda 1100 px de ancho (la letra menor, a 12 px) y se desliza;
-   el eje, que se quedaba en 1000 (la menor, a 10,9 px), también pasa a 1100 */
-#cronogramas .crono-hint{ display:none; margin:0 0 .4rem; }
-@media (max-width:900px){
-  #cronogramas .crono-hint{ display:block; }
-  #cronogramas .crono-scroll{ overflow-x:auto; overflow-y:hidden; -webkit-overflow-scrolling:touch; }
-  #cronogramas .crono-svg, #cronogramas .eje-svg{ min-width:1100px; }
+/* (31-12) por debajo de 900 px, todos los cronogramas (y el eje) caben enteros en el ancho, sin deslizar: nombre y fechas arriba
+   y la barra debajo, sobre el eje completo (cronoMovil, en cronogramasview.js). En ordenador, el dibujo de siempre. */
+#cronogramas .crono-movil{ display:none; }
+@media (max-width:899.98px){
+  #cronogramas .crono-svg, #cronogramas .eje-scroll, #cronogramas .eje-hint{ display:none; }
+  #cronogramas .crono-movil{ display:block; margin:.6rem 0 .9rem; }
+  #cronogramas .cm-eje{ position:relative; height:1.4rem; font-family:var(--mono); font-size:clamp(11.5px,.72rem,14px); line-height:1.4rem; color:var(--muted); }
+  #cronogramas .cm-eje span{ position:absolute; top:0; white-space:nowrap; }
+  #cronogramas .cm-filas{ position:relative; border-block:1px solid var(--line); padding:.35rem 0 .5rem; }
+  #cronogramas .cm-guia{ position:absolute; top:0; bottom:0; width:0; border-inline-start:1px solid var(--line); }
+  #cronogramas .cm-cero{ border-inline-start:1px dashed var(--bad); opacity:.7; }
+  #cronogramas .cm-fila{ position:relative; padding:.1rem 0 .5rem; }
+  #cronogramas .cm-txt{ margin:0 0 .1rem; line-height:1.25; font-size:.8125rem; }
+  #cronogramas .cm-txt span{ background:var(--surface); }   /* la línea de guía no cruza las letras */
+  #cronogramas .cm-nom{ color:var(--ink); font-weight:600; }
+  #cronogramas .cm-an{ color:var(--muted); font-size:.75rem; }
+  #cronogramas .cm-pista{ position:relative; height:10px; border-radius:5px; background:color-mix(in srgb,var(--ink) 6%,transparent); }
+  #cronogramas .cm-barra{ position:absolute; top:0; height:10px; border-radius:5px; width:max(6px,var(--w)); inset-inline-start:min(var(--x),calc(100% - 6px));
+    print-color-adjust:exact; -webkit-print-color-adjust:exact; forced-color-adjust:none; }
+  #cronogramas .cm-punto{ width:10px; inset-inline-start:clamp(0px,calc(var(--x) - 5px),calc(100% - 10px)); }
+  #cronogramas .cm-claro{ box-shadow:inset 0 0 0 1px var(--muted); }
 }
 
 #cronogramas .eje-grid{ display:grid; grid-template-columns:1fr; gap:.7rem; }
