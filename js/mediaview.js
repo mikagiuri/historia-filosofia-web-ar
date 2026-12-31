@@ -35,12 +35,12 @@ function renderMediaList(){
     const i = e.i.map(x => {
       const svg = MEDIA_SVG[x];
       if (svg){
-        return '<li class="m-i"><button class="m-thumb" data-svg="' + svg + '" title="Ampliar: ' + x + '">' +
+        return '<li class="m-i"><button class="m-thumb" data-svg="' + svg + '" title="تكبير: ' + x + '">' +
           '<img src="' + svg + '" alt="' + x + '" loading="lazy"></button><span>' + x + '</span></li>';
       }
       return '<li class="m-i">🖼️ ' + x + '</li>';
     }).join("");
-    return '<article class="mcard"><h3>Tema ' + e.t + '</h3>' +
+    return '<article class="mcard"><h3>الموضوع ' + e.t + '</h3>' +
       (v ? '<ul class="mlist">' + v + '</ul>' : '') +
       (i ? '<ul class="mlist">' + i + '</ul>' : '') +
       '</article>';
@@ -68,8 +68,8 @@ function openLightbox(src, alt){
     lb = document.createElement("div");
     lb.id = "medialightbox";
     lb.className = "lightbox";
-    lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true"); lb.setAttribute("aria-label", "Imagen ampliada");
-    lb.innerHTML = '<button class="lb-close" aria-label="إغلاق">×</button><img alt="Imagen ampliada">';
+    lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true"); lb.setAttribute("aria-label", "صورة مكبّرة");
+    lb.innerHTML = '<button class="lb-close" aria-label="إغلاق">×</button><img alt="صورة مكبّرة">';
     document.body.appendChild(lb);
     lb.addEventListener("click", e => {
       if (e.target === lb || e.target.classList.contains("lb-close")) closeMediaLightbox();
@@ -81,7 +81,7 @@ function openLightbox(src, alt){
     });
   }
   _mlbPrev = document.activeElement;
-  const im = lb.querySelector("img"); im.src = src; im.alt = alt || "Imagen ampliada";
+  const im = lb.querySelector("img"); im.src = src; im.alt = alt || "صورة مكبّرة";
   lb.classList.add("open");
   const c = lb.querySelector(".lb-close"); if (c) c.focus();
 }

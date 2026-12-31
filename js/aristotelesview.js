@@ -92,7 +92,7 @@ function ariEResolve(S, i){
   }
   if(o.muerte && !S.over){
     const pm = o.muerte >= 1 ? 1 : o.muerte * (1 - 0.04 * S.st.phr);
-    if(ariRng() < pm){ ariEMuere(S, "muerte", o.muerteT || "Mueres."); push("muerte", { t:o.muerteT }); }
+    if(ariRng() < pm){ ariEMuere(S, "muerte", o.muerteT || "تموتون."); push("muerte", { t:o.muerteT }); }
   }
   ariEChequeo(S);
   if(!S.over && ariRng() < JUEGO_ARIS.chanceProb){

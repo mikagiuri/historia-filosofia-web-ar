@@ -156,7 +156,7 @@
 
   /* ---- descargas ---- */
   function nombre(ext){
-    const s = (actual().titulo || "mi mapa").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "").slice(0, 40) || "mi_mapa";
+    const s = (actual().titulo || "خريطتي").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "").slice(0, 40) || "mi_mapa";
     return "mapa_" + s + "." + ext;
   }
   function bajar(contenido, tipo, fichero){

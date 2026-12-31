@@ -12,13 +12,13 @@ const EA_LIST = (typeof RESUMENES !== "undefined" ? RESUMENES : []).concat(typeo
 /* (12-10) época del resumen de HF por su título (tema), no por el bloque. El introductorio («Métodos y herramientas
    del filósofo», T1-T2) va a «int» (solo con «Todos»). EDITABLE: un resumen nuevo se apunta aquí. */
 const EA_EPOCA_TITULO = {
-  "Métodos y herramientas del filósofo": "int",
-  "El nacimiento de la filosofía en Grecia": "ant", "Presocráticos: la búsqueda del arché": "ant", "Los sofistas y Sócrates": "ant",
-  "Platón y Aristóteles": "ant", "Antropología clásica: la psique": "ant", "El debate ético": "ant", "El debate político": "ant", "Las escuelas helenísticas": "ant",
-  "La filosofía medieval": "med", "الإيمان والعقل": "med",
-  "El Renacimiento": "mod", "العقلانية والتجريبية": "mod", "El debate moderno sobre la sustancia": "mod", "El contrato social": "mod", "Utilitarismo, liberalismo y capitalismo": "mod",
-  "La Ilustración: razón y derechos": "ilu", "La filosofía crítica de Kant": "ilu", "Ética: Kant frente al utilitarismo": "ilu",
-  "فلاسفة الارتياب": "con", "La crítica del capitalismo": "con", "Nietzsche y la postmodernidad": "con", "La filosofía del lenguaje": "con", "الوجودية": "con", "Simone de Beauvoir: el feminismo": "con"
+  "مناهج الفيلسوف وأدواته": "int",
+  "ولادة الفلسفة في اليونان": "ant", "ما قبل سقراط: البحث عن المبدأ الأول": "ant", "السفسطائيون وسقراط": "ant",
+  "أفلاطون وأرسطو": "ant", "الأنثروبولوجيا الكلاسيكية: النفس": "ant", "النقاش الأخلاقي": "ant", "النقاش السياسي": "ant", "المدارس الهلنستية": "ant",
+  "فلسفة العصور الوسطى": "med", "الإيمان والعقل": "med",
+  "عصر النهضة": "mod", "العقلانية والتجريبية": "mod", "النقاش الحديث حول الجوهر": "mod", "العقد الاجتماعي": "mod", "مذهب المنفعة والليبرالية والرأسمالية": "mod",
+  "الأنوار: العقل والحقوق": "ilu", "الفلسفة النقدية عند كانط": "ilu", "الأخلاق: كانط في مواجهة مذهب المنفعة": "ilu",
+  "فلاسفة الارتياب": "con", "نقد الرأسمالية": "con", "نيتشه وما بعد الحداثة": "con", "فلسفة اللغة": "con", "الوجودية": "con", "سيمون دي بوفوار: النسوية": "con"
 };
 function eaEpoca(e){ return e.subject === "hf" ? (EA_EPOCA_TITULO[e.title] || null) : null; }
 const EA_HAS = ["ant", "med", "mod", "ilu", "con"].filter(function (b){ return EA_LIST.some(function (e){ return eaEpoca(e) === b; }); });

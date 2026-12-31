@@ -38,15 +38,14 @@
       + '<div class="cine-q">' + esc(x.q) + '</div>' + fichaHTML(x) + '</div>';
   }
 
-  /* (09-10) cine para discutir, no para ilustrar: escena clave, tres preguntas que piden razones y la lectura trampa */
+  /* (09-10) cine para discutir, no para ilustrar: escena clave, tres preguntas que piden razones y la lectura trampa.
+     (30-12) un apartado cuyo campo falta en cine_arte.js no se pinta (salía «undefined»); los que faltan los dice tools/check_cine.js */
   function fichaHTML(x){
-    if (!x.pregs) return '';
-    return '<details class="cine-mas"><summary>' + 'للعمل بها في القسم' + '</summary>'
-      + '<span class="cine-lab">' + 'المشهد الأساسي' + '</span><p>' + esc(x.esc) + '</p>'
-      + '<span class="cine-lab">' + 'أسئلة: أجيبوا مع ذكر الأسباب' + '</span><ol>' + x.pregs.map(q => '<li>' + esc(q) + '</li>').join('') + '</ol>'
-      + '<span class="cine-lab">' + 'القراءة الفخ' + '</span><p class="cine-trampa">' + esc(x.trampa) + '</p>'
-      + (x.aviso ? '<span class="cine-lab cine-aviso">' + 'تنبيه بشأن المحتوى' + '</span><p>' + esc(x.aviso) + '</p>' : '')
-      + '</details>';
+    const partes = (x.esc ? '<span class="cine-lab">' + 'المشهد الأساسي' + '</span><p>' + esc(x.esc) + '</p>' : '')
+      + (x.pregs && x.pregs.length ? '<span class="cine-lab">' + 'أسئلة: أجيبوا مع ذكر الأسباب' + '</span><ol>' + x.pregs.map(q => '<li>' + esc(q) + '</li>').join('') + '</ol>' : '')
+      + (x.trampa ? '<span class="cine-lab">' + 'القراءة الفخ' + '</span><p class="cine-trampa">' + esc(x.trampa) + '</p>' : '')
+      + (x.aviso ? '<span class="cine-lab cine-aviso">' + 'تنبيه بشأن المحتوى' + '</span><p>' + esc(x.aviso) + '</p>' : '');
+    return partes ? '<details class="cine-mas"><summary>' + 'للعمل بها في القسم' + '</summary>' + partes + '</details>' : '';
   }
 
   function injectCine(){

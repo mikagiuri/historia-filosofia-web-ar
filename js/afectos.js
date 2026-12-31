@@ -22,7 +22,7 @@ const AFE = {
   "leOdias": "تكرهونه",
   "fluctua": "نفسكم متذبذبة",
   "suceso": "الحدث {n} من {m}",
-  "elige": "¿Qué afecto nace? Elige la puerta.",
+  "elige": "أيّ انفعال ينشأ؟ اختاروا الباب.",
   "libre": "لعبة حرّة",
   "objetivo": "الهدف: {m}",
   "libreMeta": "عشرة أحداث عشوائية. الهدف: إنهاء اللعبة بأعلى قدرة فعل ممكنة.",

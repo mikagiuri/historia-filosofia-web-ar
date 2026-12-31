@@ -27,6 +27,19 @@ function genModos(){
     .map(([k, l]) => '<button type="button" class="fbtn" data-gmodo="' + k + '" aria-pressed="' + (genModo === k) + '">' + l + "</button>").join("") + "</div>";
 }
 
+/* (30-12) en árabe la página se lee de derecha a izquierda y el plano también: es el mismo dibujo visto en un espejo (lo más
+   antiguo, a la derecha). Se calcula siempre de izquierda a derecha y se da la vuelta al escribir cada x; los textos no se
+   anclan de otro modo, porque con direction:rtl el «start» de un texto ya es su borde derecho. */
+function genRtl(){ return document.documentElement.dir === "rtl"; }
+let genCtx = null;
+/* ancho de un rótulo con la letra de la página (rem: tamaño de la hoja de estilo) */
+function genAncho(s, rem, peso){
+  if (genCtx === null){ try { genCtx = document.createElement("canvas").getContext("2d") || false; } catch (e){ genCtx = false; } }
+  const px = rem * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16);
+  if (!genCtx) return String(s).length * px * .6;
+  genCtx.font = (peso || 400) + " " + px + "px " + (getComputedStyle(document.documentElement).getPropertyValue("--sans") || "sans-serif");
+  return genCtx.measureText(String(s)).width * 1.03;
+}
 function genEsc(s){ return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 function genPerson(id){ return typeof BIOGRAFIAS !== "undefined" && BIOGRAFIAS[id] ? BIOGRAFIAS[id] : null; }
 
@@ -59,12 +72,24 @@ function genSvg(){
   // estaciones: todos los pensadores visibles, en orden de nacimiento
   const ids = [...new Set(lines.flatMap(l => l.biografia))].sort((a, b) => genPerson(a).born - genPerson(b).born);
   const rank = new Map(ids.map((id, i) => [id, i]));
-  const DX = 60, DY = 76, X0 = 300, Y0 = 118, padR = 120, LBL = 14;
-  const W = X0 + (ids.length - 1) * DX + padR, H = Y0 + (lines.length - 1) * DY + 40;
+  const DX = 60, DY = 76, LBL = 14, COS = .788, SEN = .616;   // coseno y seno de los 38° de los nombres
+  const nombre = id => genShort(genPerson(id).name, id), anchoN = id => genAncho(nombre(id), .7188);
+  const X0 = Math.max(300, LBL + 40 + Math.max(...lines.map(l => genAncho(l.name, .7813, 700))));
+  const padR = Math.max(120, ...ids.map((id, i) => 12 + anchoN(id) * COS - (ids.length - 1 - i) * DX));
+  const W = Math.ceil(X0 + (ids.length - 1) * DX + padR);
   const xOf = id => X0 + rank.get(id) * DX;
   const laneOf = new Map();                       // id → carriles en los que aparece
   lines.forEach((l, li) => l.biografia.forEach(id => { if (!laneOf.has(id)) laneOf.set(id, []); laneOf.get(id).push(li); }));
-  const yOf = li => Y0 + li * DY;
+  // (30-12) altura de cada carril: 76, o más si un nombre largo llegaría a la línea de arriba (los nombres suben inclinados)
+  const alto = (id, li) => laneOf.get(id)[0] === li ? 11 + anchoN(id) * SEN + 12 : 0;
+  const ys = [Math.max(118, 34 + Math.max(...lines[0].biografia.map(id => alto(id, 0))))];
+  lines.forEach((l, li) => {
+    if (!li) return;
+    const s = lines[li - 1].biografia, xa = xOf(s[0]) - 18, xb = xOf(s[s.length - 1]) + 18;
+    ys[li] = ys[li - 1] + Math.max(DY, ...l.biografia.filter(id => xOf(id) < xb && xOf(id) + 4 + anchoN(id) * COS > xa).map(id => Math.ceil(alto(id, li) + 6)));
+  });
+  const yOf = li => ys[li], H = ys[ys.length - 1] + 40;
+  const rtl = genRtl(), mx = x => rtl ? W - x : x, mr = (x, w) => rtl ? W - x - w : x;   // en espejo: un punto y el borde izquierdo de una caja
 
   let s = '<svg class="gen-svg" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="الأنساب الفكرية">';
   // franja de épocas (según la época de cada pensador en Biografías)
@@ -73,24 +98,24 @@ function genSvg(){
     const b = genPerson(ids[i0]).block; let i1 = i0;
     while (i1 + 1 < ids.length && genPerson(ids[i1 + 1]).block === b) i1++;
     const xa = X0 + i0 * DX - DX / 2, xb = X0 + i1 * DX + DX / 2, ep = GEN_EPOCAS.find(e => e[0] === b);
-    s += '<rect class="gen-era" data-b="' + b + '" x="' + xa + '" y="6" width="' + (xb - xa - 2) + '" height="20" rx="6"/>';
-    if (xb - xa > 60 && ep) s += '<text class="gen-era-lbl" x="' + (xa + 8) + '" y="20">' + ep[1] + '</text>';
-    s += '<rect class="gen-era-band" data-b="' + b + '" x="' + xa + '" y="30" width="' + (xb - xa - 2) + '" height="' + (H - 34) + '"/>';
+    s += '<rect class="gen-era" data-b="' + b + '" x="' + mr(xa, xb - xa - 2) + '" y="6" width="' + (xb - xa - 2) + '" height="20" rx="6"/>';
+    if (xb - xa > 60 && ep) s += '<text class="gen-era-lbl" x="' + mx(xa + 8) + '" y="20">' + ep[1] + '</text>';
+    s += '<rect class="gen-era-band" data-b="' + b + '" x="' + mr(xa, xb - xa - 2) + '" y="30" width="' + (xb - xa - 2) + '" height="' + (H - 34) + '"/>';
     i0 = i1 + 1;
   }
   // líneas (tramo horizontal de la primera a la última estación) y su nombre al principio
   lines.forEach((l, li) => {
     const y = yOf(li), xa = xOf(l.biografia[0]), xb = xOf(l.biografia[l.biografia.length - 1]);
-    // nombre en la columna fija de la izquierda y guía punteada hasta la primera estación
+    // nombre en la columna del principio (a la izquierda; en árabe, a la derecha) y guía punteada hasta la primera estación
     s += '<g class="gen-line" data-line="' + l.id + '">' +
-      '<path class="gen-guide" d="M' + (X0 - 40) + ',' + y + ' L' + (xa - 14) + ',' + y + '" stroke="' + l.color + '"/>' +
-      '<path class="gen-track" d="M' + (xa - 14) + ',' + y + ' L' + (xb + 14) + ',' + y + '" stroke="' + l.color + '"/>' +
-      '<text class="gen-line-lbl" x="' + LBL + '" y="' + (y + 4) + '" fill="' + l.color + '">' + genEsc(l.name) + '</text></g>';
+      '<path class="gen-guide" d="M' + mx(X0 - 40) + ',' + y + ' L' + mx(xa - 14) + ',' + y + '" stroke="' + l.color + '"/>' +
+      '<path class="gen-track" d="M' + mx(xa - 14) + ',' + y + ' L' + mx(xb + 14) + ',' + y + '" stroke="' + l.color + '"/>' +
+      '<text class="gen-line-lbl" x="' + mx(LBL) + '" y="' + (y + 4) + '" fill="' + l.color + '">' + genEsc(l.name) + '</text></g>';
   });
   // transbordos: cápsula vertical que une las apariciones de un mismo pensador
   laneOf.forEach((ls, id) => {
     if (ls.length < 2) return;
-    const x = xOf(id), ya = yOf(Math.min(...ls)), yb = yOf(Math.max(...ls));
+    const x = mx(xOf(id)), ya = yOf(Math.min(...ls)), yb = yOf(Math.max(...ls));
     s += '<rect class="gen-xfer" x="' + (x - 5) + '" y="' + (ya - 5) + '" width="10" height="' + (yb - ya + 10) + '" rx="5"/>';
   });
   // oposiciones: arco rojo discontinuo entre la primera aparición de cada uno
@@ -98,25 +123,25 @@ function genSvg(){
     if (!laneOf.has(a) || !laneOf.has(b)) return;
     const xa = xOf(a), ya = yOf(laneOf.get(a)[0]), xb = xOf(b), yb = yOf(laneOf.get(b)[0]);
     const lift = 34 + Math.min(60, Math.abs(xb - xa) / 6), top = Math.min(ya, yb) - lift;
-    s += '<path class="gen-op" data-a="' + a + '" data-b="' + b + '" d="M' + xa + ',' + ya + ' C' + xa + ',' + top + ' ' + xb + ',' + top + ' ' + xb + ',' + yb + '"/>';
+    s += '<path class="gen-op" data-a="' + a + '" data-b="' + b + '" d="M' + mx(xa) + ',' + ya + ' C' + mx(xa) + ',' + top + ' ' + mx(xb) + ',' + top + ' ' + mx(xb) + ',' + yb + '"/>';
   });
   // (11-10) recorrido de la Rayuela: línea de puntos por los pensadores del viaje, en su orden
   const enRuta = id => !!(genRuta && genRuta.includes(id));
   if (genRuta){
-    const pts = genRuta.filter(id => laneOf.has(id)).map(id => xOf(id) + "," + yOf(laneOf.get(id)[0]));
+    const pts = genRuta.filter(id => laneOf.has(id)).map(id => mx(xOf(id)) + "," + yOf(laneOf.get(id)[0]));
     if (pts.length > 1) s += '<path class="gen-rutapath" d="M' + pts.join(" L") + '"/>';
   }
   // estaciones y nombres (el nombre, una sola vez, en el carril más alto)
   lines.forEach((l, li) => l.biografia.forEach(id => {
-    const x = xOf(id), y = yOf(li), first = laneOf.get(id)[0] === li;
+    const x = mx(xOf(id)), y = yOf(li), first = laneOf.get(id)[0] === li;
     s += '<g class="gen-st' + (genRuta ? (enRuta(id) ? " gen-ruta" : " gen-noruta") : "") + '" data-biografia="' + id + '" data-line="' + l.id + '" tabindex="0" role="link" aria-label="' + genEsc(genPerson(id).name) + '">' +
       '<circle cx="' + x + '" cy="' + y + '" r="6" stroke="' + l.color + '"/>' +
-      (first ? '<text class="gen-st-lbl" transform="translate(' + (x + 4) + ',' + (y - 11) + ') rotate(-38)">' + genEsc(genShort(genPerson(id).name, id)) + '</text>' : '') + '</g>';
+      (first ? '<text class="gen-st-lbl" transform="translate(' + (rtl ? x - 4 : x + 4) + ',' + (y - 11) + ') rotate(' + (rtl ? 38 : -38) + ')">' + genEsc(nombre(id)) + '</text>' : '') + '</g>';
   }));
   return s + '</svg>';
 }
 /* nombre corto para la estación: sin «de …»/«-koa» largos si pasa de 18 caracteres */
-const GEN_CORTO = { ockham: "أوكام", lamettrie: "La Mettrie", ortega: "Ortega y Gasset" };   // donde la regla falla
+const GEN_CORTO = { ockham: "أوكام", lamettrie: "لا ميتري", ortega: "أورتيغا إي غاسيت" };   // donde la regla falla
 function genShort(n, id){
   if (GEN_CORTO[id]) return GEN_CORTO[id];
   if (n.length <= 18) return n;
@@ -213,6 +238,8 @@ document.addEventListener("mouseout", e => {
 
 function initGenea(){ const b = document.getElementById("geneabox"); if (b && !b.firstChild) drawGenea(); }
 document.addEventListener("DOMContentLoaded", initGenea);
+/* (30-12) el plano mide sus nombres: se vuelve a dibujar cuando termina de cargar la letra de la página */
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (document.querySelector("#geneabox .gen-svg")) drawGenea(); });
 (function(){ const nav = document.getElementById("tabs"); if (nav) nav.addEventListener("click", e => {
   const b = e.target.closest("button"); if (b && b.dataset.view === "genealogias") initGenea();
 }); })();

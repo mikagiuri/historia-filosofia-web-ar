@@ -6,7 +6,7 @@ let theorySubject = "all";
 let theoryBlock = "all";
 let theoryShowAnexos = false;   /* (12-10, rediseño) las exploraciones salen ocultas por defecto */
 
-const THEORY_SUBJECTS = { fil: "الفلسفة 1", hf: "تاريخ الفلسفة", ipc: "التفكير النقدي", fil4: "Filosofía 4.º ESO", mat: "Matemáticas I", bio: "Biología", psi: "Psicología 2.º" };   // (05-12) psi: Psicología, solo web local   // (01-11) mat y bio: Refuerzos   // (25-10) fil4: solo web local
+const THEORY_SUBJECTS = { fil: "الفلسفة 1", hf: "تاريخ الفلسفة", ipc: "التفكير النقدي", fil4: "الفلسفة 4 ESO", mat: "Matemáticas I", bio: "Biología", psi: "Psicología 2.º" };   // (05-12) psi: Psicología, solo web local   // (01-11) mat y bio: Refuerzos   // (25-10) fil4: solo web local
 const THEORY_EPOCAS = { ant: "القديمة", med: "الوسيطة", mod: "الحديثة", ilu: "الأنوار", con: "المعاصرة" };
 
 function renderTheoryFilter(){
@@ -365,6 +365,19 @@ function theoryMarcaSecs(html, slug){ const d = document.createElement("div"); d
   const hs = d.querySelectorAll("h2"); if (Array.isArray(slug) && slug.length === hs.length) hs.forEach((h, i) => { h.dataset.ap = slug[i]; });
   return d.innerHTML; }
 let theoryPendiente = null, theoryHecha = false;   // (02-11, P-040) tema pedido mientras llega el texto; ya hay un tema pintado
+/* (30-12-2026) temas cuyas tablas de cuatro columnas o más se leen en el móvil como fichas (cada fila, una tarjeta; cada celda, con su
+   cabecera encima), igual que las de «Clases» y las de Terminología. El aspecto está en styles.css (.tabla-ficha); en pantalla ancha no cambia nada. */
+const TABLAS_FICHA = { "fil-t2-ciencias": 1 };
+function theoryTablasFicha(k, body){
+  if (!TABLAS_FICHA[k]) return;
+  body.querySelectorAll("table").forEach(t => {
+    const hs = [...t.querySelectorAll("thead th")].map(h => h.textContent.trim());
+    if (hs.length < 4 || t.querySelector("[rowspan],[colspan]")) return;
+    t.classList.add("tabla-ficha");
+    t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((c, i) => c.setAttribute("data-h", hs[i] || "")));
+  });
+}
+
 function loadTheory(k){
   const _arg = k;
   const _sa = theorySecArg(k); k = _sa.k; const _sec = _sa.sec || _sa.ap;
@@ -387,7 +400,7 @@ function loadTheory(k){
   const t = THEORY[k], body = document.getElementById("theorybody");
   const relHtml = (typeof relatedStripHtml === "function") ? relatedStripHtml(k, "teoria") : "";
   const porApartados = theoryPorApartados(t), trocear = !THEORY_POR_APARTADOS.includes(t.subject);
-  const head = '<div class="theory-head"><span class="kick" style="color:var(--' + t.subject + ')">' + t.tema + '</span><h1>' + t.title + '</h1>' + '</div>' + relHtml;
+  const head = '<div class="theory-head"><span class="kick" style="color:var(--' + t.subject + ')">' + temaVisible(t.tema) + '</span><h1>' + t.title + '</h1>' + '</div>' + relHtml;
   /* (02-11, P-040) en las webs del alumnado el html de los temas llega bajo demanda (js/carga_diferida.js): mientras
      tanto se pintan ya los filtros y el título del tema, en su sitio, y al llegar el texto se abre el último tema pedido */
   if (typeof textosListos === "function" && !textosListos("theory", k)){
@@ -409,6 +422,7 @@ function loadTheory(k){
   if (porApartados){ body.innerHTML = head; theorySplitParts(body, htmlSecs, trocear); }
   else body.innerHTML = head + htmlSecs;
   if (typeof wireRelated === "function") wireRelated(body);
+  theoryTablasFicha(k, body);
   if (window.Maqueta) window.Maqueta.aplicar(body);   // (25-10) maquetación: el material de cada párrafo (js/maqueta.js)
   const hs = [...body.querySelectorAll("h2")];
   hs.forEach((h, i) => { h.id = "th-" + i; });

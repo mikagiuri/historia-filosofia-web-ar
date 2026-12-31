@@ -2231,7 +2231,7 @@ const CRONOGRAMAS = [
  {
   "id": "C5-KRO-01",
   "code": "C5-KRO-01",
-  "title": "مؤلفو C5: التعاصر الزمني",
+  "title": "مؤلفو نقد الرأسمالية: التعاصر الزمني",
   "type": "timeline",
   "start": 1810,
   "end": 2026,
@@ -2287,7 +2287,7 @@ const CRONOGRAMAS = [
  {
   "id": "C7-KRO-01",
   "code": "C7-KRO-01",
-  "title": "جدول زمني للغة والعلم (C7)",
+  "title": "جدول زمني للغة والعلم",
   "type": "timeline",
   "start": 1870,
   "end": 2000,
@@ -2407,7 +2407,7 @@ const CRONOGRAMAS = [
  {
   "id": "C9-KRO-01",
   "code": "C9-KRO-01",
-  "title": "جدول زمني للنسوية (C9)",
+  "title": "جدول زمني للنسوية",
   "type": "timeline",
   "start": 1740,
   "end": 2026,
@@ -2604,7 +2604,7 @@ const CRONOGRAMAS = [
  {
   "id": "C10-KRO-01",
   "code": "C10-KRO-01",
-  "title": "جدول زمني لتحديات القرن 21 (C10)",
+  "title": "جدول زمني لتحديات القرن 21",
   "type": "timeline",
   "start": 1980,
   "end": 2026,

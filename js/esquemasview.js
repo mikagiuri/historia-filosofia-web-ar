@@ -295,7 +295,7 @@ function drawEsq(){
   if (!e || !st) return;
   esqInjectCss();
   const col = e.subject === "fil" ? "var(--fil)" : e.subject === "ipc" ? "var(--ipc)" : "var(--hf)";
-  if (head) head.innerHTML = '<span class="kick" style="color:' + col + '">' + e.tema + '</span><h2>' + e.title + '</h2>';
+  if (head) head.innerHTML = '<span class="kick" style="color:' + col + '">' + temaVisible(e.tema) + '</span><h2>' + e.title + '</h2>';
   let mode = e.v2 ? esqMode : "orig";
   if (mode === "cuad" && typeof EsqGrid === "undefined") mode = "diag";
   st.style.setProperty("--c", col);   /* color de la materia para las curvas de las relaciones entre ramas */

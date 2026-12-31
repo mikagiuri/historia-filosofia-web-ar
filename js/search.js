@@ -8,16 +8,88 @@
    por tipo, y abren el apartado exacto (teoría «#teoria/clave/n», diccionario filtrado por el término,
    y en lecturas, citas y tarjetas se desplaza al fragmento). La coincidencia es por raíz: «epicúreo»
    encuentra «epicureísmo»; «ideak» encuentra «ideia» (reglas simples de castellano y euskera, sin
-   diccionario). El índice se construye una vez, al abrir el buscador (unos 3 MB de texto: décimas de
+   diccionario). (30-12) Busca en cualquier escritura: árabe, chino, griego… (ver «otras escrituras»). El índice se construye una vez, al abrir el buscador (unos 3 MB de texto: décimas de
    segundo). Navega reutilizando show() + los loaders globales; no cambia la estructura de navegación.
    Atajos: Ctrl/⌘+K o «/» para abrir, Esc para cerrar, ↑↓ mover, ↵ abrir. */
 (function(){
   /* ---- normalización ----
      fold(): minúsculas y sin acentos, CONSERVANDO la longitud (carácter a carácter), para poder localizar
-     la coincidencia en el texto original y recortar el fragmento. norm(): la antigua, por si se necesita. */
+     la coincidencia en el texto original y recortar el fragmento. */
   var ACC = { "á":"a","à":"a","ä":"a","â":"a","ã":"a","é":"e","è":"e","ë":"e","ê":"e","í":"i","ì":"i","ï":"i","î":"i",
     "ó":"o","ò":"o","ö":"o","ô":"o","õ":"o","ú":"u","ù":"u","ü":"u","û":"u","ñ":"n","ç":"c","ý":"\x79" };
   function fold(s){ return (s == null ? "" : String(s)).toLowerCase().replace(/[áàäâãéèëêíìïîóòöôõúùüûñçý]/g, function(c){ return ACC[c] || c; }); }
+  /* ---- otras escrituras (30-12) ----
+     Hasta la v326 lo buscado se partía por [^a-z0-9]: en árabe y en chino no quedaba ninguna palabra y salía «Sin resultados».
+     Lo escrito en letras latinas se sigue partiendo y comparando igual que antes; lo demás:
+       · árabe: norm() quita el tashkil y el tatwil y unifica las formas de alef; «الحرية» encuentra también «حرية»,
+         «للحرية» o «وحرية» (sin el artículo, solo a comienzo de palabra y si quedan 3 letras o más);
+       · chino (y japonés): no hay espacios; se busca la consulta entera y, si no está en ninguna parte, por parejas de caracteres;
+       · griego: sin acentos ni espíritus, y la sigma final como sigma; otras escrituras: la palabra tal cual.
+     norm() puede acortar el texto (el tashkil desaparece): origen() da la posición de cada carácter en el original. */
+  var QUITA = /[\u064B-\u065F\u0670\u0640]/g, ALEF = /[\u0622\u0623\u0625\u0671]/g, GRIEGO = /[\u0370-\u03FF\u1F00-\u1FFF]/g;
+  function norm(s){
+    return fold(s).replace(QUITA, "").replace(ALEF, "\u0627").replace(GRIEGO, function(c){ return c === "ς" ? "σ" : c.normalize("NFD").charAt(0); });
+  }
+  function origen(src){ var f = fold(src), m = []; for (var i = 0; i < f.length; i++) if (f.charAt(i).search(QUITA) < 0) m.push(i); m.push(f.length); return m; }
+  var CJK = "\\p{Script=Han}\\p{Script=Hiragana}\\p{Script=Katakana}ー";
+  /* una palabra: letras latinas y cifras (como siempre), una tira de caracteres chinos, o letras de otra escritura */
+  var PALABRA = new RegExp("[a-z0-9]+|[" + CJK + "]+|(?![" + CJK + "]|\\p{Script=Latin}|\\p{Script=Common}|\\p{Script=Inherited})\\p{L}(?:(?![" + CJK + "]|\\p{Script=Latin})[\\p{L}\\p{M}\\p{Nd}])*|[\\u0660-\\u0669]+", "gu");
+  var ES_CJK = new RegExp("^[" + CJK + "]", "u"), AR = "\u0620-\u064A\u0671-\u06D3";
+  function esLat(t){ return /^[a-z0-9]/.test(t); }
+  /* palabras de la consulta: [{ t: texto normalizado, lat, cjk, re: (árabe con artículo) la palabra sin él }] */
+  function palabras(q){
+    var conHamza = {};   /* «إلحاد» (ateísmo) no es «ال» + «حاد»: con hamza en la alef no hay artículo */
+    (fold(q).replace(QUITA, "").match(/[\u0622\u0623\u0625][\u0620-\u064A]*/g) || []).forEach(function(w){ conHamza[norm(w)] = 1; });
+    return (norm(q).match(PALABRA) || []).map(function(t){
+      var o = { t: t, lat: esLat(t), cjk: ES_CJK.test(t), re: null };
+      if (/^\u0627\u0644[\u0620-\u064A]{3,}$/.test(t) && !conHamza[t])
+        o.re = new RegExp("(^|[^" + AR + "])((?:[وف]?(?:[بك]?ال|لل|[بكل])?)" + t.slice(2) + ")");
+      return o;
+    });
+  }
+  /* parejas de caracteres de una tira china, sin las que llevan una partícula («批判的思维» → 批判, 思维); si no queda ninguna, todas */
+  var PARTICULA = /[的了是和与]/;
+  function parejas(t){
+    var r = []; for (var i = 0; i + 2 <= t.length; i++) r.push(t.substr(i, 2));
+    var sin = r.filter(function(x){ return !PARTICULA.test(x); });
+    return sin.length ? sin : r;
+  }
+  /* el trozo más largo de una tira china (2 caracteres o más, sin partículas en las puntas) que está en el texto */
+  function trozo(t, f){
+    for (var n = t.length; n >= 2; n--) for (var i = 0; i + n <= t.length; i++){
+      var x = t.substr(i, n);
+      if (f.indexOf(x) >= 0 && !PARTICULA.test(x.charAt(0)) && !PARTICULA.test(x.charAt(n - 1))) return x;
+    }
+    return "";
+  }
+  /* dónde está una palabra que no es latina en un texto normalizado: { pos, len } o null */
+  function situa(f, o){
+    var p = f.indexOf(o.t), n = o.t.length, m;
+    if (p < 0 && o.re && (m = o.re.exec(f))){ p = m.index + m[1].length; n = m[2].length; }
+    if (p < 0 && o.cjk){ var tr = trozo(o.t, f); if (tr){ p = f.indexOf(tr); n = tr.length; } }
+    if (p < 0) return null;
+    if (/^[\u0620-\u064A]/.test(o.t)){   /* árabe: la palabra entera, para no partir letras que van unidas */
+      var L = new RegExp("[" + AR + "]");
+      while (p > 0 && L.test(f.charAt(p - 1))){ p--; n++; }
+      while (p + n < f.length && L.test(f.charAt(p + n))) n++;
+    }
+    return { pos: p, len: n };
+  }
+  /* la consulta entera como frase (dos palabras o más), aunque cambien los signos entre ellas: «l'art» y «l’art» */
+  function frase(f, toks){
+    if (toks.length < 2) return null;
+    var cuerpo = toks.map(function(o){ return o.t; }).join("[^\\p{L}\\p{N}]+");
+    var m = new RegExp("(^|[^\\p{L}\\p{N}])(" + cuerpo + ")", "u").exec(f) || new RegExp("()(" + cuerpo + ")", "u").exec(f);
+    return m ? { pos: m.index + m[1].length, len: m[2].length } : null;
+  }
+  /* dónde se resalta una palabra latina: donde aparezca; las de 2 o 3 letras de una consulta de varias palabras, solo a comienzo
+     de palabra («art», en «l'art de la parole», no resalta «p[art]ager») */
+  function sitioLatina(f, t, toks){
+    if (toks.length < 2 || t.length > 3) return f.indexOf(t);
+    var m = new RegExp("(^|[^\\p{L}\\p{N}])" + t, "u").exec(f);
+    return m ? m.index + m[1].length : -1;
+  }
+  function suelta(o){ return o.t.length === 1 && !o.cjk && !/[0-9]/.test(o.t); }   /* una letra sola no se resalta */
   var _tmp = null;
   function textOf(n){   /* texto de un elemento: entidades decodificadas y un espacio entre bloques contiguos */
     if (!_tmp) _tmp = document.createElement("div");
@@ -52,11 +124,11 @@
   var ORDER = ["القسم", "الدروس", "الفقرة", "القاموس", "قراءة", "مقطع", "اقتباس", "سؤال", "بطاقة", "خطاطة", "المورد", "قصة", "إنفوغرافيك", "اختبار", "بطاقات", "PAU", "سِيرة", "Clase"];
 
   var index = null;
-  /* entrada: { type, label, meta, go, arg, text (fragmento original donde buscar), hay (fold de label+meta+clave),
-                body (fold del texto), st (raíces del texto), find (texto que localizar en la vista al abrir) } */
+  /* entrada: { type, label, meta, go, arg, text (fragmento original donde buscar), hay (norm de label+meta+clave),
+                body (norm del texto), st (raíces del texto), find (texto que localizar en la vista al abrir) } */
   function add(out, e){
     var full = (e.label || "") + " " + (e.meta || "") + " " + (e.arg || "");
-    e.hay = fold(full); e.body = fold(e.text || ""); e.st = stems(full + " " + (e.text || ""));
+    e.hay = norm(full); e.body = norm(e.text || ""); e.st = stems(full + " " + (e.text || ""));
     out.push(e);
   }
   function build(){
@@ -79,12 +151,12 @@
       });
     }
     var T = typeof THEORY !== "undefined" ? THEORY : null;
-    addAll(T, "teoria", function(i){ return i.title; }, function(i){ return i.tema; }, "الدروس");
+    addAll(T, "teoria", function(i){ return i.title; }, function(i){ return temaVisible(i.tema); }, "الدروس");
     var LE = typeof LECTURAS !== "undefined" ? LECTURAS : null;
-    addAll(LE, "lecturas", function(i){ return i.title; }, function(i){ return i.tema; }, "قراءة");
+    addAll(LE, "lecturas", function(i){ return i.title; }, function(i){ return temaVisible(i.tema); }, "قراءة");
     var matsSinCuentos = null, cuentos = null;
     if (typeof MATERIALS !== "undefined" && MATERIALS){ matsSinCuentos = {}; cuentos = {}; Object.keys(MATERIALS).forEach(function(k){ (/^ipc-lec-/.test(k) && !/soluciones/.test(k) ? cuentos : matsSinCuentos)[k] = MATERIALS[k]; }); }
-    addAll(matsSinCuentos, "materiales", function(i){ return i.title; }, function(i){ return i.tema; }, "المورد", function(i){ return i.html || i.desc || ""; });
+    addAll(matsSinCuentos, "materiales", function(i){ return i.title; }, function(i){ return temaVisible(i.tema); }, "المورد", function(i){ return i.html || i.desc || ""; });
     addAll(cuentos, "cuentos", function(i){ return i.title; }, function(i){ return "قصص للتفكير"; }, "قصة");
     addAll(typeof INFOGRAFIAS !== "undefined" ? INFOGRAFIAS : null, "infografias", function(i){ return i.label || i.title; }, function(i){ return subjName(i.subject) + (i.block && BLOCK[i.block] ? " · " + BLOCK[i.block] : ""); }, "إنفوغرافيك");
     var Q = typeof QUIZZES !== "undefined" ? QUIZZES : null;
@@ -92,7 +164,7 @@
     var D = typeof DECKS !== "undefined" ? DECKS : null;
     addAll(D, "tarjetas", function(i){ return i.name; }, function(i){ return subjName(i.subject); }, "بطاقات");
     var ES = typeof ESQUEMAS !== "undefined" ? ESQUEMAS : null;
-    addAll(ES, "esquemas", function(i){ return i.title; }, function(i){ return i.tema || subjName(i.subject); }, "خطاطة", function(i){
+    addAll(ES, "esquemas", function(i){ return i.title; }, function(i){ return temaVisible(i.tema) || subjName(i.subject); }, "خطاطة", function(i){
       var v = i.v3 || i.v2; if (!v) return ""; var parts = [v.pregunta || "", v.raiz || "", v.idea || ""];
       (function walk(n){ parts.push((n.rel || "") + " " + (n.t || "") + " " + (n.d || "") + " " + (n.a || "")); (n.c || []).forEach(walk); })({ c: v.ramas || [] });
       return parts.join(" · "); });
@@ -115,7 +187,7 @@
       function flush(){
         var text = strip(buf.join(" ")); buf = [];
         if (!text) return;
-        add(out, { type: "الفقرة", label: (title || t.title), meta: t.title + " · " + t.tema, go: "teoria", arg: sec ? k + "/" + ((t.slug || [])[sec - 1] || sec) : k, text: text });
+        add(out, { type: "الفقرة", label: (title || t.title), meta: t.title + " · " + temaVisible(t.tema), go: "teoria", arg: sec ? k + "/" + ((t.slug || [])[sec - 1] || sec) : k, text: text });
       }
       [].forEach.call(d.children, function(n){
         if (n.tagName === "H2"){ flush(); sec++; title = strip(n.textContent); }
@@ -125,7 +197,7 @@
     });
     /* diccionario: término + definición (+ raíz) */
     if (typeof DICCIONARIO !== "undefined" && DICCIONARIO) DICCIONARIO.forEach(function(g){
-      add(out, { type: "القاموس", label: g.t, meta: (g.area || "") + (g.tema ? " · " + g.tema : ""), go: "diccionario", arg: null, glo: g, text: strip((g.def || "") + (g.et ? " · " + g.et : "")) });
+      add(out, { type: "القاموس", label: g.t, meta: (g.area || "") + (g.tema ? " · " + temaVisible(g.tema) : ""), go: "diccionario", arg: null, glo: g, text: strip((g.def || "") + (g.et ? " · " + g.et : "")) });
     });
     /* lecturas: por párrafo (o bloque), agrupando los muy cortos */
     if (LE) Object.keys(LE).forEach(function(k){
@@ -168,30 +240,49 @@
   }
 
   /* ---- búsqueda ---- */
-  function matchTok(e, t){
+  function matchTok(e, o){
+    var t = o.t;
     if (e.hay.indexOf(t) >= 0 || e.body.indexOf(t) >= 0) return true;
+    if (!o.lat) return !!o.re && (o.re.test(e.hay) || o.re.test(e.body));
     var s = stem(t); if (s.length < 3) return false;
     return e.st.indexOf(" " + s) >= 0;   /* raíz de la palabra buscada = inicio de alguna raíz del texto */
   }
+  /* chino, cuando la consulta entera no está en ninguna parte: cuántas parejas de caracteres faltan (-1: menos de la mitad) */
+  function faltan(e, t){
+    var ps = parejas(t), n = ps.length, no = 0;
+    ps.forEach(function(par){ if (e.hay.indexOf(par) < 0 && e.body.indexOf(par) < 0) no++; });
+    return n > 0 && no * 2 <= n ? no : -1;
+  }
   function search(q){
-    var nq = fold(q).trim();
+    var nq = norm(q).trim();
     if (!nq) return [];
-    var toks = nq.split(/[^a-z0-9]+/).filter(Boolean);
+    var toks = palabras(q);
     if (!toks.length) return [];
-    var res = [];
-    build().forEach(function(e){
-      for (var i = 0; i < toks.length; i++) if (!matchTok(e, toks[i])) return;
-      var nl = fold(e.label), score = 0;
-      if (nl === nq) score -= 200;
-      else if (nl.indexOf(nq) === 0) score -= 120;
-      else if (nl.indexOf(nq) >= 0) score -= 60;
-      else if (e.hay.indexOf(nq) >= 0) score -= 30;
-      else if (e.body.indexOf(nq) >= 0) score -= 20;   /* la frase entera, en el texto */
-      if (e.type === "القسم") score -= 5;
-      if (e.type === "القاموس") score -= 10;
-      score += Math.min(10, Math.floor((e.text || "").length / 400));   /* a igualdad, el fragmento corto */
-      res.push({ e: e, score: score });
-    });
+    function pasada(toks, porParejas){
+      var res = [];
+      build().forEach(function(e){
+        var score = 0;
+        for (var i = 0; i < toks.length; i++) if (!matchTok(e, toks[i])){
+          var no = porParejas && toks[i].cjk ? faltan(e, toks[i].t) : -1;
+          if (no < 0) return;
+          score += 10 * no;
+        }
+        var nl = norm(e.label);
+        if (nl === nq) score -= 200;
+        else if (nl.indexOf(nq) === 0) score -= 120;
+        else if (nl.indexOf(nq) >= 0) score -= 60;
+        else if (e.hay.indexOf(nq) >= 0) score -= 30;
+        else if (e.body.indexOf(nq) >= 0) score -= 20;   /* la frase entera, en el texto */
+        if (e.type === "القسم") score -= 5;
+        if (e.type === "القاموس") score -= 10;
+        score += Math.min(10, Math.floor((e.text || "").length / 400));   /* a igualdad, el fragmento corto */
+        res.push({ e: e, score: score });
+      });
+      return res;
+    }
+    var res = pasada(toks, false), lat = toks.filter(function(o){ return o.lat; });
+    if (!res.length && toks.some(function(o){ return o.cjk && o.t.length > 2; })) res = pasada(toks, true);
+    if (!res.length && lat.length && lat.length < toks.length){ toks = lat; res = pasada(lat, false); }   /* «logos (λόγος)»: si no están las dos, vale la latina, como antes */
     res.sort(function(a, b){ return a.score - b.score || a.e.label.localeCompare(b.e.label); });
     /* agrupado por tipo, en el orden de ORDER, con tope por grupo y total */
     var groups = {}, total = 0;
@@ -203,22 +294,44 @@
     return { items: items, total: res.length, toks: toks };
   }
 
-  /* fragmento con la primera coincidencia resaltada: busca en el texto original mediante fold() (misma longitud) */
+  /* qué palabras se prueban para resaltar cuando la frase entera no está: si la consulta trae alguna de 4 letras o más (o de
+     otra escritura), solo esas, en el orden en que se escribieron; las cortas («de», «la», «art») no se resaltan solas.
+     Con «l'art de la parole» se resalta «parole», no «de». Una consulta hecha solo de palabras cortas se queda como está. */
+  function conPeso(toks){
+    var largas = toks.filter(function(o){ return !o.lat || o.t.length >= 4; });
+    return largas.length ? largas : toks;
+  }
+  /* fragmento con lo buscado resaltado: la frase entera si está; si no, la primera palabra con peso que aparezca. Se busca en el
+     texto normalizado y se recorta el original (si norm() lo ha acortado, con las posiciones de origen()) */
   function snippet(e, toks){
-    var src = e.text || "", f = e.body, pos = -1, len = 0;
-    for (var i = 0; i < toks.length && pos < 0; i++){
-      var p = f.indexOf(toks[i]); if (p >= 0){ pos = p; len = toks[i].length; }
-      else { var s = stem(toks[i]); if (s.length >= 3){ var re = new RegExp("(^|[^a-z0-9])(" + s + "[a-z0-9]*)"); var m = re.exec(f); if (m){ pos = m.index + m[1].length; len = m[2].length; } } }
+    var src = e.text || "", f = e.body, h = frase(f, toks), cjk = false, cand = conPeso(toks);
+    for (var i = 0; i < cand.length && !h; i++){
+      var o = cand[i]; if (suelta(o)) continue;
+      if (!o.lat){ h = situa(f, o); continue; }
+      var p = sitioLatina(f, o.t, toks); if (p >= 0) h = { pos: p, len: o.t.length };
+      else { var s = stem(o.t); if (s.length >= 3){ var re = new RegExp("(^|[^a-z0-9])(" + s + "[a-z0-9]*)"); var m = re.exec(f); if (m) h = { pos: m.index + m[1].length, len: m[2].length }; } }
     }
-    if (pos < 0) return { pre: src.slice(0, 160), hit: "", post: src.length > 160 ? "…" : "" };
-    var a = Math.max(0, pos - 70), b = Math.min(src.length, pos + len + 110);
-    if (a > 0){ var sp = src.lastIndexOf(" ", a + 15); if (sp > 0 && sp < pos) a = sp + 1; }
-    return { pre: (a > 0 ? "…" : "") + src.slice(a, pos), hit: src.slice(pos, pos + len), post: src.slice(pos + len, b) + (b < src.length ? "…" : "") };
+    if (!h) return { pre: src.slice(0, 160), hit: "", post: src.length > 160 ? "…" : "" };
+    cjk = ES_CJK.test(f.charAt(h.pos));   /* un carácter chino ocupa el doble: menos texto delante, para que lo resaltado se vea */
+    var r = enOriginal(src, f, h), pos = r.pos, fin = r.fin;
+    var a = Math.max(0, pos - (cjk ? 20 : 70)), b = Math.min(src.length, fin + (cjk ? 60 : 110));
+    if (a > 0 && !cjk){ var sp = src.lastIndexOf(" ", a + 15); if (sp > a - 60 && sp > 0 && sp < pos) a = sp + 1; }
+    return { pre: (a > 0 ? "…" : "") + src.slice(a, pos), hit: src.slice(pos, fin), post: src.slice(fin, b) + (b < src.length ? "…" : "") };
+  }
+  function enOriginal(src, f, h){
+    if (f.length === src.length) return { pos: h.pos, fin: h.pos + h.len };
+    var m = origen(src); return { pos: m[h.pos], fin: m[h.pos + h.len] };   /* el final, donde empieza lo siguiente: el tashkil de la última letra va dentro */
   }
   function markLabel(label, toks){
-    var f = fold(label);
-    for (var i = 0; i < toks.length; i++){ var p = f.indexOf(toks[i]); if (p >= 0) return { pre: label.slice(0, p), hit: label.slice(p, p + toks[i].length), post: label.slice(p + toks[i].length) }; }
-    return { pre: label, hit: "", post: "" };
+    var f = norm(label), h = frase(f, toks), cand = conPeso(toks);
+    for (var i = 0; i < cand.length && !h; i++){
+      var o = cand[i]; if (suelta(o)) continue;
+      if (!o.lat){ h = situa(f, o); continue; }
+      var p = sitioLatina(f, o.t, toks); if (p >= 0) h = { pos: p, len: o.t.length };
+    }
+    if (!h) return { pre: label, hit: "", post: "" };
+    var r = enOriginal(String(label), f, h);
+    return { pre: label.slice(0, r.pos), hit: label.slice(r.pos, r.fin), post: label.slice(r.fin) };
   }
 
   /* ---- interfaz ---- */
@@ -330,12 +443,12 @@
   function scrollToText(viewId, find){
     [].forEach.call(document.querySelectorAll(".search-flash"), function(x){ x.classList.remove("search-flash"); });   /* el resalte anterior */
     var view = document.getElementById(viewId); if (!view || !find) return;
-    var want = fold(find).replace(/\s+/g, "");   /* sin espacios: textContent y textOf los reparten distinto */
+    var want = norm(find).replace(/\s+/g, "");   /* sin espacios: textContent y textOf los reparten distinto */
     /* el elemento VISIBLE más pequeño que contiene el texto (los contenedores también lo contienen) */
     var cands = view.querySelectorAll("p, li, dd, dt, td, th, summary, h2, h3, h4, blockquote, article, .card, .flashcard, .cit, figure, div"), best = null, bestLen = Infinity;
     var hidden = null, hiddenLen = Infinity;
     for (var i = 0; i < cands.length; i++){
-      var el = cands[i], txt = fold(el.textContent || "").replace(/\s+/g, "");
+      var el = cands[i], txt = norm(el.textContent || "").replace(/\s+/g, "");
       if (txt.indexOf(want) < 0) continue;
       if (el.offsetParent === null){ if (txt.length < hiddenLen){ hidden = el; hiddenLen = txt.length; } continue; }   /* oculto (desplegable cerrado) */
       if (txt.length < bestLen){ best = el; bestLen = txt.length; }
@@ -399,10 +512,14 @@
     }
   }
   function loBuscado(texto, consulta){
-    var t = fold(texto || "").replace(/\s+/g, ""), c = String(consulta || "").trim();
+    var n = norm(texto || ""), t = n.replace(/\s+/g, ""), c = String(consulta || "").trim();
     if (!c) return "";
-    if (t.indexOf(fold(c).replace(/\s+/g, "")) >= 0) return c;
-    var pal = c.split(/\s+/).filter(function(w){ return w.length > 3 && t.indexOf(fold(w)) >= 0; }).sort(function(a, b){ return b.length - a.length; });
+    if (t.indexOf(norm(c).replace(/\s+/g, "")) >= 0) return c;
+    var ps = palabras(c), fr = frase(n, ps);
+    if (fr) return n.substr(fr.pos, fr.len);   /* la frase, con otros signos entre las palabras («l'art» por «l’art») */
+    var pal = c.split(/\s+/).filter(function(w){ return w.length > 3 && t.indexOf(norm(w)) >= 0; });
+    ps.forEach(function(o){ if (o.lat || suelta(o)) return; var h = situa(n, o); if (h) pal.push(n.substr(h.pos, h.len)); });   /* árabe, chino… */
+    pal.sort(function(a, b){ return b.length - a.length; });
     return pal[0] || "";
   }
 

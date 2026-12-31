@@ -7,7 +7,7 @@ const GALERIA_MUSEO = [
   "t": "ألكيبيادس",
   "pie": "Academische studie naar prent buste van Alcibiades 1806 Dominique Cool · Dominique Cools / After Alexandre Chaponnier · CC0 · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -15,7 +15,7 @@ const GALERIA_MUSEO = [
   "t": "الإسكندر الأكبر",
   "pie": "Alejandro Magno Alexander The Great Bust Alexander BM 1857 cropped · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -23,15 +23,15 @@ const GALERIA_MUSEO = [
   "t": "أرسطو",
   "pie": "Aristotle Altemps Inv8575 · After Lysippos · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/aspasia.jpg",
-  "t": "Aspasia",
+  "t": "أسبازيا",
   "pie": "Aspasia Canini · Giovanni Angelo Canini · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -40,15 +40,15 @@ const GALERIA_MUSEO = [
   "pie": "Diogenes statue Sinop enhanced · Diogenes-statue-Sinop.JPG: Tony f derivative work: Singinglemon (talk) · CC BY 3.0 · Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Diogenes-statue-Sinop-enhanced.jpg",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/delfos.jpg",
-  "t": "معبد دلفي",
+  "t": "عرّافة دلفي",
   "pie": "Voorbereiding tot het raadplegen van het orakel van Delphi Voorbereydi · Rijksmuseum · CC0 · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -56,15 +56,15 @@ const GALERIA_MUSEO = [
   "t": "أبيقور",
   "pie": "Epicurus Massimo Inv197306 · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/hipatia.jpg",
-  "t": "هيباتيا السكندرية",
+  "t": "هيباتيا الإسكندرية",
   "pie": "Hypatia Charles William Mitchell · Charles William Mitchell · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -72,7 +72,7 @@ const GALERIA_MUSEO = [
   "t": "أكاديمية أفلاطون",
   "pie": "MANNapoli 124545 plato s academy mosaic · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -80,7 +80,7 @@ const GALERIA_MUSEO = [
   "t": "مدرسة أثينا",
   "pie": "The School of Athens by Raffaello Sanzio da Urbino · Raphael · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -88,7 +88,7 @@ const GALERIA_MUSEO = [
   "t": "أمثولة الكهف",
   "pie": "Platon Cave Sanraedam 1604 · Jan Saenredam / After Cornelis van Haarlem · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -96,7 +96,7 @@ const GALERIA_MUSEO = [
   "t": "موت سقراط",
   "pie": "David The Death of Socrates · Jacques-Louis David · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -104,7 +104,7 @@ const GALERIA_MUSEO = [
   "t": "ماركوس أوريليوس",
   "pie": "Head Marcus Aurelius archmus Heraklion · Jebulon · CC0 · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -112,7 +112,7 @@ const GALERIA_MUSEO = [
   "t": "أفلاطون",
   "pie": "Plato bust · Jpergrc · CC0 · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -120,7 +120,7 @@ const GALERIA_MUSEO = [
   "t": "سينيكا",
   "pie": "Bust of Pseudo Seneca MET DP359039 · Peter Paul Rubens · CC0 · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -128,7 +128,7 @@ const GALERIA_MUSEO = [
   "t": "سقراط",
   "pie": "Bust Socrates Musei Capitolini MC1163 · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "القديمة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -137,7 +137,7 @@ const GALERIA_MUSEO = [
   "pie": "Saint Augustine of Hippo Engraving Wellcome V0031651 · Wellcome Collection · CC BY 4.0 · Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_of_Hippo._Engraving._Wellcome_V0031651.jpg",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "الوسيطة والحديثة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -145,15 +145,15 @@ const GALERIA_MUSEO = [
   "t": "ابن رشد",
   "pie": "The Disgrace of Averroes Vies Des Savants Illustr s · Louis Figuier (15 February 1819 – 8 November 1894) · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "الوسيطة والحديثة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/hume.jpg",
-  "t": "David Hume",
+  "t": "ديفيد هيوم",
   "pie": "Allan Ramsay David Hume 1711 1776 Historian and philosopher PG 3521 Na · Allan Ramsay · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "الوسيطة والحديثة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -161,23 +161,23 @@ const GALERIA_MUSEO = [
   "t": "ديكارت",
   "pie": "Frans Hals Portret van Ren Descartes · After Frans Hals · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "الوسيطة والحديثة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/locke.jpg",
-  "t": "John Locke",
+  "t": "جون لوك",
   "pie": "John Locke by John Greenhill · John Greenhill · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "الوسيطة والحديثة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/rousseau.jpg",
-  "t": "Rousseau",
+  "t": "روسو",
   "pie": "Jean Jacques Rousseau painted portrait · Maurice Quentin de La Tour · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "الوسيطة والحديثة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -185,7 +185,7 @@ const GALERIA_MUSEO = [
   "t": "اسبينوزا",
   "pie": "Spinoza · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "الوسيطة والحديثة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -193,7 +193,7 @@ const GALERIA_MUSEO = [
   "t": "توما الأكويني",
   "pie": "St thomas aquinas · Carlo Crivelli · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "الوسيطة والحديثة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -201,7 +201,7 @@ const GALERIA_MUSEO = [
   "t": "حنا أرندت",
   "pie": "Hannah Arendt 1933 · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -209,15 +209,15 @@ const GALERIA_MUSEO = [
   "t": "هيغل",
   "pie": "Hegel portrait by Schlesinger 1831 · Jakob Schlesinger (1792-1855) · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/mill.jpg",
-  "t": "John Stuart Mill",
+  "t": "جون ستيوارت ميل",
   "pie": "John Stuart Mill by John Watkins 1865 · John Watkins · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  },
  {
@@ -225,64 +225,64 @@ const GALERIA_MUSEO = [
   "t": "كانط",
   "pie": "Immanuel Kant Gemaelde 1 · Johann Gottlieb Becker (1720-1782) · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/marx.jpg",
-  "t": "Karl Marx",
+  "t": "كارل ماركس",
   "pie": "Karl Marx by John Jabez Edwin Mayall 1875 Restored · John Jabez Edwin Mayall · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/zambrano.jpg",
-  "t": "María Zambrano",
+  "t": "ماريا زامبرانو",
   "pie": "Mar a Zambrano ca 1918 · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/nietzsche.jpg",
-  "t": "Nietzsche",
+  "t": "نيتشه",
   "pie": "Nietzsche1882 · Gustav-Adolf Schultze (d. 1897) · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/ortega.jpg",
-  "t": "Ortega y Gasset",
+  "t": "أورتيغا إي غاسيت",
   "pie": "Jos Ortega y Gasset cropped · SAS Scandinavian Airlines · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/schopenhauer.jpg",
-  "t": "Schopenhauer",
+  "t": "شوبنهاور",
   "pie": "Arthur Schopenhauer by J Sch fer 1859b · Johann Schäfer · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/beauvoir.jpg",
-  "t": "Simone de Beauvoir",
+  "t": "سيمون دي بوفوار",
   "pie": "Simone de Beauvoir drawing · aeneastudio · CC BY 2.0 · Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Simone_de_Beauvoir_drawing.jpg",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  },
  {
   "f": "media/retratos/museo/wittgenstein.jpg",
-  "t": "Wittgenstein",
+  "t": "فيتغنشتاين",
   "pie": "Ludwig Wittgenstein · Moritz Nähr · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "المعاصرة · متحف (ملكية عامة)",
   "ia": false
  }
 ];

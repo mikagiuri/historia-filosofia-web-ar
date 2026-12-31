@@ -296,7 +296,7 @@ const REP_EVENTS = [
   { id:"timocracia", name:"حكم الشرف (التيموقراطية)", src:"Rep. VIII", img:"ev-timocracia",
     threat:"إذا تجاوز عدد المحاربين عدد الحرّاس بمقدار 1,5×، يحل الشرف محل العقل.",
     effect:()=>{ return rep.t.G.n > rep.t.Z.n*1.5 ? { d:-2, msg:"تنحدر المدينة إلى حكم الشرف (التيموقراطية): −2." } : { d:1, msg:"العقل ما زال في القيادة: +1." }; } },
-  { id:"oraculo", name:"عرّافة مقلقة", src:"Delfos", img:"ev-oraculo",
+  { id:"oraculo", name:"عرّافة مقلقة", src:"دلفي", img:"ev-oraculo",
     threat:"تنطق الكاهنة بيثيا بنبوءة غامضة. القدر، هذه المرة، لا يتوقف على مدينتكم.",
     effect:()=>{ return rep.rng<0.55 ? { d:-2, msg:"نذير شؤم: −2." } : { d:1, msg:"نذير خير: +1." }; } },
   // — CARTAS DEL DESTINO (inevitables: golpean a cualquier ciudad, se diseñe como se diseñe) —
@@ -577,7 +577,7 @@ function repImportHistoryFile(file){
   rd.readAsText(file);
 }
 function repEsc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-const REP_NAMES=["Calípolis","Magnesia","أثينا الجديدة","Politeia","Eunomía","Kalonia","Aristópolis","مدينة الشمس","Sofópolis","Areté"];
+const REP_NAMES=["كاليبوليس","ماغنيسيا","أثينا الجديدة","بوليتيا","إيونوميا","كالونيا","أرسطوبوليس","مدينة الشمس","صوفوبوليس","أريتي"];
 function repDefaultName(){ return REP_NAMES[Math.floor(Math.random()*REP_NAMES.length)]; }
 function repHistSetLatestName(name){
   const nm=(name||"").trim().slice(0,40)||rep._defaultName||"(بلا اسم)"; rep.gameName=nm;

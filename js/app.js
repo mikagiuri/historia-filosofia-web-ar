@@ -172,6 +172,7 @@ window.addEventListener("hashchange", routeFromHash);
 /* enrutado inicial tras cargar todos los scripts (para pasar por el show() ya envuelto por navctx).
    (29-09) Las webs del alumnado no tienen portada: sin hash, se abre la ficha de su materia. */
 document.addEventListener("DOMContentLoaded", function(){
+  hubCuestionarios();
   routeFromHash();
   if (!activeViewId()){
     const home = homeView();
@@ -276,7 +277,8 @@ if (printBtn) printBtn.addEventListener("click", () => void 0 /* sin imprimir en
    de los enlaces curados de s.tools). Guardas typeof por si un build no trae alguna
    colección. Al pulsar una ficha, navctx.js preselecciona la materia en esa vista. */
 const HUB_PREGUNTAS = "{n} أسئلة", HUB_TARJETAS = "{n} بطاقات", HUB_FRASES = "{n} عبارات";
-function hubNum(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }   // 1293 → 1.293
+/* 1293 → 1.293; en inglés y en chino el millar va con coma (1,293) y en francés, con un espacio fino */
+function hubNum(n){ const sep = { en: ",", zh: ",", fr: "\u202f" }[(document.documentElement.lang || "es").slice(0, 2)] || "."; return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, sep); }
 function subjectResourceMap(subjId){
   const defs = [
     // «Clases» va la primera: la última def se sustituye por «Cuentos» en las webs sin Materiales.
@@ -303,6 +305,17 @@ function subjectResourceMap(subjId){
     const sub = m ? (tipo === "frases" ? HUB_FRASES : inn[1]).replace("{n}", hubNum(m)) : "";
     return n ? { go, label, n, sub, tipo } : null;
   }).filter(Boolean);
+}
+
+/* (30-12-2026) los cuestionarios de léxico se montan en DOMContentLoaded (quiz.js), después de pintar la ficha: la portada decía 43 y
+   la sección enseñaba 51. Con todos ya montados, la ficha «Cuestionarios» se pone al día con la misma cuenta. */
+function hubCuestionarios(){
+  Object.keys(SUBJECTS).forEach(id => {
+    const el = document.querySelector("#" + id + ' .hubtile[data-hub="cuestionarios"]'), r = el && subjectResourceMap(id).find(x => x.go === "cuestionarios");
+    if (!r) return;
+    el.querySelector(".hubtile-n").textContent = r.n;
+    const sub = el.querySelector(".hubtile-s"); if (sub) sub.textContent = r.sub;
+  });
 }
 
 function renderSubjects(){

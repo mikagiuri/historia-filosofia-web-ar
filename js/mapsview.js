@@ -87,7 +87,7 @@ function drawMap(){
   const m = MAPS[mapKey];
   if (!m) return;
   const head = document.getElementById("maphead");
-  if (head) head.innerHTML = '<span class="kick" style="color:var(--' + m.subject + ')">' + m.tema + '</span><h2>' + m.title + '</h2>';
+  if (head) head.innerHTML = '<span class="kick" style="color:var(--' + m.subject + ')">' + temaVisible(m.tema) + '</span><h2>' + m.title + '</h2>';
 
   if (!_ready()){                 // Markmap aún cargando desde el CDN: reintentar
     if (_pending) return;

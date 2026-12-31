@@ -1,4 +1,8 @@
 "use strict";
+/* (30-12-2026) Rótulo de un tema sin las siglas de trabajo («Historia de la Filosofía · AA», «Filosofía · M»): solo cambia lo que se
+   pinta; el dato («tema», «sigla») sigue igual, porque de él salen el orden y los enlaces entre recursos. */
+const TEMA_M = "ميتافيزيقا";
+function temaVisible(s){ return String(s == null ? "" : s).replace(/\s*·\s*(?:AP|AA)(?=\s*$)/, "").replace(/·\s*M\s*\(([^)]*)\)\s*$/, "· $1").replace(/·\s*M\s*$/, "· " + TEMA_M); }
 /* Almacenamiento seguro en el navegador (envuelto en try/catch). */
 const store = {
   get(k, d){ try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },

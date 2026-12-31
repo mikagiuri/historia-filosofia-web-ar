@@ -2262,7 +2262,7 @@ window.PREVIOS_TR["eu"] = {
  "fil-t1|hf-analitica#p1": {
   "q": "Udal batek inkesta bat enkargatzen du hirian zenbat «pertsona zoriontsu» bizi diren zenbatzeko, baina ez du aldez aurretik argitzen zer ulertzen duen zoriontasunaz. Zer arazo planteatzen du egoera honek?",
   "o": [
-   "Zoriontasuna ezin dela inoiz neurtu eta inkesta soberan dagoela",
+   "Zoriontasuna ezin dela inoiz neurtu eta inkesta sobran dagoela",
    "Kontzeptu argirik gabeko datuekin ez da jakiten zer neurtzen duten",
    "Zoriontasuna erlijioari dagokiola eta ez zientziari",
    "Inkestek galdera enpirikoetarako bakarrik balio dutela"
@@ -2838,7 +2838,7 @@ window.PREVIOS_TR["eu"] = {
   "o": [
    "Filosofikoak herriak eta ohiturak deskribatzen ditu; kulturalak argudioen bidez bilatzen du gu definitzen gaituena",
    "Filosofikoak argudioen bidez bilatzen du zer definitzen gaituen; kulturalak herriak deskribatzen ditu behatuz",
-   "Filosofikoak bilakaera biologikoa bakarrik aztertzen du; kulturalak, garai bakoitzeko arte-lanak",
+   "Filosofikoak bilakaera biologikoa bakarrik aztertzen du; kulturalak, garai bakoitzeko artelanak",
    "Filosofikoa erlijio-fedean oinarritzen da; kulturala, laborategiko esperimentuetan"
   ],
   "fb": "Antropologia filosofikoak kontzeptuak eta argudioak erabiltzen ditu gizatiarra definitzeko; zientifikoak edo kulturalak ohiturak deskribatzen ditu behaketaren bidez.",
@@ -9052,7 +9052,7 @@ window.PREVIOS_TR["eu"] = {
  "fil-t7/8#4": {
   "q": "Norbaitek eguna argazkiak eta bideoak argitaratzen eta ikusten ematen du; bere bizitza eta adiskidetasunak batez ere kontsumitzen diren irudi gisa existitzen direla sentitzen du. Zein kontzeptuk deskribatzen du hobekien?",
   "o": [
-   "Arte-lanaren aura",
+   "Artelanaren aura",
    "Aristotelesen katarsia",
    "Ikuskizunaren gizartea",
    "Erreproduzigarritasun teknikoa"

@@ -26,7 +26,7 @@ function renderRetoStart(){
   const box = retoBox(); if (!box) return;
   if (reto.t){ clearInterval(reto.t); reto.t = null; }
   const present = retoSubjectsPresent();
-  if (!present.length){ box.innerHTML = '<p class="retos-lead">Todavía no hay cuestionarios para jugar.</p>'; return; }
+  if (!present.length){ box.innerHTML = '<p class="retos-lead">لا توجد بعدُ اختبارات للّعب.</p>'; return; }
   if (!present.includes(reto.subject)) reto.subject = present[0];
   // tiempo por pregunta: opcional, recordado entre partidas; si el guardado no es válido, el por defecto
   const savedTime = store.get("aula-retos-time", RETO_TIME);
@@ -50,7 +50,7 @@ function renderRetoStart(){
         '<button class="retos-quick" id="retoQuick"><span><b>تحدٍّ سريع</b>' +
           '<span>' + Math.min(RETO_QUICK, nQ) + ' أسئلة عشوائية · ' + reto.time + ' ث لكل سؤال</span></span>' +
           '<span class="go">▶</span></button>' +
-        (list ? '<div><span class="flabel" style="font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)">O elige un cuestionario</span>' +
+        (list ? '<div><span class="flabel" style="font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)">أو اختاروا اختبارًا</span>' +
           '<div class="retos-list">' + list + '</div></div>' : '') +
       '</div>' +
     '</div>';
@@ -86,9 +86,9 @@ function renderRetoQuestion(){
   box.innerHTML =
     '<div class="retos-wrap">' +
       '<div class="retos-hud">' +
-        '<span class="retos-count">Pregunta ' + (reto.idx + 1) + ' / ' + n + '</span>' +
+        '<span class="retos-count">السؤال ' + (reto.idx + 1) + ' / ' + n + '</span>' +
         '<span class="retos-streak">' + (reto.streak > 0 ? '🔥 ×' + mult.toFixed(2).replace(/\.00$/, "") : '') + '</span>' +
-        '<span class="retos-score">' + reto.score + ' pts</span>' +
+        '<span class="retos-score">' + reto.score + ' نقطة</span>' +
       '</div>' +
       '<div class="retos-timer" id="retoTimer"><i style="width:100%"></i></div>' +
       '<div class="retos-progress"><i style="width:' + Math.round(reto.idx / n * 100) + '%"></i></div>' +
@@ -147,9 +147,9 @@ function retoAnswer(i){
     const bc = byOrig(it.a); if (bc){ bc.classList.remove("dim"); bc.classList.add("correct"); }
     if (card) card.classList.add("shake");
   }
-  const sc = document.querySelector(".retos-score"); if (sc) sc.textContent = reto.score + " pts";
+  const sc = document.querySelector(".retos-score"); if (sc) sc.textContent = reto.score + " نقطة";
   const fb = document.getElementById("retoFb");
-  const head = ok ? '<b class="retos-gain">+' + gain + ' pts.</b> ' : (i < 0 ? '<b>انتهى الوقت!</b> ' : '<b>' + RETO_TXT.correctaEs + ' ' + "ABCD"[reto.optOrder.indexOf(it.a)] + '.</b> ');
+  const head = ok ? '<b class="retos-gain">+' + gain + ' نقطة.</b> ' : (i < 0 ? '<b>انتهى الوقت!</b> ' : '<b>' + RETO_TXT.correctaEs + ' ' + "ABCD"[reto.optOrder.indexOf(it.a)] + '.</b> ');
   fb.innerHTML = head + it.fb;
   fb.classList.add("show");
   document.getElementById("retoNext").hidden = false;
@@ -164,10 +164,10 @@ function retoNext(){
 /* ---------- resultado ---------- */
 function retoRank(pct){
   if (pct >= 100) return ["🏆", "فيلسوف/فيلسوفة!"];
-  if (pct >= 80)  return ["🎓", "Muy bien"];
-  if (pct >= 60)  return ["🌱", "Vas por buen camino"];
-  if (pct >= 40)  return ["💪", "A seguir repasando"];
-  return ["📚", "Toca darle una vuelta"];
+  if (pct >= 80)  return ["🎓", "جيد جدًا"];
+  if (pct >= 60)  return ["🌱", "أنتم على الطريق الصحيح"];
+  if (pct >= 40)  return ["💪", "واصلوا المراجعة"];
+  return ["📚", "حان وقت المراجعة"];
 }
 
 function renderRetoResult(){
@@ -184,17 +184,17 @@ function renderRetoResult(){
       '<div class="retos-badge">' + emoji + '</div>' +
       '<div class="retos-rank">' + rank + '</div>' +
       '<div class="retos-final">' + reto.score + '</div>' +
-      '<p class="retos-stats">' + reto.correct + ' / ' + n + ' aciertos (' + pct + '%) · ' +
-        (record ? '¡nueva mejor marca! 🎉' : 'mejor marca: ' + Math.max(prev, reto.score) + ' pts') + '</p>' +
+      '<p class="retos-stats">' + 'الإجابات الصحيحة: ' + reto.correct + ' / ' + n + ' (' + pct + '%) · ' +
+        (record ? 'أفضل نتيجة جديدة! 🎉' : 'أفضل نتيجة: ' + Math.max(prev, reto.score) + ' نقطة') + '</p>' +
       '<div class="retos-actions">' +
         '<button class="btn2 primary" id="retoAgain">إعادة</button>' +
         (reto.wrong && reto.wrong.length ? '<button class="btn2" id="retoReview">' + RETO_TXT.repasar + ' (' + reto.wrong.length + ')</button>' : '') +
-        '<button class="btn2" id="retoHome">Otro reto</button>' +
+        '<button class="btn2" id="retoHome">تحدٍّ آخر</button>' +
       '</div>' +
     '</div></div>';
   document.getElementById("retoAgain").addEventListener("click", () => retoStart(retoShuffle(reto.pool), reto.title));
   const rev = document.getElementById("retoReview");
-  if (rev) rev.addEventListener("click", () => { const w = reto.wrong.slice(); retoStart(retoShuffle(w), "Repaso · " + reto.title); });
+  if (rev) rev.addEventListener("click", () => { const w = reto.wrong.slice(); retoStart(retoShuffle(w), "مراجعة · " + reto.title); });
   document.getElementById("retoHome").addEventListener("click", renderRetoStart);
 }
 

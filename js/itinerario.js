@@ -694,7 +694,7 @@
     var T = coll("THEORY"), otra = subject === "fil" ? "hf" : "fil";
     var url = urlOtraWeb(otra, "teoria/");
     return '<div class="fin-bloque fin-puentes"><h3>' + esc(t(subject === "fil" ? "puenteFil" : "puenteHf")) + '</h3>' + arr.map(function(x){
-      var lab = (otra === "hf" ? t("hfSig") + " · " : "") + (typeof x.n === "number" ? t("tema", { n: x.n }) : x.n) + " · " + x.tit;
+      var lab = (otra === "hf" ? t("hfSig") + " · " : "") + (typeof x.n === "number" ? t("tema", { n: x.n }) + " · " : "") + x.tit;
       /* (27-12-2026) «ir»: el apartado al que lleva el puente cuando no está en la entrada «k» (que sigue siendo la clave del cuestionario previo) */
       var a = T && T[x.k] ? btn({ go: "teoria", arg: x.ir || x.k, label: lab }) : '<a class="itin-lnk" href="' + esc(url + (x.ir || x.k)) + '" target="_blank" rel="noopener">' + esc(lab) + ' ↗</a>';
       /* (01-11, sesión 110) cuestionario de conocimientos previos del puente (previosview.js, solo si existe) */
@@ -761,7 +761,7 @@
     if (i < 0 && esAnexo(T[key])) prev = ks.filter(function(k){ return !T[k].sigla && temaOf("teoria", k, T[k]) === tema; })[0] || null;
     var card = function(k, kick, cls){
       if (!k) return '<span class="fin-pn-empty"></span>';
-      var tn = temaOf("teoria", k, T[k]), lab = (T[k].sigla ? T[k].sigla + " · " : typeof tn === "number" && typeof T[k].orden !== "number" ? t("tema", { n: tn }) + " · " : "") + strip(T[k].title);   // (05-12) Psicología: sin número
+      var tn = temaOf("teoria", k, T[k]), lab = (T[k].sigla ? "" : typeof tn === "number" && typeof T[k].orden !== "number" ? t("tema", { n: tn }) + " · " : "") + strip(T[k].title);   // (05-12) Psicología: sin número
       return '<button class="fin-pn-card' + cls + '" type="button" data-igo="teoria" data-iarg="' + esc(k) + '"><span class="kick">' + esc(kick) + '</span><b>' + esc(lab) + '</b></button>';
     };
     if (!rowsHtml && !prev && !next) return "";
@@ -876,13 +876,13 @@
      largas) va plegado en «Exploraciones (n)» de su bloque. Una clave nueva que no esté aquí sale al final, sin bloque. */
   var FIL_BLOQUES = [
     /* (25-10, profesor) el apartado 10 de fil-t1 (modelo de examen) y los presocráticos, como exploraciones; «clave/n» = un apartado */
-    ["fil-t1", "int", [], ["fil-t1/10", "fil-presocraticos", "fil-utilidad", "fil-t1-lipman", "fil-grandes-preguntas", "fil-montaigne-ensayos", "fil-spinoza-sistema", "fil-comunidades-perseguidos"]],
-    ["fil-t2", "ant", [], []],
+    ["fil-t1", "int", [], ["fil-t1/10", "fil-presocraticos", "fil-utilidad", "fil-t1-lipman", "fil-grandes-preguntas", "fil-montaigne-ensayos", "fil-spinoza-sistema", "fil-comunidades-perseguidos", "fil-t1-resumir-aristoteles", "fil-t1-exponer-mito-logos"]],
+    ["fil-t2", "ant", [], ["fil-estoicos-libertad", "fil-t2-explicar-beauvoir", "fil-t2-comparar-platon-aristoteles"]],   // (30-12-2026) cada actividad, en el bloque de su «Tema N» (antes salían sueltas al final, bajo el Bloque 8)
     ["fil-t2-ciencias", "ant", [], ["fil-t2-ampliacion"]],   // (27-12-2026) el Tema 2, en dos: la mirada filosófica y las ciencias; lo que había antes, como exploración
-    ["fil-t3", "con", ["fil-t3-semmelweis"], ["fil-conciencia-espejo"]],
+    ["fil-t3", "con", ["fil-t3-semmelweis"], ["fil-conciencia-espejo", "fil-t3-resumir-descartes", "fil-t3-explicar-kant", "fil-t3-exponer-platon", "fil-t3-comparar-descartes-hume"]],
     ["fil-metafisica", "con", [], []],
     ["fil-t4", "log", [], []],
-    ["fil-t5", "eti", ["fil-helenismo"], ["fil-t5-minimos-maximos"]],
+    ["fil-t5", "eti", ["fil-helenismo"], ["fil-t5-minimos-maximos", "fil-estoicismo-hoy", "fil-t5-resumir-kant", "fil-t5-explicar-nietzsche", "fil-t5-exponer-kant", "fil-t5-comparar-kant-mill"]],
     ["fil-t6", "pol", [], ["fil-t1-filosofia-mujer", "fil-marxismos", "fil-flora-tristan", "fil-discriminacion"]],
     ["fil-t7", "est", [], []]
   ];
@@ -961,7 +961,7 @@
              presocráticos; «Filosofía · Tema 5», helenismo) va sangrado bajo su tema y NO repite la ficha «Tema N» */
           var declaraN = extra && !anexo && temaNum(T[k]) != null;
           var li = '<li' + (extra ? ' class="temas-extra"' : '') + ga + '><button type="button" data-igo="teoria" data-iarg="' + esc(k) + '">' +
-            (T[k].sigla ? '<span class="temas-n">' + esc(T[k].sigla) + '</span>' : typeof n === "number" && !anexo && !declaraN ? '<span class="temas-n">' + esc(t("tema", { n: n })) + '</span>' : '') + '<span class="temas-t">' + esc(anexo ? strip(T[k].title).replace(/^[^\s-]+ - /, "") : strip(T[k].title)) + (subject === "hf" && !anexo && typeof impBadge === "function" ? ' ' + impBadge("tema", typeof n === "number" && !T[k].sigla ? n : k) : '') + '</span>' + (subject === "hf" && PAU_TEMAS[n] ? '<span class="temas-pau">' + esc(t("pauBadge")) + '</span>' : '') + '</button></li>';
+            (T[k].sigla ? '<span class="temas-n"></span>' : typeof n === "number" && !anexo && !declaraN ? '<span class="temas-n">' + esc(t("tema", { n: n })) + '</span>' : '') + '<span class="temas-t">' + esc(anexo ? strip(T[k].title).replace(/^[^\s-]+ - /, "") : strip(T[k].title)) + (subject === "hf" && !anexo && typeof impBadge === "function" ? ' ' + impBadge("tema", typeof n === "number" && !T[k].sigla ? n : k) : '') + '</span>' + (subject === "hf" && PAU_TEMAS[n] ? '<span class="temas-pau">' + esc(t("pauBadge")) + '</span>' : '') + '</button></li>';
           if (anexo) exp.push(li);
           else { if (!extra) { flush(); nTemas++; } out += li; }
         });

@@ -746,7 +746,7 @@ const REP_DIAL = {
   "degenera": "مدينتك تنحدر",
   "seguir": "متابعة ←",
   "dialogo": "الحوار",
-  "elige": "Elige tu postura y su razón:",
+  "elige": "اختاروا موقفكم وسببه:",
   "porque": "لأنّ",
   "resultado": "ما يحدث في مدينتك",
   "responde": "ما يجيب به أفلاطون",

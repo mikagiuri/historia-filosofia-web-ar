@@ -355,6 +355,17 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:24px 0 60px;colo
       linear-gradient(to right,color-mix(in srgb,var(--ink) 28%,transparent),transparent) left/16px 100% no-repeat scroll,
       linear-gradient(to left,color-mix(in srgb,var(--ink) 28%,transparent),transparent) right/16px 100% no-repeat scroll}
 }
+/* (30-12-2026) tablas anchas como fichas en el móvil (theoryview.js, TABLAS_FICHA): como en «Clases» (.cl-tabla) */
+@media (max-width:600px){
+  .theory table.tabla-ficha{overflow:visible;background:none}
+  .theory .tabla-ficha tbody,.theory .tabla-ficha tr,.theory .tabla-ficha td{display:block}
+  .theory .tabla-ficha thead{position:absolute;inset-inline-start:-9999px}
+  .theory .tabla-ficha tr{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;padding:6px 0;background:var(--surface)}
+  .theory .tabla-ficha td{border:0;padding:5px 12px}
+  .theory .tabla-ficha td::before{content:attr(data-h);display:block;font:600 .75rem/1.3 var(--sans);color:var(--muted);margin-bottom:2px}
+  .theory .tabla-ficha tbody td:first-child{color:var(--ink);font-size:1.02rem}
+  .theory .tabla-ficha td:first-child::before{display:none}
+}
 .theory table.etapas{display:table;width:100%;min-width:620px;margin:0}
 .theory table.etapas td,.theory table.etapas th{font-size:.9rem;vertical-align:top}
 .theory table.etapas tbody td:first-child{color:var(--ink);font-weight:400}
@@ -1124,6 +1135,7 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 #cronogramas .crono-svg .grid{ stroke:var(--line-soft); stroke-width:1; }
 #cronogramas .crono-svg .tick-lbl{ fill:var(--muted); font-family:var(--mono); font-size:.6875rem; }
 #cronogramas .crono-svg .lane-lbl{ fill:var(--ink); font-family:var(--sans); font-size:.8125rem; }
+#cronogramas .crono-svg .lane-lbl2{ font-size:.7188rem; }   /* (30-12) nombre largo, en dos líneas */
 #cronogramas .crono-svg .cbar{ rx:6; }   /* (24-09) no «.bar»: styles.css oculta .bar al imprimir */
 #cronogramas .crono-svg .cbar-claro{ stroke:var(--muted); stroke-width:1; }   /* (07-10) barras blancas: se ven también en claro */
 #cronogramas .crono-svg .bar-lbl{ fill:var(--on-accent); font-family:var(--mono); font-size:.6563rem; }
@@ -1223,6 +1235,7 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 
 /* (10-10) título de periodo del eje: abre la ficha de época en Biografías; mismo aspecto que el título, con «›» */
 #cronogramas .eje-per-btn{ background:none; border:0; padding:0; font:inherit; color:inherit; cursor:pointer; text-align:start; }
+[dir="rtl"] #cronogramas .eje-per{ unicode-bidi:normal; }   /* (30-12) con «plaintext» (rtl_ar.css) y solo un botón dentro, el título se iba a la izquierda */
 #cronogramas .eje-per-btn span{ font-weight:400; }
 #cronogramas .eje-per-btn:hover{ text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
 /* (11-10) fichas de época al pie de cada cronograma */
@@ -1246,7 +1259,8 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 #genealogias .gen-hint{ color:var(--muted); font-size:.75rem; margin:0 0 6px; }
 #genealogias .gen-scroll{ overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--surface);
   /* a todo el ancho de la pantalla (la columna de texto es estrecha para un plano tan largo) */
-  width:calc(100vw - 32px); max-width:1800px; position:relative; left:50%; transform:translateX(-50%); }
+  width:calc(100vw - 32px); max-width:1800px; position:relative; inset-inline-start:50%; transform:translateX(-50%); }
+[dir="rtl"] #genealogias .gen-scroll{ transform:translateX(50%); }   /* (30-12) en árabe, centrado desde la derecha */
 #genealogias .gen-svg{ display:block; }
 #genealogias .gen-era{ fill:var(--e); opacity:.85; }
 #genealogias .gen-era-lbl{ fill:#fff; font-family:var(--sans); font-size:.6875rem; font-weight:700; letter-spacing:.04em; }
@@ -1261,7 +1275,8 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 #genealogias .gen-st circle{ fill:var(--surface); stroke-width:3.5; }
 #genealogias .gen-st:hover circle, #genealogias .gen-st:focus circle{ fill:var(--ink); }
 #genealogias .gen-st:focus{ outline:none; }
-#genealogias .gen-st-lbl{ fill:var(--ink); font-family:var(--sans); font-size:.7188rem; }
+#genealogias .gen-st-lbl{ fill:var(--ink); font-family:var(--sans); font-size:.7188rem;
+  paint-order:stroke; stroke:var(--surface); stroke-width:3.5px; stroke-linejoin:round; }   /* (30-12) cerco del color del fondo: el nombre se lee aunque lo cruce un arco o un transbordo */
 #genealogias .gen-st:hover .gen-st-lbl{ text-decoration:underline; }
 #genealogias .gen-op{ fill:none; stroke:#E0453A; stroke-width:2; stroke-dasharray:6 4; opacity:.75; }
 #genealogias .gen-svg.gen-focus [data-line]:not(.on){ opacity:.15; }
@@ -1287,12 +1302,13 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 #genealogias .gt-desacuerdo i{ background:var(--gt-no); }
 #genealogias .gt-wrap{ position:relative; display:grid; grid-template-columns:minmax(0,1fr) 170px; max-width:62rem; }
 #genealogias .gt-arcs{ width:170px; display:block; overflow:visible; }
+[dir="rtl"] #genealogias .gt-arcs{ transform:scaleX(-1); }   /* (30-12) en árabe los arcos salen hacia la izquierda, desde el borde de las tesis */
 #genealogias .gt-arc{ fill:none; stroke-width:1.6; opacity:.55; }
 #genealogias .gt-arc.gt-acuerdo{ stroke:var(--gt-ok); }
 #genealogias .gt-arc.gt-desacuerdo{ stroke:var(--gt-no); stroke-dasharray:5 3; }
 #genealogias .gt-focus .gt-arc{ opacity:.12; }
 #genealogias .gt-focus .gt-arc.on{ opacity:1; stroke-width:2.6; }
-#genealogias .gt-autor{ border-inline-start:4px solid var(--e-ant); padding:2px 0 6px 10px; margin:0 0 6px; }
+#genealogias .gt-autor{ border-inline-start:4px solid var(--e-ant); padding-block:2px 6px; padding-inline-start:10px; margin:0 0 6px; }
 #genealogias .gt-autor[data-b="med"]{ border-inline-start-color:var(--e-med); }
 #genealogias .gt-autor[data-b="ren"]{ border-inline-start-color:var(--e-ren); }
 #genealogias .gt-autor[data-b="mod"]{ border-inline-start-color:var(--e-mod); }
@@ -1307,9 +1323,10 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 #genealogias .gt-tesis.sel > .gt-t{ border-color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent); }
 #genealogias .gt-focus .gt-tesis:not(.sel) > .gt-t{ opacity:.6; }
 #genealogias .gt-ref{ display:block; font-size:.76rem; color:var(--muted); margin:2px 10px 0; }
-#genealogias .gt-enl{ margin:6px 0 4px 10px; padding:8px 10px; border-inline-start:2px solid var(--line); }
+#genealogias .gt-enl{ margin-block:6px 4px; margin-inline-start:10px; padding:8px 10px; border-inline-start:2px solid var(--line); }
 #genealogias .gt-enl ul{ list-style:none; margin:0 0 6px; padding:0; }
 #genealogias .gt-enl li{ margin:0 0 8px; }
+[dir="rtl"] #genealogias .gt-enl :is(li, p){ unicode-bidi:normal; }   /* (30-12) con «plaintext» (rtl_ar.css) y un botón delante, el renglón se iba a la izquierda */
 #genealogias .gt-enl-tit{ font-size:.74rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; margin:4px 0; }
 #genealogias .gt-enl-tit.gt-acuerdo{ color:var(--gt-ok); }
 #genealogias .gt-enl-tit.gt-desacuerdo{ color:var(--gt-no); }
@@ -1329,7 +1346,7 @@ a.brand { text-decoration: none; color: inherit; cursor: pointer; }
 @media (max-width:760px){ #genealogias .gt-wrap{ grid-template-columns:minmax(0,1fr); } #genealogias .gt-arcs{ display:none; } }
 
 /* (11-10) «Tu recorrido en el metro»: viaje de la Rayuela sobre el plano (#genealogias/ruta/…) */
-#geneabox .gen-rutainfo{ margin:.4rem 0 .6rem; padding:.5rem .7rem; border-left:3px solid var(--accent); background:var(--surface-2); border-radius:6px; font-size:.92rem; }
+#geneabox .gen-rutainfo{ margin:.4rem 0 .6rem; padding:.5rem .7rem; border-inline-start:3px solid var(--accent); background:var(--surface-2); border-radius:6px; font-size:.92rem; }
 #geneabox .gen-rutapath{ fill:none; stroke:var(--accent); stroke-width:3.5; stroke-dasharray:2 7; stroke-linecap:round; opacity:.85; }
 #geneabox .gen-st.gen-ruta circle{ r:9; stroke-width:4; fill:var(--accent); }
 #geneabox .gen-st.gen-noruta{ opacity:.35; }

@@ -16,6 +16,9 @@ function gloEpoca(g){
   }
   return ({ A: "ant", B: "med", C: "con" }[g.bloque] || null);   /* respaldo si Itinerario aún no ha cargado */
 }
+/* (30-12-2026) nombre de la época para la etiqueta; los temas 1 y 2 no tienen época: «Introducción». Los códigos del libro («A», «AA», «C9»…) no se pintan. */
+const GLO_INTRO = "مدخل";
+function gloEpocaNombre(g){ const e = gloEpoca(g); return e === "int" ? GLO_INTRO : (GLO_EPOCAS[e] || ""); }
 const GLO_SUBJECTS = { hf: "تاريخ الفلسفة", fil: "الفلسفة 1", ipc: "التفكير النقدي" };
 /* materias con términos en ESTE diccionario (cada web de alumnado trae solo la suya) */
 function gloPresent(){ return ["hf", "fil", "ipc"].filter(s => DICCIONARIO.some(g => g.subject === s)); }
@@ -158,8 +161,8 @@ function renderGloGrids(){
   if (gloGrid && !vis.some(([k]) => k === gloGrid)) gloGrid = null;
   if (!vis.length){ box.innerHTML = ""; return; }
   box.innerHTML = '<div class="dicgrid-bar"><span class="flabel">شبكات المفاهيم</span>' +
-    vis.map(([k, g]) => '<button type="button" class="fbtn" data-gg="' + k + '" aria-pressed="' + (k === gloGrid) + '">' + gloEsc(g.tema) + "</button>").join("") + "</div>" +
-    (gloGrid ? '<div class="dicgrid-stage"><div class="dicgrid-head"><h3>' + gloEsc(DICCIONARIO_GRIDS[gloGrid].tema) + '</h3><button type="button" class="fbtn" data-gg="">إغلاق</button></div><div id="dicgridbox"></div></div>' : "");
+    vis.map(([k, g]) => '<button type="button" class="fbtn" data-gg="' + k + '" aria-pressed="' + (k === gloGrid) + '">' + gloEsc(temaVisible(g.tema)) + "</button>").join("") + "</div>" +
+    (gloGrid ? '<div class="dicgrid-stage"><div class="dicgrid-head"><h3>' + gloEsc(temaVisible(DICCIONARIO_GRIDS[gloGrid].tema)) + '</h3><button type="button" class="fbtn" data-gg="">إغلاق</button></div><div id="dicgridbox"></div></div>' : "");
   box.querySelectorAll("[data-gg]").forEach(b => b.addEventListener("click", () => {
     gloGrid = b.dataset.gg && b.dataset.gg !== gloGrid ? b.dataset.gg : null; renderGloGrids();
     if (gloGrid) document.getElementById("dicgrids").scrollIntoView({ block: "start", behavior: A11y.motion() });
@@ -200,11 +203,11 @@ function renderGloList(){
   list.innerHTML = rows.map(g => {
     const term = gloHi(gloEsc(g.t), gloQuery);
     const def = gloHi(gloIt(gloBold(gloEsc(g.def))), gloQuery);   // (20-10) también *cursiva* (antes se veían los asteriscos)
-    const tag = (g.area ? g.area : "") + (g.bloque ? " · " + (GLO_EPOCAS[gloEpoca(g)] || g.bloque) : "");
+    const tag = (g.area ? g.area : "") + (g.bloque && gloEpocaNombre(g) ? " · " + gloEpocaNombre(g) : "");
     const abre = g.et && q && !gloFold(g.t + " " + g.def + " " + g.area).includes(q);   // lo buscado está solo en la raíz
     const ety = g.et ? '<div class="ety"' + (abre ? "" : " hidden") + "><b>" + GLO_ETY + "</b> " + gloIt(gloHi(gloEsc(g.et), gloQuery)) + "</div>" : "";
     const btn = g.et ? '<button type="button" class="dic-root" aria-expanded="' + !!abre + '" aria-label="' + GLO_ETY_BTN + '" title="' + GLO_ETY_BTN + '">λ</button>' : "";
-    const src = g.tema ? '<div class="src">' + gloEsc(g.tema) + (g.unidad ? " · " + g.unidad : "") + '</div>' : "";
+    const src = g.tema ? '<div class="src">' + gloEsc(temaVisible(g.tema)) + '</div>' : "";
     const ilu = dicBiografias(g);
     const ep = g.subject === "hf" && { A: "ant", B: "medmod", C: "con" }[g.bloque];   // (30-09) color del bloque de HF (styles.css)
     return '<article class="dicitem"' + (g.id ? ' data-gid="' + g.id + '"' : '') + (ep ? ' data-ep="' + ep + '"' : '') + '><div class="top"><h2>' + term + btn + (g.subject === "hf" && typeof impBadge === "function" && typeof IMPRESCINDIBLES !== "undefined" ? ' ' + impBadge("glo", g) : '') + '</h2><span class="tag">' + gloEsc(tag) + '</span></div><p>' + def + '</p>' + ety + src + ilu + '</article>';
