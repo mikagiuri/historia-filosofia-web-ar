@@ -4437,7 +4437,7 @@ window.PREVIOS_TR["en"] = {
    "It is put to a vote in the scientific community",
    "It is accepted as a law as long as nobody has refuted it"
   ],
-  "fb": "In the hypothetico-deductive method, after formulating the hypothesis, consequences are deduced and then tested experimentally; if they are confirmed, the hypothesis becomes a law; if not, another one is sought.",
+  "fb": "In the hypothetico-deductive method, after formulating the hypothesis, consequences are deduced and then tested experimentally; if they hold, the hypothesis is confirmed, for the time being; if not, it is corrected or another one is sought.",
   "pistas": [
    "After proposing a provisional explanation, it must be put to the test.",
    "Consequences are drawn from the hypothesis and then tested."

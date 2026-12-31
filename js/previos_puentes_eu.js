@@ -4437,7 +4437,7 @@ window.PREVIOS_TR["eu"] = {
    "Zientzia-komunitatean bozketara eramaten da",
    "Lege gisa onartzen da inork ezeztatu ez duen bitartean"
   ],
-  "fb": "Metodo hipotetiko-deduktiboan, hipotesia formulatu ondoren ondorioak deduzitzen dira eta gero esperimentalki egiaztatzen dira; berresten badira, hipotesia lege bihurtzen da; bestela, beste bat bilatzen da.",
+  "fb": "Metodo hipotetiko-deduktiboan, hipotesia formulatu ondoren ondorioak deduzitzen dira eta gero esperimentalki egiaztatzen dira; betetzen badira, hipotesia berretsita geratzen da, oraingoz; bestela, zuzendu egiten da edo beste bat bilatzen da.",
   "pistas": [
    "Aldi baterako azalpena proposatu ondoren, probara jarri behar da.",
    "Hipotesitik ondorioak ateratzen dira eta horiek egiaztatzen dira."

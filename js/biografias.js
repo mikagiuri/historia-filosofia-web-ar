@@ -164,10 +164,12 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-preso",
    "hf-renacimiento-magia",
+   "hf-racionalismo",
    "hf-kant"
   ],
   "primeros": [
-   "hf-renacimiento-magia"
+   "hf-renacimiento-magia",
+   "hf-racionalismo"
   ]
  },
  "jenofanes": {
@@ -369,7 +371,9 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-preso"
+  ]
  },
  "protagoras": {
   "name": "بروتاغوراس الأبديري",
@@ -394,6 +398,7 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-beefs",
    "hf-sofistas",
+   "hf-ap",
    "hf-fe-razon",
    "hf-kant-juicios",
    "hf-posmodernidad"
@@ -934,7 +939,6 @@ const BIOGRAFIAS = {
    "hf-modernidad",
    "hf-montaigne-ensayos",
    "hf-renacimiento-magia",
-   "hf-racionalismo",
    "hf-kant-juicios",
    "hf-descartes-makro"
   ]
@@ -1484,6 +1488,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-ap",
    "hf-platon",
    "hf-medieval",
    "hf-platon-agustin",
@@ -1726,6 +1731,7 @@ const BIOGRAFIAS = {
   ],
   "primeros": [
    "hf-medieval",
+   "hf-fe-razon",
    "hf-cinco-vias"
   ]
  },
@@ -1895,7 +1901,7 @@ const BIOGRAFIAS = {
   "place": "قرطبة (الأندلس)",
   "role": "فيلسوف وفقيه وطبيب أندلسي",
   "idea": "الحقيقة لا يمكن أن تناقض الحقيقة: البرهان الفلسفي والوحي متفقان، وإن كان كل منهما يتوجه إلى نوع مختلف من الناس.",
-  "bio": "<p>أبو الوليد محمد بن رشد، المعروف في الغرب باسم أفيرويس، وُلد في قرطبة سنة 1126. كان قاضيًا في إشبيلية وقرطبة وطبيبًا في بلاط الموحدين. وبتكليف من الخليفة شرح كتب أرسطو، فاستحق لقب <strong>الشارح</strong>. وفي حوالي سنة 1195 غضب عليه الخليفة ونُفي إلى لوسانة؛ ورغم أنه رُدّ إليه اعتباره بعد ذلك، فقد توفي في مراكش سنة 1198.</p>\n<p>أراد ابن رشد أن يستعيد أرسطو الحقيقي، ودافع عن الفلسفة أمام من يتهمونها بمخالفة الإسلام، مثل الغزالي. وفي كتابه <em>فصل المقال</em> قال إن العقل والوحي لا يمكن أن يتناقضا، لأن الحقيقة لا تضاد الحقيقة. وعندما يبدو أن نصًّا مقدسًا يتعارض مع برهان، وجب تأويله تأويلًا مجازيًا. وكان يميّز أيضًا بين من يقتنعون بالبراهين (الفلاسفة) ومن يقتنعون بالحجج الخطابية أو الجدلية. ومن هنا نشأت نظرية <strong>الحقيقتين</strong>، حقيقة للإيمان وحقيقة للعقل. غير أن هذه الصياغة تعود في الأساس إلى أتباعه اللاتين، <strong>الرشديين</strong>، أكثر مما تعود إلى ابن رشد نفسه.</p>\n<p>كانت شروحه، بعد ترجمتها إلى اللاتينية، حاسمة في تعرّف الغرب المسيحي على أرسطو في القرن 13. قرأه توما الأكويني بعناية، ولكنه رفض بعض أطروحاته، مثل القول بعقل واحد للبشرية كلها.</p>",
+  "bio": "<p>أبو الوليد محمد بن رشد، المعروف في الغرب باسم أفيرويس، وُلد في قرطبة سنة 1126. كان قاضيًا في إشبيلية وقرطبة وطبيبًا في بلاط الموحدين. وبتكليف من الخليفة شرح كتب أرسطو، فاستحق لقب <strong>الشارح</strong>. وفي حوالي سنة 1195 غضب عليه الخليفة ونُفي إلى لوسانة؛ ورغم أنه رُدّ إليه اعتباره بعد ذلك، فقد توفي في مراكش سنة 1198.</p>\n<p>أراد ابن رشد أن يستعيد أرسطو الحقيقي، ودافع عن الفلسفة أمام من يتهمونها بمخالفة الإسلام، مثل الغزالي. وفي كتابه <em>فصل المقال</em> (يُترجم إلى الإسبانية أيضًا بعنوان <em>Doctrina decisiva</em>) قال إن العقل والوحي لا يمكن أن يتناقضا، لأن الحق لا يضادّ الحق. وعندما يبدو أن نصًّا مقدسًا يتعارض مع برهان، وجب تأويله تأويلًا مجازيًا. وكان يميّز أيضًا بين من يقتنعون بالبراهين (الفلاسفة) ومن يقتنعون بالحجج الخطابية أو الجدلية. وفيما بعد نُسبت إليه نظرية <strong>الحقيقة المزدوجة</strong>، حقيقة للإيمان وحقيقة للعقل، لكنه كان يقول العكس. أما أتباعه اللاتين، <strong>الرشديون</strong>، فقد اتهمهم بها أسقف باريس سنة 1277، ولا يثبت أنهم هم أيضًا دافعوا عنها بهذا الشكل.</p>\n<p>كانت شروحه، بعد ترجمتها إلى اللاتينية، حاسمة في تعرّف الغرب المسيحي على أرسطو في القرن 13. قرأه توما الأكويني بعناية، ولكنه رفض بعض أطروحاته، مثل القول بعقل واحد للبشرية كلها.</p>",
   "obras": [
    "فصل المقال",
    "تهافت التهافت",
@@ -2267,6 +2273,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-medieval",
    "hf-utopias-autoras",
    "hf-filosofas-dialogo"
   ]
@@ -3109,6 +3116,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-racionalismo",
    "hf-filosofas-dialogo",
    "hf-descartes-makro"
   ]
@@ -3922,6 +3930,7 @@ const BIOGRAFIAS = {
    "hf-etica-deber",
    "hf-sospecha",
    "hf-filosofas-dialogo",
+   "hf-capitalismo",
    "hf-existencialismo",
    "hf-descartes-makro"
   ],
@@ -4268,7 +4277,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-utopias-autoras",
    "hf-ilustracion",
-   "hf-filosofas-dialogo"
+   "hf-filosofas-dialogo",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-ilustracion"
@@ -4432,10 +4442,12 @@ const BIOGRAFIAS = {
    "hf-canon",
    "hf-beefs",
    "hf-utopias-autoras",
+   "hf-contrato",
    "hf-ilustracion",
    "hf-marx-biblioteca",
    "hf-filosofas-dialogo",
-   "hf-corazon-piedra"
+   "hf-corazon-piedra",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-ilustracion"
@@ -5175,7 +5187,8 @@ const BIOGRAFIAS = {
    "hf-utilitarismo",
    "hf-etica-deber",
    "hf-sospecha",
-   "hf-corazon-piedra"
+   "hf-corazon-piedra",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-sospecha"
@@ -5665,7 +5678,6 @@ const BIOGRAFIAS = {
    "hf-posmodernidad"
   ],
   "primeros": [
-   "hf-ilustracion",
    "hf-sospecha"
   ]
  },
@@ -6524,8 +6536,7 @@ const BIOGRAFIAS = {
    "hf-beauvoir"
   ],
   "primeros": [
-   "hf-beefs",
-   "hf-fe-razon"
+   "hf-beefs"
   ]
  },
  "arendt": {
@@ -6616,7 +6627,9 @@ const BIOGRAFIAS = {
    "hf-existencialismo",
    "hf-beauvoir"
   ],
-  "primeros": []
+  "primeros": [
+   "hf-ilustracion"
+  ]
  },
  "weil": {
   "name": "سيمون فايل",
@@ -7376,6 +7389,7 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-descartes-simulacion",
    "hf-descartes-makro"
-  ]
+  ],
+  "primeros": []
  }
 };

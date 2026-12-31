@@ -4437,7 +4437,7 @@ window.PREVIOS_TR["nl"] = {
    "Het wordt ter stemming voorgelegd aan de wetenschappelijke gemeenschap",
    "Het wordt als wet aanvaard zolang niemand het heeft weerlegd"
   ],
-  "fb": "Bij de hypothetisch-deductieve methode leid je na het formuleren van de hypothese consequenties af en toets je die vervolgens experimenteel; als ze worden bevestigd, wordt de hypothese een wet; zo niet, dan zoek je een andere.",
+  "fb": "Bij de hypothetisch-deductieve methode leid je na het formuleren van de hypothese consequenties af en toets je die vervolgens experimenteel; als ze uitkomen, is de hypothese voorlopig bevestigd; zo niet, dan stel je haar bij of zoek je een andere.",
   "pistas": [
    "Na het voorstellen van een voorlopige verklaring moet je die toetsen.",
    "Uit de hypothese leid je consequenties af die je toetst."

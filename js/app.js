@@ -137,6 +137,8 @@ function routeUnknown(){
   routeNote(ROUTE_NO_VIEW);
 }
 function routeFromHash(){
+  /* (31-12) un aviso anterior no acompaña a la sección siguiente: se quedaba hasta 8 s tapando el pie si se seguía navegando */
+  const antes = document.getElementById("routenote"); if (antes){ antes.hidden = true; clearTimeout(routeNote._t); }
   const r = parseHash(); if (!r){ routeUnknown(); return; }
   if (r.go !== activeViewId()) (window.show || show)(r.go);
   if (r.arg){

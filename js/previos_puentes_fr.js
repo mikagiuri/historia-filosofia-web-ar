@@ -4437,7 +4437,7 @@ window.PREVIOS_TR["fr"] = {
    "On la soumet au vote de la communauté scientifique",
    "On l'accepte comme loi tant que personne ne l'a réfutée"
   ],
-  "fb": "Dans la méthode hypothético-déductive, après avoir formulé l'hypothèse, on en déduit des conséquences puis on les vérifie expérimentalement ; si elles se confirment, l'hypothèse devient une loi ; sinon, on en cherche une autre.",
+  "fb": "Dans la méthode hypothético-déductive, après avoir formulé l'hypothèse, on en déduit des conséquences puis on les vérifie expérimentalement ; si elles se vérifient, l'hypothèse est confirmée, pour le moment ; sinon, on la corrige ou on en cherche une autre.",
   "pistas": [
    "Après avoir proposé une explication provisoire, il faut la mettre à l'épreuve.",
    "De l'hypothèse, on tire des conséquences que l'on vérifie."

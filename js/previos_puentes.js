@@ -3900,7 +3900,7 @@ window.PREVIOS_BANCO = {
    "Se acepta como ley mientras nadie la haya refutado"
   ],
   "a": 0,
-  "fb": "En el método hipotético-deductivo, tras formular la hipótesis se deducen consecuencias y luego se comprueban experimentalmente; si se confirman, la hipótesis pasa a ser ley; si no, se busca otra.",
+  "fb": "En el método hipotético-deductivo, tras formular la hipótesis se deducen consecuencias y luego se comprueban experimentalmente; si se cumplen, la hipótesis queda confirmada, de momento; si no, se corrige o se busca otra.",
   "pistas": [
    "Después de proponer una explicación provisional hay que ponerla a prueba.",
    "De la hipótesis se sacan consecuencias que se comprueban."

@@ -162,7 +162,7 @@ const PILARES = {
        "h": "#teoria/hf-fe-razon"
       },
       {
-       "t": "استكشاف: الحقيقة لا تناقض الحقيقة",
+       "t": "استكشاف: الحق لا يضادّ الحق",
        "h": "#teoria/hf-verdad-no-contradice"
       },
       {
