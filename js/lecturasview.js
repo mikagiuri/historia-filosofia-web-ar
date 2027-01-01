@@ -90,4 +90,6 @@ function loadLectura(k){
 if (document.getElementById("lecturabody")){   // solo si la vista de Lecturas existe (no en la web de 2.º ESO)
   renderLecturaFilter();
   if (lecturaKey) loadLectura(lecturaKey);
+  /* (31-12-2026) en HF la época sale de epocas.js, que carga después: sin esto, al entrar la lista de lecturas salía vacía */
+  if (!window.Epocas && !lecEsFil()) document.addEventListener("DOMContentLoaded", () => { if (window.Epocas && lecturaKey) loadLectura(lecturaKey); });
 }

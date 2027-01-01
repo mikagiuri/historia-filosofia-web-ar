@@ -250,6 +250,17 @@
     var s = stem(t); if (s.length < 3) return false;
     return e.st.indexOf(" " + s) >= 0;   /* raíz de la palabra buscada = inicio de alguna raíz del texto */
   }
+  /* ¿la entrada es justo lo buscado? Vale con su nombre entero, sin el paréntesis («Eudaimonía (felicidad)»), con lo que va
+     dentro de él o con una de sus partes («Fenómeno / noúmeno»), en singular o en plural */
+  /* «Dialéctica (Platón)»: el nombre de un pensador entre paréntesis no convierte esa entrada en «lo buscado» cuando se busca al pensador */
+  function esAutor(x){ return typeof BIOGRAFIAS !== "undefined" && Object.keys(BIOGRAFIAS).some(function(k){ return (" " + norm(BIOGRAFIAS[k].name) + " ").indexOf(" " + x + " ") >= 0; }); }
+  function esTermino(label, nq){
+    var n = norm(label).trim(), partes = [n, n.replace(/\s*[(（][^()（）]*[)）]/g, "")];
+    (n.match(/[(（][^()（）]*[)）]/g) || []).forEach(function(x){ x = x.slice(1, -1).trim(); if (!esAutor(x) && !/^(problema|clasica|moderna|arazoa|klasikoa|modernoa)$/.test(x)) partes.push(x); });   // esos paréntesis solo matizan
+    if (n.indexOf("/") >= 0) partes = partes.concat(partes[1].split("/"));
+    return partes.some(function(x){ x = x.replace(/\*/g, "").trim(); return !!x && (x === nq || x + "s" === nq || x + "es" === nq || nq + "s" === x || nq + "es" === x ||
+      x === nq + "a" || nq === x + "k" || x.replace(/^ال/, "") === nq.replace(/^ال/, "")); });   // euskera sin artículo o en plural («bertute», «bertuteak»), árabe sin «ال»
+  }
   /* chino, cuando la consulta entera no está en ninguna parte: cuántas parejas de caracteres faltan (-1: menos de la mitad) */
   function faltan(e, t){
     var ps = parejas(t), n = ps.length, no = 0;
@@ -291,10 +302,13 @@
     var groups = {}, total = 0;
     res.forEach(function(r){ var t = r.e.type; if (!groups[t]) groups[t] = []; if (groups[t].length < 12 && total < 80){ groups[t].push(r.e); total++; } });
     var items = [];
-    ORDER.concat(Object.keys(groups).filter(function(t){ return ORDER.indexOf(t) < 0; })).forEach(function(t){
+    ORDER.filter(function(t, i, a){ return a.lastIndexOf(t) === i; }).concat(Object.keys(groups).filter(function(t){ return ORDER.indexOf(t) < 0; })).forEach(function(t){
       if (groups[t]) groups[t].forEach(function(e){ items.push(e); });
     });
-    return { items: items, total: res.length, toks: toks };
+    /* (31-12-2026) si lo buscado es un término del Diccionario, su definición sale la primera (antes, hacia el puesto 13) */
+    var exactas = build().filter(function(e){ return e.type === "القاموس" && esTermino(e.label, nq); });   // en todo el Diccionario: en plural («culturas») la entrada puede no estar entre los resultados
+    if (exactas.length) items = exactas.concat(items.filter(function(e){ return exactas.indexOf(e) < 0; }));
+    return { items: items, total: Math.max(res.length, items.length), toks: toks };
   }
 
   /* qué palabras se prueban para resaltar cuando la frase entera no está: si la consulta trae alguna de 4 letras o más (o de

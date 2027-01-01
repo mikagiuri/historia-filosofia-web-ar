@@ -225,6 +225,19 @@ function lugaresActivar(caja){
    igual que en la ficha (lugaresDe) y con el color de la época del mapa (data-b del hueco; si no, la Antigüedad) */
 function lugaresEn(caja){
   if (!caja) return;
+  /* (31-12-2026) en las webs del alumnado los dibujos (660 KB) no se cargan al arrancar: llegan con los textos de las
+     biografías (tools/rendimiento_build.js). Si el tema lleva un mapa y aún no están, se piden y se pinta al llegar */
+  if (typeof LUGARES_SVG === "undefined" && window.DIFERIDOS && window.DIFERIDOS.biografias && caja.querySelector(".lg-teoria[data-lug]")){
+    cargarTextos("biografias").then(() => {
+      if (typeof LUGARES_SVG !== "undefined") lugaresEn(caja);
+      else if (!lugaresEn.espera){   // sin red: se vuelve a pedir, una sola vez, cuando vuelve la red o se vuelve a la página
+        lugaresEn.espera = true;
+        const otra = () => { if (document.hidden) return; window.removeEventListener("online", otra); document.removeEventListener("visibilitychange", otra); lugaresEn.espera = false; lugaresEn(caja); };
+        window.addEventListener("online", otra); document.addEventListener("visibilitychange", otra);
+      }
+    });
+    return;
+  }
   caja.querySelectorAll(".lg-teoria[data-lug]").forEach(h => {
     const html = lugaresDe({ id: h.dataset.lug, b: h.dataset.b || "ant" });
     if (!html){ h.remove(); return; }

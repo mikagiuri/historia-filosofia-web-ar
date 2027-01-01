@@ -10,6 +10,18 @@ let deckBlock = "all";
 let deckTipo = "all";   // (29-09) «conceptos» | «frases» (barajas con tipo:"frases")
 let deckTema = "all";   // (12-10) 1.º: desplegable por tema (ámbito)
 const known = store.get("aula-known", {});   // (v205) restaurada: la borró c88748f5 y «Ya la sé»/progreso dejaron de funcionar
+/* (31-12-2026) la marca va con el identificador fijo de la tarjeta (4.º dato, tools/tarjetas_id.js) y no con su posición: si se insertaba una
+   tarjeta, la marca pasaba a otra. Lo guardado por posición («baraja:3») se convierte una vez; lo de otras webs, que comparten este almacén, no se toca */
+const claveTarjeta = (k, i) => { const c = DECKS[k].cards[i]; return k + (c[3] || ":" + i); };   // sin identificador (un data.js viejo en la caché), la clave de siempre: así no se pierde la marca
+(function(){
+  let cambia = false;
+  Object.keys(known).forEach(v => {
+    const m = /^(.+):(\d+)$/.exec(v); if (!m || !DECKS[m[1]] || !(DECKS[m[1]].cards[m[2]] || [])[3]) return;   // la carta aún no trae identificador: no se toca
+    if (known[v]) known[claveTarjeta(m[1], +m[2])] = true;
+    delete known[v]; cambia = true;
+  });
+  if (cambia) store.set("aula-known", known);
+})();
 
 const cardEl = document.getElementById("card");
 
@@ -130,10 +142,10 @@ function drawCard(){
   document.getElementById("fcfront").textContent = c[1];
   document.getElementById("fcback").textContent = c[2];
   flipped = false; cardEl.classList.remove("flipped");
-  const kk = deckKey + ":" + idx, on = !!known[kk];
+  const kk = claveTarjeta(deckKey, idx), on = !!known[kk];
   const kb = document.getElementById("fcknown");
   kb.classList.toggle("on", on); kb.textContent = on ? "✓ أعرفها" : "أعرفها";
-  const learned = order.filter(i => known[deckKey + ":" + i]).length;
+  const learned = order.filter(i => known[claveTarjeta(deckKey, i)]).length;
   document.getElementById("fcprog").style.width = (learned / deck.cards.length * 100) + "%";
 }
 
@@ -148,11 +160,11 @@ document.getElementById("fcshuf").addEventListener("click", () => {
   pos = 0; drawCard();
 });
 document.getElementById("fcknown").addEventListener("click", () => {
-  const kk = deckKey + ":" + order[pos];
+  const kk = claveTarjeta(deckKey, order[pos]);
   known[kk] = !known[kk]; if (!known[kk]) delete known[kk];
   store.set("aula-known", known); drawCard();
   /* (18-10, P-062) registro de uso por grupo: cuántas tarjetas de esta baraja tiene marcadas como sabidas */
-  if (window.Uso) Uso.ev("tarjetas", { clave: deckKey, marcadas: order.filter(i => known[deckKey + ":" + i]).length, total: order.length });
+  if (window.Uso) Uso.ev("tarjetas", { clave: deckKey, marcadas: order.filter(i => known[claveTarjeta(deckKey, i)]).length, total: order.length });
 });
 document.addEventListener("keydown", e => {
   if (!document.getElementById("tarjetas").classList.contains("active")) return;

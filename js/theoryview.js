@@ -179,7 +179,7 @@ function theoryPorApartados(t){ return THEORY_POR_APARTADOS.includes(t.subject) 
 let theoryPart = 0, theoryWhole = false;
 /* al imprimir sale siempre el tema entero, sin la barra de apartados */
 document.head.insertAdjacentHTML("beforeend",
-  '<style>.th-parte,.toc .toc-parte{font:600 .74rem var(--sans);color:var(--muted);line-height:1.4}.th-parte{margin:0 0 .9rem}.toc .toc-parte{padding:4px 12px}.toc .toc-parte:not(:first-child){margin-top:10px}@media(min-width:880px){.toc.toc-larga{max-height:calc(100vh - 100px);overflow-y:auto}}.th-sec{margin-left:.4em;font-size:.6em;font-weight:400;color:var(--muted);text-decoration:none;vertical-align:middle}.th-sec:hover,.th-sec:focus{text-decoration:underline}.th-partnav{flex-wrap:nowrap;gap:.5rem}.theory thead td.th-esquina{background:var(--surface-2)}.th-partnav .btn:disabled{visibility:hidden}.th-partnav .th-partpos{text-align:center;flex:1}' +
+  '<style>.th-parte,.toc .toc-parte{font:600 .74rem var(--sans);color:var(--muted);line-height:1.4}.th-parte{margin:0 0 .9rem}.toc .toc-parte{padding:4px 12px}.toc .toc-parte:not(:first-child){margin-top:10px}@media(min-width:880px){.toc.toc-larga{max-height:calc(100vh - 100px);overflow-y:auto}}.th-sec{margin-left:.4em;font-size:.6em;font-weight:400;color:var(--muted);text-decoration:none;vertical-align:middle}.th-sec:hover,.th-sec:focus{text-decoration:underline}.th-partnav{flex-wrap:nowrap;gap:.5rem}.theory thead td.th-esquina{background:var(--surface-2)}@media(max-width:760px){.theory thead td.th-esquina{background:color-mix(in srgb,var(--surface-2) 50%,transparent)}}.th-partnav .btn:disabled{visibility:hidden}.th-partnav .th-partpos{text-align:center;flex:1}' +
   '@media print{.th-part[hidden]{display:block!important}.th-partnav,[data-thwhole]{display:none!important}}</style>');
 
 function theoryShowPart(body, i, scroll){
@@ -384,18 +384,29 @@ function theoryMarcaParte(p){
   });
   return '<div class="th-parte">' + THEORY[p].title + '</div>' + d.innerHTML;
 }
+const TV_SIN_RED = "هذا الموضوع غير محفوظ على هذا الجهاز. اتصل بالإنترنت لفتحه.";   // (31-12-2026) antes salía el tema sin teoría y sin decir nada
+/* al volver la red, o al volver a la página (la petición puede fallar sin que el móvil pase por «sin conexión»), se intenta otra vez */
+const theoryReintenta = () => { if (theoryPendiente != null && document.getElementById("theorysinred")) loadTheory(theoryPendiente); };
+window.addEventListener("online", theoryReintenta);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) theoryReintenta(); });
 let theoryPendiente = null, theoryHecha = false;   // (02-11, P-040) tema pedido mientras llega el texto; ya hay un tema pintado
-/* (30-12-2026) temas cuyas tablas de cuatro columnas o más se leen en el móvil como fichas (cada fila, una tarjeta; cada celda, con su
-   cabecera encima), igual que las de «Clases» y las de Terminología. El aspecto está en styles.css (.tabla-ficha); en pantalla ancha no cambia nada. */
-const TABLAS_FICHA = { "fil-t2-ciencias": 1 };
+/* (30-12-2026) tablas que en el móvil se leen como fichas (cada fila, una tarjeta; cada celda, con su cabecera encima), igual que las de
+   «Clases» y las de Terminología. El aspecto está en styles.css (.tabla-ficha); en pantalla ancha no cambia nada.
+   Por tema, desde cuántas columnas (por defecto, cinco); 99 = nunca: en esos dos el texto manda leer la tabla por filas y columnas. */
+const TABLAS_FICHA = { "fil-t2-ciencias": 4, "hf-verdad-no-contradice": 99, "hf-corazon-piedra": 99 };
 function theoryTablasFicha(k, body){
-  if (!theoryClaves(k).some(p => TABLAS_FICHA[p])) return;
   body.querySelectorAll("table").forEach(t => {
+    /* (31-12-2026) las de cinco columnas o más, en todos los temas: deslizándolas, cada fila no se podía leer entera.
+       En los temas de TABLAS_FICHA, desde las columnas que diga; en un tema unido, cada tabla según la parte en la que está. */
     const parte = t.closest(".th-part"), hk = parte && parte.querySelector("h2[data-k]");
-    if (!TABLAS_FICHA[hk ? hk.dataset.k : k]) return;
+    const min = TABLAS_FICHA[hk ? hk.dataset.k : k] || 5;
     const hs = [...t.querySelectorAll("thead th")].map(h => h.textContent.trim());
-    if (hs.length < 4 || t.querySelector("[rowspan],[colspan]")) return;
+    if (hs.length < min || t.querySelector("[rowspan],[colspan]") || [...t.querySelectorAll("tbody tr")].some(tr => tr.children.length !== hs.length)) return;
+    /* tablas de verdad y de números (V, F, 0, 1…): caben enteras y se leen por columnas; como fichas se quedaban sin el nombre de la primera */
+    if ([...t.querySelectorAll("tbody tr")].every(tr => [...tr.children].slice(1).every(c => c.textContent.trim().length <= 3))) return;
     t.classList.add("tabla-ficha");
+    /* si la primera celda de cada fila es solo un número o un siglo («I», «VII», «1492»), la ficha enseña también su rótulo («Siglo») */
+    if (hs[0].length > 1 && [...t.querySelectorAll("tbody tr")].every(tr => /^(?:[\d٠-٩]|[IVXLCDM]+(?!\p{L}))/u.test(tr.children[0].textContent.trim()) && tr.children[0].textContent.trim().length <= 9)) t.classList.add("con-rotulo");
     t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((c, i) => c.setAttribute("data-h", hs[i] || "")));
   });
 }
@@ -434,13 +445,19 @@ function loadTheory(k){
       /* (13-11, 3b-0072) si lo que llega es el texto de otro tema (p. ej. el tema por defecto, pedido al abrir «Teoría»
          desde la portada justo antes que el apartado tocado), el pendiente se deja para la carga de su propio tema: antes se
          borraba aquí y, al llegar después el texto del tema pedido, ya no había nada que abrir (solo salía la cabecera) */
-      if (!theoryClaves(theorySecArg(p).k).every(x => textosListos("theory", x))) return;   // sin red se queda el título (no se reintenta en bucle)
+      if (!theoryClaves(theorySecArg(p).k).every(x => textosListos("theory", x))){   // sin red: título y aviso (no se reintenta en bucle); al volver la conexión, se abre solo
+        if (theorySecArg(p).k === k && !document.getElementById("theorysinred")){
+          body.querySelector(".theory-head").insertAdjacentHTML("afterend", '<p class="empty" id="theorysinred" role="status">' + TV_SIN_RED + '</p>');
+          document.getElementById("toc").innerHTML = "";   // el índice que quedaba era el del tema anterior
+        }
+        return;
+      }
       theoryPendiente = null;
       loadTheory(p);
     });
     return;
   }
-  theoryHecha = true;
+  theoryHecha = true; theoryPendiente = null;   // ya hay un tema pintado: lo pedido antes no cuenta (si llegaba o fallaba después, pisaba al que se está leyendo)
   const htmlSecs = unido ? claves.map(theoryMarcaParte).join("") : theoryMarcaSecs(t.html, t.slug);
   if (porApartados){ body.innerHTML = head; theorySplitParts(body, htmlSecs, trocear); }
   else body.innerHTML = head + htmlSecs;
