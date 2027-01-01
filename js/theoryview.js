@@ -175,7 +175,8 @@ const THEORY_POR_APARTADOS = ["fil"];
    muy largos se parten por los <h3> en páginas de lectura tranquila: «Agustín de Hipona (2/3)». */
 const THEORY_LARGO = { hf: 9000 }, THEORY_TROZO = 4500;
 const theoryTextLen = html => { const d = document.createElement("div"); d.innerHTML = html; return d.textContent.replace(/\s+/g, " ").length; };
-function theoryPorApartados(t){ return THEORY_POR_APARTADOS.includes(t.subject) || (THEORY_LARGO[t.subject] && theoryTextLen(t.html) > THEORY_LARGO[t.subject]); }
+/* (31-12-2026) «entero: true» en la entrada: pieza corta que se ve de una vez. En una actividad hay que tener delante el texto o la imagen mientras se contesta */
+function theoryPorApartados(t){ if (t.entero) return false; return THEORY_POR_APARTADOS.includes(t.subject) || (THEORY_LARGO[t.subject] && theoryTextLen(t.html) > THEORY_LARGO[t.subject]); }
 let theoryPart = 0, theoryWhole = false;
 /* al imprimir sale siempre el tema entero, sin la barra de apartados */
 document.head.insertAdjacentHTML("beforeend",

@@ -3260,7 +3260,7 @@ window.PREVIOS_BANCO = {
   "من": "[fil-t3-banco#13]"
  },
  "fil-t3/2#5": {
-  "ap": "fil-t3/las-fuentes-del-conocimiento-los-sentidos-y-la-razon",
+  "ap": "fil-t3/que-podemos-conocer-el-conocimiento-humano",
   "id": "fil-t3/2#5",
   "q": "Una panadera sabe por el tacto cuándo la masa está lista, pero no sabría explicar la reacción química. Según la clasificación, su saber es…",
   "o": [

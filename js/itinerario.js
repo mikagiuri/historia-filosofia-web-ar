@@ -883,15 +883,15 @@
      largas) va plegado en «Exploraciones (n)» de su bloque. Una clave nueva que no esté aquí sale al final, sin bloque. */
   var FIL_BLOQUES = [
     /* (25-10, profesor) el apartado 10 de fil-t1 (modelo de examen) y los presocráticos, como exploraciones; «clave/n» = un apartado */
-    ["fil-t1", "int", [], ["fil-t1/10", "fil-presocraticos", "fil-utilidad", "fil-t1-lipman", "fil-grandes-preguntas", "fil-montaigne-ensayos", "fil-spinoza-sistema", "fil-comunidades-perseguidos", "fil-t1-resumir-aristoteles", "fil-t1-exponer-mito-logos"]],
+    ["fil-t1", "int", [], ["fil-t1/10", "fil-presocraticos", "fil-utilidad", "fil-t1-lipman", "fil-grandes-preguntas", "fil-montaigne-ensayos", "fil-spinoza-sistema", "fil-comunidades-perseguidos", "fil-t1-resumir-aristoteles", "fil-t1-exponer-mito-logos", "fil-guia-comentar-texto", "fil-guia-esquema"]],
     /* (31-12-2026, el profesor: «un solo bloque, no dos») el ser humano: una lista de entradas en vez de una = las partes de UN bloque */
-    [["fil-t2", "fil-t2-ciencias"], "ant", [], ["fil-estoicos-libertad", "fil-t2-explicar-beauvoir", "fil-t2-comparar-platon-aristoteles", "fil-t2-ampliacion"]],   // (30-12-2026) cada actividad, en el bloque de su «Tema N» (antes salían sueltas al final, bajo el Bloque 8)
-    ["fil-t3", "con", ["fil-t3-semmelweis"], ["fil-conciencia-espejo", "fil-t3-resumir-descartes", "fil-t3-explicar-kant", "fil-t3-exponer-platon", "fil-t3-comparar-descartes-hume"]],
+    [["fil-t2", "fil-t2-ciencias"], "ant", [], ["fil-estoicos-libertad", "fil-t2-explicar-beauvoir", "fil-t2-comparar-platon-aristoteles", "fil-t2-comentar-hume", "fil-t2-ampliacion"]],   // (30-12-2026) cada actividad, en el bloque de su «Tema N» (antes salían sueltas al final, bajo el Bloque 8)
+    ["fil-t3", "con", ["fil-t3-semmelweis"], ["fil-conciencia-espejo", "fil-t3-resumir-descartes", "fil-t3-explicar-kant", "fil-t3-exponer-platon", "fil-t3-comparar-descartes-hume", "fil-guia-investigar", "fil-guia-estudiar-con-ia"]],
     ["fil-metafisica", "con", [], []],
-    ["fil-t4", "log", [], []],
-    ["fil-t5", "eti", ["fil-helenismo"], ["fil-t5-minimos-maximos", "fil-estoicismo-hoy", "fil-t5-resumir-kant", "fil-t5-explicar-nietzsche", "fil-t5-exponer-kant", "fil-t5-comparar-kant-mill"]],
-    ["fil-t6", "pol", [], ["fil-t1-filosofia-mujer", "fil-marxismos", "fil-flora-tristan", "fil-discriminacion"]],
-    ["fil-t7", "est", [], []]
+    ["fil-t4", "log", [], ["fil-guia-pensar-en-grupo", "fil-guia-exponer"]],
+    ["fil-t5", "eti", ["fil-helenismo"], ["fil-t5-minimos-maximos", "fil-estoicismo-hoy", "fil-t5-resumir-kant", "fil-t5-explicar-nietzsche", "fil-t5-exponer-kant", "fil-t5-comparar-kant-mill", "fil-t5-comentar-herodoto", "fil-t5-debate-maquinas"]],
+    ["fil-t6", "pol", [], ["fil-t1-filosofia-mujer", "fil-marxismos", "fil-flora-tristan", "fil-discriminacion", "fil-t6-comentar-mill", "fil-t6-investigar-animales", "fil-t6-debate-clima"]],
+    ["fil-t7", "est", [], ["fil-t7-leer-imagen-marat"]]
   ];
   function filBloquesHtml(T, ks){
     var usadas = {};

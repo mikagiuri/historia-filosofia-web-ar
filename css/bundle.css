@@ -704,6 +704,10 @@ ol.itin-temas li.temas-exp li.temas-extra button{margin-inline-start:0;width:100
 @media (max-width:520px){
   header .bar-in .brand{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal;text-overflow:clip;font-size:clamp(.875rem,3.8vw,1rem);line-height:1.1}
 }
+/* (31-12) respuestas plegadas en Comentario y Prepara PAU: aire entre ellas y zona cómoda para el dedo */
+#comentariobody details, #paubody details{margin:.35rem 0 .6rem}
+#comentariobody details>summary, #paubody details>summary{cursor:pointer;padding:.45rem 0;color:var(--accent)}
+#comentariobody details[open], #paubody details[open]{border-inline-start:3px solid var(--line);padding-inline-start:.9rem}
 .theory blockquote.src:empty{display:none}   /* (01-01-2027) al construir se quita la nota de la fuente y quedaba su recuadro vacío (Prepara la PAU) */
 
 
