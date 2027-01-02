@@ -578,7 +578,8 @@ const BIOGRAFIAS = {
    "hf-etica-deber",
    "hf-sospecha",
    "hf-filosofas-dialogo",
-   "hf-certeza-sensible"
+   "hf-certeza-sensible",
+   "hf-capitalismo"
   ],
   "primeros": [
    "hf-canon",
